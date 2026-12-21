@@ -1,0 +1,1015 @@
+{
+  "form_id": "federal.form8829",
+  "document_id": "federal.source_documents.f8829",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) of proprietor(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "proprietor_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) of proprietor(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_3",
+          "line_id": "1",
+          "label": "Area used regularly and exclusively for business, regularly for daycare, or for storage of inventory or product samples (see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "business_area",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Area used regularly and exclusively for business, regularly for daycare, or for storage of inventory",
+            "or product samples (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_4",
+          "line_id": "2",
+          "label": "Total area of home",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "total_home_area",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total area of home"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_5",
+          "line_id": "3",
+          "label": "Divide line 1 by line 2. Enter the result as a percentage",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "business_area_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 1 by line 2. Enter the result as a percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_6",
+          "line_id": "4",
+          "label": "Multiply days used for daycare during year by hours used per day",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "daycare_hours_used",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply days used for daycare during year by hours used per day"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_7",
+          "line_id": "5",
+          "label": "If you started or stopped using your home for daycare during the year, see instructions; otherwise, enter 8,760",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "total_daycare_available_hours",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you started or stopped using your home for daycare during the year,",
+            "see instructions; otherwise, enter 8,760"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_8",
+          "line_id": "6",
+          "label": "Divide line 4 by line 5. Enter the result as a decimal amount",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "daycare_time_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 4 by line 5. Enter the result as a decimal amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_9",
+          "line_id": "7",
+          "label": "Business percentage. For daycare facilities not used exclusively for business, multiply line 6 by line 3 (enter the result as a percentage). All others, enter the amount from line 3",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "business_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Business percentage. For daycare facilities not used exclusively for business, multiply line 6 by",
+            "line 3 (enter the result as a percentage). All others, enter the amount from line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_10",
+          "line_id": "8",
+          "label": "Enter the amount from Schedule C, line 29, plus any gain derived from the business use of your home, minus any loss from the trade or business not derived from the business use of your home. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_income_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Schedule C, line 29, plus any gain derived from the business use of your home,",
+            "minus any loss from the trade or business not derived from the business use of your home. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_11",
+          "line_id": "9",
+          "label": "Casualty losses (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "casualty_losses_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Casualty losses (see instructions) .",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_12",
+          "line_id": "9",
+          "label": "Casualty losses (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "casualty_losses_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Casualty losses (see instructions) .",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_13",
+          "line_id": "10",
+          "label": "Deductible mortgage interest (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Deductible mortgage interest (see instructions)",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_14",
+          "line_id": "10",
+          "label": "Deductible mortgage interest (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_mortgage_interest_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Deductible mortgage interest (see instructions)",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_15",
+          "line_id": "11",
+          "label": "Real estate taxes (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "real_estate_taxes_direct",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Real estate taxes (see instructions)",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_16",
+          "line_id": "11",
+          "label": "Real estate taxes (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "real_estate_taxes_indirect",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Real estate taxes (see instructions)",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_17",
+          "line_id": "12",
+          "label": "Add lines 9, 10, and 11 - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "direct_expenses_sum_lines_9_10_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Add lines 9, 10, and 11",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_18",
+          "line_id": "12",
+          "label": "Add lines 9, 10, and 11 - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "indirect_expenses_sum_lines_9_10_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Add lines 9, 10, and 11",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_19",
+          "line_id": "13",
+          "label": "Multiply line 12, column (b), by line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "indirect_expenses_lines_9_10_11_business_portion",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Multiply line 12, column (b), by line 7 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_20",
+          "line_id": "14",
+          "label": "Add line 12, column (a), and line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_direct_and_indirect_mortgage_taxes_casualty",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Add line 12, column (a), and line 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_21",
+          "line_id": "15",
+          "label": "Subtract line 14 from line 8. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_limit_after_line_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 14 from line 8. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_22",
+          "line_id": "16",
+          "label": "Excess mortgage interest (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_mortgage_interest_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Excess mortgage interest (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_23",
+          "line_id": "16",
+          "label": "Excess mortgage interest (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_mortgage_interest_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Excess mortgage interest (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_24",
+          "line_id": "17",
+          "label": "Excess real estate taxes (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_real_estate_taxes_direct",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Excess real estate taxes (see instructions)",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_25",
+          "line_id": "17",
+          "label": "Excess real estate taxes (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_real_estate_taxes_indirect",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Excess real estate taxes (see instructions)",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_26",
+          "line_id": "18",
+          "label": "Insurance - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Insurance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_27",
+          "line_id": "18",
+          "label": "Insurance - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Insurance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_28",
+          "line_id": "19",
+          "label": "Rent - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Rent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_29",
+          "line_id": "19",
+          "label": "Rent - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Rent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_30",
+          "line_id": "20",
+          "label": "Repairs and maintenance - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_and_maintenance_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Repairs and maintenance",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_31",
+          "line_id": "20",
+          "label": "Repairs and maintenance - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_and_maintenance_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Repairs and maintenance",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_32",
+          "line_id": "21",
+          "label": "Utilities - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Utilities",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_33",
+          "line_id": "21",
+          "label": "Utilities - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Utilities",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_34",
+          "line_id": "22",
+          "label": "Other expenses (see instructions) - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_direct",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other expenses (see instructions)",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_35",
+          "line_id": "22",
+          "label": "Other expenses (see instructions) - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_indirect",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other expenses (see instructions)",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_36",
+          "line_id": "23",
+          "label": "Add lines 16 through 22 - (a) Direct expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "direct_expenses_sum_lines_16_22",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 16 through 22",
+            "(a) Direct expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_37",
+          "line_id": "23",
+          "label": "Add lines 16 through 22 - (b) Indirect expenses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "indirect_expenses_sum_lines_16_22",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 16 through 22",
+            "(b) Indirect expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_38",
+          "line_id": "24",
+          "label": "Multiply line 23, column (b), by line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "indirect_expenses_lines_16_22_business_portion",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 23, column (b), by line 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_39",
+          "line_id": "25",
+          "label": "Carryover of prior year operating expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_operating_expenses_carryover",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Carryover of prior year operating expenses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_40",
+          "line_id": "26",
+          "label": "Add line 23, column (a), line 24, and line 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_operating_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Add line 23, column (a), line 24, and line 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_41",
+          "line_id": "27",
+          "label": "Allowable operating expenses. Enter the smaller of line 15 or line 26",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_operating_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Allowable operating expenses. Enter the smaller of line 15 or line 26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_42",
+          "line_id": "28",
+          "label": "Limit on excess casualty losses and depreciation. Subtract line 27 from line 15",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "limit_on_excess_casualty_losses_and_depreciation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28 Limit on excess casualty losses and depreciation. Subtract line 27 from line 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_43",
+          "line_id": "29",
+          "label": "Excess casualty losses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_casualty_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29 Excess casualty losses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_44",
+          "line_id": "30",
+          "label": "Depreciation of your home from line 42 below",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "home_depreciation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30 Depreciation of your home from line 42 below"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_45",
+          "line_id": "31",
+          "label": "Carryover of prior year excess casualty losses and depreciation (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_excess_casualty_losses_and_depreciation_carryover",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31 Carryover of prior year excess casualty losses and depreciation (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_46",
+          "line_id": "32",
+          "label": "Add lines 29 through 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_excess_casualty_losses_and_depreciation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32 Add lines 29 through 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_47",
+          "line_id": "33",
+          "label": "Allowable excess casualty losses and depreciation. Enter the smaller of line 28 or line 32",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_excess_casualty_losses_and_depreciation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33 Allowable excess casualty losses and depreciation. Enter the smaller of line 28 or line 32"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_48",
+          "line_id": "34",
+          "label": "Add lines 14, 27, and 33",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_allowable_home_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34 Add lines 14, 27, and 33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_49",
+          "line_id": "35",
+          "label": "Casualty loss portion, if any, from lines 14 and 33. Carry amount to Form 4684. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "casualty_loss_portion",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35 Casualty loss portion, if any, from lines 14 and 33. Carry amount to Form 4684. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_50",
+          "line_id": "36",
+          "label": "Allowable expenses for business use of your home. Subtract line 35 from line 34. Enter here and on Schedule C, line 30. If your home was used for more than one business, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_expenses_for_business_use_of_home",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Allowable expenses for business use of your home. Subtract line 35 from line 34. Enter here",
+            "and on Schedule C, line 30. If your home was used for more than one business, see instructions .",
+            "36"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_51",
+          "line_id": "37",
+          "label": "Enter the smaller of your home’s adjusted basis or its fair market value. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_basis_or_fair_market_value",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37",
+            "Enter the smaller of your home’s adjusted basis or its fair market value. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_52",
+          "line_id": "38",
+          "label": "Value of land included on line 37",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_value_included_in_home_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38",
+            "Value of land included on line 37 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_53",
+          "line_id": "39",
+          "label": "Basis of building. Subtract line 38 from line 37",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "building_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39",
+            "Basis of building. Subtract line 38 from line 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_54",
+          "line_id": "40",
+          "label": "Business basis of building. Multiply line 39 by line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "business_basis_of_building",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "Business basis of building. Multiply line 39 by line 7 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_55",
+          "line_id": "41",
+          "label": "Depreciation percentage (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "home_depreciation_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41",
+            "Depreciation percentage (see instructions) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_56",
+          "line_id": "42",
+          "label": "Depreciation allowable (see instructions). Multiply line 40 by line 41. Enter here and on line 30 above",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_depreciation_of_home",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "42",
+            "Depreciation allowable (see instructions). Multiply line 40 by line 41. Enter here and on line 30 above"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_57",
+          "line_id": "43",
+          "label": "Operating expenses. Subtract line 27 from line 26. If less than zero, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_operating_expenses_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "43",
+            "Operating expenses. Subtract line 27 from line 26. If less than zero, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8829.page_1.field_58",
+          "line_id": "44",
+          "label": "Excess casualty losses and depreciation. Subtract line 33 from line 32. If less than zero, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_excess_casualty_losses_and_depreciation_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Excess casualty losses and depreciation. Subtract line 33 from line 32. If less than zero, enter -0-"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8829.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8829.page_1.field_15\",\"line_id\":\"11\",\"label\":\"Real estate taxes (see instructions) - (a) Direct expenses\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"real_estate_taxes_direct\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11\",\"Real estate taxes (see instructions)\",\"(a) Direct expenses\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields for line 11(a) (field_15), line 11(b) (field_16), line 17(a) (field_24), and line 17(b) (field_25) are all mapped as plain user_entry inputs. Under the 2025 instructions, taxpayers claiming the standard deduction must leave line 11 blank and enter all real estate taxes paid on the business-use home on line 17, column (b) (entering them on line 11 improperly bypasses the line 8/15 gross income limitation). Taxpayers itemizing on Schedule A must enter all home real estate taxes on line 11, column (b) and leave line 17 blank if total personal SALT does not exceed $10,000 ($5,000 if MFS) (Step 1), or else compute line 11, column (a) and line 17, column (a) using the 2025 Line 11 Worksheet (Step 2, applying the $40,000/$20,000 MFS limit, $10,000/$5,000 MFS floor, $500,000/$250,000 MFS MAGI threshold, and line 7 business percentage) while leaving columns (b) blank."
+    },
+    {
+      "field_id": "federal.source_documents.f8829.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8829.page_1.field_16\",\"line_id\":\"11\",\"label\":\"Real estate taxes (see instructions) - (b) Indirect expenses\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"real_estate_taxes_indirect\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11\",\"Real estate taxes (see instructions)\",\"(b) Indirect expenses\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields for line 11(a) (field_15), line 11(b) (field_16), line 17(a) (field_24), and line 17(b) (field_25) are all mapped as plain user_entry inputs. Under the 2025 instructions, taxpayers claiming the standard deduction must leave line 11 blank and enter all real estate taxes paid on the business-use home on line 17, column (b) (entering them on line 11 improperly bypasses the line 8/15 gross income limitation). Taxpayers itemizing on Schedule A must enter all home real estate taxes on line 11, column (b) and leave line 17 blank if total personal SALT does not exceed $10,000 ($5,000 if MFS) (Step 1), or else compute line 11, column (a) and line 17, column (a) using the 2025 Line 11 Worksheet (Step 2, applying the $40,000/$20,000 MFS limit, $10,000/$5,000 MFS floor, $500,000/$250,000 MFS MAGI threshold, and line 7 business percentage) while leaving columns (b) blank."
+    },
+    {
+      "field_id": "federal.source_documents.f8829.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8829.page_1.field_24\",\"line_id\":\"17\",\"label\":\"Excess real estate taxes (see instructions) - (a) Direct expenses\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"excess_real_estate_taxes_direct\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Excess real estate taxes (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields for line 11(a) (field_15), line 11(b) (field_16), line 17(a) (field_24), and line 17(b) (field_25) are all mapped as plain user_entry inputs. Under the 2025 instructions, taxpayers claiming the standard deduction must leave line 11 blank and enter all real estate taxes paid on the business-use home on line 17, column (b) (entering them on line 11 improperly bypasses the line 8/15 gross income limitation). Taxpayers itemizing on Schedule A must enter all home real estate taxes on line 11, column (b) and leave line 17 blank if total personal SALT does not exceed $10,000 ($5,000 if MFS) (Step 1), or else compute line 11, column (a) and line 17, column (a) using the 2025 Line 11 Worksheet (Step 2, applying the $40,000/$20,000 MFS limit, $10,000/$5,000 MFS floor, $500,000/$250,000 MFS MAGI threshold, and line 7 business percentage) while leaving columns (b) blank."
+    },
+    {
+      "field_id": "federal.source_documents.f8829.page_1.field_25",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8829.page_1.field_25\",\"line_id\":\"17\",\"label\":\"Excess real estate taxes (see instructions) - (b) Indirect expenses\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"excess_real_estate_taxes_indirect\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Excess real estate taxes (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields for line 11(a) (field_15), line 11(b) (field_16), line 17(a) (field_24), and line 17(b) (field_25) are all mapped as plain user_entry inputs. Under the 2025 instructions, taxpayers claiming the standard deduction must leave line 11 blank and enter all real estate taxes paid on the business-use home on line 17, column (b) (entering them on line 11 improperly bypasses the line 8/15 gross income limitation). Taxpayers itemizing on Schedule A must enter all home real estate taxes on line 11, column (b) and leave line 17 blank if total personal SALT does not exceed $10,000 ($5,000 if MFS) (Step 1), or else compute line 11, column (a) and line 17, column (a) using the 2025 Line 11 Worksheet (Step 2, applying the $40,000/$20,000 MFS limit, $10,000/$5,000 MFS floor, $500,000/$250,000 MFS MAGI threshold, and line 7 business percentage) while leaving columns (b) blank."
+    },
+    {
+      "field_id": "federal.source_documents.f8829.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8829.page_1.field_13\",\"line_id\":\"10\",\"label\":\"Deductible mortgage interest (see instructions) - (a) Direct expenses\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"deductible_mortgage_interest_direct\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10\",\"Deductible mortgage interest (see instructions)\",\"(a) Direct expenses\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Form 8829 instructions explicitly prohibit entering any mortgage interest in column (a) of line 10, even for a separate structure used in connection with the business. Mapping field_13 as a user_entry input asks the taxpayer for a disallowed direct mortgage interest amount and adds it into line 12(a) (field_17) and line 14 (field_20). Field_13 should be mapped informational with no semantic_id, and field_17 should stop reading it."
+    }
+  ]
+}

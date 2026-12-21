@@ -1,0 +1,1328 @@
+{
+  "form_id": "federal.schedule1",
+  "document_id": "federal.source_documents.f1040s1",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_3",
+          "line_id": null,
+          "label": "For 2025, enter the amount reported to you on Form(s) 1099-K that was included in error or for personal items sold at a loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "form_1099_k_error_or_loss_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "For 2025, enter the amount reported to you on Form(s) 1099-K that was included in error or for personal items",
+            "sold at a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_4",
+          "line_id": "1",
+          "label": "Taxable refunds, credits, or offsets of state and local income taxes",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_refunds_credits_offsets_state_local_income_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Taxable refunds, credits, or offsets of state and local income taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_5",
+          "line_id": "2a",
+          "label": "Alimony received",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alimony_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2a",
+            "Alimony received"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_6",
+          "line_id": "2b",
+          "label": "Date of original divorce or separation agreement (see instructions):",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "divorce_or_separation_agreement_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Date of original divorce or separation agreement (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_7",
+          "line_id": "3",
+          "label": "Business income or (loss). Attach Schedule C",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_profit_or_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Business income or (loss). Attach Schedule C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_8",
+          "line_id": "4",
+          "label": "Other gains or (losses). Check if any from Form(s): 4797",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "other_gains_losses_form_4797_checked",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Other gains or (losses). Check if any from Form(s):",
+            "4797"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_9",
+          "line_id": "4",
+          "label": "Other gains or (losses). Check if any from Form(s): 4684",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "other_gains_losses_form_4684_checked",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Other gains or (losses). Check if any from Form(s):",
+            "4684"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_10",
+          "line_id": "4",
+          "label": "Other gains or (losses)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_gains_or_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Other gains or (losses). Check if any from Form(s):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_11",
+          "line_id": "5",
+          "label": "Rental real estate, royalties, partnerships, S corporations, trusts, etc. Attach Schedule E",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_supplemental_income_or_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Rental real estate, royalties, partnerships, S corporations, trusts, etc. Attach Schedule E",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_12",
+          "line_id": "6",
+          "label": "Farm income or (loss). Attach Schedule F",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_farm_profit_or_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Farm income or (loss). Attach Schedule F",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_13",
+          "line_id": "7",
+          "label": "Unemployment compensation. If you repaid a 2025 overpayment (see instructions), check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_repaid_overpayment_checked",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Unemployment compensation. If you repaid a 2025 overpayment (see instructions), check here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_14",
+          "line_id": "7",
+          "label": "enter amount repaid:",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_repaid_overpayment_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "enter amount repaid:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_15",
+          "line_id": "7",
+          "label": "Unemployment compensation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Unemployment compensation.",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_16",
+          "line_id": "8a",
+          "label": "Net operating loss (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_operating_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Net operating loss .",
+            "8a ( )"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_17",
+          "line_id": "8b",
+          "label": "Gambling",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gambling_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Gambling .",
+            "8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_18",
+          "line_id": "8c",
+          "label": "Cancellation of debt",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cancellation_of_debt",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Cancellation of debt",
+            "8c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_19",
+          "line_id": "8d",
+          "label": "Foreign earned income exclusion from Form 2555 (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_earned_income_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Foreign earned income exclusion from Form 2555",
+            "8d ( )"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_20",
+          "line_id": "8e",
+          "label": "Income from Form 8853",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income_from_form_8853",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Income from Form 8853 .",
+            "8e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_21",
+          "line_id": "8f",
+          "label": "Income from Form 8889",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_from_form_8889",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Income from Form 8889 .",
+            "8f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_22",
+          "line_id": "8g",
+          "label": "Alaska Permanent Fund dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alaska_permanent_fund_dividends",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Alaska Permanent Fund dividends",
+            "8g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_23",
+          "line_id": "8h",
+          "label": "Jury duty pay",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "jury_duty_pay",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Jury duty pay",
+            "8h"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_24",
+          "line_id": "8i",
+          "label": "Prizes and awards",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prizes_and_awards",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Prizes and awards .",
+            "8i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_25",
+          "line_id": "8j",
+          "label": "Activity not engaged in for profit income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "activity_not_engaged_in_for_profit_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Activity not engaged in for profit income",
+            "8j"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_26",
+          "line_id": "8k",
+          "label": "Stock options",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "stock_options_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Stock options",
+            "8k"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_27",
+          "line_id": "8l",
+          "label": "Income from the rental of personal property if you engaged in the rental for profit but were not in the business of renting such property",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_of_personal_property_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Income from the rental of personal property if you engaged in the rental for\nprofit but were not in the business of renting such property",
+            "8l"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_28",
+          "line_id": "8m",
+          "label": "Olympic and Paralympic medals and USOC prize money (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "olympic_paralympic_medals_and_usoc_prize_money",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Olympic and Paralympic medals and USOC prize money (see instructions) .",
+            "8m"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_29",
+          "line_id": "8n",
+          "label": "Section 951(a) inclusion (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_951a_inclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Section 951(a) inclusion (see instructions) .",
+            "8n"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_30",
+          "line_id": "8o",
+          "label": "Section 951A(a) inclusion (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_951a_a_inclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Section 951A(a) inclusion (see instructions) .",
+            "8o"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_31",
+          "line_id": "8p",
+          "label": "Section 461(l) excess business loss adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_461l_excess_business_loss_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Section 461(l) excess business loss adjustment .",
+            "8p"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_32",
+          "line_id": "8q",
+          "label": "Taxable distributions from an ABLE account (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxable_distributions_from_able_account",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Taxable distributions from an ABLE account (see instructions)",
+            "8q"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_33",
+          "line_id": "8r",
+          "label": "Scholarship and fellowship grants not reported on Form W-2",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "scholarship_and_fellowship_grants_not_reported_on_w2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Scholarship and fellowship grants not reported on Form W-2 .",
+            "8r"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_34",
+          "line_id": "8s",
+          "label": "Nontaxable amount of Medicaid waiver payments included on Form 1040, line 1a or 1d (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nontaxable_medicaid_waiver_payments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Nontaxable amount of Medicaid waiver payments included on Form 1040, line\n\n1a or 1d",
+            "8s ( )"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_35",
+          "line_id": "8t",
+          "label": "Pension or annuity from a nonqualifed deferred compensation plan or a nongovernmental section 457 plan",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pension_or_annuity_from_nonqualified_deferred_comp_or_section_457_plan",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Pension or annuity from a nonqualifed deferred compensation plan or a\nnongovernmental section 457 plan",
+            "8t"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_36",
+          "line_id": "8u",
+          "label": "Wages earned while incarcerated",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_earned_while_incarcerated",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Wages earned while incarcerated",
+            "8u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_37",
+          "line_id": "8v",
+          "label": "Digital assets received as ordinary income not reported elsewhere. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "digital_assets_received_as_ordinary_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Digital assets received as ordinary income not reported elsewhere. See",
+            "instructions",
+            "8v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_38",
+          "line_id": "8z",
+          "label": "Other income. List type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other income. List type and amount:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_39",
+          "line_id": "8z",
+          "label": "Other income. List amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other income. List type and amount:",
+            "8z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_40",
+          "line_id": "9",
+          "label": "Total other income. Add lines 8a through 8z",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total other income. Add lines 8a through 8z",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_1.field_41",
+          "line_id": "10",
+          "label": "Combine lines 1 through 7 and 9. This is your additional income. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Combine lines 1 through 7 and 9. This is your additional income. Enter here and on Form 1040,",
+            "1040-SR, or 1040-NR, line 8",
+            "10"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_1",
+          "line_id": "11",
+          "label": "Educator expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "educator_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Educator expenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_2",
+          "line_id": "12",
+          "label": "Certain business expenses of reservists, performing artists, and fee-basis government officials. Attach Form 2106",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_business_expenses_reservists_performing_artists_fee_basis_gov_officials",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Certain business expenses of reservists, performing artists, and fee-basis government officials. Attach",
+            "Form 2106"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_3",
+          "line_id": "13",
+          "label": "Health savings account deduction. Attach Form 8889",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "hsa_deduction_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Health savings account deduction. Attach Form 8889"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_4",
+          "line_id": "14",
+          "label": "Moving expenses for members of the Armed Forces. Attach Form 3903. If claiming only storage fees (see instructions), check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "moving_expenses_armed_forces_storage_fees_only_checked",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Moving expenses for members of the Armed Forces. Attach Form 3903. If claiming only storage fees",
+            "(see instructions), check here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_5",
+          "line_id": "14",
+          "label": "Moving expenses for members of the Armed Forces. Attach Form 3903",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "moving_expenses_armed_forces",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Moving expenses for members of the Armed Forces. Attach Form 3903."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_6",
+          "line_id": "15",
+          "label": "Deductible part of self-employment tax. Attach Schedule SE",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "deductible_part_of_self_employment_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Deductible part of self-employment tax. Attach Schedule SE"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_7",
+          "line_id": "16",
+          "label": "Self-employed SEP, SIMPLE, and qualified plans",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "self_employed_sep_simple_and_qualified_plans",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Self-employed SEP, SIMPLE, and qualified plans"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_8",
+          "line_id": "17",
+          "label": "Self-employed health insurance deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "self_employed_health_insurance_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Self-employed health insurance deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_9",
+          "line_id": "18",
+          "label": "Penalty on early withdrawal of savings",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "penalty_on_early_withdrawal_of_savings",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Penalty on early withdrawal of savings"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_10",
+          "line_id": "19a",
+          "label": "Alimony paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alimony_paid",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19a",
+            "Alimony paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_11",
+          "line_id": "19b",
+          "label": "Recipient’s SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "alimony_paid_recipient_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Recipient’s SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_12",
+          "line_id": "19c",
+          "label": "Date of original divorce or separation agreement (see instructions):",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "alimony_paid_divorce_or_separation_agreement_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Date of original divorce or separation agreement (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_13",
+          "line_id": "20",
+          "label": "IRA deduction. If you are married filing separately and lived apart from your spouse for the entire year (see instructions), check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ira_deduction_mfs_lived_apart_entire_year_checked",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "IRA deduction. If you are married filing separately and lived apart from your spouse for the entire year",
+            "(see instructions), check here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_14",
+          "line_id": "20",
+          "label": "IRA deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ira_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "IRA deduction."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_15",
+          "line_id": "21",
+          "label": "Student loan interest deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Student loan interest deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_16",
+          "line_id": "22",
+          "label": "Reserved for future use",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Reserved for future use"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_17",
+          "line_id": "23",
+          "label": "Archer MSA deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "archer_msa_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Archer MSA deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_18",
+          "line_id": "24a",
+          "label": "Jury duty pay (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "jury_duty_pay_given_to_employer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a",
+            "Jury duty pay (see instructions)",
+            "24a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_19",
+          "line_id": "24b",
+          "label": "Deductible expenses related to income reported on line 8l from the rental of personal property engaged in for profit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_expenses_rental_of_personal_property_for_profit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Deductible expenses related to income reported on line 8l from the rental of",
+            "personal property engaged in for profit",
+            "24b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_20",
+          "line_id": "24c",
+          "label": "Nontaxable amount of the value of Olympic and Paralympic medals and USOC prize money reported on line 8m",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nontaxable_olympic_paralympic_medals_and_usoc_prize_money",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Nontaxable amount of the value of Olympic and Paralympic medals and USOC",
+            "prize money reported on line 8m",
+            "24c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_21",
+          "line_id": "24d",
+          "label": "Reforestation amortization and expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "reforestation_amortization_and_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d",
+            "Reforestation amortization and expenses",
+            "24d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_22",
+          "line_id": "24e",
+          "label": "Repayment of supplemental unemployment benefits under the Trade Act of 1974",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repayment_of_supplemental_unemployment_benefits_trade_act_1974",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Repayment of supplemental unemployment benefits under the Trade Act of",
+            "1974",
+            "24e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_23",
+          "line_id": "24f",
+          "label": "Contributions to section 501(c)(18)(D) pension plans",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contributions_to_section_501c18d_pension_plans",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "f",
+            "Contributions to section 501(c)(18)(D) pension plans",
+            "24f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_24",
+          "line_id": "24g",
+          "label": "Contributions by certain chaplains to section 403(b) plans",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contributions_by_certain_chaplains_to_section_403b_plans",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "g",
+            "Contributions by certain chaplains to section 403(b) plans",
+            "24g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_25",
+          "line_id": "24h",
+          "label": "Attorney fees and court costs for actions involving certain unlawful discrimination claims (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "attorney_fees_and_court_costs_unlawful_discrimination_claims",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h Attorney fees and court costs for actions involving certain unlawful",
+            "discrimination claims (see instructions)",
+            "24h"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_26",
+          "line_id": "24i",
+          "label": "Attorney fees and court costs you paid in connection with an award from the IRS for information you provided that helped the IRS detect tax law violations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "attorney_fees_and_court_costs_irs_whistleblower_award",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "i",
+            "Attorney fees and court costs you paid in connection with an award from the",
+            "IRS for information you provided that helped the IRS detect tax law violations",
+            "24i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_27",
+          "line_id": "24j",
+          "label": "Housing deduction from Form 2555",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "housing_deduction_form_2555",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "j",
+            "Housing deduction from Form 2555",
+            "24j"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_28",
+          "line_id": "24k",
+          "label": "Excess deductions of section 67(e) expenses from Schedule K-1 (Form 1041)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_deductions_section_67e_expenses_schedule_k1_form_1041",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "k",
+            "Excess deductions of section 67(e) expenses from Schedule K-1 (Form 1041)",
+            "24k"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_29",
+          "line_id": "24z",
+          "label": "Other adjustments. List type",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "z",
+            "Other adjustments. List type and amount:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_30",
+          "line_id": "24z",
+          "label": "Other adjustments. List amount",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "z",
+            "Other adjustments. List type and amount:",
+            "24z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_31",
+          "line_id": "25",
+          "label": "Total other adjustments. Add lines 24a through 24z",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Total other adjustments. Add lines 24a through 24z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1.page_2.field_32",
+          "line_id": "26",
+          "label": "Add lines 11 through 23 and 25. These are your adjustments to income. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments_to_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Add lines 11 through 23 and 25. These are your adjustments to income. Enter here and on Form",
+            "1040, 1040-SR, or 1040-NR, line 10"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_13",
+      "page": 2,
+      "code": "table_line_input",
+      "evidence": "line 20",
+      "message": "line 20 is mapped as a user-entered input, but lookup table federal.schedule1.ira_deduction_worksheet (IRA Deduction Worksheet—Schedule 1, Line 20) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_1.field_21\",\"line_id\":\"8f\",\"label\":\"Income from Form 8889\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income_from_form_8889\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Income from Form 8889 .\",\"8f\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 8889 sends two amounts to Schedule 1, Part I, line 8f. Line 16 says \"Taxable HSA distributions... Also, include this amount in the total on Schedule 1 (Form 1040), Part I, line 8f\". Line 20 says \"Total income. Add lines 18 and 19. Include this amount on Schedule 1 (Form 1040), Part I, line 8f\". The federal.form8889 field map publishes both as calculated outputs: field_21 is hsa_taxable_distributions (line 16) and field_26 is failure_to_maintain_hdhp_total_income (line 20). Schedule 1 line 8f is mapped as user_entry, and its rule asks the taxpayer instead of reading these published values. So the lead is real: line 8f must be calculated from Form 8889."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_2.field_3\",\"line_id\":\"13\",\"label\":\"Health savings account deduction. Attach Form 8889\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"health_savings_account_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13\",\"Health savings account deduction. Attach Form 8889\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 1 line 13 says 'Health savings account deduction. Attach Form 8889'. The Form 8889 instructions for line 13 say 'enter the smaller of line 2 or line 12 on line 13 and on Schedule 1 (Form 1040), Part II, line 13.' Form 8889 is a package form. Its line 13, 'HSA deduction (see instructions)' (field federal.source_documents.f8889.page_1.field_16), is already mapped as a calculated output with semantic_id hsa_deduction_amount. Schedule 1 line 13 should therefore copy that published value instead of asking the taxpayer, so the user_entry/input mapping and its rule are wrong."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_2.field_3\",\"line_id\":\"13\",\"label\":\"Health savings account deduction. Attach Form 8889\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"health_savings_account_deduction\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13\",\"Health savings account deduction. Attach Form 8889\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 1 line 13 says 'Health savings account deduction. Attach Form 8889'. Form 8889 line 13 is printed 'HSA deduction (see instructions)'. The Form 8889 instructions for line 13 say to enter the smaller of line 2 or line 12 on line 13 and on Schedule 1 (Form 1040), Part II, line 13. Form 8889 already publishes this amount as 'hsa_deduction_amount'. The Schedule 1 rule instead looks up 'health_savings_account_deduction', which no package form publishes, so it falls back to asking the taxpayer. The copy should read the published 'hsa_deduction_amount'. If both spouses file separate Forms 8889, their line 13 amounts should be summed."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_8",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_2.field_8\",\"line_id\":\"17\",\"label\":\"Self-employed health insurance deduction\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"self_employed_health_insurance_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"17\",\"Self-employed health insurance deduction\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule 1 line 17 (page_2.field_8) is mapped as a user_entry input that simply asks the taxpayer for 'self_employed_health_insurance_deduction' without applying the printed Self-Employed Health Insurance Deduction Worksheet on page 94 of the Form 1040 instructions. That worksheet caps the deduction at the smaller of eligible health insurance premiums paid (line 1) or the net profit/earned income from the business under which the plan is established minus Schedule 1 lines 15 and 16 (line 2), and directs taxpayers who meet an exception on page 95 (more than one source of SE income, Form 2555, qualified long-term care insurance, or Marketplace coverage with PTC/APTC) to use Form 7206 or Pub. 974 instead. Leaving line 17 as an uncapped user entry allows self-employed taxpayers to over-deduct premiums above their net business profit minus lines 15 and 16."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_29",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_2.field_29\",\"line_id\":\"24z\",\"label\":\"Other adjustments. List type\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"other_adjustments_type\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"z\",\"Other adjustments. List type and amount:\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2025 Form 1040 instructions for Schedule 1, Line 24z explicitly state 'Leave line 24z blank.' Currently, page_2.field_29 (other_adjustments_type) and page_2.field_30 (other_adjustments_amount) are mapped as user_entry inputs with semantic IDs, their rules ask the taxpayer for write-in adjustments, and line 25 (page_2.field_31) reads and adds page_2.field_30 into total other adjustments. Both Line 24z widgets must be mapped as informational with no semantic_id, return None, and be excluded from Line 25."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s1.page_2.field_30",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1.page_2.field_30\",\"line_id\":\"24z\",\"label\":\"Other adjustments. List amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"other_adjustments_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"z\",\"Other adjustments. List type and amount:\",\"24z\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2025 Form 1040 instructions for Schedule 1, Line 24z explicitly state 'Leave line 24z blank.' Currently, page_2.field_29 (other_adjustments_type) and page_2.field_30 (other_adjustments_amount) are mapped as user_entry inputs with semantic IDs, their rules ask the taxpayer for write-in adjustments, and line 25 (page_2.field_31) reads and adds page_2.field_30 into total other adjustments. Both Line 24z widgets must be mapped as informational with no semantic_id, return None, and be excluded from Line 25."
+    }
+  ]
+}

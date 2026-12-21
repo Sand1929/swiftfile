@@ -1,0 +1,634 @@
+{
+  "form_id": "ca.scheduleg1",
+  "document_id": "ca.source_documents.2025_540_g_1",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_2",
+          "line_id": null,
+          "label": "SSN, ITIN, or FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_tin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN, ITIN, or FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_3",
+          "line_id": "1",
+          "label": "Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "distribution_of_entire_balance",
+          "binding": "choice_option",
+          "group_id": "distribution_of_entire_balance",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "1 Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans",
+            "of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_4",
+          "line_id": "1",
+          "label": "Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "distribution_of_entire_balance",
+          "binding": "choice_option",
+          "group_id": "distribution_of_entire_balance",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "1 Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans",
+            "of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_5",
+          "line_id": "2",
+          "label": "Did you roll over any part of the distribution? If “Yes,” do not use this form - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "rolled_over_any_distribution",
+          "binding": "choice_option",
+          "group_id": "rolled_over_any_distribution",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "2 Did you roll over any part of the distribution? If “Yes,” do not use this form",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_6",
+          "line_id": "2",
+          "label": "Did you roll over any part of the distribution? If “Yes,” do not use this form - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "rolled_over_any_distribution",
+          "binding": "choice_option",
+          "group_id": "rolled_over_any_distribution",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "2 Did you roll over any part of the distribution? If “Yes,” do not use this form",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_7",
+          "line_id": "3",
+          "label": "Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "beneficiary_of_participant_born_before_1936",
+          "binding": "choice_option",
+          "group_id": "beneficiary_of_participant_born_before_1936",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "3 Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_8",
+          "line_id": "3",
+          "label": "Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "beneficiary_of_participant_born_before_1936",
+          "binding": "choice_option",
+          "group_id": "beneficiary_of_participant_born_before_1936",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "3 Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_9",
+          "line_id": "4",
+          "label": "Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant in the plan for at least 5 years before the year of distribution? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "participant_qualifying_conditions_met",
+          "binding": "choice_option",
+          "group_id": "participant_qualifying_conditions_met",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "4 Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant",
+            "in the plan for at least 5 years before the year of distribution?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_10",
+          "line_id": "4",
+          "label": "Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant in the plan for at least 5 years before the year of distribution? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "participant_qualifying_conditions_met",
+          "binding": "choice_option",
+          "group_id": "participant_qualifying_conditions_met",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "4 Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant",
+            "in the plan for at least 5 years before the year of distribution?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_11",
+          "line_id": "5",
+          "label": "Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "prior_use_schedule_g1",
+          "binding": "choice_option",
+          "group_id": "prior_use_schedule_g1",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "5 Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan",
+            "participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_12",
+          "line_id": "5",
+          "label": "Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "prior_use_schedule_g1",
+          "binding": "choice_option",
+          "group_id": "prior_use_schedule_g1",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "5 Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan",
+            "participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_13",
+          "line_id": "6",
+          "label": "Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_1099r",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_14",
+          "line_id": "7",
+          "label": "Multiply line 6 by 5.5% (.055) and enter here. If you elect to use Part III, go to line 8. Otherwise, enter the amount from line 7 on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_tax_elected",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Multiply line 6 by 5.5% (.055) and enter here. If you elect to use Part III, go to line 8. Otherwise, enter the",
+            "amount from line 7 on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_15",
+          "line_id": "8",
+          "label": "If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3. If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_distribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3.",
+            "If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_16",
+          "line_id": "9",
+          "label": "Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "death_benefit_exclusion",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_17",
+          "line_id": "10",
+          "label": "Total taxable amount. Subtract line 9 from line 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Total taxable amount. Subtract line 9 from line 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_18",
+          "line_id": "11",
+          "label": "Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "actuarial_value_annuity",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_19",
+          "line_id": "12",
+          "label": "Adjusted total taxable amount. Add line 10 and line 11. If this amount is $70,000 or more, skip line 13 through line 16, and enter this amount on line 17",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_total_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Adjusted total taxable amount. Add line 10 and line 11. If this amount is $70,000 or more, skip line 13",
+            "through line 16, and enter this amount on line 17 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_20",
+          "line_id": "13",
+          "label": "Multiply line 12 by 50% (.50), but do not enter more than $10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Multiply line 12 by 50% (.50), but do not enter more than $10,000 . . . . . . . . . . . . . . . . . 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_21",
+          "line_id": "14",
+          "label": "Subtract $20,000 from line 12 and enter the difference. If the result is zero or less, enter - 0 -",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_over_20000",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract $20,000 from line 12 and enter the difference.",
+            "If the result is zero or less, enter 0",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_22",
+          "line_id": "15",
+          "label": "Multiply line 14 by 20% (.20)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance_reduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 14 by 20% (.20)",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_23",
+          "line_id": "16",
+          "label": "Minimum distribution allowance. Subtract line 15 from line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Minimum distribution allowance. Subtract line 15 from line 13",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_24",
+          "line_id": "17",
+          "label": "Subtract line 16 from line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_amount_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 16 from line 12",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_25",
+          "line_id": "18",
+          "label": "Multiply line 17 by 10% (.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ten_percent_of_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 17 by 10% (.10)",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_26",
+          "line_id": "19",
+          "label": "Tax on amount on line 18. Use the Tax Rate Schedule in the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_of_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Tax on amount on line 18. Use the Tax Rate Schedule in the instructions",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_27",
+          "line_id": "20",
+          "label": "Multiply line 19 by ten (10). If line 11 is blank, skip line 21 through line 26 and enter this amount on line 27. Otherwise, continue to line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ten_year_tax_on_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 19 by ten (10). If line 11 is blank, skip line 21 through line 26 and enter this amount",
+            "on line 27. Otherwise, continue to line 21",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_28",
+          "line_id": "21",
+          "label": "Divide line 11 by line 12 (rounded to at least three places). See instructions",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "annuity_percentage_of_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 11 by line 12 (rounded to at least three places). See instructions",
+            "21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_29",
+          "line_id": "22",
+          "label": "Multiply line 16 by the decimal amount on line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_allowance_reduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 16 by the decimal amount on line 21",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_30",
+          "line_id": "23",
+          "label": "Subtract line 22 from line 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_value_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 22 from line 11",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_31",
+          "line_id": "24",
+          "label": "Multiply line 23 by 10% (.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ten_percent_of_annuity_value_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Multiply line 23 by 10% (.10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_32",
+          "line_id": "25",
+          "label": "Tax on amount on line 24. Use the Tax Rate Schedule in the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_of_annuity_value_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Tax on amount on line 24. Use the Tax Rate Schedule in the instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_33",
+          "line_id": "26",
+          "label": "Multiply line 25 by ten (10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ten_year_tax_on_annuity_value_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Multiply line 25 by ten (10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_34",
+          "line_id": "27",
+          "label": "Subtract line 26 from line 20",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ten_year_averaging_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Subtract line 26 from line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_g_1.page_1.field_35",
+          "line_id": "28",
+          "label": "Tax on lump-sum distribution. Add Part II, line 7 and Part III, line 27. Enter here and on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b. Multiple recipients, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_tax_on_lump_sum_distribution",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28 Tax on lump-sum distribution. Add Part II, line 7 and Part III, line 27. Enter here and on Form 540,",
+            "line 34; Form 540NR, line 41; or Form 541, line 21b. Multiple recipients, see instructions . . . . . . . . . . . . . . . . . . . . . . . .",
+            "28"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_540_g_1.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_g_1.page_1.field_18\",\"line_id\":\"11\",\"label\":\"Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"actuarial_value_annuity\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11 Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions . . . . . . . . . . . . . . . . 11\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Field 18 (line 11) is mapped as a taxpayer input, binding input / user_entry with semantic_id actuarial_value_annuity. The rule never asks for that value. It asks for the Form 1099-R box 8 amount and percentage and computes line 11 from them. The instructions support the computation: 'Line 11 – Divide the amount shown on federal Form 1099-R, box 8, by the percentage shown on federal Form 1099-R, box 8.' So the rule is right, and the field map's user_entry declaration is the error. The fix is to make the field a calculated output."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_g_1.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_g_1.page_1.field_15\",\"line_id\":\"8\",\"label\":\"If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3. If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"taxable_distribution_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"8 If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3.\",\"If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions . . . . . . . . . . . .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_type_mismatch): The rule for Schedule G-1 line 8 (field_15) does not ask the taxpayer for the mapped input 'taxable_distribution_amount'. Instead it computes the line from Form 1099-R facts: box 2a, box 2a minus box 3 when Part II is completed, the NUA additions (box 6 or NUA Worksheet line F), and division by the box 9a percentage. That follows the instructions' multiple-recipient table ('Use this table to determine the amount to enter on Schedule G-1, line 8 … Divide box 2a by the percentage in box 9a … Subtract box 3 from box 2a. Divide the result by the percentage in box 9a'). So line 8 is a calculated line, and the field map entry (input/user_entry) contradicts the rule. The local 'amount' also mixes types. It is money from box 2a, box 3 and box 6, but becomes a plain number after 'amount / pct' (money divided by a rate), which gives the type error the checker reported."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_g_1.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_g_1.page_1.field_13\",\"line_id\":\"6\",\"label\":\"Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"capital_gain_1099r\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6 Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions . . . . . . . .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 6 is mapped as input/user_entry even though its rule conditionally computes the Death Benefit Worksheet, and it has three calculation/question errors. First, when the taxpayer elects the 5.5% capital gain method and elects to include Net Unrealized Appreciation (NUA) in taxable income without taking the death benefit exclusion, the rule returns Form 1099-R box 3 directly and never checks nua_included_in_taxable_income; per General Information F and Death Benefit Worksheet line 1, line G of the federal Form 4972 NUA Worksheet must be used instead, or the capital gain portion of NUA goes untaxed because Line 8 adds only the ordinary income portion (line F). Second, Line 6 asks for Form 1099-R box 3 under fact ID capital_gain_1099r while Line 8 asks for the same box under form_1099r_box_3_capital_gain, asking taxpayers twice and allowing contradictory entries. Third, the Death Benefit Worksheet branch asks taking_death_benefit_exclusion even when Part I line 3 (beneficiary) is No, does not enforce the $5,000 maximum cap on death_benefit_exclusion_share, and does not floor line_a - line_e at $0 (allowing negative capital gain and negative Line 7 tax when the exclusion exceeds the total taxable distribution)."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_g_1.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_g_1.page_1.field_16\",\"line_id\":\"9\",\"label\":\"Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"death_benefit_exclusion\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9 Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions . . . . . . . . . 9\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 9 is mapped as input/user_entry and asks the taxpayer for an independent death_benefit_exclusion amount whenever Part III is elected, without checking Part I line 3 (beneficiary status), without enforcing the $5,000 statutory cap, and without subtracting Line E of the Part II Death Benefit Worksheet. Per the Line 6 Death Benefit Worksheet and Line 9 instructions, only a beneficiary of a plan participant who died before August 21, 1996 may exclude up to $5,000 total, and any portion allowed in Part II (Death Benefit Worksheet line E) must be subtracted from the remaining exclusion entered on Line 9. Asking an independent uncapped input allows non-beneficiaries to claim an exclusion, allows exclusions over $5,000, and double-counts or contradicts the Part II Death Benefit Worksheet."
+    }
+  ]
+}

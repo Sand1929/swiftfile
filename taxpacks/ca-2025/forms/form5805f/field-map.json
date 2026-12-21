@@ -1,0 +1,407 @@
+{
+  "form_id": "ca.form5805f",
+  "document_id": "ca.source_documents.2025_5805_f",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_3",
+          "line_id": "1",
+          "label": "2025 tax after credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "current_year_tax_after_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2025 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63;"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_4",
+          "line_id": "2",
+          "label": "2025 tax on lump-sum distributions and accumulation distribution of trusts from Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "additional_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 2025 tax on lump-sum distributions and accumulation distribution of trusts from Form 540,",
+            "line 34; Form 540NR, line 41; or Form 541, line 21b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_5",
+          "line_id": "3",
+          "label": "Subtract line 2 from line 1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_current_year_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Subtract line 2 from line 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_6",
+          "line_id": "4",
+          "label": "Multiply line 3 by 662/3% (.6667)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "percentage_of_current_year_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Multiply line 3 by 662/3% (.6667)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_7",
+          "line_id": "5",
+          "label": "2025 withholding taxes from Form 540, line 71 and line 73; Form 540NR, line 81 and line 83; or Form 541, line 29 and line 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "current_year_withholding_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 2025 withholding taxes from Form 540, line 71 and line 73; Form 540NR, line 81",
+            "and line 83; or Form 541, line 29 and line 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_8",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 3. If less than $500 ($250 if married/RDP filing separately), STOP. You do not owe a penalty",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "current_year_tax_less_withholding",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Subtract line 5 from line 3. If less than $500 ($250 if married/RDP filing separately), STOP. You do not owe a penalty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_9",
+          "line_id": "7",
+          "label": "2024 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63; Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28. (If you did not file a return for 2024 or if your 2024 taxable year was less than 12 months, do not complete line 7 through line 9. Instead, enter the amount from line 4 on line 10.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_tax_after_credits",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 2024 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63;",
+            "Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28.",
+            "(If you did not file a return for 2024 or if your 2024 taxable year was less than 12 months, do not complete line 7",
+            "through line 9. Instead, enter the amount from line 4 on line 10.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_10",
+          "line_id": "8",
+          "label": "2024 tax on lump-sum distributions and accumulation distribution of trusts from Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_tax_on_lump_sum_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 2024 tax on lump-sum distributions and accumulation distribution of trusts from Form 540, line 34; Form 540NR,",
+            "line 41; or Form 541, line 21b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_11",
+          "line_id": "9",
+          "label": "Subtract line 8 from line 7. If less than $500 ($250 if married/RDP filing separately), STOP. You do not owe a penalty",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_prior_year_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 8 from line 7. If less than $500 ($250 if married/RDP filing separately), STOP.",
+            "You do not owe a penalty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_12",
+          "line_id": "10",
+          "label": "Enter the smaller of line 4 or line 9. (If your California AGI is equal to or greater than $1,000,000/$500,000 for married filing a separate return, use line 4.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "required_annual_payment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 4 or line 9. (If your California AGI is equal to or greater than $1,000,000/$500,000 for",
+            "married filing a separate return, use line 4.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_13",
+          "line_id": "11",
+          "label": "2025 withholding taxes and estimated tax payments made on or before January 15, 2026",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "current_year_withholding_and_timely_estimated_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2025 withholding taxes and estimated tax payments made on or before January 15, 2026, from Form 540, line 71,"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_14",
+          "line_id": "12",
+          "label": "Underpayment. Subtract line 11 from line 10. If zero or less, you do not owe a penalty. Be sure to check the box on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "underpayment_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Underpayment. Subtract line 11 from line 10. If zero or less, you do not owe a penalty. Be sure to check the box",
+            "on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_15",
+          "line_id": "13",
+          "label": "Enter the date (mm/dd/yyyy) the amount on line 12 was paid or April 15, 2026, whichever is earlier",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "underpayment_payment_or_due_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the date (mm/dd/yyyy) the amount on line 12 was paid or April 15, 2026, whichever is earlier"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_16",
+          "line_id": "14",
+          "label": "Number of days after January 15, 2026, to and including the date on line 13",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "underpayment_days_subject_to_penalty",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Number of days after January 15, 2026, to and including the date on line 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_17",
+          "line_id": "15",
+          "label": "Penalty: Number of days on line 14 / 365 x .07 x underpayment on line 12. Enter the result here. If you are requesting a waiver, go to line 16. Otherwise, enter this amount on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45. Also, check the box on that line to show that form FTB 5805F is attached to the return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "underpayment_penalty",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Penalty:",
+            "Number of days on line 14",
+            "365",
+            "x .07 x underpayment on line 12. Enter the result here.",
+            "If you are requesting a waiver, go to line 16. Otherwise, enter this amount on Form 540, line 113; Form 540NR,",
+            "line 123; or Form 541, line 45. Also, check the box on that line to show that form FTB 5805F is attached to the return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_18",
+          "line_id": "16",
+          "label": "To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "penalty_waiver_requested",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540,",
+            "line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_19",
+          "line_id": "16",
+          "label": "Penalty after waiver",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "penalty_after_waiver",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "To request a waiver, check the box on this line and provide an explanation below."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_20",
+          "line_id": "16",
+          "label": "To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "penalty_waiver_explanation.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1",
+          "evidence": [
+            "provide an explanation below."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_5805_f.page_1.field_21",
+          "line_id": "16",
+          "label": "To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "penalty_waiver_explanation.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_2",
+          "evidence": [
+            "16 To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540,",
+            "line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_3\",\"line_id\":\"1\",\"label\":\"2025 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63; Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"current_year_tax_after_credits\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1 2025 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63;\",\"Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_copy_has_no_provider): Form 5805-F line 1 is not a single line from another form. It adds Form 540 line 48, line 61 and line 62, plus only the IRC Section 453A interest part of line 63. For Form 540NR it adds lines 63, 71 and 72, plus the 453A part of line 73. For Form 541 it uses line 28. No package form publishes 'current_year_tax_after_credits'. The values that are published, such as ca.form540nr.tax_after_credits (line 63) and behavioral_health_services_tax, each cover only one part. The 453A interest inside the 'Other taxes and credit recapture' line (540 line 63 / 540NR line 73) is not published separately at all. So no provider can supply this copy, and the rule already falls back to asking the taxpayer. The field should be mapped honestly as a taxpayer entry instead of a dangling copy."
+    },
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_7\",\"line_id\":\"5\",\"label\":\"2025 withholding taxes from Form 540, line 71 and line 73; Form 540NR, line 81 and line 83; or Form 541, line 29 and line 31\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"current_year_withholding_taxes\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 2025 withholding taxes from Form 540, line 71 and line 73; Form 540NR, line 81\",\"and line 83; or Form 541, line 29 and line 31\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_copy_has_no_provider): Form 5805F line 5 asks for the sum of two lines: Form 540 lines 71 and 73, or Form 540NR lines 81 and 83, or Form 541 lines 29 and 31. No package form publishes a single combined 'current_year_withholding_taxes' value, so the copy rule falls back to asking the taxpayer. Form 540 does publish the two parts separately: line 71 is 'ca_income_tax_withheld' (field_11) and line 73 is 'withholding_form_592b_or_593' (field_13). Line 5 should therefore be calculated as the sum of those lines, not copied as one value."
+    },
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_13\",\"line_id\":\"11\",\"label\":\"2025 withholding taxes and estimated tax payments made on or before January 15, 2026, from Form 540, line 71, line 72, and line 73; Form 540NR, line 81, line 82, and line 83; or Form 541, line 29, line 31, and line 32\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"current_year_withholding_and_timely_estimated_tax\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2025 withholding taxes and estimated tax payments made on or before January 15, 2026, from Form 540, line 71,\",\"line 72, and line 73; Form 540NR, line 81, line 82, and line 83; or Form 541, line 29, line 31, and line 32\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_copy_has_no_provider): Form 5805-F line 11 asks for 2025 withholding plus estimated tax payments made on or before January 15, 2026. It points to Form 540 lines 71–73 and Form 540NR lines 81–83. Neither form publishes a value with that timing filter. Form 540 line 72 is printed as '2025 California estimated tax and other payments', which can include payments made after January 15, 2026, such as extension payments. So no package form provides this exact amount. The field is mapped as copy/copied with semantic_id 'current_year_withholding_and_timely_estimated_tax', but nothing publishes it, and the rule already falls back to asking the taxpayer. The mapping is wrong as written. Because of the January 15 cutoff, the taxpayer has to supply this amount, so the field should be a taxpayer input (input/user_entry), not a dangling copy."
+    },
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_19\",\"line_id\":\"16\",\"label\":\"To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540, line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"penalty_waiver_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"To request a waiver, check the box on this line and provide an explanation below. Be sure to check the box on Form 540,\",\"line 113; Form 540NR, line 123; or Form 541, line 45. See General Information E\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say to write the amount you want waived in parentheses beside line 16 and to enter on line 16 the line 15 penalty minus that amount. The rule asks the taxpayer directly for the line 16 amount. The question does not match what the line holds, and the answer can contradict the computed line 15 penalty."
+    },
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_3\",\"line_id\":\"1\",\"label\":\"2025 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63; Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"current_year_tax_after_credits\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1 2025 tax after credits from Form 540, line 48, line 61, line 62, and any IRC Section 453A interest from line 63;\",\"Form 540NR, line 63, line 71, line 72, and any IRC Section 453A interest from line 73; or Form 541, line 28\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 1 is the sum of return lines the package already calculates. For Form 540 it is line 48, line 61, line 62, plus any IRC Section 453A interest from line 63. For Form 540NR it is line 63, line 71, line 72, plus any 453A interest from line 73. The package publishes most of these: Form 540 line 48 ('tax_less_credits'), Form 540 line 62 ('behavioral_health_services_tax'), Schedule P (540) line 26, which goes to Form 540 line 61 ('alternative_minimum_tax'), 540NR line 63 ('ca.form540nr.tax_after_credits'), 540NR line 72 ('ca.form540nr.behavioral_health_services_tax'), and Schedule P (540NR) line 45, which goes to 540NR line 71 ('ca.schedulep540nr.alternative_minimum_tax'). The rule asks for the whole total with one fact, so it can disagree with the return. Line 1 drives lines 3, 4, 6, 10 and the penalty."
+    },
+    {
+      "field_id": "ca.source_documents.2025_5805_f.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_5805_f.page_1.field_13\",\"line_id\":\"11\",\"label\":\"2025 withholding taxes and estimated tax payments made on or before January 15, 2026, from Form 540, line 71, line 72, and line 73; Form 540NR, line 81, line 82, and line 83; or Form 541, line 29, line 31, and line 32\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"current_year_withholding_and_timely_estimated_tax\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2025 withholding taxes and estimated tax payments made on or before January 15, 2026, from Form 540, line 71,\",\"line 72, and line 73; Form 540NR, line 81, line 82, and line 83; or Form 541, line 29, line 31, and line 32\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 11 covers the same withholding lines as line 5 (Form 540 lines 71 and 73; 540NR lines 81 and 83; Form 541 lines 29 and 31). The only addition is estimated payments made on or before January 15, 2026. The rule asks one combined fact covering withholding and estimates. That answer can contradict line 5, which changes the line 12 underpayment and the penalty."
+    }
+  ]
+}

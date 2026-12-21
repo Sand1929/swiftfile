@@ -1,0 +1,2686 @@
+{
+  "form_id": "ca.form3804",
+  "document_id": "ca.source_documents.2025_3804",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_1",
+          "line_id": null,
+          "label": "Electing Qualified PTE Business name (as shown on tax return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "llc_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Electing Qualified PTE Business name (as shown on tax return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_2",
+          "line_id": null,
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "electing_pte_id_type",
+          "binding": "choice_option",
+          "group_id": "electing_pte_id_type",
+          "option": "fein",
+          "component": null,
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_3",
+          "line_id": null,
+          "label": "CA Corp no.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "electing_pte_id_type",
+          "binding": "choice_option",
+          "group_id": "electing_pte_id_type",
+          "option": "ca_corp_no",
+          "component": null,
+          "evidence": [
+            "CA Corp no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_4",
+          "line_id": null,
+          "label": "CA SOS file no.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "electing_pte_id_type",
+          "binding": "choice_option",
+          "group_id": "electing_pte_id_type",
+          "option": "ca_sos_file_no",
+          "component": null,
+          "evidence": [
+            "CA SOS file no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_5",
+          "line_id": null,
+          "label": "FEIN, CA Corp no., or CA SOS file no.",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "electing_pte_id_number",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "FEIN",
+            "CA Corp no.",
+            "CA SOS file no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_6",
+          "line_id": "1",
+          "label": "Total qualified net income from all qualified taxpayers (combine all box a amounts from the Schedule of Qualified Taxpayers below, Side 2, and any additional pages)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualified_net_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Total qualified net income from all qualified taxpayers (combine all box a amounts from the Schedule",
+            "of Qualified Taxpayers below, Side 2, and any additional pages)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_7",
+          "line_id": "3",
+          "label": "Multiply line 1 by line 2. This is the total amount of elective tax. Enter the result here and on Form 100S, line 29; or Form 565, line 25; or Form 568, line 4. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_elective_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Multiply line 1 by line 2. This is the total amount of elective tax. Enter the result here and on Form 100S, line 29;",
+            "or Form 565, line 25; or Form 568, line 4. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_8",
+          "line_id": "1",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "1",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_9",
+          "line_id": "1",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "1",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_10",
+          "line_id": "1",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "1",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_11",
+          "line_id": "1",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_1",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_1_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_12",
+          "line_id": "1",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_1",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_1_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_13",
+          "line_id": "1",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_14",
+          "line_id": "1a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_15",
+          "line_id": "1b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_1",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_16",
+          "line_id": "2",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_17",
+          "line_id": "2",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_18",
+          "line_id": "2",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_19",
+          "line_id": "2",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_2",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_2_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_20",
+          "line_id": "2",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_2",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_2_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_21",
+          "line_id": "2",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "2",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_22",
+          "line_id": "2a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "2",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_23",
+          "line_id": "2b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_2",
+          "evidence": [
+            "2",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_24",
+          "line_id": "3",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "3",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_25",
+          "line_id": "3",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "3",
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_26",
+          "line_id": "3",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "3",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_27",
+          "line_id": "3",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_3",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_3_id_type",
+          "option": "ssn_itin",
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_28",
+          "line_id": "3",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_3",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_3_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_29",
+          "line_id": "3",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "3",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_30",
+          "line_id": "3a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "3",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_31",
+          "line_id": "3b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_3",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_32",
+          "line_id": "4",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_33",
+          "line_id": "4",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_34",
+          "line_id": "4",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_35",
+          "line_id": "4",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_4",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_4_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_36",
+          "line_id": "4",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_4",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_4_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_37",
+          "line_id": "4",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_38",
+          "line_id": "4a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_39",
+          "line_id": "4b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_4",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_40",
+          "line_id": "5",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_41",
+          "line_id": "5",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_42",
+          "line_id": "5",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_43",
+          "line_id": "5",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_5",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_5_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_44",
+          "line_id": "5",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_5",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_5_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_45",
+          "line_id": "5",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_46",
+          "line_id": "5a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_47",
+          "line_id": "5b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_5",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_48",
+          "line_id": "6",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "First name",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_49",
+          "line_id": "6",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "Initial Last name",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_50",
+          "line_id": "6",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "Initial Last name",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_51",
+          "line_id": "6",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_6",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_6_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_52",
+          "line_id": "6",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_6",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_6_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_53",
+          "line_id": "6",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_54",
+          "line_id": "6a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+            "6",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_55",
+          "line_id": "6b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_6",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+            "6",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_56",
+          "line_id": "7",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_57",
+          "line_id": "7",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_58",
+          "line_id": "7",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_59",
+          "line_id": "7",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_7",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_7_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_60",
+          "line_id": "7",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_7",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_7_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_61",
+          "line_id": "7",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_62",
+          "line_id": "7a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_1.field_63",
+          "line_id": "7b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_7",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_1",
+          "line_id": null,
+          "label": "Electing Qualified PTE Name:",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "llc_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Electing Qualified PTE Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_2",
+          "line_id": null,
+          "label": "Electing Qualified PTE ID Number:",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "electing_pte_id_number",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Electing Qualified PTE ID Number:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_3",
+          "line_id": "8",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_4",
+          "line_id": "8",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_5",
+          "line_id": "8",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_6",
+          "line_id": "8",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_8",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_8_id_type",
+          "option": "ssn_itin",
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_7",
+          "line_id": "8",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_8",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_8_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_8",
+          "line_id": "8",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_9",
+          "line_id": "8a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_10",
+          "line_id": "8b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_8",
+          "evidence": [
+            "8",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_11",
+          "line_id": "9",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "First name",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_12",
+          "line_id": "9",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "Initial",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_13",
+          "line_id": "9",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "Last name",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_14",
+          "line_id": "9",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_9",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_9_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_15",
+          "line_id": "9",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_9",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_9_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_16",
+          "line_id": "9",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_17",
+          "line_id": "9a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_18",
+          "line_id": "9b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_9",
+          "evidence": [
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_19",
+          "line_id": "10",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_20",
+          "line_id": "10",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_21",
+          "line_id": "10",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_22",
+          "line_id": "10",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_10",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_10_id_type",
+          "option": "ssn_itin",
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_23",
+          "line_id": "10",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_10",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_10_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_24",
+          "line_id": "10",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_25",
+          "line_id": "10a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "a",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_26",
+          "line_id": "10b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_10",
+          "evidence": [
+            "10",
+            "b",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_27",
+          "line_id": "11",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "First name",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_28",
+          "line_id": "11",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "Initial",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_29",
+          "line_id": "11",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "Last name",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_30",
+          "line_id": "11",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_11",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_11_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_31",
+          "line_id": "11",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_11",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_11_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_32",
+          "line_id": "11",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_33",
+          "line_id": "11a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "11",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_34",
+          "line_id": "11b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_11",
+          "evidence": [
+            "11",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_35",
+          "line_id": "12",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_36",
+          "line_id": "12",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_37",
+          "line_id": "12",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_38",
+          "line_id": "12",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_12",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_12_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_39",
+          "line_id": "12",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_12",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_12_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_40",
+          "line_id": "12",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_41",
+          "line_id": "12a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_42",
+          "line_id": "12b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_12",
+          "evidence": [
+            "12",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_43",
+          "line_id": "13",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_44",
+          "line_id": "13",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_45",
+          "line_id": "13",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_46",
+          "line_id": "13",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_13",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_13_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_47",
+          "line_id": "13",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_13",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_13_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_48",
+          "line_id": "13",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_49",
+          "line_id": "13a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "a",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_50",
+          "line_id": "13b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_13",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_13",
+          "evidence": [
+            "13",
+            "b",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_51",
+          "line_id": "14",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_52",
+          "line_id": "14",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_53",
+          "line_id": "14",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "Initial Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_54",
+          "line_id": "14",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_14",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_14_id_type",
+          "option": "ssn_itin",
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_55",
+          "line_id": "14",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_14",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_14_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_56",
+          "line_id": "14",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_57",
+          "line_id": "14a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_58",
+          "line_id": "14b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_14",
+          "evidence": [
+            "14",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_59",
+          "line_id": "15",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_60",
+          "line_id": "15",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "Initial"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_61",
+          "line_id": "15",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_62",
+          "line_id": "15",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_15",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_63",
+          "line_id": "15",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_15",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_64",
+          "line_id": "15",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_65",
+          "line_id": "15a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_66",
+          "line_id": "15b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_15",
+          "evidence": [
+            "15",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_67",
+          "line_id": "16",
+          "label": "First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_first_name.qualified_taxpayer_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "First name",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_68",
+          "line_id": "16",
+          "label": "Initial",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_middle_initial.qualified_taxpayer_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "Initial Last name",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_69",
+          "line_id": "16",
+          "label": "Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_last_name.qualified_taxpayer_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "Initial Last name",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_70",
+          "line_id": "16",
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_16",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_16_id_type",
+          "option": "ssn_or_itin",
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_71",
+          "line_id": "16",
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualified_taxpayer_id_type.qualified_taxpayer_16",
+          "binding": "choice_option",
+          "group_id": "qualified_taxpayer_16_id_type",
+          "option": "fein",
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_72",
+          "line_id": "16",
+          "label": "SSN or ITIN, FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_id_number.qualified_taxpayer_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_73",
+          "line_id": "16a",
+          "label": "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_taxpayer_qualified_net_income.qualified_taxpayer_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "16",
+            "a",
+            "a. Sum of pro-rata or distributive share and guaranteed payments included in qualified net income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804.page_2.field_74",
+          "line_id": "16b",
+          "label": "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_taxpayer_elective_tax_credit_row_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "qualified_taxpayer_16",
+          "evidence": [
+            "16",
+            "b",
+            "b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.)."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_15",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_15\",\"line_id\":\"1b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_1\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_23",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_23\",\"line_id\":\"2b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_2\",\"evidence\":[\"2\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_31",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_31\",\"line_id\":\"3b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_3\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_39\",\"line_id\":\"4b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_4\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_47",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_47\",\"line_id\":\"5b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_5\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_55",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_55\",\"line_id\":\"6b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_6\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"6\",\"b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_63",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_63\",\"line_id\":\"7b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_7\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_10",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_10\",\"line_id\":\"8b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_8\",\"evidence\":[\"8\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_18",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_18\",\"line_id\":\"9b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_9\",\"evidence\":[\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"9\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_26",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_26\",\"line_id\":\"10b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_10\",\"evidence\":[\"10\",\"b\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_34",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_34\",\"line_id\":\"11b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_11\",\"evidence\":[\"11\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_42",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_42\",\"line_id\":\"12b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_12\",\"evidence\":[\"12\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_50",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_50\",\"line_id\":\"13b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_13\",\"evidence\":[\"13\",\"b\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_58",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_58\",\"line_id\":\"14b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_14\",\"evidence\":[\"14\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_66",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_66\",\"line_id\":\"15b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_15\",\"evidence\":[\"15\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_74",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_74\",\"line_id\":\"16b\",\"label\":\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualified_taxpayer_elective_tax_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"qualified_taxpayer_16\",\"evidence\":[\"16\",\"b\",\"b. Elective tax credit amount (Multiply box a by 9.3% and enter the result.).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualified_taxpayer_elective_tax_credit'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_11\",\"line_id\":\"1\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_1_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_1\",\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_12\",\"line_id\":\"1\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_1_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_1\",\"evidence\":[\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_19\",\"line_id\":\"2\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_2_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_2\",\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_20\",\"line_id\":\"2\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_2_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_2\",\"evidence\":[\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_27",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_27\",\"line_id\":\"3\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_3_id_type\",\"option\":\"ssn_itin\",\"component\":\"qualified_taxpayer_3\",\"evidence\":[\"3\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_28",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_28\",\"line_id\":\"3\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_3_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_3\",\"evidence\":[\"3\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_35",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_35\",\"line_id\":\"4\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_4_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_4\",\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_36",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_36\",\"line_id\":\"4\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_4_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_4\",\"evidence\":[\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_43",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_43\",\"line_id\":\"5\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_5_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_5\",\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_44",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_44\",\"line_id\":\"5\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_5_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_5\",\"evidence\":[\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_51",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_51\",\"line_id\":\"6\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_6_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_6\",\"evidence\":[\"SSN or ITIN\",\"6\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_52",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_52\",\"line_id\":\"6\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_6_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_6\",\"evidence\":[\"FEIN\",\"6\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_59",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_59\",\"line_id\":\"7\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_7_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_7\",\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_60",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_60\",\"line_id\":\"7\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_7_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_7\",\"evidence\":[\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_6",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_6\",\"line_id\":\"8\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_8_id_type\",\"option\":\"ssn_itin\",\"component\":\"qualified_taxpayer_8\",\"evidence\":[\"8\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_7",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_7\",\"line_id\":\"8\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_8_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_8\",\"evidence\":[\"8\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_14",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_14\",\"line_id\":\"9\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_9_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_9\",\"evidence\":[\"SSN or ITIN\",\"9\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_15",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_15\",\"line_id\":\"9\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_9_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_9\",\"evidence\":[\"FEIN\",\"9\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_22",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_22\",\"line_id\":\"10\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_10_id_type\",\"option\":\"ssn_itin\",\"component\":\"qualified_taxpayer_10\",\"evidence\":[\"10\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_23",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_23\",\"line_id\":\"10\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_10_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_10\",\"evidence\":[\"10\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_30",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_30\",\"line_id\":\"11\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_11_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_11\",\"evidence\":[\"SSN or ITIN\",\"11\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_31",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_31\",\"line_id\":\"11\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_11_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_11\",\"evidence\":[\"FEIN\",\"11\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_38",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_38\",\"line_id\":\"12\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_12_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_12\",\"evidence\":[\"12\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_39",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_39\",\"line_id\":\"12\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_12_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_12\",\"evidence\":[\"12\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_46",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_46\",\"line_id\":\"13\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_13_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_13\",\"evidence\":[\"13\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_47",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_47\",\"line_id\":\"13\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_13_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_13\",\"evidence\":[\"13\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_54",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_54\",\"line_id\":\"14\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_14_id_type\",\"option\":\"ssn_itin\",\"component\":\"qualified_taxpayer_14\",\"evidence\":[\"14\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_55",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_55\",\"line_id\":\"14\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_14_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_14\",\"evidence\":[\"14\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_62",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_62\",\"line_id\":\"15\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_15\",\"evidence\":[\"15\",\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_63",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_63\",\"line_id\":\"15\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_15\",\"evidence\":[\"15\",\"FEIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_70",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_70\",\"line_id\":\"16\",\"label\":\"SSN or ITIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_16_id_type\",\"option\":\"ssn_or_itin\",\"component\":\"qualified_taxpayer_16\",\"evidence\":[\"SSN or ITIN\",\"16\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_71",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_71\",\"line_id\":\"16\",\"label\":\"FEIN\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualified_taxpayer_id_type\",\"binding\":\"choice_option\",\"group_id\":\"qualified_taxpayer_16_id_type\",\"option\":\"fein\",\"component\":\"qualified_taxpayer_16\",\"evidence\":[\"FEIN\",\"16\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Each row of the Schedule of Qualified Taxpayers has its own pair of boxes: SSN or ITIN, or FEIN. Every option widget in every row maps to the same semantic_id 'qualified_taxpayer_id_type', and every rule calls choice(context, 'qualified_taxpayer_id_type', ...). As a result, one answer decides the ID type for all 16 qualified taxpayers. That is wrong when the owners mix individuals and corporations; for example, an individual with an SSN and a corporate shareholder with an FEIN would get the same box checked. The rules also disagree on the option name. Rows 3, 8, 10 and 14 test 'ssn_itin', while the other rows test 'ssn_or_itin'. So even under a single shared answer, the SSN/ITIN box is never checked on some rows. Each row needs its own question."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_1\",\"line_id\":null,\"label\":\"Electing Qualified PTE Business name (as shown on tax return)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"electing_qualified_pte_name\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Electing Qualified PTE Business name (as shown on tax return)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Side 1 field_1 ('Electing Qualified PTE Business name (as shown on tax return)') and Side 2 field_1 ('Electing Qualified PTE Name:') ask for a separate fact 'electing_qualified_pte_name' instead of reusing Form 568's 'llc_name'. This asks the taxpayer for the business name a second time and allows the name on Form 3804 to disagree with the name shown on Form 568."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_2.field_1",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_2.field_1\",\"line_id\":null,\"label\":\"Electing Qualified PTE Name:\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"electing_qualified_pte_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Electing Qualified PTE Name:\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Side 1 field_1 ('Electing Qualified PTE Business name (as shown on tax return)') and Side 2 field_1 ('Electing Qualified PTE Name:') ask for a separate fact 'electing_qualified_pte_name' instead of reusing Form 568's 'llc_name'. This asks the taxpayer for the business name a second time and allows the name on Form 3804 to disagree with the name shown on Form 568."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_5\",\"line_id\":null,\"label\":\"FEIN, CA Corp no., or CA SOS file no.\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"electing_pte_id_number\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"FEIN\",\"CA Corp no.\",\"CA SOS file no.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Side 1 field_5 (the entity TIN box under FEIN / CA Corp no. / CA SOS file no.) and Side 2 field_2 ('Electing Qualified PTE ID Number:') ask for a separate fact 'electing_pte_id_number' even when the taxpayer selects 'fein' or 'ca_sos_file_no' in electing_pte_id_type. Form 568 already collects both 'fein' and 'ca_sos_file_number', so asking 'electing_pte_id_number' duplicates those questions and allows contradictory TINs on Form 3804."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_5\",\"line_id\":null,\"label\":\"FEIN, CA Corp no., or CA SOS file no.\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"electing_pte_id_number\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"FEIN\",\"CA Corp no.\",\"CA SOS file no.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_returns_a_fact): Field 5 on Form 3804 page 1 is the header text box for the electing qualified PTE's taxpayer identification number (FEIN, CA Corp no., or CA SOS file no.). It is a direct taxpayer entry rather than a calculated line, just like the taxpayer ID number fields in Part II (e.g., field_13). Mapping it as mode 'calculated' and binding 'output' caused the rule to ask for and directly return taxpayer facts instead of being a user_entry input."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3804.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804.page_1.field_5\",\"line_id\":null,\"label\":\"FEIN, CA Corp no., or CA SOS file no.\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"electing_pte_id_number\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"FEIN\",\"CA Corp no.\",\"CA SOS file no.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Field page_1.field_5 is mapped as input/user_entry asking a standalone fact 'electing_pte_id_number', even though the taxpayer selects which identifier type to report via 'electing_pte_id_type' (FEIN, CA Corp no., or CA SOS file no.) and Form 568 already collects 'fein' and 'ca_sos_file_number' (while Form 3893 also uses 'ca_corp_number'). Asking 'electing_pte_id_number' duplicates the TIN question on every electing LLC return and allows the Form 3804 TIN to contradict the TIN entered on Form 568."
+    }
+  ]
+}

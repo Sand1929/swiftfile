@@ -1,0 +1,2950 @@
+{
+  "form_id": "federal.form8962",
+  "document_id": "federal.source_documents.f8962",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_1",
+          "line_id": null,
+          "label": "Name shown on your return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name shown on your return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_3",
+          "line_id": "A",
+          "label": "You cannot take the PTC if your filing status is married filing separately unless you qualify for an exception. See instructions. If you qualify, check the box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "married_filing_separately_exception_qualify",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "You cannot take the PTC if your filing status is married filing separately unless you qualify for an exception. See instructions. If you qualify, check the box"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_4",
+          "line_id": "1",
+          "label": "Tax family size. Enter your tax family size. See instructions",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "tax_family_size",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Tax family size. Enter your tax family size. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_5",
+          "line_id": "2a",
+          "label": "Modified AGI. Enter your modified AGI. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_modified_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter your modified AGI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_6",
+          "line_id": "2b",
+          "label": "Enter the total of your dependents’ modified AGI. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "dependents_modified_agi",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the total of your dependents’ modified AGI. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_7",
+          "line_id": "3",
+          "label": "Household income. Add the amounts on lines 2a and 2b. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "household_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Household income. Add the amounts on lines 2a and 2b. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_8",
+          "line_id": "4",
+          "label": "a Alaska",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "federal_poverty_table",
+          "binding": "choice_option",
+          "group_id": "federal_poverty_table",
+          "option": "alaska",
+          "component": null,
+          "evidence": [
+            "a",
+            "Alaska"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_9",
+          "line_id": "4",
+          "label": "b Hawaii",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "federal_poverty_table",
+          "binding": "choice_option",
+          "group_id": "federal_poverty_table",
+          "option": "hawaii",
+          "component": null,
+          "evidence": [
+            "b",
+            "Hawaii"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_10",
+          "line_id": "4",
+          "label": "c Other 48 states and DC",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "federal_poverty_table",
+          "binding": "choice_option",
+          "group_id": "federal_poverty_table",
+          "option": "other_48_states_and_dc",
+          "component": null,
+          "evidence": [
+            "c",
+            "Other 48 states and DC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_11",
+          "line_id": "4",
+          "label": "Federal poverty line. Enter the federal poverty line amount from Table 1-1, 1-2, or 1-3. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal_poverty_line_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Federal poverty line. Enter the federal poverty line amount from Table 1-1, 1-2, or 1-3. See instructions.",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_12",
+          "line_id": "5",
+          "label": "Household income as a percentage of federal poverty line (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "household_income_poverty_line_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Household income as a percentage of federal poverty line (see instructions)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_13",
+          "line_id": "7",
+          "label": "Applicable figure. Using your line 5 percentage, locate your “applicable figure” on the table in the instructions",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "applicable_figure",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Applicable figure. Using your line 5 percentage, locate your “applicable figure” on the table in the instructions",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_14",
+          "line_id": "8a",
+          "label": "Annual contribution amount. Multiply line 3 by line 7. Round to nearest whole dollar amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annual_contribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Annual contribution amount. Multiply line 3 by",
+            "line 7. Round to nearest whole dollar amount 8a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_15",
+          "line_id": "8b",
+          "label": "Monthly contribution amount. Divide line 8a by 12. Round to nearest whole dollar amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Monthly contribution amount. Divide line 8a",
+            "by 12. Round to nearest whole dollar amount",
+            "8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_16",
+          "line_id": "9",
+          "label": "Yes. Skip to Part IV, Allocation of Policy Amounts, or Part V, Alternative Calculation for Year of Marriage.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "allocate_policy_amounts_or_alternative_calculation",
+          "binding": "choice_option",
+          "group_id": "allocate_policy_amounts_or_alternative_calculation",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "Are you allocating policy amounts with another taxpayer or do you want to use the alternative calculation for year of marriage? See instructions.",
+            "Yes. Skip to Part IV, Allocation of Policy Amounts, or Part V, Alternative Calculation for Year of Marriage."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_17",
+          "line_id": "9",
+          "label": "No. Continue to line 10.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "allocate_policy_amounts_or_alternative_calculation",
+          "binding": "choice_option",
+          "group_id": "allocate_policy_amounts_or_alternative_calculation",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "No. Continue to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_18",
+          "line_id": "10",
+          "label": "Yes. Continue to line 11. Compute your annual PTC. Then skip lines 12–23 and continue to line 24.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "use_annual_ptc_calculation",
+          "binding": "choice_option",
+          "group_id": "use_annual_ptc_calculation",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "Yes. Continue to line 11. Compute your annual PTC. Then skip lines 12–23 and continue to line 24."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_19",
+          "line_id": "10",
+          "label": "No. Continue to lines 12–23. Compute your monthly PTC and continue to line 24.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "use_annual_ptc_calculation",
+          "binding": "choice_option",
+          "group_id": "use_annual_ptc_calculation",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "No. Continue to lines 12–23. Compute your monthly PTC and continue to line 24."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_20",
+          "line_id": "11a",
+          "label": "Annual enrollment premiums (Form(s) 1095-A, line 33A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "annual_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(a) Annual enrollment premiums (Form(s) 1095-A, line 33A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_21",
+          "line_id": "11b",
+          "label": "Annual applicable SLCSP premium (Form(s) 1095-A, line 33B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "annual_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(b) Annual applicable SLCSP premium (Form(s) 1095-A, line 33B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_22",
+          "line_id": "11c",
+          "label": "Annual contribution amount (line 8a)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "annual_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c) Annual contribution amount (line 8a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_23",
+          "line_id": "11d",
+          "label": "Annual maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annual_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d) Annual maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_24",
+          "line_id": "11e",
+          "label": "Annual PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annual_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e) Annual PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_25",
+          "line_id": "11f",
+          "label": "Annual advance payment of PTC (Form(s) 1095-A, line 33C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "annual_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f) Annual advance payment of PTC (Form(s) 1095-A, line 33C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_26",
+          "line_id": "12a",
+          "label": "January (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_27",
+          "line_id": "12b",
+          "label": "January (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_28",
+          "line_id": "12c",
+          "label": "January (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_29",
+          "line_id": "12d",
+          "label": "January (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_30",
+          "line_id": "12e",
+          "label": "January (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_31",
+          "line_id": "12f",
+          "label": "January (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "january",
+          "evidence": [
+            "12 January",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_32",
+          "line_id": "13a",
+          "label": "February (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "february_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_33",
+          "line_id": "13b",
+          "label": "February (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "february_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_34",
+          "line_id": "13c",
+          "label": "February (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_35",
+          "line_id": "13d",
+          "label": "February (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "february_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_36",
+          "line_id": "13e",
+          "label": "February (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "february_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_37",
+          "line_id": "13f",
+          "label": "February (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "february_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "february",
+          "evidence": [
+            "13 February",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_38",
+          "line_id": "14a",
+          "label": "March (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "march_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_39",
+          "line_id": "14b",
+          "label": "March (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "march_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_40",
+          "line_id": "14c",
+          "label": "March (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_41",
+          "line_id": "14d",
+          "label": "March (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "march_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_42",
+          "line_id": "14e",
+          "label": "March (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "march_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_43",
+          "line_id": "14f",
+          "label": "March (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "march_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 March",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_44",
+          "line_id": "15a",
+          "label": "April (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "april_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_45",
+          "line_id": "15b",
+          "label": "April (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "april_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_46",
+          "line_id": "15c",
+          "label": "April (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_47",
+          "line_id": "15d",
+          "label": "April (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "april_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_48",
+          "line_id": "15e",
+          "label": "April (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "april_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_49",
+          "line_id": "15f",
+          "label": "April (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "april_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 April",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_50",
+          "line_id": "16a",
+          "label": "May (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "may_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_51",
+          "line_id": "16b",
+          "label": "May (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "may_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_52",
+          "line_id": "16c",
+          "label": "May (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_53",
+          "line_id": "16d",
+          "label": "May (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "may_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_54",
+          "line_id": "16e",
+          "label": "May (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "may_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_55",
+          "line_id": "16f",
+          "label": "May (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "may_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 May",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_56",
+          "line_id": "17a",
+          "label": "June (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "june_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_57",
+          "line_id": "17b",
+          "label": "June (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "june_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_58",
+          "line_id": "17c",
+          "label": "June (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_59",
+          "line_id": "17d",
+          "label": "June (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "june_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_60",
+          "line_id": "17e",
+          "label": "June (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "june_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_61",
+          "line_id": "17f",
+          "label": "June (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "june_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 June",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_62",
+          "line_id": "18a",
+          "label": "July (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "july_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_63",
+          "line_id": "18b",
+          "label": "July (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "july_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_64",
+          "line_id": "18c",
+          "label": "July (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_65",
+          "line_id": "18d",
+          "label": "July (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "july_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_66",
+          "line_id": "18e",
+          "label": "July (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "july_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_67",
+          "line_id": "18f",
+          "label": "July (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "july_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 July",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_68",
+          "line_id": "19a",
+          "label": "August (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "august_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_69",
+          "line_id": "19b",
+          "label": "August (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "august_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_70",
+          "line_id": "19c",
+          "label": "August (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_71",
+          "line_id": "19d",
+          "label": "August (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "august_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_72",
+          "line_id": "19e",
+          "label": "August (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "august_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_73",
+          "line_id": "19f",
+          "label": "August (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "august_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 August",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_74",
+          "line_id": "20a",
+          "label": "September (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "september_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_75",
+          "line_id": "20b",
+          "label": "September (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "september_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_76",
+          "line_id": "20c",
+          "label": "September (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_77",
+          "line_id": "20d",
+          "label": "September (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "september_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_78",
+          "line_id": "20e",
+          "label": "September (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "september_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_79",
+          "line_id": "20f",
+          "label": "September (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "september_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 September",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_80",
+          "line_id": "21a",
+          "label": "October (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "october_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_81",
+          "line_id": "21b",
+          "label": "October (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "october_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_82",
+          "line_id": "21c",
+          "label": "October (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_83",
+          "line_id": "21d",
+          "label": "October (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "october_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_84",
+          "line_id": "21e",
+          "label": "October (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "october_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_85",
+          "line_id": "21f",
+          "label": "October (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "october_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 October",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_86",
+          "line_id": "22a",
+          "label": "November (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "november_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_87",
+          "line_id": "22b",
+          "label": "November (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "november_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_88",
+          "line_id": "22c",
+          "label": "November (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_89",
+          "line_id": "22d",
+          "label": "November (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "november_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_90",
+          "line_id": "22e",
+          "label": "November (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "november_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_91",
+          "line_id": "22f",
+          "label": "November (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "november_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 November",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_92",
+          "line_id": "23a",
+          "label": "December (a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "december_monthly_enrollment_premiums",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_93",
+          "line_id": "23b",
+          "label": "December (b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "december_monthly_applicable_slcsp_premium",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_94",
+          "line_id": "23c",
+          "label": "December (c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "monthly_contribution_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_95",
+          "line_id": "23d",
+          "label": "December (d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "december_monthly_maximum_premium_assistance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_96",
+          "line_id": "23e",
+          "label": "December (e) Monthly PTC allowed (smaller of (a) or (d))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "december_monthly_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(e) Monthly PTC allowed (smaller of (a) or (d))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_97",
+          "line_id": "23f",
+          "label": "December (f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "december_monthly_advance_payment_of_ptc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 December",
+            "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_98",
+          "line_id": "24",
+          "label": "Total PTC. Enter the amount from line 11, column (e), or add lines 12 through 23, column (e), and enter the total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_ptc_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Total PTC. Enter the amount from line 11, column (e), or add lines 12 through 23, column (e), and enter the total here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_99",
+          "line_id": "25",
+          "label": "Advance payment of PTC. Enter the amount from line 11, column (f), or add lines 12 through 23, column (f), and enter the total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_advance_payment_of_ptc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Advance payment of PTC. Enter the amount from line 11, column (f), or add lines 12 through 23, column (f), and enter the total here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_100",
+          "line_id": "26",
+          "label": "Net PTC. If line 24 is greater than line 25, subtract line 25 from line 24. Enter the difference here and on Schedule 3 (Form 1040), line 9. If line 24 equals line 25, enter -0-. Stop here. If line 25 is greater than line 24, leave this line blank and continue to line 27",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_ptc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Net PTC. If line 24 is greater than line 25, subtract line 25 from line 24. Enter the difference here and on Schedule 3 (Form 1040), line 9. If line 24 equals line 25, enter -0-. Stop here. If line 25 is greater than line 24, leave this line blank and continue to line 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_101",
+          "line_id": "27",
+          "label": "Excess advance payment of PTC. If line 25 is greater than line 24, subtract line 24 from line 25. Enter the difference here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_advance_payment_of_ptc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Excess advance payment of PTC. If line 25 is greater than line 24, subtract line 24 from line 25. Enter the difference here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_102",
+          "line_id": "28",
+          "label": "Repayment limitation (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "repayment_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Repayment limitation (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_1.field_103",
+          "line_id": "29",
+          "label": "Excess advance PTC repayment. Enter the smaller of line 27 or line 28 here and on Schedule 2 (Form 1040), line 1a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_advance_ptc_repayment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Excess advance PTC repayment. Enter the smaller of line 27 or line 28 here and on Schedule 2 (Form 1040), line 1a"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_1",
+          "line_id": "30a",
+          "label": "(a) Policy Number (Form 1095-A, line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_policy_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "30",
+            "(a) Policy Number (Form 1095-A, line 2)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_2",
+          "line_id": "30b",
+          "label": "(b) SSN of other taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_other_taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(b) SSN of other taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_3",
+          "line_id": "30c",
+          "label": "(c) Allocation start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(c) Allocation start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_4",
+          "line_id": "30d",
+          "label": "(d) Allocation stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(d) Allocation stop month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_5",
+          "line_id": "30e",
+          "label": "(e) Premium Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_premium_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(e) Premium Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_6",
+          "line_id": "30f",
+          "label": "(f) SLCSP Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_slcsp_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(f) SLCSP Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_7",
+          "line_id": "30g",
+          "label": "(g) Advance Payment of the PTC Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_advance_payment_ptc_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allocation_1",
+          "evidence": [
+            "(g) Advance Payment of the PTC",
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_8",
+          "line_id": "31a",
+          "label": "(a) Policy Number (Form 1095-A, line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_policy_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "(a) Policy Number (Form 1095-A, line 2)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_9",
+          "line_id": "31b",
+          "label": "(b) SSN of other taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_other_taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(b) SSN of other taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_10",
+          "line_id": "31c",
+          "label": "(c) Allocation start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c) Allocation start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_11",
+          "line_id": "31d",
+          "label": "(d) Allocation stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d) Allocation stop month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_12",
+          "line_id": "31e",
+          "label": "(e) Premium Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_premium_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e) Premium Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_13",
+          "line_id": "31f",
+          "label": "(f) SLCSP Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_slcsp_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f) SLCSP Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_14",
+          "line_id": "31g",
+          "label": "(g) Advance Payment of the PTC Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_2_advance_payment_ptc_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g) Advance Payment of the PTC",
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_15",
+          "line_id": "32a",
+          "label": "(a) Policy Number (Form 1095-A, line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_policy_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "(a) Policy Number (Form 1095-A, line 2)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_16",
+          "line_id": "32b",
+          "label": "(b) SSN of other taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_other_taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(b) SSN of other taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_17",
+          "line_id": "32c",
+          "label": "(c) Allocation start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c) Allocation start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_18",
+          "line_id": "32d",
+          "label": "(d) Allocation stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d) Allocation stop month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_19",
+          "line_id": "32e",
+          "label": "(e) Premium Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_premium_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e) Premium Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_20",
+          "line_id": "32f",
+          "label": "(f) SLCSP Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_slcsp_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f) SLCSP Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_21",
+          "line_id": "32g",
+          "label": "(g) Advance Payment of the PTC Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_3_advance_payment_ptc_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g) Advance Payment of the PTC",
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_22",
+          "line_id": "33a",
+          "label": "(a) Policy Number (Form 1095-A, line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_policy_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(a) Policy Number (Form 1095-A, line 2)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_23",
+          "line_id": "33b",
+          "label": "(b) SSN of other taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_other_taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(b) SSN of other taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_24",
+          "line_id": "33c",
+          "label": "(c) Allocation start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c) Allocation start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_25",
+          "line_id": "33d",
+          "label": "(d) Allocation stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d) Allocation stop month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_26",
+          "line_id": "33e",
+          "label": "(e) Premium Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_premium_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e) Premium Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_27",
+          "line_id": "33f",
+          "label": "(f) SLCSP Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_slcsp_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f) SLCSP Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_28",
+          "line_id": "33g",
+          "label": "(g) Advance Payment of the PTC Percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "allocation_4_advance_payment_ptc_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g) Advance Payment of the PTC",
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_29",
+          "line_id": "34",
+          "label": "Yes. Multiply the amounts on Form 1095-A by the allocation percentages entered by policy. Add all allocated policy amounts and non-allocated policy amounts from Forms 1095-A, if any, to compute a combined total for each month. Enter the combined total for each month on lines 12–23, columns (a), (b), and (f). Compute the amounts for lines 12–23, columns (c)–(e), and continue to line 24.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "completed_all_policy_amount_allocations",
+          "binding": "choice_option",
+          "group_id": "completed_all_policy_amount_allocations",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "Yes. Multiply the amounts on Form 1095-A by the allocation percentages entered by policy. Add all allocated policy amounts and",
+            "non-allocated policy amounts from Forms 1095-A, if any, to compute a combined total for each month. Enter the combined total for each",
+            "month on lines 12–23, columns (a), (b), and (f). Compute the amounts for lines 12–23, columns (c)–(e), and continue to line 24."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_30",
+          "line_id": "34",
+          "label": "No. See the instructions to report additional policy amount allocations.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "completed_all_policy_amount_allocations",
+          "binding": "choice_option",
+          "group_id": "completed_all_policy_amount_allocations",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "No. See the instructions to report additional policy amount allocations."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_31",
+          "line_id": "35a",
+          "label": "35 Alternative entries for your SSN (a) Alternative family size",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_alternative_family_size",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Alternative entries",
+            "for your SSN",
+            "(a) Alternative family size"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_32",
+          "line_id": "35b",
+          "label": "35 Alternative entries for your SSN (b) Alternative monthly contribution amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_alternative_monthly_contribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Alternative entries",
+            "for your SSN",
+            "(b) Alternative monthly",
+            "contribution amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_33",
+          "line_id": "35c",
+          "label": "35 Alternative entries for your SSN (c) Alternative start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_alternative_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Alternative entries",
+            "for your SSN",
+            "(c) Alternative start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_34",
+          "line_id": "35d",
+          "label": "35 Alternative entries for your SSN (d) Alternative stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_alternative_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Alternative entries",
+            "for your SSN",
+            "(d) Alternative stop month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_35",
+          "line_id": "36a",
+          "label": "36 Alternative entries for your spouse's SSN (a) Alternative family size",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "spouse_alternative_family_size",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Alternative entries",
+            "for your spouse’s",
+            "SSN",
+            "(a) Alternative family size"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_36",
+          "line_id": "36b",
+          "label": "36 Alternative entries for your spouse's SSN (b) Alternative monthly contribution amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse_alternative_monthly_contribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Alternative entries",
+            "for your spouse’s",
+            "SSN",
+            "(b) Alternative monthly",
+            "contribution amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_37",
+          "line_id": "36c",
+          "label": "36 Alternative entries for your spouse's SSN (c) Alternative start month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_alternative_start_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Alternative entries",
+            "for your spouse’s",
+            "SSN",
+            "(c) Alternative start month"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8962.page_2.field_38",
+          "line_id": "36d",
+          "label": "36 Alternative entries for your spouse's SSN (d) Alternative stop month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_alternative_stop_month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Alternative entries",
+            "for your spouse’s",
+            "SSN",
+            "(d) Alternative stop month"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_20",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Annual enrollment premiums (Form(s) 1095-A, line 33A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_21",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Annual applicable SLCSP premium (Form(s) 1095-A, line 33B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_22",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Annual contribution amount (line 8a)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_23",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Annual maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_24",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Annual PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_25",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Annual advance payment of PTC (Form(s) 1095-A, line 33C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_26",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_27",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_28",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_29",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_30",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_31",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_32",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_33",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_34",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_35",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_36",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_37",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_38",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_39",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_40",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_41",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_42",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_43",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_44",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_45",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_46",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_47",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_48",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_49",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_50",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_51",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_52",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_53",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_54",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_55",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_56",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_57",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_58",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_59",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_60",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_61",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_62",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_63",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_64",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_65",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_66",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_67",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_68",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_69",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_70",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_71",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_72",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_73",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_74",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_75",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_76",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_77",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_78",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_79",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_80",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_81",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_82",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_83",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_84",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_85",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_86",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_87",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_88",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_89",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_90",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_91",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_92",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(a) Monthly enrollment premiums (Form(s) 1095-A, lines 21–32, column A)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_93",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b) Monthly applicable SLCSP premium (Form(s) 1095-A, lines 21–32, column B)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_94",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Monthly contribution amount (amount from line 8b or alternative marriage monthly calculation)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_95",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Monthly maximum premium assistance (subtract (c) from (b); if zero or less, enter -0-)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_96",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e) Monthly PTC allowed (smaller of (a) or (d))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_97",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f) Monthly advance payment of PTC (Form(s) 1095-A, lines 21–32, column C)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8962.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8962.page_1.field_5\",\"line_id\":\"2a\",\"label\":\"Modified AGI. Enter your modified AGI. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_modified_agi\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Modified AGI. Enter your modified AGI. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Worksheet 1-1 figures line 2a modified AGI as follows. Line 1 is AGI from Form 1040, 1040-SR, or 1040-NR, line 11a. Lines 2–4 add tax-exempt interest (Form 1040 line 2a), Form 2555 lines 45 and 50, and the excess of line 6a over line 6b. The package already publishes AGI as 'adjusted_gross_income' (Form 1040/1040-SR line 11a). The rule nevertheless asks the taxpayer for the whole modified AGI with fact(...). That answer can contradict the AGI the return computes, and it changes household income, the line 5 percentage, the applicable figure, the PTC and the repayment limitation."
+    }
+  ]
+}

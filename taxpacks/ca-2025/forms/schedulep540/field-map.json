@@ -1,0 +1,2281 @@
+{
+  "form_id": "ca.schedulep540",
+  "document_id": "ca.source_documents.2025_540_p",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Form 540",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on Form 540"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN or ITIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your SSN or I T I N"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_3",
+          "line_id": "1",
+          "label": "If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard deduction from Form 540, line 18, and go to line 6",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "deductions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard",
+            "deduction from Form 540, line 18, and go to line 6",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_4",
+          "line_id": "2",
+          "label": "Medical and dental expenses. Enter the smaller of federal Schedule A (Form 1040), line 4, or 2\u00bd% (.025) of federal Form 1040 or 1040-SR, line 11b. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_and_dental_expenses_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Medical and dental expenses. Enter the smaller of federal Schedule A (Form 1040), line 4, or 2\u00bd% (.025)",
+            "of federal Form 1040 or 1040-SR, line 11b. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_5",
+          "line_id": "3",
+          "label": "Personal property taxes and real property taxes. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "personal_property_and_real_property_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Personal property taxes and real property taxes. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_6",
+          "line_id": "4",
+          "label": "Certain interest on a home mortgage not used to buy, build, or improve your home. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_not_used_for_home",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Certain interest on a home mortgage not used to buy, build, or improve your home. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_7",
+          "line_id": "5",
+          "label": "Miscellaneous itemized deductions. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "allowable_miscellaneous_deductions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Miscellaneous itemized deductions. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_8",
+          "line_id": "6",
+          "label": "Refund of personal property taxes and real property taxes (subtracted). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "refund_of_personal_and_real_property_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Refund of personal property taxes and real property taxes. See instructions",
+            "Do not include your state income tax refund on this line."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_9",
+          "line_id": "7",
+          "label": "Investment interest expense adjustment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_interest_expense_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Investment interest expense adjustment. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_10",
+          "line_id": "8",
+          "label": "Post-1986 depreciation. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "post_1986_depreciation_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Post-1986 depreciation. See instructions",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_11",
+          "line_id": "9",
+          "label": "Adjusted gain or loss. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjusted_gain_or_loss_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Adjusted gain or loss. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_12",
+          "line_id": "10",
+          "label": "Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "incentive_stock_options_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_13",
+          "line_id": "11",
+          "label": "Passive activities adjustment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_activities_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Passive activities adjustment. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_14",
+          "line_id": "12",
+          "label": "Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiaries_of_estates_and_trusts_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_15",
+          "line_id": "13a",
+          "label": "Circulation expenditures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "circulation_expenditures_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Circulation expenditures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_16",
+          "line_id": "13b",
+          "label": "Depletion",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depletion_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_17",
+          "line_id": "13c",
+          "label": "Installment sales",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sales_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Installment sales"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_18",
+          "line_id": "13d",
+          "label": "Intangible drilling costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "intangible_drilling_costs_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Intangible drilling costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_19",
+          "line_id": "13e",
+          "label": "Long-term contracts",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_contracts_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Long-term contracts"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_20",
+          "line_id": "13f",
+          "label": "Loss limitations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "loss_limitations_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "fLoss limitations."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_21",
+          "line_id": "13g",
+          "label": "Mining costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mining_costs_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "g Mining costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_22",
+          "line_id": "13h",
+          "label": "Patron\u2019s adjustment.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "patrons_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h Patron\u2019s adjustment."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_23",
+          "line_id": "13i",
+          "label": "Pollution control facilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pollution_control_facilities_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "iPollution control facilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_24",
+          "line_id": "13j",
+          "label": "Research and experimental",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "research_and_experimental_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "jResearch and experimental"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_25",
+          "line_id": "13k",
+          "label": "Tax shelter farm activities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_shelter_farm_activities_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "k Tax shelter farm activities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_26",
+          "line_id": "13l",
+          "label": "Related adjustments",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "related_adjustments_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "lRelated adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_27",
+          "line_id": "13",
+          "label": "Add amounts on line a through line l, and enter total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_adjustments_and_preferences_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add amounts on line a through line l, and enter total here",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_28",
+          "line_id": "14",
+          "label": "Total Adjustments and Preferences. Combine line 1 through line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_adjustments_and_preferences",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Total Adjustments and Preferences. Combine line 1 through line 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_29",
+          "line_id": "15",
+          "label": "Enter taxable income from Form 540, line 19. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Enter taxable income from Form 540, line 19. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_30",
+          "line_id": "16",
+          "label": "Net operating loss (NOL) deductions from Schedule CA (540), Part I, Section B, line 9b1, line 9b2, and line 9b3, column B. Enter as a positive amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_operating_loss_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 Net operating loss (NOL) deductions from Schedule CA (540), Part I, Section B, line 9b1, line 9b2,",
+            "and line 9b3, column B. Enter as a positive amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_1.field_31",
+          "line_id": "17",
+          "label": "AMTI exclusion (subtracted). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amti_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 AMTI exclusion. See instructions"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_1",
+          "line_id": "18",
+          "label": "If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip this line and go to line 19.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deductions_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "filing status, see instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_2",
+          "line_id": "19",
+          "label": "Combine line 14 through line 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments_and_taxable_income_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 Combine line 14 through line 18",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_3",
+          "line_id": "20",
+          "label": "Alternative minimum tax NOL deduction. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alternative_minimum_tax_nol_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Alternative minimum tax NOL deduction. See instructions",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_4",
+          "line_id": "21",
+          "label": "Alternative Minimum Taxable Income. Subtract line 20 from line 19 (if married/RDP filing separately and line 21 is more than $479,188, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Alternative Minimum Taxable Income. Subtract line 20 from line 19 (if married/RDP filing separately and",
+            "line 21 is more than $479,188, see instructions)",
+            "21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_5",
+          "line_id": "22",
+          "label": "Exemption Amount (If this schedule is for a certain child under age 24, see instructions.) If Part I, line 21 is more than the amount shown above for your filing status, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Exemption Amount (If this schedule is for a certain child under age 24, see instructions.)",
+            "If Part I, line 21 is more than the amount shown above for your filing status, see instructions.",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_6",
+          "line_id": "23",
+          "label": "Subtract line 22 from line 21. If zero or less, enter -0-. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_taxable_income_less_exemption",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Subtract line 22 from line 21. If zero or less, enter -0-. See instructions",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_7",
+          "line_id": "24",
+          "label": "Tentative Minimum Tax. Multiply line 23 by 7.0% (.07)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Tentative Minimum Tax. Multiply line 23 by 7.0% (.07)",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_8",
+          "line_id": "25",
+          "label": "Regular tax before credits from Form 540, line 31",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Regular tax before credits from Form 540, line 31",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_9",
+          "line_id": "26",
+          "label": "Alternative Minimum Tax. Subtract line 25 from line 24. If zero or less, enter -0- here and on Form 540, line 61. If more than zero, enter here and on Form 540, line 61. If you make estimated tax payments for taxable year 2026, enter amount from line 26 on the 2026 Form 540-ES, California Estimated Tax Worksheet, line 16. (Exception: If you have carryover credit for solar energy or commercial solar energy, first enter the result on Side 4, Part III, Section C, line 23 or 24)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Alternative Minimum Tax. Subtract line 25 from line 24. If zero or less, enter -0- here and on Form 540,",
+            "line 61. If more than zero, enter here and on Form 540, line 61. If you make estimated tax payments for",
+            "taxable year 2026, enter amount from line 26 on the 2026 Form 540-ES, California Estimated Tax Worksheet,",
+            "line 16. (Exception: If you have carryover credit for solar energy or commercial solar energy, first enter the",
+            "result on Side 4, Part III, Section C, line 23 or 24)",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_10",
+          "line_id": "1",
+          "label": "Enter the amount from Form 540, line 35",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_plus_additional_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Enter the amount from Form 540, line 35",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_11",
+          "line_id": "2",
+          "label": "Enter the tentative minimum tax from Part II, line 24",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tentative_minimum_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Enter the tentative minimum tax from Part II, line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_12",
+          "line_id": "3c",
+          "label": "Subtract line 2 from line 1. If zero or less enter -0- and see instructions. This is your excess tax which may be offset by credits. (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_before_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Subtract line 2 from line 1. If zero or less enter -0- and see instructions. This is your excess tax which may be offset by credits.",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_13",
+          "line_id": "4a",
+          "label": "Prison inmate labor credit (FTB 3507) (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prison_inmate_labor_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_14",
+          "line_id": "4b",
+          "label": "Prison inmate labor credit (FTB 3507) (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prison_inmate_labor_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_15",
+          "line_id": "4c",
+          "label": "Prison inmate labor credit (FTB 3507) (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_prison_inmate_labor_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_16",
+          "line_id": "5a",
+          "label": "Child and dependent care expenses credit (FTB 3506) (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "child_and_dependent_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_17",
+          "line_id": "5b",
+          "label": "Child and dependent care expenses credit (FTB 3506) (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_and_dependent_care_expenses_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_2.field_18",
+          "line_id": "5c",
+          "label": "Child and dependent care expenses credit (FTB 3506) (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_child_and_dependent_care_expenses_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_1",
+          "line_id": "6",
+          "label": "6 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_6_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "6 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_2",
+          "line_id": "6",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_6_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_3",
+          "line_id": "6a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_6_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_4",
+          "line_id": "6b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_6_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_5",
+          "line_id": "6c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_carryover_credit_line_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_6",
+          "line_id": "6d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_6_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_7",
+          "line_id": "7",
+          "label": "7 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_7_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "7 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_8",
+          "line_id": "7",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_7_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_9",
+          "line_id": "7a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_7_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_10",
+          "line_id": "7b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_7_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_11",
+          "line_id": "7c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_carryover_credit_line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_12",
+          "line_id": "7d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_7_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_13",
+          "line_id": "8",
+          "label": "8 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_8_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "8 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_14",
+          "line_id": "8",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_8_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_15",
+          "line_id": "8a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_8_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_16",
+          "line_id": "8b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_8_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_17",
+          "line_id": "8c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_carryover_credit_line_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_18",
+          "line_id": "8d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_8_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_19",
+          "line_id": "9",
+          "label": "9 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_9_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "9 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_20",
+          "line_id": "9",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_9_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_21",
+          "line_id": "9a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_tax_carryover_credit_line_9_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_22",
+          "line_id": "9b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_9_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_23",
+          "line_id": "9c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_carryover_credit_line_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_24",
+          "line_id": "9d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_carryover_credit_line_9_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_25",
+          "line_id": "10a",
+          "label": "Credit for prior year alternative minimum tax (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_alternative_minimum_tax_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188",
+            "Credit for prior year alternative minimum tax",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_26",
+          "line_id": "10b",
+          "label": "Credit for prior year alternative minimum tax (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prior_year_alternative_minimum_tax_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188",
+            "Credit for prior year alternative minimum tax",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_27",
+          "line_id": "10c",
+          "label": "Credit for prior year alternative minimum tax (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_tax_balance_after_prior_year_alternative_minimum_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188",
+            "Credit for prior year alternative minimum tax",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_28",
+          "line_id": "10d",
+          "label": "Credit for prior year alternative minimum tax (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prior_year_alternative_minimum_tax_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188",
+            "Credit for prior year alternative minimum tax",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_29",
+          "line_id": "11c",
+          "label": "If Part III, line 3 is zero, enter the amount from line 1. If line 3 is more than zero, enter the total of line 2 and the last entry in column (c). (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_before_section_b_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 If Part III, line 3 is zero, enter the amount from line 1. If line 3 is more than zero, enter the total of line 2 and the last entry in column (c).",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_30",
+          "line_id": "12a",
+          "label": "Credit for joint custody head of household (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "joint_custody_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_31",
+          "line_id": "12b",
+          "label": "Credit for joint custody head of household (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "joint_custody_head_of_household_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_32",
+          "line_id": "12c",
+          "label": "Credit for joint custody head of household (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_joint_custody_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_33",
+          "line_id": "13a",
+          "label": "Credit for dependent parent (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "dependent_parent_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_34",
+          "line_id": "13b",
+          "label": "Credit for dependent parent (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "dependent_parent_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_35",
+          "line_id": "13c",
+          "label": "Credit for dependent parent (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_dependent_parent_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_36",
+          "line_id": "14a",
+          "label": "Credit for senior head of household (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "senior_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_37",
+          "line_id": "14b",
+          "label": "Credit for senior head of household (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "senior_head_of_household_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_38",
+          "line_id": "14c",
+          "label": "Credit for senior head of household (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_senior_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_39",
+          "line_id": "15a",
+          "label": "Nonrefundable renter\u2019s credit (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nonrefundable_renters_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter\u2019s credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_40",
+          "line_id": "15b",
+          "label": "Nonrefundable renter\u2019s credit (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonrefundable_renters_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter\u2019s credit",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_3.field_41",
+          "line_id": "15c",
+          "label": "Nonrefundable renter\u2019s credit (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_nonrefundable_renters_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter\u2019s credit",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_1",
+          "line_id": "16",
+          "label": "16 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_16_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "16 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_2",
+          "line_id": "16",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_16_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_3",
+          "line_id": "16a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_16_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_4",
+          "line_id": "16b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_16_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_5",
+          "line_id": "16c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_carryover_credit_line_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_6",
+          "line_id": "16d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_16_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_7",
+          "line_id": "17",
+          "label": "17 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_17_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_8",
+          "line_id": "17",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_17_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_9",
+          "line_id": "17a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_17_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_10",
+          "line_id": "17b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_17_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_11",
+          "line_id": "17c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_carryover_credit_line_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_12",
+          "line_id": "17d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_17_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_13",
+          "line_id": "18",
+          "label": "18 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_18_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_14",
+          "line_id": "18",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_18_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_15",
+          "line_id": "18a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_18_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_16",
+          "line_id": "18b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_18_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_17",
+          "line_id": "18c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_carryover_credit_line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_18",
+          "line_id": "18d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_18_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_19",
+          "line_id": "19",
+          "label": "19 Code:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_19_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_20",
+          "line_id": "19",
+          "label": "Credit Name:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_19_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_21",
+          "line_id": "19a",
+          "label": "(a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_tax_carryover_credit_line_19_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_22",
+          "line_id": "19b",
+          "label": "(b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_19_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_23",
+          "line_id": "19c",
+          "label": "(c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_carryover_credit_line_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_24",
+          "line_id": "19d",
+          "label": "(d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax_carryover_credit_line_19_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_25",
+          "line_id": "20a",
+          "label": "Other state tax credit (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "schedule_s.part_2.other_state_tax_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other state tax credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_26",
+          "line_id": "20b",
+          "label": "Other state tax credit (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_state_tax_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Code: 187 Other state tax credit",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_27",
+          "line_id": "20c",
+          "label": "Other state tax credit (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_other_state_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Code: 187 Other state tax credit",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_28",
+          "line_id": "21a",
+          "label": "Pass-through entity elective tax credit (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_available_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_29",
+          "line_id": "21b",
+          "label": "Pass-through entity elective tax credit (b)* Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pass_through_entity_elective_tax_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            "(b)* Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_30",
+          "line_id": "21c",
+          "label": "Pass-through entity elective tax credit (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_pass_through_entity_elective_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_31",
+          "line_id": "21d",
+          "label": "Pass-through entity elective tax credit (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pass_through_entity_elective_tax_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_32",
+          "line_id": "22c",
+          "label": "Enter your alternative minimum tax from Side 2, Part II, line 26. (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "alternative_minimum_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Enter your alternative minimum tax from Side 2, Part II, line 26.",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_33",
+          "line_id": "23a",
+          "label": "Solar energy credit carryover from Section B2, column (d) (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "solar_energy_credit_carryover_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_34",
+          "line_id": "23b",
+          "label": "Solar energy credit carryover from Section B2, column (d) (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "solar_energy_credit_carryover_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            "(b) Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_35",
+          "line_id": "23c",
+          "label": "Solar energy credit carryover from Section B2, column (d) (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_36",
+          "line_id": "23d",
+          "label": "Solar energy credit carryover from Section B2, column (d) (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_37",
+          "line_id": "24a",
+          "label": "Commercial solar energy credit carryover from Section B2, column (d) (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "commercial_solar_energy_credit_carryover_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d)",
+            "(a) Credit amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_38",
+          "line_id": "24b",
+          "label": "Commercial solar energy credit carryover from Section B2, column (d) (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commercial_solar_energy_credit_carryover_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d)",
+            "(b) Credit used this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_39",
+          "line_id": "24c",
+          "label": "Commercial solar energy credit carryover from Section B2, column (d) (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_balance_after_commercial_solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d)",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_40",
+          "line_id": "24d",
+          "label": "Commercial solar energy credit carryover from Section B2, column (d) (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commercial_solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d)",
+            "(d) Credit carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_p.page_4.field_41",
+          "line_id": "25c",
+          "label": "Adjusted AMT. Enter the balance from line 24, column (c) here and on Form 540, line 61. (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_balance_after_commercial_solar_energy_credit_carryover",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Adjusted AMT. Enter the balance from line 24, column (c) here and on Form 540, line 61.",
+            "(c) Tax balance that may be offset by credits"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_13",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ca.schedulep540.depreciation_table (Alternative Depreciation System (ADS) Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_14",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ca.schedulep540.depreciation_table (Alternative Depreciation System (ADS) Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_4.field_25",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_4.field_25\",\"line_id\":\"20a\",\"label\":\"Other state tax credit (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"other_state_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"20 Code: 187 Other state tax credit\",\"(a) Credit amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 20 takes the other state tax credit (code 187) that Schedule S computes on its line 12, published as 'schedule_s.part_2.other_state_tax_credit'. The rule asks the taxpayer for it with fact(...). The entered amount can then contradict the computed credit."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_1.field_7\",\"line_id\":\"5\",\"label\":\"Miscellaneous itemized deductions. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"miscellaneous_itemized_deductions\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Miscellaneous itemized deductions. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for line 5 say to enter the amount from Schedule CA (540), Part II, line 25. The package publishes that line as allowable_miscellaneous_deductions. The rule instead asks the taxpayer with fact('miscellaneous_itemized_deductions'). The answer can contradict the computed Schedule CA amount, which misstates line 14, AMTI and the AMT for itemizers who have miscellaneous deductions."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_39",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_3.field_39\",\"line_id\":\"15a\",\"label\":\"Nonrefundable renter\u2019s credit (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"nonrefundable_renters_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15 Nonrefundable renter\u2019s credit\",\"(a) Credit amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 15a (credit amount for the nonrefundable renter's credit) is mapped as input/user_entry, and the rule asks fact 'nonrefundable_renters_credit'. The package already computes and publishes this amount as semantic 'nonrefundable_renters_credit' (Form 540, line 46). Asking for it again can contradict the computed credit and changes the line 15 credit used and column (c) balance, which carries into line 16 onward."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_2.field_1",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_2.field_1\",\"line_id\":\"18\",\"label\":\"If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip this line and go to line 19. If you itemized deductions and your federal AGI is more than the amount for your filing status, see instructions (subtracted)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"itemized_deductions_limitation\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"18 If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip\",\"this line and go to line 19. If you itemized deductions and your federal AGI is more than the amount for your\",\"filing status, see instructions.\",\"18\",\"(\",\")\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 18 asks for the amount from line 9 of the Itemized Deductions Worksheet for Schedule CA (540), Part II, line 29. That worksheet amount is the reduction the package already applies on Schedule CA: line 28 minus line 29, both published as 'itemized_deductions_combined' and 'itemized_deductions_after_agi_limitation'. Asking the taxpayer again can contradict the computed limitation and change AMTI. The form also says to skip the line when federal AGI is under the filing-status threshold or when the taxpayer did not itemize."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_1.field_2\",\"line_id\":null,\"label\":\"Your SSN or ITIN\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer_ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your SSN or I T I N\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Field ca.source_documents.2025_540_p.page_1.field_2 ('Your SSN or I T I N') is mapped as binding 'copy' / mode 'copied' with semantic_id 'taxpayer_ssn', but no compatible package form publishes 'taxpayer_ssn'. Form 540 maps 'Your SSN or ITIN' as a taxpayer input fact ('taxpayer.ssn_or_itin'), and Schedule P's rule already reads fact(context, 'taxpayer.ssn_or_itin'). The field map should be updated to binding 'input', mode 'user_entry', semantic_id 'taxpayer.ssn_or_itin', and the rule decorator mode updated to 'user_entry'."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_1.field_5\",\"line_id\":\"3\",\"label\":\"Personal property taxes and real property taxes. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"personal_property_and_real_property_taxes\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3 Personal property taxes and real property taxes. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part I, line 3 is mapped as input/user_entry and asks a standalone personal_property_and_real_property_taxes fact instead of pulling the state and local real estate taxes (state_and_local_real_estate_taxes_federal, Schedule CA (540), Part II, line 5b, column A) and state and local personal property taxes (state_and_local_personal_property_taxes_federal, Schedule CA (540), Part II, line 5c, column A) already entered on Schedule CA (540). The instructions for line 3 require entering state and local personal property taxes and state, local, or foreign real property taxes from Schedule CA (540), Part II, lines 5b and 5c, column A and line 6 (column A minus column B). Asking a separate fact duplicates Schedule CA (540) questions and allows Schedule P (540) line 3 to contradict Schedule CA (540) or omit the property-tax AMT add-back, directly affecting AMTI and AMT on itemized returns."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on Form 540\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on Form 540\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The header field 'Name(s) as shown on Form 540' (ca.source_documents.2025_540_p.page_1.field_1) is mapped copy/copied with semantic ID taxpayer_name and asks fact(context, 'taxpayer_name', ...), which is neither a published value nor an input fact of Form 540. Form 540 already publishes taxpayer.name (from taxpayer.first_name, taxpayer.middle_initial, taxpayer.last_name, and taxpayer.suffix) and collects spouse.first_name, spouse.middle_initial, spouse.last_name, and spouse.suffix for joint returns. Asking fact('taxpayer_name') prompts the taxpayer for their name(s) again and can contradict Form 540."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_30",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_3.field_30\",\"line_id\":\"12a\",\"label\":\"Credit for joint custody head of household (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"joint_custody_head_of_household_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12 Code: 170 Credit for joint custody head of household\",\"(a) Credit amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule P (540), Part III, Section B1 lines 12a (Code 170, Credit for joint custody head of household), 13a (Code 173, Credit for dependent parent), and 14a (Code 163, Credit for senior head of household) are currently mapped as `input/user_entry` asking the taxpayer directly for raw dollar amounts. The Schedule P (540) Credit Table directs taxpayers to compute these three credits using the worksheets in the Form 540 instructions, and Form 540 (`ca.form540`) already implements all three worksheets from eligibility facts, filing status, taxpayer date of birth, Form 540 line 17, Form 540 line 19, and Form 540 line 35. Asking for raw dollar amounts on Schedule P bypasses the statutory eligibility checks, caps ($610 for Codes 170 and 173; $1,860 for Code 163), and mutual exclusion between Codes 170 and 173, and creates a mismatch with Form 540 (if left blank on Schedule P, Form 540 still asks the worksheet questions and claims the credit outside Schedule P, or omits it entirely when Form 540 line 45 sums only Schedule P column (b) credits)."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_33",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_3.field_33\",\"line_id\":\"13a\",\"label\":\"Credit for dependent parent (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_parent_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13 Code: 173 Credit for dependent parent\",\"(a) Credit amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule P (540), Part III, Section B1 lines 12a (Code 170, Credit for joint custody head of household), 13a (Code 173, Credit for dependent parent), and 14a (Code 163, Credit for senior head of household) are currently mapped as `input/user_entry` asking the taxpayer directly for raw dollar amounts. The Schedule P (540) Credit Table directs taxpayers to compute these three credits using the worksheets in the Form 540 instructions, and Form 540 (`ca.form540`) already implements all three worksheets from eligibility facts, filing status, taxpayer date of birth, Form 540 line 17, Form 540 line 19, and Form 540 line 35. Asking for raw dollar amounts on Schedule P bypasses the statutory eligibility checks, caps ($610 for Codes 170 and 173; $1,860 for Code 163), and mutual exclusion between Codes 170 and 173, and creates a mismatch with Form 540 (if left blank on Schedule P, Form 540 still asks the worksheet questions and claims the credit outside Schedule P, or omits it entirely when Form 540 line 45 sums only Schedule P column (b) credits)."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540_p.page_3.field_36",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_p.page_3.field_36\",\"line_id\":\"14a\",\"label\":\"Credit for senior head of household (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"senior_head_of_household_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14 Code: 163 Credit for senior head of household\",\"(a) Credit amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule P (540), Part III, Section B1 lines 12a (Code 170, Credit for joint custody head of household), 13a (Code 173, Credit for dependent parent), and 14a (Code 163, Credit for senior head of household) are currently mapped as `input/user_entry` asking the taxpayer directly for raw dollar amounts. The Schedule P (540) Credit Table directs taxpayers to compute these three credits using the worksheets in the Form 540 instructions, and Form 540 (`ca.form540`) already implements all three worksheets from eligibility facts, filing status, taxpayer date of birth, Form 540 line 17, Form 540 line 19, and Form 540 line 35. Asking for raw dollar amounts on Schedule P bypasses the statutory eligibility checks, caps ($610 for Codes 170 and 173; $1,860 for Code 163), and mutual exclusion between Codes 170 and 173, and creates a mismatch with Form 540 (if left blank on Schedule P, Form 540 still asks the worksheet questions and claims the credit outside Schedule P, or omits it entirely when Form 540 line 45 sums only Schedule P column (b) credits)."
+    }
+  ]
+}

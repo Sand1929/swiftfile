@@ -1,0 +1,976 @@
+{
+  "form_id": "federal.schedule1a",
+  "document_id": "federal.source_documents.f1040s1a",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11b",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11b ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_4",
+          "line_id": "2a",
+          "label": "Enter any income from Puerto Rico that you excluded",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_2a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2a",
+            "Enter any income from Puerto Rico that you excluded ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_5",
+          "line_id": "2b",
+          "label": "Enter the amount from Form 2555, line 45",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_2b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Enter the amount from Form 2555, line 45 .",
+            "2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_6",
+          "line_id": "2c",
+          "label": "Enter the amount from Form 2555, line 50",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_2c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Enter the amount from Form 2555, line 50 .",
+            "2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_7",
+          "line_id": "2d",
+          "label": "Enter the amount from Form 4563, line 15",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_2d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d",
+            "Enter the amount from Form 4563, line 15 .",
+            "2d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_8",
+          "line_id": "2e",
+          "label": "Add lines 2a, 2b, 2c, and 2d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_2e",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e",
+            "Add lines 2a, 2b, 2c, and 2d",
+            "2e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_9",
+          "line_id": "3",
+          "label": "Add lines 1 and 2e",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Add lines 1 and 2e ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_10",
+          "line_id": "4a",
+          "label": "Enter qualified tips included on Form W-2, box 7, but see the instructions if Form W-2, box 5 is more than $176,100 or you received tips that are not subject to social security and Medicare taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_4a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter qualified tips included on Form W-2, box 7, but see the instructions if",
+            "Form W-2, box 5 is more than $176,100 or you received tips that are not",
+            "subject to social security and Medicare taxes",
+            "4a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_11",
+          "line_id": "4b",
+          "label": "Qualified tips included on Form 4137, line 1, row A, column (c). If Form 4137 is not filed, enter -0-",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_4b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified tips included on Form 4137, line 1, row A, column (c). If Form 4137 is",
+            "not filed, enter -0-",
+            "4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_12",
+          "line_id": "4c",
+          "label": "If you only received qualified tips as an employee with respect to employment with one employer, enter the larger of line 4a or line 4b. Otherwise, see the instructions to determine the amount to enter on line 4c. If you received tips as an employee in more than one occupation, see the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_4c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you only received qualified tips as an employee with respect to employment with one employer,",
+            "enter the larger of line 4a or line 4b. Otherwise, see the instructions to determine the amount to enter",
+            "on line 4c. If you received tips as an employee in more than one occupation, see the instructions",
+            "4c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_13",
+          "line_id": "5",
+          "label": "Qualified tips received in the course of a trade or business. Qualified tip amount included in Form 1099-NEC, box 1; Form 1099-MISC, box 3; or Form 1099-K, box 1a. Do not enter more than the net profit from the trade or business. If you received qualified tips in the course of more than one trade or business or in more than one occupation, see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Qualified tips received in the course of a trade or business.",
+            "Qualified tip amount included in Form 1099-NEC, box 1; Form 1099-MISC, box 3; or Form 1099-K,",
+            "box 1a. Do not enter more than the net profit from the trade or business. If you received qualified tips",
+            "in the course of more than one trade or business or in more than one occupation, see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_14",
+          "line_id": "6",
+          "label": "Add lines 4c and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 4c and 5",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_15",
+          "line_id": "7",
+          "label": "Enter the smaller of the amount on line 6 or $25,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of the amount on line 6 or $25,000",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_16",
+          "line_id": "8",
+          "label": "Enter the amount from line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal.schedule1a.line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 3",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_17",
+          "line_id": "9",
+          "label": "Enter $150,000 ($300,000 if married filing jointly)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $150,000 ($300,000 if married filing jointly)",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_18",
+          "line_id": "10",
+          "label": "Subtract line 9 from line 8. If zero or less, enter the amount from line 7 on line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 9 from line 8. If zero or less, enter the amount from line 7 on line 13",
+            "10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_19",
+          "line_id": "11",
+          "label": "Divide line 10 by $1,000. If the resulting number isn’t a whole number, decrease the result to the next lower whole number. (For example, decrease 1.5 to 1, and decrease 0.05 to 0.)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 10 by $1,000. If the resulting number isn’t a whole number, decrease the result to the next",
+            "lower whole number. (For example, decrease 1.5 to 1, and decrease 0.05 to 0.)",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_20",
+          "line_id": "12",
+          "label": "Multiply line 11 by $100",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 11 by $100",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_21",
+          "line_id": "13",
+          "label": "Qualified tips deduction. Subtract line 12 from line 7. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_13",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified tips deduction. Subtract line 12 from line 7. If zero or less, enter -0-",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_22",
+          "line_id": "14a",
+          "label": "Qualified overtime compensation included in Form W-2, box 1. If you received qualified overtime compensation not reported on Form W-2, box 1, see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_14a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 a Qualified overtime compensation included in Form W-2, box 1. If you received",
+            "qualified overtime compensation not reported on Form W-2, box 1, see instructions",
+            "14a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_23",
+          "line_id": "14b",
+          "label": "Qualified overtime compensation included in Form 1099-NEC, box 1, or Form 1099-MISC, box 3 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_14b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Qualified overtime compensation included in Form 1099-NEC, box 1, or Form",
+            "1099-MISC, box 3 (see instructions)",
+            "14b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_24",
+          "line_id": "14c",
+          "label": "Add lines 14a and 14b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_14c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 14a and 14b",
+            "14c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_25",
+          "line_id": "15",
+          "label": "Enter the smaller of the amount on line 14c or $12,500 ($25,000 if married filing jointly)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of the amount on line 14c or $12,500 ($25,000 if married filing jointly)",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_26",
+          "line_id": "16",
+          "label": "Enter the amount from line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal.schedule1a.line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 3",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_27",
+          "line_id": "17",
+          "label": "Enter $150,000 ($300,000 if married filing jointly)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $150,000 ($300,000 if married filing jointly)",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_28",
+          "line_id": "18",
+          "label": "Subtract line 17 from line 16. If zero or less, enter the amount from line 15 on line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 17 from line 16. If zero or less, enter the amount from line 15 on line 21",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_29",
+          "line_id": "19",
+          "label": "Divide line 18 by $1,000. If the resulting number isn’t a whole number, decrease the result to the next lower whole number. (For example, decrease 1.5 to 1, and decrease 0.05 to 0.)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 18 by $1,000. If the resulting number isn’t a whole number, decrease the result to the next",
+            "lower whole number. (For example, decrease 1.5 to 1, and decrease 0.05 to 0.)",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_30",
+          "line_id": "20",
+          "label": "Multiply line 19 by $100",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_20",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 19 by $100"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_1.field_31",
+          "line_id": "21",
+          "label": "Qualified overtime compensation deduction. Subtract line 20 from line 15. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_21",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified overtime compensation deduction. Subtract line 20 from line 15. If zero or less, enter -0-"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_1",
+          "line_id": "22a(i)",
+          "label": "Applicable passenger vehicle a (i) Vehicle identification number (VIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22a_i",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Applicable passenger vehicle (see instructions). If more than two VINs, see instructions.",
+            "(i) Vehicle identification number (VIN)",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_2",
+          "line_id": "22a(ii)",
+          "label": "Applicable passenger vehicle a Interest for this loan: (ii) Deducted on Schedule C, Schedule E, or Schedule F",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22a_ii",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Interest for",
+            "this loan:",
+            "(ii) Deducted on",
+            "Schedule C,",
+            "Schedule E, or",
+            "Schedule F",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_3",
+          "line_id": "22a(iii)",
+          "label": "Applicable passenger vehicle a Interest for this loan: (iii) Schedule 1-A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22a_iii",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Interest for",
+            "this loan:",
+            "(iii) Schedule 1-A",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_4",
+          "line_id": "22b(i)",
+          "label": "Applicable passenger vehicle b (i) Vehicle identification number (VIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22b_i",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Applicable passenger vehicle (see instructions). If more than two VINs, see instructions.",
+            "(i) Vehicle identification number (VIN)",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_5",
+          "line_id": "22b(ii)",
+          "label": "Applicable passenger vehicle b Interest for this loan: (ii) Deducted on Schedule C, Schedule E, or Schedule F",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22b_ii",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Interest for",
+            "this loan:",
+            "(ii) Deducted on",
+            "Schedule C,",
+            "Schedule E, or",
+            "Schedule F",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_6",
+          "line_id": "22b(iii)",
+          "label": "Applicable passenger vehicle b Interest for this loan: (iii) Schedule 1-A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal.schedule1a.line_22b_iii",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Interest for",
+            "this loan:",
+            "(iii) Schedule 1-A",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_7",
+          "line_id": "23",
+          "label": "Add lines 22a and 22b, column (iii)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_23",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 22a and 22b, column (iii)",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_8",
+          "line_id": "24",
+          "label": "Enter the smaller of the amount on line 23 or $10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_24",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of the amount on line 23 or $10,000",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_9",
+          "line_id": "25",
+          "label": "Enter the amount from line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal.schedule1a.line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 3",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_10",
+          "line_id": "26",
+          "label": "Enter $100,000 ($200,000 if married filing jointly)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_26",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $100,000 ($200,000 if married filing jointly)",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_11",
+          "line_id": "27",
+          "label": "Subtract line 26 from line 25. If zero or less, enter the amount from line 24 on line 30",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_27",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27",
+            "Subtract line 26 from line 25. If zero or less, enter the amount from line 24 on line 30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_12",
+          "line_id": "28",
+          "label": "Divide line 27 by $1,000. If the resulting number isn’t a whole number, increase the result to the next higher whole number. (For example, increase 1.5 to 2, and increase 0.05 to 1.)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_28",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Divide line 27 by $1,000. If the resulting number isn’t a whole number, increase the result to the next",
+            "higher whole number. (For example, increase 1.5 to 2, and increase 0.05 to 1.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_13",
+          "line_id": "29",
+          "label": "Multiply line 28 by $200",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_29",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Multiply line 28 by $200"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_14",
+          "line_id": "30",
+          "label": "Qualified passenger vehicle loan interest deduction. Subtract line 29 from line 24. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_30",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "Qualified passenger vehicle loan interest deduction. Subtract line 29 from line 24. If zero or less,",
+            "enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_15",
+          "line_id": "31",
+          "label": "Enter the amount from line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal.schedule1a.line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Enter the amount from line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_16",
+          "line_id": "32",
+          "label": "Enter $75,000 ($150,000 if married filing jointly)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_32",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Enter $75,000 ($150,000 if married filing jointly)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_17",
+          "line_id": "33",
+          "label": "Subtract line 32 from line 31. If zero or less, enter $6,000 on line 35",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_33",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Subtract line 32 from line 31. If zero or less, enter $6,000 on line 35"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_18",
+          "line_id": "34",
+          "label": "Multiply line 33 by 6% (0.06)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_34",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34",
+            "Multiply line 33 by 6% (0.06)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_19",
+          "line_id": "35",
+          "label": "Subtract line 34 from $6,000. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_35",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Subtract line 34 from $6,000. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_20",
+          "line_id": "36a",
+          "label": "If you have a valid social security number (see instructions) and were born before January 2, 1961, enter the amount from line 35",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_36a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36 a\tIf you have a valid social security number (see instructions) and were born before January 2, 1961,",
+            "enter the amount from line 35",
+            "36a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_21",
+          "line_id": "36b",
+          "label": "If you are married filing jointly, your spouse has a valid social security number (see instructions), and your spouse was born before January 2, 1961, enter the amount from line 35",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_36b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b\tIf you are married filing jointly, your spouse has a valid social security number (see instructions), and",
+            "your spouse was born before January 2, 1961, enter the amount from line 35",
+            "36b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_22",
+          "line_id": "37",
+          "label": "Enhanced deduction for seniors. Add lines 36a and 36b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_37",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37\tEnhanced deduction for seniors. Add lines 36a and 36b",
+            "37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s1a.page_2.field_23",
+          "line_id": "38",
+          "label": "Add lines 13, 21, 30, and 37. Enter here and on Form 1040 or 1040-SR, line 13b, or on Form 1040-NR, line 13c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal.schedule1a.line_38",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38\tAdd lines 13, 21, 30, and 37. Enter here and on Form 1040 or 1040-SR, line 13b, or on Form 1040-NR,",
+            "line 13c",
+            "38"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040s1a.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s1a.page_1.field_3\",\"line_id\":\"1\",\"label\":\"Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11b\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"federal.schedule1a.line_1\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11b .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 1-A line 1 says to enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11b. On the 2025 Form 1040, line 11b is 'Amount from line 11a (adjusted gross income)'. The package forms already publish 'adjusted_gross_income'. The field map instead binds the copy to the self-referential semantic_id 'federal.schedule1a.line_1', which no form publishes, so the rule falls back to asking the taxpayer. The copy should read the published adjusted gross income value."
+    }
+  ]
+}

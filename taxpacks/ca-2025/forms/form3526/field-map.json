@@ -1,0 +1,314 @@
+{
+  "form_id": "ca.form3526",
+  "document_id": "ca.source_documents.2025_3526",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_2",
+          "line_id": null,
+          "label": "SSN, ITIN, or FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_tin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN, ITIN, or FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_3",
+          "line_id": "1",
+          "label": "Investment interest expense paid or accrued in 2025. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_interest_expense_paid_or_accrued",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Investment interest expense paid or accrued in 2025. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_4",
+          "line_id": "2",
+          "label": "Disallowed investment interest expense from 2024 form FTB 3526, line 7. If zero or less, enter 0",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disallowed_investment_interest_expense_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Disallowed investment interest expense from 2024 form FTB 3526, line 7. If zero or less, enter 0"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_5",
+          "line_id": "3",
+          "label": "Total investment interest expense. Add line 1 and line 2.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_investment_interest_expense",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Total investment interest expense. Add line 1 and line 2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_6",
+          "line_id": "4a",
+          "label": "Gross income from property held for investment (excluding any net gain from the disposition of property held for investment). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_investment_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4a Gross income from property held for investment (excluding any net gain from the disposition of property held for",
+            "investment). See instructions",
+            "4a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_7",
+          "line_id": "4b",
+          "label": "Net gain from the disposition of property held for investment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_gain_from_disposition_of_investment_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4b Net gain from the disposition of property held for investment. See instructions",
+            ". . . . . . . . . . .4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_8",
+          "line_id": "4c",
+          "label": "Net capital gain from the disposition of property held for investment. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_from_disposition_of_investment_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4c Net capital gain from the disposition of property held for investment. See instructions.",
+            ". . . . .4c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_9",
+          "line_id": "4d",
+          "label": "Subtract line 4c from line 4b. If zero or less, enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_gain_minus_net_capital_gain_investment_property",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4d Subtract line 4c from line 4b. If zero or less, enter 0",
+            "- - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_10",
+          "line_id": "4e",
+          "label": "Enter all or part of the amount on line 4c that you elect to include in investment income. Do not include more than the amount on line 4b. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "elected_net_capital_gain_in_investment_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4e Enter all or part of the amount on line 4c that you elect to include in investment income. Do not include more",
+            "than the amount on line 4b. See instructions",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_11",
+          "line_id": "4f",
+          "label": "Investment income. Add line 4a, line 4d, and line 4e",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "investment_interest_investment_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4f Investment income. Add line 4a, line 4d, and line 4e",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_12",
+          "line_id": "5",
+          "label": "Investment expenses. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Investment expenses. See instructions",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_13",
+          "line_id": "6",
+          "label": "Net investment income. Subtract line 5 from line 4f.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_investment_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Net investment income. Subtract line 5 from line 4f.",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_14",
+          "line_id": "7",
+          "label": "Disallowed investment interest expense to be carried forward to 2026. Subtract line 6 from line 3. If zero or less, enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disallowed_investment_interest_expense_carryforward",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Disallowed investment interest expense to be carried forward to 2026. Subtract line 6 from line 3.",
+            "If zero or less, enter 0"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_15",
+          "line_id": "8",
+          "label": "Investment interest expense deduction. Enter the smaller of line 3 or line 6. Form 541 filers, stop here and see instructions. All other filers, go to line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "investment_interest_expense_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Investment interest expense deduction. Enter the smaller of line 3 or line 6. Form 541 filers, stop here and",
+            "see instructions. All other filers, go to line 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_16",
+          "line_id": "9",
+          "label": "Enter the amount from federal Form 4952, line 8.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_investment_interest_expense_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Enter the amount from federal Form 4952, line 8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3526.page_1.field_17",
+          "line_id": "10",
+          "label": "California investment interest expense deduction adjustment. Enter the difference between line 8 and line 9. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "california_investment_interest_expense_deduction_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "California investment interest expense deduction adjustment. Enter the difference between line 8 and line 9.",
+            "See instructions."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3526.page_1.field_11",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3526.page_1.field_11\",\"line_id\":\"4f\",\"label\":\"Investment income. Add line 4a, line 4d, and line 4e\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"investment_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4f Investment income. Add line 4a, line 4d, and line 4e\",\". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4f\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'investment_income'"
+    }
+  ]
+}

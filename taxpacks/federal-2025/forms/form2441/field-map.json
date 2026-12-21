@@ -1,0 +1,1384 @@
+{
+  "form_id": "federal.form2441",
+  "document_id": "federal.source_documents.f2441",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_3",
+          "line_id": "A",
+          "label": "A You can’t claim a credit for child and dependent care expenses if your filing status is married filing separately unless you meet the requirements listed in the instructions under Married Persons Filing Separately. If you meet these requirements, check this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "married_filing_separately_exception_met",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "A You can’t claim a credit for child and dependent care expenses if your filing status is married filing separately unless you meet the",
+            "requirements listed in the instructions under Married Persons Filing Separately. If you meet these requirements, check this box ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_4",
+          "line_id": "B",
+          "label": "B If you or your spouse was a student or was disabled during 2025 and you’re entering deemed income of $250 or $500 a month on Form 2441 based on the income rules listed in the instructions under If You or Your Spouse Was a Student or Disabled, check this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "student_or_disabled_deemed_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "B If you or your spouse was a student or was disabled during 2025 and you’re entering deemed income of $250 or $500 a month on",
+            "Form 2441 based on the income rules listed in the instructions under If You or Your Spouse Was a Student or Disabled, check this box ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_5",
+          "line_id": null,
+          "label": "If you have more than three care providers, see the instructions and check this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "more_than_three_care_providers",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you have more than three care providers, see the instructions and check this box"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_6",
+          "line_id": "1a",
+          "label": "1 (a) Care provider's name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_name.provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_1",
+          "evidence": [
+            "1",
+            "(a) Care provider’s",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_7",
+          "line_id": "1b",
+          "label": "(b) Address (number, street, apt. no., city, state, and ZIP code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_address.provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_1",
+          "evidence": [
+            "(b) Address",
+            "(number, street, apt. no., city, state, and ZIP code)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_8",
+          "line_id": "1c",
+          "label": "(c) Identifying number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_id_number.provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_1",
+          "evidence": [
+            "(c) Identifying number",
+            "(SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_9",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? Yes",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_1",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_1",
+          "option": "yes",
+          "component": "provider_1",
+          "evidence": [
+            "(d) Was the care provider your",
+            "household employee in 2025?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_10",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? No",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_1",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_1",
+          "option": "no",
+          "component": "provider_1",
+          "evidence": [
+            "(d) Was the care provider your",
+            "household employee in 2025?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_11",
+          "line_id": "1e",
+          "label": "(e) Amount paid (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_amount_paid.provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_1",
+          "evidence": [
+            "(e) Amount paid",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_12",
+          "line_id": "1a",
+          "label": "1 (a) Care provider’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_name.provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_2",
+          "evidence": [
+            "1",
+            "(a) Care provider’s",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_13",
+          "line_id": "1b",
+          "label": "(b) Address (number, street, apt. no., city, state, and ZIP code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_address.provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_2",
+          "evidence": [
+            "(b) Address",
+            "(number, street, apt. no., city, state, and ZIP code)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_14",
+          "line_id": "1c",
+          "label": "(c) Identifying number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_id_number.provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_2",
+          "evidence": [
+            "(c) Identifying number",
+            "(SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_15",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? Yes",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_2",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_2",
+          "option": "yes",
+          "component": "provider_2",
+          "evidence": [
+            "(d) Was the care provider your",
+            "household employee in 2025?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_16",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? No",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_2",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_2",
+          "option": "no",
+          "component": "provider_2",
+          "evidence": [
+            "(d) Was the care provider your",
+            "household employee in 2025?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_17",
+          "line_id": "1e",
+          "label": "(e) Amount paid (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_amount_paid.provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_2",
+          "evidence": [
+            "(e) Amount paid",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_18",
+          "line_id": "1a",
+          "label": "1 (a) Care provider’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_name.provider_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_3",
+          "evidence": [
+            "1 (a) Care provider’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_19",
+          "line_id": "1b",
+          "label": "(b) Address (number, street, apt. no., city, state, and ZIP code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_address.provider_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_3",
+          "evidence": [
+            "(b) Address (number, street, apt. no., city, state, and ZIP code)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_20",
+          "line_id": "1c",
+          "label": "(c) Identifying number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_id_number.provider_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_3",
+          "evidence": [
+            "(c) Identifying number (SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_21",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? Yes",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_3",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_3",
+          "option": "yes",
+          "component": "provider_3",
+          "evidence": [
+            "(d) Was the care provider your household employee in 2025?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_22",
+          "line_id": "1d",
+          "label": "(d) Was the care provider your household employee in 2025? No",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "care_provider_is_household_employee.provider_3",
+          "binding": "choice_option",
+          "group_id": "care_provider_is_household_employee_3",
+          "option": "no",
+          "component": "provider_3",
+          "evidence": [
+            "(d) Was the care provider your household employee in 2025?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_23",
+          "line_id": "1e",
+          "label": "(e) Amount paid (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_amount_paid.provider_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "provider_3",
+          "evidence": [
+            "(e) Amount paid (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_24",
+          "line_id": "2",
+          "label": "2 Information about your qualifying person(s). If you have more than three qualifying persons, see the instructions and check this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "more_than_three_qualifying_persons",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Information about your qualifying person(s). If you have more than three qualifying persons, see the instructions and check this box"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_25",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - First",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "First"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_26",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - Last",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "Last"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_27",
+          "line_id": "2b",
+          "label": "2 (b) Qualifying person’s social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "evidence": [
+            "(b) Qualifying person’s social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_28",
+          "line_id": "2c",
+          "label": "2 (c) Check here if the qualifying person was over age 12 and was disabled.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_is_over_12_and_disabled.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "evidence": [
+            "(c) Check here if the qualifying person was over age 12 and was disabled."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_29",
+          "line_id": "2d",
+          "label": "2 (d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "evidence": [
+            "(d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_30",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - First",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "First"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_31",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - Last",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "Last"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_32",
+          "line_id": "2b",
+          "label": "2 (b) Qualifying person’s social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "evidence": [
+            "(b) Qualifying person’s social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_33",
+          "line_id": "2c",
+          "label": "2 (c) Check here if the qualifying person was over age 12 and was disabled.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_is_over_12_and_disabled.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "evidence": [
+            "(c) Check here if the qualifying person was over age 12 and was disabled."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_34",
+          "line_id": "2d",
+          "label": "2 (d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "evidence": [
+            "(d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_35",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - First",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "First"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_36",
+          "line_id": "2a",
+          "label": "2 (a) Qualifying person’s name - Last",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "evidence": [
+            "(a) Qualifying person’s name",
+            "Last"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_37",
+          "line_id": "2b",
+          "label": "2 (b) Qualifying person’s social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "evidence": [
+            "(b) Qualifying person’s",
+            "social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_38",
+          "line_id": "2c",
+          "label": "2 (c) Check here if the qualifying person was over age 12 and was disabled.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_is_over_12_and_disabled.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "evidence": [
+            "(c) Check here if the",
+            "qualifying person was over",
+            "age 12 and was disabled."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_39",
+          "line_id": "2d",
+          "label": "2 (d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "evidence": [
+            "(d) Qualified expenses",
+            "you incurred and paid",
+            "in 2025 for the person",
+            "listed in column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_40",
+          "line_id": "3",
+          "label": "3 Add the amounts in column (d) of line 2. Don’t enter more than $3,000 if you had one qualifying person or $6,000 if you had two or more persons. If you completed Part III, enter the amount from line 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_expenses_or_part_iii_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Add the amounts in column (d) of line 2. Don’t enter more than $3,000 if you had one qualifying person",
+            "or $6,000 if you had two or more persons. If you completed Part III, enter the amount from line 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_41",
+          "line_id": "4",
+          "label": "4 Enter your earned income. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_earned_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Enter your earned income. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_42",
+          "line_id": "5",
+          "label": "5 If married filing jointly, enter your spouse’s earned income (if you or your spouse was a student or was disabled, see the instructions); all others, enter the amount from line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse_earned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "all others, enter the amount from line 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_43",
+          "line_id": "6",
+          "label": "6 Enter the smallest of line 3, 4, or 5. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smallest_of_qualified_expenses_or_earned_incomes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Enter the smallest of line 3, 4, or 5. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_44",
+          "line_id": "7",
+          "label": "7 Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_45",
+          "line_id": "8",
+          "label": "8 Enter on line 8 the decimal amount shown below that applies to the amount on line 7.",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "credit_decimal_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Enter on line 8 the decimal amount shown below that applies to the amount on line 7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_46",
+          "line_id": "9a",
+          "label": "9a Multiply line 6 by the decimal amount on line 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_credit_before_prior_year_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 a",
+            "Multiply line 6 by the decimal amount on line 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_47",
+          "line_id": "9b",
+          "label": "9b If you paid 2024 expenses in 2025, complete Worksheet A in the instructions. Enter the amount from line 13 of the worksheet here. Otherwise, enter -0- on line 9b and go to line 9c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prior_year_care_expenses_credit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b If you paid 2024 expenses in 2025, complete Worksheet A in the instructions. Enter the amount",
+            "from line 13 of the worksheet here. Otherwise, enter -0- on line 9b and go to line 9c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_48",
+          "line_id": "9c",
+          "label": "9c Add lines 9a and 9b and enter the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_tentative_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Add lines 9a and 9b and enter the result"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_49",
+          "line_id": "10",
+          "label": "10 Tax liability limit. Enter the amount from the Credit Limit Worksheet in the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_liability_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Tax liability limit. Enter the amount from the Credit Limit Worksheet in the instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_1.field_50",
+          "line_id": "11",
+          "label": "11 Credit for child and dependent care expenses. Enter the smaller of line 9c or line 10 here and on Schedule 3 (Form 1040), line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Credit for child and dependent care expenses. Enter the smaller of line 9c or line 10 here and",
+            "on Schedule 3 (Form 1040), line 2"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_1",
+          "line_id": "12",
+          "label": "12 Enter the total amount of dependent care benefits you received in 2025. Amounts you received as an employee should be shown in box 10 of your Form(s) W-2. Don’t include amounts reported as wages in box 1 of Form(s) W-2. If you were self-employed or a partner, include amounts you received under a dependent care assistance program from your sole proprietorship or partnership",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "dependent_care_benefits_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the total amount of dependent care benefits you received in 2025.",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_2",
+          "line_id": "13",
+          "label": "13 Enter the amount, if any, you carried over from 2024 and used in 2025 during the grace period. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "dependent_care_benefits_carried_over_from_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount, if any, you carried over from 2024 and used in 2025 during the grace period.",
+            "See instructions .",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_3",
+          "line_id": "14",
+          "label": "14 Enter the amount, if any, you forfeited or carried forward to 2026. See instructions (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "dependent_care_benefits_forfeited_or_carried_forward",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount, if any, you forfeited or carried forward to 2026. See instructions .",
+            "14 ( )"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_4",
+          "line_id": "15",
+          "label": "15 Combine lines 12 through 14. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_dependent_care_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Combine lines 12 through 14. See instructions",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_5",
+          "line_id": "16",
+          "label": "16 Enter the total amount of qualified expenses incurred in 2025 for the care of the qualifying person(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_expenses_incurred_current_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the total amount of qualified expenses incurred in 2025 for",
+            "the care of the qualifying person(s) .",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_6",
+          "line_id": "17",
+          "label": "17 Enter the smaller of line 15 or 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_net_benefits_or_qualified_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 15 or 16 .",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_7",
+          "line_id": "18",
+          "label": "18 Enter your earned income. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_earned_income_part_iii",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter your earned income. See instructions .",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_8",
+          "line_id": "19",
+          "label": "19 Enter the amount shown below that applies to you.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse_earned_income_or_applicable_amount_part_iii",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If married filing jointly, enter your spouse’s"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_9",
+          "line_id": "20",
+          "label": "20 Enter the smallest of line 17, 18, or 19. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smallest_of_benefits_or_earned_incomes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smallest of line 17, 18, or 19. If zero or less, enter -0- .",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_10",
+          "line_id": "21",
+          "label": "21 Enter $5,000 ($2,500 if married filing separately and you were required to enter your spouse’s earned income on line 19). However, don’t enter more than the maximum amount allowed under your dependent care plan. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "dependent_care_plan_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $5,000 ($2,500 if married filing separately and you were",
+            "required to enter your spouse’s earned income on line 19).",
+            "However, don’t enter more than the maximum amount allowed",
+            "under your dependent care plan. See instructions",
+            "21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_11",
+          "line_id": "22",
+          "label": "22 Is any amount on line 12 or 13 from your sole proprietorship or partnership? No. Enter -0-.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "any_amount_from_sole_proprietorship_or_partnership",
+          "binding": "choice_option",
+          "group_id": "sole_proprietorship_or_partnership_benefits",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "22 Is any amount on line 12 or 13 from your sole proprietorship or partnership?",
+            "No. Enter -0-."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_12",
+          "line_id": "22",
+          "label": "22 Is any amount on line 12 or 13 from your sole proprietorship or partnership? Yes. Enter the amount here",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "any_amount_from_sole_proprietorship_or_partnership",
+          "binding": "choice_option",
+          "group_id": "sole_proprietorship_or_partnership_benefits",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "22 Is any amount on line 12 or 13 from your sole proprietorship or partnership?",
+            "Yes. Enter the amount here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_13",
+          "line_id": "22",
+          "label": "Yes. Enter the amount here 22",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "sole_proprietorship_or_partnership_benefits_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Yes. Enter the amount here",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_14",
+          "line_id": "23",
+          "label": "23 Subtract line 22 from line 15",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "benefits_after_sole_proprietorship_or_partnership_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Subtract line 22 from line 15",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_15",
+          "line_id": "24",
+          "label": "24 Deductible benefits. Enter the smallest of line 20, 21, or 22. Also, include this amount on the appropriate line(s) of your return. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_dependent_care_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Deductible benefits. Enter the smallest of line 20, 21, or 22. Also, include this amount on the appropriate line(s) of your return. See instructions",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_16",
+          "line_id": "25",
+          "label": "25 Excluded benefits. If you checked “No” on line 22, enter the smaller of line 20 or line 21. Otherwise, subtract line 24 from the smaller of line 20 or line 21. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excluded_dependent_care_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Excluded benefits. If you checked “No” on line 22, enter the smaller of line 20 or line 21. Otherwise, subtract line 24 from the smaller of line 20 or line 21. If zero or less, enter -0-",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_17",
+          "line_id": "26",
+          "label": "26 Taxable benefits. Subtract line 25 from line 23. If zero or less, enter -0-. Also, enter this amount on Form 1040, 1040-SR, or 1040-NR, line 1e",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_dependent_care_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Taxable benefits. Subtract line 25 from line 23. If zero or less, enter -0-. Also, enter this amount on Form 1040, 1040-SR, or 1040-NR, line 1e",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_18",
+          "line_id": "27",
+          "label": "27 Enter $3,000 ($6,000 if two or more qualifying persons)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_person_expense_limit_part_iii",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Enter $3,000 ($6,000 if two or more qualifying persons)",
+            "27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_19",
+          "line_id": "28",
+          "label": "28 Add lines 24 and 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_deductible_and_excluded_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28 Add lines 24 and 25",
+            "28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_20",
+          "line_id": "29",
+          "label": "29 Subtract line 28 from line 27. If zero or less, stop. You can’t take the credit. Exception. If you paid 2024 expenses in 2025, see the instructions for line 9b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_qualifying_expenses_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29 Subtract line 28 from line 27. If zero or less, stop. You can’t take the credit. Exception. If you paid 2024 expenses in 2025, see the instructions for line 9b",
+            "29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_21",
+          "line_id": "30",
+          "label": "Complete line 2 on page 1 of this form. Don’t include in column (d) any benefits shown on line 28 above. Then, add the amounts in column (d) and enter the total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualified_expenses_after_dependent_care_benefits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Complete line 2 on page 1 of this form. Don’t include in column (d) any benefits shown on line",
+            "28 above. Then, add the amounts in column (d) and enter the total here",
+            "30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f2441.page_2.field_22",
+          "line_id": "31",
+          "label": "Enter the smaller of line 29 or 30. Also, enter this amount on line 3 on page 1 of this form and complete lines 4 through 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_remaining_expense_limit_or_qualified_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 29 or 30. Also, enter this amount on line 3 on page 1 of this form and",
+            "complete lines 4 through 11",
+            "31"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_9",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_9\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"yes\",\"component\":\"provider_1\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_10",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_10\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"no\",\"component\":\"provider_1\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_15",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_15\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"yes\",\"component\":\"provider_2\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_16",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_16\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"no\",\"component\":\"provider_2\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_21",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_21\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"yes\",\"component\":\"provider_3\",\"evidence\":[\"(d) Was the care provider your household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_22",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_22\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee\",\"option\":\"no\",\"component\":\"provider_3\",\"evidence\":[\"(d) Was the care provider your household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_18",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "1 (a) Care provider’s name",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_20",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Identifying number (SSN or EIN)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_28",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Check here if the qualifying person was over age 12 and was disabled.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_29",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_33",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c) Check here if the qualifying person was over age 12 and was disabled.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_34",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(d) Qualified expenses you incurred and paid in 2025 for the person listed in column (a)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_9\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_1\",\"option\":\"yes\",\"component\":\"provider_1\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_10\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_1\",\"option\":\"no\",\"component\":\"provider_1\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_15\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_2\",\"option\":\"yes\",\"component\":\"provider_2\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_16\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_2\",\"option\":\"no\",\"component\":\"provider_2\",\"evidence\":[\"(d) Was the care provider your\",\"household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_21\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? Yes\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_3\",\"option\":\"yes\",\"component\":\"provider_3\",\"evidence\":[\"(d) Was the care provider your household employee in 2025?\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_22\",\"line_id\":\"1d\",\"label\":\"(d) Was the care provider your household employee in 2025? No\",\"value_type\":\"boolean\",\"mode\":\"choice\",\"semantic_id\":\"care_provider_is_household_employee\",\"binding\":\"choice_option\",\"group_id\":\"care_provider_is_household_employee_3\",\"option\":\"no\",\"component\":\"provider_3\",\"evidence\":[\"(d) Was the care provider your household employee in 2025?\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (d) asks for each care provider whether that provider was the taxpayer's household employee. All six checkboxes (fields 9/10, 15/16, 21/22) use the single semantic ID 'care_provider_is_household_employee'. One answer is therefore copied to every provider. If one provider is a household employee (Schedule H) and another is a daycare center, both rows get the same box."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_1.field_42",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_1.field_42\",\"line_id\":\"5\",\"label\":\"5 If married filing jointly, enter your spouse’s earned income (if you or your spouse was a student or was disabled, see the instructions); all others, enter the amount from line 4\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"spouse_earned_income\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5\",\"If married filing jointly, enter your spouse’s earned income (if you or your spouse was a student\",\"or was disabled, see the instructions); all others, enter the amount from line 4\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 5 reads: 'If married filing jointly, enter your spouse's earned income ...; all others, enter the amount from line 4.' The rule asks every filer for spouse's earned income. A single or head-of-household filer may enter a different number, or zero. Line 6 (smallest of lines 3, 4, 5) would then be wrong, and a zero entry eliminates the credit."
+    },
+    {
+      "field_id": "federal.source_documents.f2441.page_2.field_8",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f2441.page_2.field_8\",\"line_id\":\"19\",\"label\":\"19 Enter the amount shown below that applies to you.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"spouse_earned_income_or_applicable_amount_part_iii\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount shown below that applies to you.\",\"19\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 19 says: married filing jointly, enter spouse's earned income; married filing separately, see instructions (spouse's earned income unless the line A exception is met); all others, enter the amount from line 18. The rule always asks the taxpayer. Single and head-of-household filers can enter an inconsistent value, which changes line 20 and the excluded or taxable benefits on lines 25-26."
+    }
+  ]
+}

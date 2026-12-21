@@ -1,0 +1,525 @@
+{
+  "form_id": "ca.form3800",
+  "document_id": "ca.source_documents.2025_3800",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_1",
+          "line_id": null,
+          "label": "Child’s name as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Child’s name as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_2",
+          "line_id": null,
+          "label": "Child’s SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.ssn_or_itin",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Child’s SSN or ITIN",
+            "Attach ONLY to the child’s Form 540 or Form 540NR."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_3",
+          "line_id": null,
+          "label": "Parent’s name (first, initial, and last). (Caution: See instructions before completing.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "parent_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Parent’s name (first, initial, and last). (Caution: See instructions before completing.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_4",
+          "line_id": null,
+          "label": "Parent’s SSN or ITIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "parent_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Parent’s SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_5",
+          "line_id": null,
+          "label": "Parent’s filing status (check one): Single",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "parent_filing_status",
+          "binding": "choice_option",
+          "group_id": "parent_filing_status",
+          "option": "single",
+          "component": null,
+          "evidence": [
+            "Parent’s filing status (check one):",
+            "Single"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_6",
+          "line_id": null,
+          "label": "Parent’s filing status (check one): Married/RDP filing jointly",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "parent_filing_status",
+          "binding": "choice_option",
+          "group_id": "parent_filing_status",
+          "option": "married_rdp_filing_jointly",
+          "component": null,
+          "evidence": [
+            "Parent’s filing status (check one):",
+            "Married/RDP filing jointly"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_7",
+          "line_id": null,
+          "label": "Parent’s filing status (check one): Married/RDP filing separately",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "parent_filing_status",
+          "binding": "choice_option",
+          "group_id": "parent_filing_status",
+          "option": "married_rdp_filing_separately",
+          "component": null,
+          "evidence": [
+            "Parent’s filing status (check one):",
+            "Married/RDP filing separately"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_8",
+          "line_id": null,
+          "label": "Parent’s filing status (check one): Head of household",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "parent_filing_status",
+          "binding": "choice_option",
+          "group_id": "parent_filing_status",
+          "option": "head_of_household",
+          "component": null,
+          "evidence": [
+            "Parent’s filing status (check one):",
+            "Head of household"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_9",
+          "line_id": null,
+          "label": "Parent’s filing status (check one): Qualifying surviving spouse/RDP",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "parent_filing_status",
+          "binding": "choice_option",
+          "group_id": "parent_filing_status",
+          "option": "qualifying_surviving_spouse_rdp",
+          "component": null,
+          "evidence": [
+            "Parent’s filing status (check one):",
+            "Qualifying surviving spouse/RDP"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_10",
+          "line_id": "1",
+          "label": "Enter the child’s unearned income, such as taxable interest, ordinary dividends, and capital gains.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the child’s unearned income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_11",
+          "line_id": "2",
+          "label": "If the child did not itemize deductions on Form 540 or Form 540NR, enter $2,700. If the child itemized deductions, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_deduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 If the child did not itemize deductions on Form 540 or Form 540NR, enter $2,700. If the child itemized",
+            "deductions, see instructions",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_12",
+          "line_id": "3",
+          "label": "Subtract line 2 from line 1. If zero or less, stop here; do not complete the rest of this form but attach it to the child’s return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_unearned_income_less_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Subtract line 2 from line 1. If zero or less, stop here; do not complete the rest of this form but attach",
+            "it to the child’s return",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_13",
+          "line_id": "4",
+          "label": "Enter the child’s taxable income from Form 540, line 19 or total taxable income from Form 540NR, line 19",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Enter the child’s taxable income from Form 540, line 19 or total taxable income from Form 540NR, line 19",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_14",
+          "line_id": "5",
+          "label": "Net unearned income. Enter the smaller of line 3 or line 4. If zero or less, stop here; do not complete the rest of this form but attach it to the child’s return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Net unearned income. Enter the smaller of line 3 or line 4. If zero or less, stop here; do not complete",
+            "the rest of this form but attach it to the child’s return",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_15",
+          "line_id": "6",
+          "label": "Enter the parent’s taxable income from Form 540, line 19; or total taxable income from Form 540NR, line 19. If zero or less, enter - 0 - See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "parent_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Enter the parent’s taxable income from Form 540, line 19; or total taxable income",
+            "from Form 540NR, line 19. If zero or less, enter",
+            "See instructions",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_16",
+          "line_id": "7",
+          "label": "Enter the total net unearned income, if any, from form(s) FTB 3800, line 5, of all other children of the parent identified above. Do not include the amount from line 5 above. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_children_net_unearned_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Enter the total net unearned income, if any, from form(s) FTB 3800, line 5, of all other children of the",
+            "parent identified above. Do not include the amount from line 5 above. See instructions.",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_17",
+          "line_id": "8",
+          "label": "Add line 5 through line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "parent_taxable_income_plus_all_children_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Add line 5 through line 7",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_18",
+          "line_id": "9",
+          "label": "Enter the tax on the amount on line 8 based on the parent’s filing status. Use the tax table or tax rate schedules found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_parent_taxable_income_plus_all_children_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Enter the tax on the amount on line 8 based on the parent’s filing status. Use the tax table or tax rate schedules",
+            "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_19",
+          "line_id": "10",
+          "label": "Enter the parent’s tax from Form 540, line 31. See instructions for Form 540NR filers. Do not include any tax from form FTB 3803",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "parent_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Enter the parent’s tax from Form 540, line 31. See instructions for Form 540NR filers.",
+            "Do not include any tax from form FTB 3803"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_20",
+          "line_id": "11",
+          "label": "Subtract line 10 from line 9. If you did not enter an amount on line 7, then enter the amount from line 11 on line 13 and skip line 12a and line 12b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_tax_on_all_children_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Subtract line 10 from line 9. If you did not enter an amount on line 7, then enter the amount from",
+            "line 11 on line 13 and skip line 12a and line 12b",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_21",
+          "line_id": "12a",
+          "label": "Add line 5 and line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_and_other_children_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 a Add line 5 and line 7",
+            "12a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_22",
+          "line_id": "12b",
+          "label": "Divide line 5 by line 12a. Enter the result as a decimal (rounded to four places)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "child_share_of_net_unearned_income_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Divide line 5 by line 12a. Enter the result as a decimal (rounded to four places)",
+            "12b .____ ____ ____ ____"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_23",
+          "line_id": "13",
+          "label": "Multiply line 11 by the decimal amount on line 12b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_allocated_tentative_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Multiply line 11 by the decimal amount on line 12b",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_24",
+          "line_id": "14",
+          "label": "Subtract line 5 from line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_taxable_income_less_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Subtract line 5 from line 4",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_25",
+          "line_id": "15",
+          "label": "Enter the tax on the amount on line 14 based on the child’s filing status. Use the tax table or tax rate schedules found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_child_taxable_income_less_net_unearned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Enter the tax on the amount on line 14 based on the child’s filing status. Use the tax table or tax rate schedules",
+            "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_26",
+          "line_id": "16",
+          "label": "Add line 13 and line 15",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tentative_tax_plus_tax_on_remaining_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 Add line 13 and line 15",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_27",
+          "line_id": "17",
+          "label": "Enter the tax on the amount on line 4 based on the child’s filing status. Use the tax table or tax rate schedules found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_child_taxable_income_at_child_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 Enter the tax on the amount on line 4 based on the child’s filing status. Use the tax table or tax rate schedules",
+            "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3800.page_1.field_28",
+          "line_id": "18",
+          "label": "Compare the amounts on line 16 and line 17. Enter the larger of the two amounts here and on the child’s Form 540, line 31. Also, check the box labeled “FTB 3800” on the child’s tax return. See instructions for Form 540NR filers",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 Compare the amounts on line 16 and line 17. Enter the larger of the two amounts here and on the child’s",
+            "Form 540, line 31. Also, check the box labeled “FTB 3800” on the child’s tax return.",
+            "See instructions for Form 540NR filers",
+            "18"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3800.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3800.page_1.field_10\",\"line_id\":\"1\",\"label\":\"Enter the child’s unearned income, such as taxable interest, ordinary dividends, and capital gains. See instructions. If this amount is $2,700 or less, stop here; do not file this form\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"child_unearned_income\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1 Enter the child’s unearned income, such as taxable interest, ordinary dividends, and capital gains.\",\"See instructions. If this amount is $2,700 or less, stop here; do not file this form\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say that if the child had earned income, line 1 is computed by worksheet: the child's AGI from Form 540 line 17 or Form 540NR line 17, minus the child's earned income. Those AGI amounts are published (ca_adjusted_gross_income, ca.form540nr.adjusted_gross_income_all_sources). The field is mapped as user_entry and the rule only asks for a total, pushing the worksheet into a description. The entered amount can contradict the AGI already on the child's return, which changes lines 3, 5 and the tax."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3800.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3800.page_1.field_19\",\"line_id\":\"10\",\"label\":\"Enter the parent’s tax from Form 540, line 31. See instructions for Form 540NR filers. Do not include any tax from form FTB 3803\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"parent_tax\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10 Enter the parent’s tax from Form 540, line 31. See instructions for Form 540NR filers.\",\"Do not include any tax from form FTB 3803\",\"10\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 is mapped as input/user_entry and asks only for a single manual amount 'parent_tax'. Under the 2025 instructions for Form FTB 3800, line 10, Form 540NR filers whose parent's Form 540NR, line 37 tax includes an amount from form FTB 3803 must compute a revised parent's tax via a 7-step worksheet: subtract FTB 3803 tax from parent's Form 540NR line 31, divide by parent's Form 540NR line 19, and multiply by parent's Form 540NR line 35. Line 10 also fails to stop when Line 3 or Line 5 is zero or less, continuing to prompt for the parent's tax and populate Line 10 after the form instructs 'stop here; do not complete the rest of this form'."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3800.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3800.page_1.field_1\",\"line_id\":null,\"label\":\"Child’s name as shown on return\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"child_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Child’s name as shown on return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Form 3800 is attached only to the child's Form 540 or Form 540NR, so 'Child’s name as shown on return' (field_1) copies the taxpayer's name from Form 540 or Form 540NR. The field map erroneously sets semantic_id to 'child_name', which is not a published semantic value, and the rule reads ca.form540nr.taxpayer.name or individual taxpayer name facts rather than the published Form 540 'taxpayer.name' semantic value. Update the field map semantic_id to 'taxpayer.name' and update the rule to read 'taxpayer.name' (or 'ca.form540nr.taxpayer.name' for Form 540NR)."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3800.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3800.page_1.field_2\",\"line_id\":null,\"label\":\"Child’s SSN or ITIN\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"child_ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Child’s SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Form FTB 3800 is attached to the child's Form 540 or Form 540NR, so the child is the taxpayer on the return. Accordingly, the rule for field_2 ('Child’s SSN or ITIN') reads the taxpayer fact 'taxpayer.ssn_or_itin', just as field_1 ('Child’s name as shown on return') is mapped to 'taxpayer.name'. However, field_2 is mapped in field-map.json with semantic_id 'child_ssn', which is not a published value or the taxpayer fact read by the rule. Updating field_2's semantic_id to 'taxpayer.ssn_or_itin' aligns the field map with the form and rule."
+    }
+  ]
+}

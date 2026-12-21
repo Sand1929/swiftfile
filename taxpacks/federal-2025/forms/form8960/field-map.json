@@ -1,0 +1,690 @@
+{
+  "form_id": "federal.form8960",
+  "document_id": "federal.source_documents.f8960",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on your tax return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on your tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number or EIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number or EIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_3",
+          "line_id": null,
+          "label": "Section 6013(g) election (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "section_6013_g_election",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Section 6013(g) election (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_4",
+          "line_id": null,
+          "label": "Section 6013(h) election (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "section_6013_h_election",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Section 6013(h) election (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_5",
+          "line_id": null,
+          "label": "Regulations section 1.1411-10(g) election (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "regulations_section_1_1411_10_g_election",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Regulations section 1.1411-10(g) election (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_6",
+          "line_id": "1",
+          "label": "Taxable interest (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "taxable_interest_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Taxable interest (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_7",
+          "line_id": "2",
+          "label": "Ordinary dividends (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_ordinary_dividends_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Ordinary dividends (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_8",
+          "line_id": "3",
+          "label": "Annuities (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "annuities_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Annuities (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_9",
+          "line_id": "4a",
+          "label": "Rental real estate, royalties, partnerships, S corporations, trusts, trades or businesses, etc. (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_royalties_partnerships_s_corporations_trusts_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "businesses, etc. (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_10",
+          "line_id": "4b",
+          "label": "Adjustment for net income or loss derived in the ordinary course of a non-section 1411 trade or business (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_non_section_1411_trade_business_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Adjustment for net income or loss derived in the ordinary course of a non-",
+            "section 1411 trade or business (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_11",
+          "line_id": "4c",
+          "label": "Combine lines 4a and 4b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_and_business_income_combined_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Combine lines 4a and 4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_12",
+          "line_id": "5a",
+          "label": "Net gain or loss from disposition of property (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_gain_loss_disposition_property_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Net gain or loss from disposition of property (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_13",
+          "line_id": "5b",
+          "label": "Net gain or loss from disposition of property that is not subject to net investment income tax (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_property_not_subject_to_net_investment_income_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Net gain or loss from disposition of property that is not subject to net",
+            "investment income tax (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_14",
+          "line_id": "5c",
+          "label": "Adjustment from disposition of partnership interest or S corporation stock (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_partnership_interest_s_corporation_stock_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Adjustment from disposition of partnership interest or S corporation stock (see",
+            "instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_15",
+          "line_id": "5d",
+          "label": "Combine lines 5a through 5c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_gain_loss_disposition_property_combined_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Combine lines 5a through 5c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_16",
+          "line_id": "6",
+          "label": "Adjustments to investment income for certain CFCs and PFICs (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments_investment_income_cfc_pfic_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Adjustments to investment income for certain CFCs and PFICs (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_17",
+          "line_id": "7",
+          "label": "Other modifications to investment income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_modifications_investment_income_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Other modifications to investment income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_18",
+          "line_id": "8",
+          "label": "Total investment income. Combine lines 1, 2, 3, 4c, 5d, 6, and 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_investment_income_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Total investment income. Combine lines 1, 2, 3, 4c, 5d, 6, and 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_19",
+          "line_id": "9a",
+          "label": "Investment interest expenses (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "investment_interest_expenses_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9a Investment interest expenses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_20",
+          "line_id": "9b",
+          "label": "State, local, and foreign income tax (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_local_foreign_income_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b State, local, and foreign income tax (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_21",
+          "line_id": "9c",
+          "label": "Miscellaneous investment expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "miscellaneous_investment_expenses_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Miscellaneous investment expenses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_22",
+          "line_id": "9d",
+          "label": "Add lines 9a, 9b, and 9c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_investment_expenses_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Add lines 9a, 9b, and 9c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_23",
+          "line_id": "10",
+          "label": "Additional modifications (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "additional_modifications_deductions_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Additional modifications (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_24",
+          "line_id": "11",
+          "label": "Total deductions and modifications. Add lines 9d and 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_deductions_and_modifications_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Total deductions and modifications. Add lines 9d and 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_25",
+          "line_id": "12",
+          "label": "Net investment income. Subtract Part II, line 11, from Part I, line 8. Individuals, complete lines 13–17. Estates and trusts, complete lines 18a–21. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_investment_income_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Net investment income. Subtract Part II, line 11, from Part I, line 8. Individuals, complete lines 13–17.",
+            "Estates and trusts, complete lines 18a–21. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_26",
+          "line_id": "13",
+          "label": "Modified adjusted gross income (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modified_adjusted_gross_income_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Modified adjusted gross income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_27",
+          "line_id": "14",
+          "label": "Threshold based on filing status (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "threshold_based_on_filing_status_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Threshold based on filing status (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_28",
+          "line_id": "15",
+          "label": "Subtract line 14 from line 13. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modified_agi_excess_over_threshold_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Subtract line 14 from line 13. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_29",
+          "line_id": "16",
+          "label": "Enter the smaller of line 12 or line 15",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_net_investment_income_or_modified_agi_excess_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Enter the smaller of line 12 or line 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_30",
+          "line_id": "17",
+          "label": "Net investment income tax for individuals. Multiply line 16 by 3.8% (0.038). Enter here and include on your tax return (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_investment_income_tax_individuals_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Net investment income tax for individuals. Multiply line 16 by 3.8% (0.038). Enter here and",
+            "on your tax return (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_31",
+          "line_id": "18a",
+          "label": "Net investment income (line 12 above)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_investment_income_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18a",
+            "Net investment income (line 12 above)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_32",
+          "line_id": "18b",
+          "label": "Deductions for distributions of net investment income and charitable deductions (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductions_for_distributions_charitable_deductions_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18b",
+            "Deductions for distributions of net investment income and charitable",
+            "deductions (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_33",
+          "line_id": "18c",
+          "label": "Undistributed net investment income. Subtract line 18b from line 18a (see instructions). If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undistributed_net_investment_income_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18c",
+            "Undistributed net investment income. Subtract line 18b from line 18a (see",
+            "instructions). If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_34",
+          "line_id": "19a",
+          "label": "Adjusted gross income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estates_trusts_adjusted_gross_income_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19a",
+            "Adjusted gross income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_35",
+          "line_id": "19b",
+          "label": "Highest tax bracket for estates and trusts for the year (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "highest_tax_bracket_estates_trusts_threshold_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19b",
+            "Highest tax bracket for estates and trusts for the year (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_36",
+          "line_id": "19c",
+          "label": "Subtract line 19b from line 19a. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estates_trusts_agi_excess_over_threshold_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19c",
+            "Subtract line 19b from line 19a. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_37",
+          "line_id": "20",
+          "label": "Enter the smaller of line 18c or line 19c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estates_trusts_smaller_of_undistributed_nii_or_excess_agi_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Enter the smaller of line 18c or line 19c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8960.page_1.field_38",
+          "line_id": "21",
+          "label": "Net investment income tax for estates and trusts. Multiply line 20 by 3.8% (0.038). Enter here and include on your tax return (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_investment_income_tax_estates_trusts_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Net investment income tax for estates and trusts. Multiply line 20 by 3.8% (0.038). Enter here and",
+            "include on your tax return (see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_6\",\"line_id\":\"1\",\"label\":\"Taxable interest (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"taxable_interest_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"Taxable interest (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_asks_for_computed_value): The Form 8960 instructions for Line 1 say to enter taxable interest and include the amount from Form 1040 or 1040-SR, line 2b. Schedule B line 4 is entered on Form 1040 line 2b, so the return already holds this amount. Form 8960 line 1 should copy that value instead of asking the taxpayer again. Interest from a non-section 1411 trade or business is adjusted on line 7, not line 1."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_26\",\"line_id\":\"13\",\"label\":\"Modified adjusted gross income (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"modified_adjusted_gross_income_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13 Modified adjusted gross income (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say that without a section 911 exclusion or a CFC/PFIC interest, MAGI is the AGI reported on Form 1040 or 1040-SR. The Line 13 MAGI Worksheet starts with AGI (line 1), then adds the foreign earned income exclusion adjustment (line 2(c)) and the CFC/PFIC adjustments (line 3). The rule instead asks a free-form fact for MAGI. That fact can contradict the AGI the package computes on Form 1040 line 11a, and it drives lines 15–17 and the NIIT."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_7\",\"line_id\":\"2\",\"label\":\"Ordinary dividends (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ordinary_dividends_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Ordinary dividends (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say line 2 includes the ordinary dividends from Form 1040 or 1040-SR, line 3b. The package publishes that amount as 'total_ordinary_dividends_amount' (Schedule B line 6, entered on Form 1040 line 3b). Asking the taxpayer again can contradict the return. Exclusions such as section 404(k) dividends are entered on line 7, not netted on line 2."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_9\",\"line_id\":\"4a\",\"label\":\"Rental real estate, royalties, partnerships, S corporations, trusts, trades or businesses, etc. (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"rental_real_estate_royalties_partnerships_s_corporations_trusts_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4 a Rental real estate, royalties, partnerships, S corporations, trusts, trades or\",\"businesses, etc. (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say line 4a is the amount from the properly completed return: Schedule 1 (Form 1040) lines 3, 5, and 6. Those lines are Schedule C line 31, Schedule E line 41, and Schedule F line 34, and the package publishes all three. Asking the taxpayer for the total can contradict the computed business, rental, and farm income, which changes NII and the tax. Line 4b stays an input for the non-section 1411 adjustments."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_12\",\"line_id\":\"5a\",\"label\":\"Net gain or loss from disposition of property (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"net_gain_loss_disposition_property_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5a Net gain or loss from disposition of property (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say to figure line 5a by combining Form 1040 or 1040-SR line 7a with Schedule 1 line 4 from the properly completed return. Line 7a ('capital_gain_or_loss') is published by both Form 1040 and Form 1040-SR, so asking for the whole line 5a amount can contradict the computed capital gain or loss and change NII. Only the Schedule 1 line 4 (Form 4797) part is not published."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_19\",\"line_id\":\"9a\",\"label\":\"Investment interest expenses (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"investment_interest_expenses_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9a Investment interest expenses (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Form 8960 instructions for line 9a require individual Form 1040/1040-SR filers to enter the investment interest expense deducted on Schedule A (Form 1040), line 9. Because field_19 is mapped as input/user_entry asking a separate fact investment_interest_expenses_amount, itemizing taxpayers are asked twice for the same investment interest amount (Schedule A line 9 uses investment_interest), which can diverge from Schedule A, and taxpayers taking the standard deduction (who have no Schedule A line 9 deduction) are prompted for and allowed to subtract investment interest expense from NII."
+    },
+    {
+      "field_id": "federal.source_documents.f8960.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8960.page_1.field_2\",\"line_id\":null,\"label\":\"Your social security number or EIN\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_id\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your social security number or EIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Field 2 ('Your social security number or EIN') is mapped to and asks for taxpayer_id, whereas Form 1040, Form 1040-SR, and the other individual schedules in the package use taxpayer_ssn. On individual returns this prompts the taxpayer a second time for their social security number instead of reusing Form 1040/1040-SR's taxpayer_ssn fact."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[project]
+name = "swiftfile"
+version = "0.1.0"
+description = "Free, local, open-source, deterministic tax software"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "argon2-cffi>=23.1",
+  "cryptography>=42.0",
+  "pydantic>=2.7,<3",
+  "pymupdf>=1.24,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.10",
+  "pytest>=8.2",
+  "ruff>=0.5",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]

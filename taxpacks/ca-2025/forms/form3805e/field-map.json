@@ -1,0 +1,831 @@
+{
+  "form_id": "ca.form3805e",
+  "document_id": "ca.source_documents.2025_3805e",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_2",
+          "line_id": null,
+          "label": "SSN, ITIN, FEIN, CA SOS file no., or CA corporation no.",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_id",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN, ITIN, FEIN, CA SOS file no., or CA corporation no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_3",
+          "line_id": "1",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.property_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_4",
+          "line_id": "2a",
+          "label": "Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.date_acquired",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "a Date acquired (mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_5",
+          "line_id": "2b",
+          "label": "Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.date_sold",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 b Date sold (mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_6",
+          "line_id": "3",
+          "label": "Was the property sold to a related party after December 31, 1980? If “Yes,” complete Part III for the year of sale and 2 years after the year of the sale unless you received the final payment during the tax year. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.property_sold_to_related_party",
+          "binding": "choice_option",
+          "group_id": "property_sold_to_related_party",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "3",
+            "Was the property sold to a related party after December 31, 1980? If “Yes,” complete Part III for the year of",
+            "sale and 2 years after the year of the sale unless you received the final payment during the tax year.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_7",
+          "line_id": "3",
+          "label": "Was the property sold to a related party after December 31, 1980? If “Yes,” complete Part III for the year of sale and 2 years after the year of the sale unless you received the final payment during the tax year. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.property_sold_to_related_party",
+          "binding": "choice_option",
+          "group_id": "property_sold_to_related_party",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "3",
+            "Was the property sold to a related party after December 31, 1980? If “Yes,” complete Part III for the year of",
+            "sale and 2 years after the year of the sale unless you received the final payment during the tax year.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_8",
+          "line_id": "4",
+          "label": "Can the total selling price be determined by the close of the tax year in which such sale or other disposition occurs? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.total_selling_price_determinable",
+          "binding": "choice_option",
+          "group_id": "total_selling_price_determinable",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "4",
+            "Can the total selling price be determined by the close of the tax year in which such sale or other disposition occurs?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_9",
+          "line_id": "4",
+          "label": "Can the total selling price be determined by the close of the tax year in which such sale or other disposition occurs? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.total_selling_price_determinable",
+          "binding": "choice_option",
+          "group_id": "total_selling_price_determinable",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "4",
+            "Can the total selling price be determined by the close of the tax year in which such sale or other disposition occurs?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_10",
+          "line_id": "5",
+          "label": "Selling price including mortgages and other debts (do not include stated or unstated interest)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.selling_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "5 Selling price including mortgages and other debts (do not include stated or unstated interest)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_11",
+          "line_id": "6",
+          "label": "Mortgages and other debts the buyer assumed or took the property subject to, but not new mortgages the buyer got from a bank or other source",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.mortgages_and_debts_assumed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Mortgages and other debts the buyer assumed or took the property subject",
+            "to, but not new mortgages the buyer got from a bank or other source"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_12",
+          "line_id": "7",
+          "label": "Subtract line 6 from line 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.selling_price_less_mortgages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Subtract line 6 from line 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_13",
+          "line_id": "8",
+          "label": "Cost or other basis of property sold",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.cost_or_other_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Cost or other basis of property sold"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_14",
+          "line_id": "9",
+          "label": "Depreciation allowed or allowable. Use California amounts",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.depreciation_allowed_or_allowable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Depreciation allowed or allowable. Use California amounts"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_15",
+          "line_id": "10",
+          "label": "Adjusted basis. Subtract line 9 from line 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.adjusted_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Adjusted basis. Subtract line 9 from line 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_16",
+          "line_id": "11",
+          "label": "Commissions and other expenses of sale",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.commissions_and_expenses_of_sale",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Commissions and other expenses of sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_17",
+          "line_id": "12",
+          "label": "Income recapture from Schedule D-1, Part III and Part IV. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "installment_sale.income_recapture",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Income recapture from Schedule D-1, Part III and Part IV. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_18",
+          "line_id": "13",
+          "label": "Add line 10, line 11, and line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.basis_plus_expenses_and_recapture",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Add line 10, line 11, and line 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_19",
+          "line_id": "14",
+          "label": "Subtract line 13 from line 5. If zero or less, stop here. Do not complete the rest of this form",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.preliminary_gross_profit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Subtract line 13 from line 5. If zero or less, stop here. Do not complete the rest of this form"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_20",
+          "line_id": "15",
+          "label": "If the above property was your main home, using California amounts, enter your excluded gain. Otherwise, enter 0",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.excluded_gain_main_home",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 If the above property was your main home, using California amounts, enter your excluded gain.",
+            "Otherwise, enter 0 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_21",
+          "line_id": "16",
+          "label": "Gross profit. Subtract line 15 from line 14.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.gross_profit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 Gross profit. Subtract line 15 from line 14."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_22",
+          "line_id": "17",
+          "label": "Subtract line 13 from line 6. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.excess_mortgage_over_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 Subtract line 13 from line 6. If zero or less, enter 0",
+            "- -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_23",
+          "line_id": "18",
+          "label": "Contract price. Add line 7 and line 17",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.contract_price",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 Contract price. Add line 7 and line 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_24",
+          "line_id": "19",
+          "label": "Gross profit percentage (expressed as a decimal amount, see instructions). Divide line 16 by line 18. For years after the sale, see instructions.",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.gross_profit_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 Gross profit percentage (expressed as a decimal amount, see instructions).",
+            "Divide line 16 by line 18. For years after the sale, see instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_25",
+          "line_id": "20",
+          "label": "For year of sale only – Enter amount from line 17 above. Otherwise, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.year_of_sale_excess_mortgage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 For year of sale only – Enter amount from line 17 above. Otherwise, enter 0",
+            "- -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_26",
+          "line_id": "21",
+          "label": "Payments received during the year (do not include stated or unstated interest)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.payments_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Payments received during the year (do not include stated or unstated interest)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_1.field_27",
+          "line_id": "22",
+          "label": "Add line 20 and line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.total_payments_received",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Add line 20 and line 21"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_1",
+          "line_id": "23",
+          "label": "Payments received in prior years (do not include stated or unstated interest)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.payments_received_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Payments received in prior years (do not include stated or unstated interest)",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_2",
+          "line_id": "24",
+          "label": "Installment sale income. Multiply line 22 by line 19. This amount cannot be less than zero. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.installment_sale_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Installment sale income. Multiply line 22 by line 19. This amount cannot be less than zero. See instructions.",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_3",
+          "line_id": "25",
+          "label": "Enter the part of line 24 that is ordinary income under recapture rules. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.ordinary_income_recapture",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Enter the part of line 24 that is ordinary income under recapture rules. See instructions",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_4",
+          "line_id": "26",
+          "label": "Subtract line 25 from line 24. Enter the result here and on Schedule D (540, 540NR, 541, 565, 568, or 100S) or Schedule D-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.installment_sale_gain_after_recapture",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 Subtract line 25 from line 24. Enter the result here and on\nSchedule D (540, 540NR, 541, 565, 568, or 100S) or Schedule D-1",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_5",
+          "line_id": "27",
+          "label": "Name, address, and taxpayer identification number of related party",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.related_party_info",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27\nName, address, and taxpayer identification number of related party"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_6",
+          "line_id": "28",
+          "label": "Did the related party, during this taxable year, resell or dispose of the property (“second disposition”)? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "28 Did the related party, during this taxable year, resell or dispose of the property (“second disposition”)?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_7",
+          "line_id": "28",
+          "label": "Did the related party, during this taxable year, resell or dispose of the property (“second disposition”)? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "28 Did the related party, during this taxable year, resell or dispose of the property (“second disposition”)?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_8",
+          "line_id": "29a",
+          "label": "The second disposition was more than two years after the first disposition (other than dispositions of marketable securities).",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition_exception",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition_exception",
+          "option": "a",
+          "component": null,
+          "evidence": [
+            "a",
+            "The second disposition was more than two years after the first disposition (other than dispositions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_9",
+          "line_id": "29a",
+          "label": "If this box is checked, enter the date of the disposition (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.second_disposition_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If this box is checked, enter the date of the disposition (mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_10",
+          "line_id": "29b",
+          "label": "The first disposition was a sale or exchange of stock to the issuing corporation.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition_exception",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition_exception",
+          "option": "b",
+          "component": null,
+          "evidence": [
+            "b",
+            "The first disposition was a sale or exchange of stock to the issuing corporation."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_11",
+          "line_id": "29c",
+          "label": "The second disposition was an involuntary conversion where the threat of conversion occurred after the first disposition.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition_exception",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition_exception",
+          "option": "c",
+          "component": null,
+          "evidence": [
+            "c",
+            "The second disposition was an involuntary conversion where the threat of conversion occurred after the first disposition."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_12",
+          "line_id": "29d",
+          "label": "The second disposition occurred after the death of the original seller or buyer.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition_exception",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition_exception",
+          "option": "d",
+          "component": null,
+          "evidence": [
+            "d",
+            "The second disposition occurred after the death of the original seller or buyer."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_13",
+          "line_id": "29e",
+          "label": "It can be established to the satisfaction of the Franchise Tax Board that tax avoidance was not a principal purpose for either of the dispositions. If you check this box, attach an explanation.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "installment_sale.related_party_second_disposition_exception",
+          "binding": "choice_option",
+          "group_id": "installment_sale.related_party_second_disposition_exception",
+          "option": "e",
+          "component": null,
+          "evidence": [
+            "e",
+            "It can be established to the satisfaction of the Franchise Tax Board that tax avoidance was not a principal",
+            "purpose for either of the dispositions. If you check this box, attach an explanation."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_14",
+          "line_id": "30",
+          "label": "Selling price of property sold by related party.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.related_party_selling_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "30 Selling price of property sold by related party."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_15",
+          "line_id": "31",
+          "label": "Enter contract price from line 18 for year of first sale",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.contract_price_year_of_first_sale",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter contract price from line 18 for year of first sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_16",
+          "line_id": "32",
+          "label": "Enter the smaller of line 30 or line 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.smaller_of_selling_price_or_contract_price",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "32 Enter the smaller of line 30 or line 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_17",
+          "line_id": "33",
+          "label": "Total payments received by the end of your 2025 taxable year. Add line 22 and line 23",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.total_payments_received_through_tax_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "33 Total payments received by the end of your 2025 taxable year. Add line 22 and line 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_18",
+          "line_id": "34",
+          "label": "Subtract line 33 from line 32. If zero or less, enter - 0 -",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.related_party_selling_price_less_payments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34",
+            "34 Subtract line 33 from line 32. If zero or less, enter 0"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_19",
+          "line_id": "35",
+          "label": "Multiply line 34 by the gross profit percentage on line 19 for year of first sale",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.related_party_installment_sale_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "35 Multiply line 34 by the gross profit percentage on line 19 for year of first sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_20",
+          "line_id": "36",
+          "label": "Enter the part of line 35 that is ordinary income under recapture rules. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sale.related_party_ordinary_income_recapture",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "36 Enter the part of line 35 that is ordinary income under recapture rules. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3805e.page_2.field_21",
+          "line_id": "37",
+          "label": "Subtract line 36 from line 35. Enter the result here and on Schedule D (540, 540NR, 541, 565, 568, or 100S) or Schedule D-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_sale.related_party_installment_sale_gain_after_recapture",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37 Subtract line 36 from line 35. Enter the result here and on",
+            "Schedule D (540, 540NR, 541, 565, 568, or 100S) or Schedule D-1",
+            "37"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3805e.page_2.field_15",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3805e.page_2.field_15\",\"line_id\":\"31\",\"label\":\"Enter contract price from line 18 for year of first sale\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"installment_sale.contract_price_year_of_first_sale\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"31\",\"31 Enter contract price from line 18 for year of first sale\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 31 says to enter the contract price from line 18 for the year of the first sale. When the first sale was in 2025 (the line 2b date sold falls in 2025), that amount is line 18 on this same form. The field is mapped as a taxpayer input and the rule always asks, so the answer can disagree with the computed line 18 and change lines 32 through 37."
+    }
+  ]
+}

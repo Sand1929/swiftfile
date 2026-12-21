@@ -1,0 +1,824 @@
+{
+  "form_id": "federal.form8606",
+  "document_id": "federal.source_documents.f8606",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_1",
+          "line_id": null,
+          "label": "Name. If married, file a separate form for each spouse required to file 2025 Form 8606. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name. If married, file a separate form for each spouse required to file 2025 Form 8606. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_3",
+          "line_id": null,
+          "label": "Home address (number and street, or P.O. box if mail is not delivered to your home)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Home address (number and street, or P.O. box if mail is not delivered to your home)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_4",
+          "line_id": null,
+          "label": "Apt. no.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_apt_no",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Apt. no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_5",
+          "line_id": null,
+          "label": "City, town or post office, state, and ZIP code. If you have a foreign address, also complete the spaces below. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_city_state_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "City, town or post office, state, and ZIP code. If you have a foreign address, also complete the spaces below. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_6",
+          "line_id": null,
+          "label": "Foreign country name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_foreign_country",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Foreign country name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_7",
+          "line_id": null,
+          "label": "Foreign province/state/county",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_foreign_province_state_county",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Foreign province/state/county"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_8",
+          "line_id": null,
+          "label": "Foreign postal code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_foreign_postal_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Foreign postal code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_9",
+          "line_id": "1",
+          "label": "Enter your nondeductible contributions to traditional IRAs for 2025, including those made for 2025 from January 1, 2026, through April 15, 2026. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nondeductible_contributions_traditional_iras",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter your nondeductible contributions to traditional IRAs for 2025, including those made for 2025",
+            "from January 1, 2026, through April 15, 2026. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_10",
+          "line_id": "2",
+          "label": "Enter your total basis in traditional IRAs. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_basis_in_traditional_iras",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter your total basis in traditional IRAs. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_11",
+          "line_id": "3",
+          "label": "Add lines 1 and 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_nondeductible_contributions_and_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Add lines 1 and 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_12",
+          "line_id": "4",
+          "label": "Enter those contributions included on line 1 that were made from January 1, 2026, through April 15, 2026",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contributions_made_in_following_year_included_in_line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Enter those contributions included on line 1 that were made from January 1, 2026, through April 15,",
+            "2026"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_13",
+          "line_id": "5",
+          "label": "Subtract line 4 from line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "traditional_ira_basis_before_prior_year_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Subtract line 4 from line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_14",
+          "line_id": "6",
+          "label": "Enter the value of all your traditional IRAs as of December 31, 2025, plus any outstanding rollovers. Subtract certain 2025 retirement plan distribution repayments treated as rollovers, if any. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "value_of_all_traditional_iras_at_year_end",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Enter the value of all your traditional IRAs as of December 31, 2025, plus any outstanding rollovers.",
+            "Subtract certain 2025 retirement plan distribution repayments treated as rollovers, if any. See",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_15",
+          "line_id": "7",
+          "label": "Enter your distributions from traditional IRAs in 2025. Do not include rollovers (but do include certain 2025 retirement plan distribution repayments treated as rollovers (see instructions)). Also, do not include qualified charitable distributions; a one-time distribution to fund an HSA; conversions to a Roth IRA; certain returned contributions; or recharacterizations of traditional IRA contributions. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "traditional_ira_distributions_in_current_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Enter your distributions from traditional IRAs in 2025. Do not include rollovers (but do include certain",
+            "2025 retirement plan distribution repayments treated as rollovers (see instructions)). Also, do not include",
+            "qualified charitable distributions; a one-time distribution to fund an HSA; conversions to a Roth IRA;",
+            "certain returned contributions; or recharacterizations of traditional IRA contributions. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_16",
+          "line_id": "8",
+          "label": "Enter the net amount you converted from traditional IRAs to Roth IRAs in 2025. Also, enter this amount on line 16",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_amount_converted_from_traditional_to_roth_iras",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Enter the net amount you converted from traditional IRAs to Roth IRAs in 2025. Also, enter this amount",
+            "on line 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_17",
+          "line_id": "9",
+          "label": "Add lines 6, 7, and 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_traditional_ira_value_distributions_and_conversions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Add lines 6, 7, and 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_18",
+          "line_id": "10",
+          "label": "Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3 places. If the result is 1.000 or more, enter “1.000”",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_ratio_of_traditional_ira_distributions_integer_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer_part",
+          "evidence": [
+            "10",
+            "Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3",
+            "places. If the result is 1.000 or more, enter “1.000”"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_19",
+          "line_id": "10",
+          "label": "Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3 places. If the result is 1.000 or more, enter “1.000”",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_ratio_of_traditional_ira_distributions_fractional_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "fractional_part",
+          "evidence": [
+            "10",
+            "Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3",
+            "places. If the result is 1.000 or more, enter “1.000”"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_20",
+          "line_id": "11",
+          "label": "Multiply line 8 by line 10. This is the nontaxable portion of the amount you converted to Roth IRAs. Also, enter this amount on line 17",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_portion_converted_to_roth_iras",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Multiply line 8 by line 10. This is the nontaxable portion of the amount you",
+            "converted to Roth IRAs. Also, enter this amount on line 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_21",
+          "line_id": "12",
+          "label": "Multiply line 7 by line 10. This is the nontaxable portion of your distributions that you did not convert to a Roth IRA",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_portion_of_distributions_not_converted_to_roth",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Multiply line 7 by line 10. This is the nontaxable portion of your distributions",
+            "that you did not convert to a Roth IRA"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_22",
+          "line_id": "13",
+          "label": "Add lines 11 and 12. This is the nontaxable portion of all your distributions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_portion_of_all_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Add lines 11 and 12. This is the nontaxable portion of all your distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_1.field_23",
+          "line_id": "14",
+          "label": "Subtract line 13 from line 3. This is your total basis in traditional IRAs for 2025 and earlier years",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_basis_in_traditional_iras_remaining",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Subtract line 13 from line 3. This is your total basis in traditional IRAs for 2025 and earlier years"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_1",
+          "line_id": "15a",
+          "label": "Subtract line 12 from line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "traditional_ira_total_distributions_minus_nontaxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 a",
+            "Subtract line 12 from line 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_2",
+          "line_id": "15b",
+          "label": "Enter the amount on line 15a attributable to qualified disaster distributions, if any, from 2025 Form(s) 8915-F. See instructions. Also, enter this amount on 2025 Form(s) 8915-F, line 18, as applicable. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "traditional_ira_disaster_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Enter the amount on line 15a attributable to qualified disaster distributions, if any, from 2025 Form(s)",
+            "8915-F. See instructions. Also, enter this amount on 2025 Form(s) 8915-F, line 18, as applicable. See",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_3",
+          "line_id": "15c",
+          "label": "Taxable amount. Subtract line 15b from line 15a. Reduce that amount by certain 2025 retirement plan distribution repayments (other than those reported on Form 8915-F) that are treated as rollovers. See instructions. If more than zero, also include this amount on 2025 Form 1040, 1040-SR, or 1040-NR, line 4b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_amount_traditional_ira_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Taxable amount. Subtract line 15b from line 15a. Reduce that amount by certain 2025 retirement",
+            "plan distribution repayments (other than those reported on Form 8915-F) that are treated as rollovers.",
+            "See instructions. If more than zero, also include this amount on 2025 Form 1040, 1040-SR, or",
+            "1040-NR, line 4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_4",
+          "line_id": "16",
+          "label": "If you completed Part I, enter the amount from line 8. Otherwise, enter the net amount you converted from traditional IRAs to Roth IRAs in 2025",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "roth_ira_conversions_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "If you completed Part I, enter the amount from line 8. Otherwise, enter the net amount you converted",
+            "from traditional IRAs to Roth IRAs in 2025"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_5",
+          "line_id": "17",
+          "label": "If you completed Part I, enter the amount from line 11. Otherwise, enter your basis in the amount on line 16. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nontaxable_basis_in_roth_conversions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "If you completed Part I, enter the amount from line 11. Otherwise, enter your basis in the amount on",
+            "line 16. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_6",
+          "line_id": "18",
+          "label": "Taxable amount. Subtract line 17 from line 16. If more than zero, also include this amount on 2025 Form 1040, 1040-SR, or 1040-NR, line 4b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_amount_roth_conversions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Taxable amount. Subtract line 17 from line 16. If more than zero, also include this amount on 2025",
+            "Form 1040, 1040-SR, or 1040-NR, line 4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_7",
+          "line_id": "19",
+          "label": "Enter your total nonqualified distributions from Roth IRAs in 2025, including any qualified first-time homebuyer distributions, and any 2025 retirement plan distributions whose repayments are treated as rollovers. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_nonqualified_distributions_roth_iras",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Enter your total nonqualified distributions from Roth IRAs in 2025, including any qualified first-time",
+            "homebuyer distributions, and any 2025 retirement plan distributions whose repayments are treated as",
+            "rollovers. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_8",
+          "line_id": "20",
+          "label": "Qualified first-time homebuyer expenses (see instructions). Do not enter more than $10,000 reduced by the total of all your prior qualified first-time homebuyer distributions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_first_time_homebuyer_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified first-time homebuyer expenses (see instructions). Do not enter more than $10,000 reduced",
+            "by the total of all your prior qualified first-time homebuyer distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_9",
+          "line_id": "21",
+          "label": "Subtract line 20 from line 19. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "roth_ira_distributions_after_homebuyer_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Subtract line 20 from line 19. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_10",
+          "line_id": "22",
+          "label": "Enter your basis in Roth IRA contributions. See instructions. If line 21 is zero, stop here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "basis_in_roth_ira_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Enter your basis in Roth IRA contributions. See instructions. If line 21 is zero, stop here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_11",
+          "line_id": "23",
+          "label": "Subtract line 22 from line 21. If zero or less, enter -0- and skip lines 24 and 25. If more than zero, you may be subject to an additional tax. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "roth_ira_distributions_in_excess_of_contribution_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 22 from line 21. If zero or less, enter -0- and skip lines 24 and 25. If more than zero, you",
+            "may be subject to an additional tax. See instructions",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_12",
+          "line_id": "24",
+          "label": "Enter your basis in conversions from traditional IRAs and rollovers from qualified retirement plans to a Roth IRA. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "basis_in_roth_ira_conversions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter your basis in conversions from traditional IRAs and rollovers from qualified retirement plans to a",
+            "Roth IRA. See instructions",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_13",
+          "line_id": "25a",
+          "label": "Subtract line 24 from line 23. If zero or less, enter -0- and skip lines 25b and 25c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "roth_ira_distributions_in_excess_of_conversion_and_contribution_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 24 from line 23. If zero or less, enter -0- and skip lines 25b and 25c",
+            "25a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_14",
+          "line_id": "25b",
+          "label": "Enter the amount on line 25a attributable to qualified disaster distributions, if any, from 2025 Form(s) 8915-F. See instructions. Also, enter this amount on 2025 Form(s) 8915-F, line 19, as applicable. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "roth_ira_disaster_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount on line 25a attributable to qualified disaster distributions, if any, from 2025 Form(s)",
+            "8915-F. See instructions. Also, enter this amount on 2025 Form(s) 8915-F, line 19, as applicable. See",
+            "instructions",
+            "25b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_15",
+          "line_id": "25c",
+          "label": "Taxable amount. Subtract line 25b from line 25a. Reduce that amount by certain 2025 retirement plan distribution repayments (other than those reported on Form 8915-F) that are treated as rollovers. See instructions. If more than zero, also include this amount on 2025 Form 1040, 1040-SR, or 1040-NR, line 4b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_amount_roth_ira_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Taxable amount. Subtract line 25b from line 25a. Reduce that amount by certain 2025 retirement",
+            "plan distribution repayments (other than those reported on Form 8915-F) that are treated as rollovers.",
+            "See instructions. If more than zero, also include this amount on 2025 Form 1040, 1040-SR, or",
+            "1040-NR, line 4b",
+            "25c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_16",
+          "line_id": null,
+          "label": "Print/Type preparer’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "preparer",
+          "evidence": [
+            "Print/Type preparer’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_17",
+          "line_id": null,
+          "label": "Check if self-employed",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "preparer_is_self_employed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "preparer",
+          "evidence": [
+            "Check if",
+            "self-employed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_18",
+          "line_id": null,
+          "label": "PTIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_ptin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "preparer",
+          "evidence": [
+            "PTIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_19",
+          "line_id": null,
+          "label": "Firm’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "preparer",
+          "evidence": [
+            "Firm’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_20",
+          "line_id": null,
+          "label": "Firm’s EIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "preparer",
+          "evidence": [
+            "Firm’s EIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_21",
+          "line_id": null,
+          "label": "Firm’s address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Firm’s address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8606.page_2.field_22",
+          "line_id": null,
+          "label": "Phone no.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_phone",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Phone no."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8606.page_1.field_18",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8606.page_1.field_18\",\"line_id\":\"10\",\"label\":\"Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3 places. If the result is 1.000 or more, enter “1.000”\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"nontaxable_ratio_of_traditional_ira_distributions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"integer_part\",\"evidence\":[\"10\",\"Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3\",\"places. If the result is 1.000 or more, enter “1.000”\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'nontaxable_ratio_of_traditional_ira_distributions'"
+    },
+    {
+      "field_id": "federal.source_documents.f8606.page_1.field_19",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8606.page_1.field_19\",\"line_id\":\"10\",\"label\":\"Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3 places. If the result is 1.000 or more, enter “1.000”\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"nontaxable_ratio_of_traditional_ira_distributions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"fractional_part\",\"evidence\":[\"10\",\"Divide line 5 by line 9. Enter the result as a decimal rounded to at least 3\",\"places. If the result is 1.000 or more, enter “1.000”\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'nontaxable_ratio_of_traditional_ira_distributions'"
+    },
+    {
+      "field_id": "federal.source_documents.f8606.page_1.field_15",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 7",
+      "message": "line 7 is mapped as a user-entered input, but lookup table federal.form8606.excess_contribution_limits (Return of Excess Traditional IRA Contributions Table), federal.form8606.sep_employer_contribution_limits (Traditional SEP IRA Employer Contribution Limits Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "federal.source_documents.f8606.page_2.field_8",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8606.page_2.field_8\",\"line_id\":\"20\",\"label\":\"Qualified first-time homebuyer expenses (see instructions). Do not enter more than $10,000 reduced by the total of all your prior qualified first-time homebuyer distributions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"qualified_first_time_homebuyer_expenses\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"20\",\"Qualified first-time homebuyer expenses (see instructions). Do not enter more than $10,000 reduced\",\"by the total of all your prior qualified first-time homebuyer distributions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 8606 line 20 and its instructions limit qualified first-time homebuyer expenses to no more than $10,000 reduced by the total of all prior qualified first-time homebuyer distributions, and allow them on line 20 only if the taxpayer had a qualified first-time homebuyer distribution from a Roth IRA and made a contribution, conversion, or qualified plan rollover to a Roth IRA for any year from 1998 through 2020. Currently page_2.field_8 is mapped as a pass-through user_entry input with no Part III check, no 5-year eligibility check, and no $10,000 lifetime cap. This lets uncapped or ineligible amounts reduce lines 21 and 25c (and Form 1040/1040-SR line 4b) and unnecessarily asks Part I/II-only filers for homebuyer expenses."
+    }
+  ]
+}

@@ -1,0 +1,2200 @@
+{
+  "form_id": "federal.form1116",
+  "document_id": "federal.source_documents.f1116",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_1",
+          "line_id": null,
+          "label": "Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on page 1 of your tax return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Identifying number as shown on page 1 of your tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_3",
+          "line_id": "a",
+          "label": "Section 951A category income",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "section_951a",
+          "component": null,
+          "evidence": [
+            "a",
+            "Section 951A category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_4",
+          "line_id": "b",
+          "label": "Foreign branch category income",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "foreign_branch",
+          "component": null,
+          "evidence": [
+            "b",
+            "Foreign branch category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_5",
+          "line_id": "c",
+          "label": "Passive category income",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "passive_category",
+          "component": null,
+          "evidence": [
+            "c",
+            "Passive category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_6",
+          "line_id": "d",
+          "label": "General category income",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "general_category",
+          "component": null,
+          "evidence": [
+            "d",
+            "General category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_7",
+          "line_id": "e",
+          "label": "Section 901(j) income",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "section_901j",
+          "component": null,
+          "evidence": [
+            "e",
+            "Section 901(j) income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_8",
+          "line_id": "f",
+          "label": "Certain income re-sourced by treaty",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "resourced_by_treaty",
+          "component": null,
+          "evidence": [
+            "f",
+            "Certain income re-sourced by treaty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_9",
+          "line_id": "g",
+          "label": "Lump-sum distributions",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "income_category",
+          "binding": "choice_option",
+          "group_id": "income_category",
+          "option": "lump_sum_distributions",
+          "component": null,
+          "evidence": [
+            "g",
+            "Lump-sum distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_10",
+          "line_id": "h",
+          "label": "Resident of (name of country)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "resident_country",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h",
+            "Resident of (name of country)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_11",
+          "line_id": "i",
+          "label": "Enter the name of the foreign country or U.S. territory",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_country_name.column_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_a",
+          "evidence": [
+            "i",
+            "Enter the name of the foreign country or U.S.",
+            "territory"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_12",
+          "line_id": "i",
+          "label": "Enter the name of the foreign country or U.S. territory",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_country_name.column_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_b",
+          "evidence": [
+            "i",
+            "Enter the name of the foreign country or U.S.",
+            "territory"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_13",
+          "line_id": "i",
+          "label": "Enter the name of the foreign country or U.S. territory",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_country_name.column_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_c",
+          "evidence": [
+            "i",
+            "Enter the name of the foreign country or U.S.",
+            "territory"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_14",
+          "line_id": "1a",
+          "label": "Gross income from sources within country shown above and of the type checked above (description)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_income_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1a",
+            "Gross income from sources within country shown",
+            "above and of the type checked above (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_15",
+          "line_id": "1a",
+          "label": "Gross income from sources within country shown above and of the type checked above",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_income.column_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_a",
+          "evidence": [
+            "1a",
+            "Gross income from sources within country shown",
+            "above and of the type checked above (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_16",
+          "line_id": "1a",
+          "label": "Gross income from sources within country shown above and of the type checked above",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_income.column_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_b",
+          "evidence": [
+            "1a",
+            "Gross income from sources within country shown",
+            "above and of the type checked above (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_17",
+          "line_id": "1a",
+          "label": "Gross income from sources within country shown above and of the type checked above",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_income.column_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "column_c",
+          "evidence": [
+            "1a",
+            "Gross income from sources within country shown",
+            "above and of the type checked above (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_18",
+          "line_id": "1a",
+          "label": "Gross income from sources within country shown above and of the type checked above Total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_foreign_income_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "total",
+          "evidence": [
+            "Total",
+            "(Add cols. A, B, and C.)",
+            "1a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_19",
+          "line_id": "1b",
+          "label": "Check if line 1a is compensation for personal services as an employee, your total compensation from all sources is $250,000 or more, and you used an alternative basis to determine its source.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "alternative_basis_employee_compensation_indicator",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Check if line 1a is compensation for personal",
+            "services as an employee, your total compensation",
+            "from all sources is $250,000 or more, and you",
+            "used an alternative basis to determine its source.",
+            "See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_20",
+          "line_id": "2",
+          "label": "Expenses definitely related to the income on line 1a (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "definitely_related_expenses.foreign_country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_a",
+          "evidence": [
+            "2",
+            "Expenses definitely related to the income on line",
+            "1a (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_21",
+          "line_id": "2",
+          "label": "Expenses definitely related to the income on line 1a (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "definitely_related_expenses.foreign_country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_b",
+          "evidence": [
+            "2",
+            "Expenses definitely related to the income on line",
+            "1a (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_22",
+          "line_id": "2",
+          "label": "Expenses definitely related to the income on line 1a (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "definitely_related_expenses.foreign_country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_c",
+          "evidence": [
+            "2",
+            "Expenses definitely related to the income on line",
+            "1a (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_23",
+          "line_id": "3a",
+          "label": "Certain itemized deductions or standard deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_itemized_deductions_or_standard_deduction_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_a",
+          "evidence": [
+            "Certain itemized deductions or standard deduction (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_24",
+          "line_id": "3a",
+          "label": "Certain itemized deductions or standard deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_itemized_deductions_or_standard_deduction_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_b",
+          "evidence": [
+            "Certain itemized deductions or standard deduction (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_25",
+          "line_id": "3a",
+          "label": "Certain itemized deductions or standard deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_itemized_deductions_or_standard_deduction_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_c",
+          "evidence": [
+            "Certain itemized deductions or standard deduction (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_26",
+          "line_id": "3b",
+          "label": "Other deductions (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_deductions_not_definitely_related.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "b Other deductions (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_27",
+          "line_id": "3b",
+          "label": "Other deductions (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_deductions_not_definitely_related.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "b Other deductions (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_28",
+          "line_id": "3b",
+          "label": "Other deductions (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_deductions_not_definitely_related.country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "b Other deductions (attach statement)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_29",
+          "line_id": "3c",
+          "label": "Add lines 3a and 3b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_deductions_not_definitely_related_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "c Add lines 3a and 3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_30",
+          "line_id": "3c",
+          "label": "Add lines 3a and 3b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_deductions_not_definitely_related_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "c Add lines 3a and 3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_31",
+          "line_id": "3c",
+          "label": "Add lines 3a and 3b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_deductions_not_definitely_related_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "c Add lines 3a and 3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_32",
+          "line_id": "3d",
+          "label": "Gross foreign source income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_source_income.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "d Gross foreign source income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_33",
+          "line_id": "3d",
+          "label": "Gross foreign source income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_source_income.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "d Gross foreign source income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_34",
+          "line_id": "3d",
+          "label": "Gross foreign source income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_foreign_source_income.country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "d Gross foreign source income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_35",
+          "line_id": "3e",
+          "label": "Gross income from all sources (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_income_all_sources.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "e Gross income from all sources (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_36",
+          "line_id": "3e",
+          "label": "Gross income from all sources (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_income_all_sources.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "e Gross income from all sources (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_37",
+          "line_id": "3e",
+          "label": "Gross income from all sources (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_income_all_sources.country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "e Gross income from all sources (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_38",
+          "line_id": "3f",
+          "label": "Divide line 3d by line 3e (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "foreign_income_ratio_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "f Divide line 3d by line 3e (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_39",
+          "line_id": "3f",
+          "label": "Divide line 3d by line 3e (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "foreign_income_ratio_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "f Divide line 3d by line 3e (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_40",
+          "line_id": "3f",
+          "label": "Divide line 3d by line 3e (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "foreign_income_ratio_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "f Divide line 3d by line 3e (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_41",
+          "line_id": "3g",
+          "label": "Multiply line 3c by line 3f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_other_deductions_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "g Multiply line 3c by line 3f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_42",
+          "line_id": "3g",
+          "label": "Multiply line 3c by line 3f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_other_deductions_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "g Multiply line 3c by line 3f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_43",
+          "line_id": "3g",
+          "label": "Multiply line 3c by line 3f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_other_deductions_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "g Multiply line 3c by line 3f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_44",
+          "line_id": "4a",
+          "label": "Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_home_mortgage_interest_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "Home mortgage interest (use the Worksheet for",
+            "Home Mortgage Interest in the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_45",
+          "line_id": "4a",
+          "label": "Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_home_mortgage_interest_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "Home mortgage interest (use the Worksheet for",
+            "Home Mortgage Interest in the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_46",
+          "line_id": "4a",
+          "label": "Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pro_rata_home_mortgage_interest_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "Home mortgage interest (use the Worksheet for",
+            "Home Mortgage Interest in the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_47",
+          "line_id": "4b",
+          "label": "Other interest expense",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pro_rata_other_interest_expense.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "Other interest expense"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_48",
+          "line_id": "4b",
+          "label": "Other interest expense",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pro_rata_other_interest_expense.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "Other interest expense"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_49",
+          "line_id": "4b",
+          "label": "Other interest expense",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pro_rata_other_interest_expense.country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "Other interest expense"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_50",
+          "line_id": "5",
+          "label": "Losses from foreign sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "losses_from_foreign_sources.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "Losses from foreign sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_51",
+          "line_id": "5",
+          "label": "Losses from foreign sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "losses_from_foreign_sources.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "Losses from foreign sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_52",
+          "line_id": "5",
+          "label": "Losses from foreign sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "losses_from_foreign_sources.country_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_c",
+          "evidence": [
+            "Losses from foreign sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_53",
+          "line_id": "6",
+          "label": "Add lines 2, 3g, 4a, 4b, and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_deductions_and_losses_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_a",
+          "evidence": [
+            "Add lines 2, 3g, 4a, 4b, and 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_54",
+          "line_id": "6",
+          "label": "Add lines 2, 3g, 4a, 4b, and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_deductions_and_losses_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_b",
+          "evidence": [
+            "Add lines 2, 3g, 4a, 4b, and 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_55",
+          "line_id": "6",
+          "label": "Add lines 2, 3g, 4a, 4b, and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_deductions_and_losses_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "foreign_country_c",
+          "evidence": [
+            "Add lines 2, 3g, 4a, 4b, and 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_56",
+          "line_id": "6",
+          "label": "Add lines 2, 3g, 4a, 4b, and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_deductions_and_losses_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 2, 3g, 4a, 4b, and 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_57",
+          "line_id": "7",
+          "label": "Subtract line 6 from line 1a. Enter the result here and on line 15, page 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_foreign_source_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 6 from line 1a. Enter the result here and on line 15, page 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_58",
+          "line_id": "j",
+          "label": "Paid",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "foreign_taxes_accounting_method",
+          "binding": "choice_option",
+          "group_id": "foreign_taxes_accounting_method",
+          "option": "paid",
+          "component": null,
+          "evidence": [
+            "Paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_59",
+          "line_id": "k",
+          "label": "Accrued",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "foreign_taxes_accounting_method",
+          "binding": "choice_option",
+          "group_id": "foreign_taxes_accounting_method",
+          "option": "accrued",
+          "component": null,
+          "evidence": [
+            "Accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_60",
+          "line_id": "A",
+          "label": "(l) Date paid or accrued",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_taxes_paid_or_accrued_date.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "(l) Date paid or accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_61",
+          "line_id": "A",
+          "label": "(m) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_foreign_currency.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(m) Dividends"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_62",
+          "line_id": "A",
+          "label": "(n) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_foreign_currency.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(n) Rents",
+            "and royalties"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_63",
+          "line_id": "A",
+          "label": "(o) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_foreign_currency.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(o) Interest"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_64",
+          "line_id": "A",
+          "label": "(p) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_foreign_currency.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(p) Other",
+            "foreign taxes",
+            "paid or",
+            "accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_65",
+          "line_id": "A",
+          "label": "(q) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_us_dollars.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(q) Dividends"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_66",
+          "line_id": "A",
+          "label": "(r) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_us_dollars.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(r) Rents",
+            "and royalties"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_67",
+          "line_id": "A",
+          "label": "(s) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_us_dollars.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(s) Interest"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_68",
+          "line_id": "A",
+          "label": "(t) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_us_dollars.country_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(t) Other",
+            "foreign taxes",
+            "paid or",
+            "accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_69",
+          "line_id": "A",
+          "label": "(u) Total foreign taxes paid or accrued (add cols. (q) through (t))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_taxes_paid_or_accrued_country_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_a",
+          "evidence": [
+            "A",
+            "(u) Total foreign",
+            "taxes paid or",
+            "accrued (add",
+            "cols. (q) through (t))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_70",
+          "line_id": "B",
+          "label": "(l) Date paid or accrued",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_taxes_paid_or_accrued_date.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(l) Date paid or accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_71",
+          "line_id": "B",
+          "label": "(m) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_foreign_currency.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(m) Dividends"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_72",
+          "line_id": "B",
+          "label": "(n) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_foreign_currency.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(n) Rents",
+            "and royalties"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_73",
+          "line_id": "B",
+          "label": "(o) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_foreign_currency.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(o) Interest"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_74",
+          "line_id": "B",
+          "label": "(p) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_foreign_currency.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(p) Other",
+            "foreign taxes",
+            "paid or",
+            "accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_75",
+          "line_id": "B",
+          "label": "(q) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_us_dollars.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(q) Dividends"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_76",
+          "line_id": "B",
+          "label": "(r) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_us_dollars.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(r) Rents",
+            "and royalties"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_77",
+          "line_id": "B",
+          "label": "(s) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_us_dollars.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(s) Interest"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_78",
+          "line_id": "B",
+          "label": "(t) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_us_dollars.country_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(t) Other",
+            "foreign taxes",
+            "paid or",
+            "accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_79",
+          "line_id": "B",
+          "label": "(u) Total foreign taxes paid or accrued (add cols. (q) through (t))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_taxes_paid_or_accrued_country_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "country_b",
+          "evidence": [
+            "(u) Total foreign",
+            "taxes paid or",
+            "accrued (add",
+            "cols. (q) through (t))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_80",
+          "line_id": "C",
+          "label": "(l) Date paid or accrued",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_taxes_paid_or_accrued_date.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(l) Date paid or accrued"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_81",
+          "line_id": "C",
+          "label": "(m) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_foreign_currency.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(m) Dividends",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_82",
+          "line_id": "C",
+          "label": "(n) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_foreign_currency.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(n) Rents and royalties",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_83",
+          "line_id": "C",
+          "label": "(o) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_foreign_currency.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(o) Interest",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_84",
+          "line_id": "C",
+          "label": "(p) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_foreign_currency.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(p) Other foreign taxes paid or accrued",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_85",
+          "line_id": "C",
+          "label": "(q) Dividends",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_dividends_us_dollars.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(q) Dividends",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_86",
+          "line_id": "C",
+          "label": "(r) Rents and royalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_rents_royalties_us_dollars.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(r) Rents and royalties",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_87",
+          "line_id": "C",
+          "label": "(s) Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_withheld_interest_us_dollars.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(s) Interest",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_88",
+          "line_id": "C",
+          "label": "(t) Other foreign taxes paid or accrued",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_foreign_taxes_paid_or_accrued_us_dollars.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(t) Other foreign taxes paid or accrued",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_89",
+          "line_id": "C",
+          "label": "(u) Total foreign taxes paid or accrued (add cols. (q) through (t))",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_taxes_paid_or_accrued_country_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(u) Total foreign taxes paid or accrued (add cols. (q) through (t))",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_1.field_90",
+          "line_id": "8",
+          "label": "Add lines A through C, column (u). Enter the total here and on line 9, page 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_taxes_paid_or_accrued",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Add lines A through C, column (u). Enter the total here and on line 9, page 2"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_1",
+          "line_id": "9",
+          "label": "Enter the amount from line 8. These are your total foreign taxes paid or accrued for the category of income checked above Part I",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_foreign_taxes_paid_or_accrued",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 8. These are your total foreign taxes paid or",
+            "accrued for the category of income checked above Part I ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_2",
+          "line_id": "10",
+          "label": "If you enter an amount on line 10 and you don’t need to attach Schedule B, check here (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_carryover_no_schedule_b_required_indicator",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you enter an",
+            "amount on line 10 and you don’t need to attach Schedule B, check here",
+            "(see instructions) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_3",
+          "line_id": "10",
+          "label": "Enter the sum of any carryover of foreign taxes (from Schedule B, line 3, column (xiv)) plus any carrybacks to the current tax year.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_tax_carryover_and_carryback",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the sum of any carryover of foreign taxes (from Schedule B, line 3,",
+            "column (xiv)) plus any carrybacks to the current tax year."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_4",
+          "line_id": "11",
+          "label": "Add lines 9 and 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_taxes_paid_accrued_and_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 9 and 10 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_5",
+          "line_id": "12",
+          "label": "Reduction in foreign taxes (see instructions) (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "reduction_in_foreign_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Reduction in foreign taxes (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_6",
+          "line_id": "13",
+          "label": "Taxes reclassified under high tax kickout (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_reclassified_under_high_tax_kickout",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Taxes reclassified under high tax kickout (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_7",
+          "line_id": "14",
+          "label": "Combine lines 11, 12, and 13. This is the total amount of foreign taxes available for credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_taxes_available_for_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Combine lines 11, 12, and 13. This is the total amount of foreign taxes available for credit ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_8",
+          "line_id": "15",
+          "label": "Enter the amount from line 7. This is your taxable income or (loss) from sources outside the United States (before adjustments) for the category of income checked above Part I. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_foreign_source_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 7. This is your taxable income or (loss) from",
+            "sources outside the United States (before adjustments) for the category of",
+            "income checked above Part I. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_9",
+          "line_id": "16",
+          "label": "Adjustments to line 15 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments_to_foreign_source_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Adjustments to line 15 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_10",
+          "line_id": "17",
+          "label": "Combine the amounts on lines 15 and 16. This is your net foreign source taxable income. (If the result is zero or less, skip line 18 and enter -0- on line 19.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_foreign_source_taxable_income_after_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Combine the amounts on lines 15 and 16. This is your net foreign source",
+            "taxable income. (If the result is zero or less, skip line 18 and enter -0- on",
+            "line 19.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_11",
+          "line_id": "18",
+          "label": "Individuals: Enter the sum of (i) Form 1040, 1040-SR, or 1040-NR, line 11b, minus Form 1040, 1040-SR, or 1040-NR, line 14, and (ii) Schedule 1-A (Form 1040), line 37. Estates and trusts: Enter your taxable income without the deduction for your exemption",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_income_before_exemption",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Individuals: Enter the sum of (i) Form 1040, 1040-SR, or 1040-NR, line 11b,",
+            "minus Form 1040, 1040-SR, or 1040-NR, line 14, and (ii) Schedule 1-A",
+            "(Form 1040), line 37. Estates and trusts: Enter your taxable income without",
+            "the deduction for your exemption"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_12",
+          "line_id": "19",
+          "label": "Divide line 17 by line 18. If line 17 is more than line 18, enter “1”",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "foreign_tax_credit_limitation_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Divide line 17 by line 18. If line 17 is more than line 18, enter “1” ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_13",
+          "line_id": "20",
+          "label": "Individuals: Enter the total of Form 1040, 1040-SR, or 1040-NR, line 16, and Schedule 2 (Form 1040), line 1z. Estates and trusts: See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_us_tax_before_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Individuals: Enter the total of Form 1040, 1040-SR, or 1040-NR, line 16, and Schedule 2 (Form 1040),",
+            "line 1z. Estates and trusts: See instructions ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_14",
+          "line_id": "21",
+          "label": "Multiply line 20 by line 19 (maximum amount of credit)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maximum_foreign_tax_credit_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 20 by line 19 (maximum amount of credit) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_15",
+          "line_id": "22",
+          "label": "Increase in limitation (section 960(c)) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "increase_in_limitation_section_960c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Increase in limitation (section 960(c)) (see instructions) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_16",
+          "line_id": "23",
+          "label": "Add lines 21 and 22",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_tax_credit_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 21 and 22 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_17",
+          "line_id": "24",
+          "label": "Enter the smaller of line 14 or line 23. Enter here and on the appropriate line of Part IV. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 14 or line 23. Enter here and on the appropriate line of Part IV. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_18",
+          "line_id": "25",
+          "label": "Credit for taxes on section 951A category income",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on section 951A category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_19",
+          "line_id": "26",
+          "label": "Credit for taxes on foreign branch category income",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on foreign branch category income ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_20",
+          "line_id": "27",
+          "label": "Credit for taxes on passive category income",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on passive category income ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_21",
+          "line_id": "28",
+          "label": "Credit for taxes on general category income",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on general category income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_22",
+          "line_id": "29",
+          "label": "Credit for taxes on section 901(j) income",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on section 901(j) income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_23",
+          "line_id": "30",
+          "label": "Credit for taxes on certain income re-sourced by treaty",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on certain income re-sourced by treaty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_24",
+          "line_id": "31",
+          "label": "Credit for taxes on lump-sum distributions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "foreign_tax_credit_for_category",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for taxes on lump-sum distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_25",
+          "line_id": "32",
+          "label": "Add lines 25 through 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_foreign_tax_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 25 through 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_26",
+          "line_id": "33",
+          "label": "Enter the smaller of line 20 or line 32",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_total_us_tax_or_total_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 20 or line 32"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_27",
+          "line_id": "34",
+          "label": "Reduction of credit for international boycott operations. See instructions for line 12",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "reduction_of_credit_for_boycott_operations",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Reduction of credit for international boycott operations. See instructions for line 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1116.page_2.field_28",
+          "line_id": "35",
+          "label": "Subtract line 34 from line 33. This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040), line 1; Form 1041, Schedule G, line 2a; or Form 990-T, Part III, line 1a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 34 from line 33. This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040),",
+            "line 1; Form 1041, Schedule G, line 2a; or Form 990-T, Part III, line 1a"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_38",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_38\",\"line_id\":\"3f\",\"label\":\"Divide line 3d by line 3e (see instructions)\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"foreign_income_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"f Divide line 3d by line 3e (see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'foreign_income_ratio'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_39\",\"line_id\":\"3f\",\"label\":\"Divide line 3d by line 3e (see instructions)\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"foreign_income_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"f Divide line 3d by line 3e (see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'foreign_income_ratio'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_40",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_40\",\"line_id\":\"3f\",\"label\":\"Divide line 3d by line 3e (see instructions)\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"foreign_income_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_c\",\"evidence\":[\"f Divide line 3d by line 3e (see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'foreign_income_ratio'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_44",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_44\",\"line_id\":\"4a\",\"label\":\"Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_home_mortgage_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"Home mortgage interest (use the Worksheet for\",\"Home Mortgage Interest in the instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_home_mortgage_interest'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_45",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_45\",\"line_id\":\"4a\",\"label\":\"Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_home_mortgage_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"Home mortgage interest (use the Worksheet for\",\"Home Mortgage Interest in the instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_home_mortgage_interest'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_46",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_46\",\"line_id\":\"4a\",\"label\":\"Home mortgage interest (use the Worksheet for Home Mortgage Interest in the instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_home_mortgage_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_c\",\"evidence\":[\"Home mortgage interest (use the Worksheet for\",\"Home Mortgage Interest in the instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_home_mortgage_interest'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_41",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_41\",\"line_id\":\"3g\",\"label\":\"Multiply line 3c by line 3f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_other_deductions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"g Multiply line 3c by line 3f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_other_deductions'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_42",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_42\",\"line_id\":\"3g\",\"label\":\"Multiply line 3c by line 3f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_other_deductions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"g Multiply line 3c by line 3f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_other_deductions'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_43",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_43\",\"line_id\":\"3g\",\"label\":\"Multiply line 3c by line 3f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"pro_rata_other_deductions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_c\",\"evidence\":[\"g Multiply line 3c by line 3f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'pro_rata_other_deductions'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_29",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_29\",\"line_id\":\"3c\",\"label\":\"Add lines 3a and 3b\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_deductions_not_definitely_related\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"c Add lines 3a and 3b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_deductions_not_definitely_related'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_30",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_30\",\"line_id\":\"3c\",\"label\":\"Add lines 3a and 3b\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_deductions_not_definitely_related\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"c Add lines 3a and 3b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_deductions_not_definitely_related'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_31",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_31\",\"line_id\":\"3c\",\"label\":\"Add lines 3a and 3b\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_deductions_not_definitely_related\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_c\",\"evidence\":[\"c Add lines 3a and 3b\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_deductions_not_definitely_related'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_53",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_53\",\"line_id\":\"6\",\"label\":\"Add lines 2, 3g, 4a, 4b, and 5\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_deductions_and_losses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_a\",\"evidence\":[\"Add lines 2, 3g, 4a, 4b, and 5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_deductions_and_losses'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_54",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_54\",\"line_id\":\"6\",\"label\":\"Add lines 2, 3g, 4a, 4b, and 5\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_deductions_and_losses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_b\",\"evidence\":[\"Add lines 2, 3g, 4a, 4b, and 5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_deductions_and_losses'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_55",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_55\",\"line_id\":\"6\",\"label\":\"Add lines 2, 3g, 4a, 4b, and 5\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_deductions_and_losses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_c\",\"evidence\":[\"Add lines 2, 3g, 4a, 4b, and 5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_deductions_and_losses'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_69",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_69\",\"line_id\":\"A\",\"label\":\"(u) Total foreign taxes paid or accrued (add cols. (q) through (t))\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_taxes_paid_or_accrued_us_dollars\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"A\",\"(u) Total foreign\",\"taxes paid or\",\"accrued (add\",\"cols. (q) through (t))\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_taxes_paid_or_accrued_us_dollars'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_79",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_79\",\"line_id\":\"B\",\"label\":\"(u) Total foreign taxes paid or accrued (add cols. (q) through (t))\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_taxes_paid_or_accrued_us_dollars\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"(u) Total foreign\",\"taxes paid or\",\"accrued (add\",\"cols. (q) through (t))\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_taxes_paid_or_accrued_us_dollars'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_89",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_89\",\"line_id\":\"C\",\"label\":\"(u) Total foreign taxes paid or accrued (add cols. (q) through (t))\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_foreign_taxes_paid_or_accrued_us_dollars\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(u) Total foreign taxes paid or accrued (add cols. (q) through (t))\",\"C\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_foreign_taxes_paid_or_accrued_us_dollars'"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_84",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(p) Other foreign taxes paid or accrued",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_88",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(t) Other foreign taxes paid or accrued",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_89",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(u) Total foreign taxes paid or accrued (add cols. (q) through (t))",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_2.field_11",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_2.field_11\",\"line_id\":\"18\",\"label\":\"Individuals: Enter the sum of (i) Form 1040, 1040-SR, or 1040-NR, line 11b, minus Form 1040, 1040-SR, or 1040-NR, line 14, and (ii) Schedule 1-A (Form 1040), line 37. Estates and trusts: Enter your taxable income without the deduction for your exemption\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"taxable_income_before_exemption\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Individuals: Enter the sum of (i) Form 1040, 1040-SR, or 1040-NR, line 11b,\",\"minus Form 1040, 1040-SR, or 1040-NR, line 14, and (ii) Schedule 1-A\",\"(Form 1040), line 37. Estates and trusts: Enter your taxable income without\",\"the deduction for your exemption\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 1116 line 18 prints a formula for individuals: Form 1040 line 11b minus Form 1040 line 14, plus Schedule 1-A line 37. All three values are published in the package. Form 1040 line 11b (page_2.field_1, adjusted_gross_income) is copied, Form 1040 line 14 (page_2.field_13, total_deductions) is calculated, and Schedule 1-A line 37 is the enhanced deduction for seniors. The field is mapped as input/user_entry and its rule asks the taxpayer through a fact() call, so it never reads those values. It should be a calculated output."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_2.field_13",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_2.field_13\",\"line_id\":\"20\",\"label\":\"Individuals: Enter the total of Form 1040, 1040-SR, or 1040-NR, line 16, and Schedule 2 (Form 1040), line 1z. Estates and trusts: See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"total_us_tax_before_credits\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Individuals: Enter the total of Form 1040, 1040-SR, or 1040-NR, line 16, and Schedule 2 (Form 1040),\",\"line 1z. Estates and trusts: See instructions .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 1116 line 20 prints: 'Individuals: Enter the total of Form 1040, 1040-SR, or 1040-NR, line 16, and Schedule 2 (Form 1040), line 1z.' Both source values exist in the package. Form 1040 page 2 line 16 is 'Tax (see instructions)'. Schedule 2 line 1z, 'Add lines 1a through 1y', is mapped as a calculated output with semantic_id total_additions_to_tax. The i1116 line 20 instructions (page 25) define the amount as this total 'less any tax included on line 16 from Form 4972'. They also allow an increase or decrease for tax from Form 8978, line 14, that is not already included, with a floor of zero ('If, after your adjustment, the amount of your tax is zero or less, enter -0-'). For category g (lump-sum distributions), the amount comes from line 5 of the Worksheet for Lump-Sum Distributions instead. The current rule asks the taxpayer for the whole total. The amount should be computed from the published Form 1040 line 16 and Schedule 2 line 1z values."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_23\",\"line_id\":\"3a\",\"label\":\"Certain itemized deductions or standard deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_itemized_deductions_or_standard_deduction.foreign_country_a\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_a\",\"evidence\":[\"3\",\"a\",\"Certain itemized deductions or standard deduction\",\"(see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The line 3a instructions say: if you don't itemize deductions, enter your standard deduction on line 3a. That amount is already computed on Form 1040/1040-SR line 12e and published as 'standard_deduction_or_itemized_deductions'. The rules for columns A, B and C (field_23, field_24, field_25) ask a free-form fact instead. The answer can contradict the computed standard deduction, which changes lines 3c, 3g, 6, 7 and therefore the limitation on lines 19 and 21. For itemizers, line 3a holds only selected Schedule A items: medical expenses (line 4), general sales taxes, real estate taxes and personal property taxes. Only those still need to be asked."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_24\",\"line_id\":\"3a\",\"label\":\"Certain itemized deductions or standard deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_itemized_deductions_or_standard_deduction.foreign_country_b\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_b\",\"evidence\":[\"3\",\"a\",\"Certain itemized deductions or standard deduction\",\"(see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The line 3a instructions say: if you don't itemize deductions, enter your standard deduction on line 3a. That amount is already computed on Form 1040/1040-SR line 12e and published as 'standard_deduction_or_itemized_deductions'. The rules for columns A, B and C (field_23, field_24, field_25) ask a free-form fact instead. The answer can contradict the computed standard deduction, which changes lines 3c, 3g, 6, 7 and therefore the limitation on lines 19 and 21. For itemizers, line 3a holds only selected Schedule A items: medical expenses (line 4), general sales taxes, real estate taxes and personal property taxes. Only those still need to be asked."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_25",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_25\",\"line_id\":\"3a\",\"label\":\"Certain itemized deductions or standard deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_itemized_deductions_or_standard_deduction.foreign_country_c\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"foreign_country_c\",\"evidence\":[\"3\",\"a\",\"Certain itemized deductions or standard deduction\",\"(see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The line 3a instructions say: if you don't itemize deductions, enter your standard deduction on line 3a. That amount is already computed on Form 1040/1040-SR line 12e and published as 'standard_deduction_or_itemized_deductions'. The rules for columns A, B and C (field_23, field_24, field_25) ask a free-form fact instead. The answer can contradict the computed standard deduction, which changes lines 3c, 3g, 6, 7 and therefore the limitation on lines 19 and 21. For itemizers, line 3a holds only selected Schedule A items: medical expenses (line 4), general sales taxes, real estate taxes and personal property taxes. Only those still need to be asked."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_60",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_60\",\"line_id\":\"A\",\"label\":\"(l) Date paid or accrued\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"foreign_taxes_paid_or_accrued_date.country_a\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"country_a\",\"evidence\":[\"A\",\"(l) Date paid\",\"or accrued\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Form 1116 instructions for Part II explicitly instruct taxpayers whose passive foreign taxes are reported in U.S. dollars on Form 1099-DIV, Form 1099-INT, or a similar statement to enter '1099 taxes' in column (l), and taxpayers claiming previously suspended section 909 taxes to enter '909 taxes' in column (l) instead of a date. Mapping fields 60, 70, and 80 (rows A, B, and C, column (l)) with value_type 'date' prevents taxpayers from entering these required text entries."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_70",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_70\",\"line_id\":\"B\",\"label\":\"(l) Date paid or accrued\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"foreign_taxes_paid_or_accrued_date.country_b\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"country_b\",\"evidence\":[\"(l) Date paid\",\"or accrued\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Form 1116 instructions for Part II explicitly instruct taxpayers whose passive foreign taxes are reported in U.S. dollars on Form 1099-DIV, Form 1099-INT, or a similar statement to enter '1099 taxes' in column (l), and taxpayers claiming previously suspended section 909 taxes to enter '909 taxes' in column (l) instead of a date. Mapping fields 60, 70, and 80 (rows A, B, and C, column (l)) with value_type 'date' prevents taxpayers from entering these required text entries."
+    },
+    {
+      "field_id": "federal.source_documents.f1116.page_1.field_80",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1116.page_1.field_80\",\"line_id\":\"C\",\"label\":\"(l) Date paid or accrued\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"foreign_taxes_paid_or_accrued_date.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(l) Date paid or accrued\",\"C\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Form 1116 instructions for Part II explicitly instruct taxpayers whose passive foreign taxes are reported in U.S. dollars on Form 1099-DIV, Form 1099-INT, or a similar statement to enter '1099 taxes' in column (l), and taxpayers claiming previously suspended section 909 taxes to enter '909 taxes' in column (l) instead of a date. Mapping fields 60, 70, and 80 (rows A, B, and C, column (l)) with value_type 'date' prevents taxpayers from entering these required text entries."
+    }
+  ]
+}

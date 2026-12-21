@@ -1,0 +1,1570 @@
+{
+  "form_id": "federal.schedulef",
+  "document_id": "federal.source_documents.f1040sf",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_1",
+          "line_id": null,
+          "label": "Name of proprietor",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "proprietor_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name of proprietor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number (SSN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "proprietor_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number (SSN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_3",
+          "line_id": "A",
+          "label": "A Principal crop or activity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_crop_or_activity",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "A Principal crop or activity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_4",
+          "line_id": "B",
+          "label": "B Enter code from Part IV",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "principal_agricultural_activity_code",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "B Enter code from Part IV"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_5",
+          "line_id": "C",
+          "label": "Cash",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal.schedulef.accounting_method",
+          "binding": "choice_option",
+          "group_id": "federal.schedulef.accounting_method",
+          "option": "cash",
+          "component": null,
+          "evidence": [
+            "C Accounting method:",
+            "Cash"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_6",
+          "line_id": "C",
+          "label": "Accrual",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal.schedulef.accounting_method",
+          "binding": "choice_option",
+          "group_id": "federal.schedulef.accounting_method",
+          "option": "accrual",
+          "component": null,
+          "evidence": [
+            "C Accounting method:",
+            "Accrual"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_7",
+          "line_id": "D",
+          "label": "D Employer ID number (EIN) (see instr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_id_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "D Employer ID number (EIN) (see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_8",
+          "line_id": "E",
+          "label": "Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "material_participation",
+          "binding": "choice_option",
+          "group_id": "material_participation",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "E Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on passive losses",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_9",
+          "line_id": "E",
+          "label": "No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "material_participation",
+          "binding": "choice_option",
+          "group_id": "material_participation",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "E Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on passive losses",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_10",
+          "line_id": "F",
+          "label": "F Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "require_1099_filing",
+          "binding": "choice_option",
+          "group_id": "require_1099_filing",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "F Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_11",
+          "line_id": "F",
+          "label": "F Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "require_1099_filing",
+          "binding": "choice_option",
+          "group_id": "require_1099_filing",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "F Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_12",
+          "line_id": "G",
+          "label": "G If “Yes,” did you or will you file required Form(s) 1099? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_or_will_file_1099",
+          "binding": "choice_option",
+          "group_id": "filed_or_will_file_1099",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "G If “Yes,” did you or will you file required Form(s) 1099?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_13",
+          "line_id": "G",
+          "label": "G If “Yes,” did you or will you file required Form(s) 1099? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_or_will_file_1099",
+          "binding": "choice_option",
+          "group_id": "filed_or_will_file_1099",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "G If “Yes,” did you or will you file required Form(s) 1099?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_14",
+          "line_id": "1a",
+          "label": "1a Sales of purchased livestock and other resale items (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "sales_purchased_livestock_resale_items",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1a",
+            "Sales of purchased livestock and other resale items (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_15",
+          "line_id": "1b",
+          "label": "b Cost or other basis of purchased livestock or other items reported on line 1a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_basis_purchased_livestock_resale_items",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Cost or other basis of purchased livestock or other items reported on line 1a",
+            "1b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_16",
+          "line_id": "1c",
+          "label": "c Subtract line 1b from line 1a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_profit_purchased_livestock_resale_items",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Subtract line 1b from line 1a .",
+            "1c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_17",
+          "line_id": "2",
+          "label": "2 Sales of livestock, produce, grains, and other products you raised",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "sales_raised_livestock_produce_grains_products",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Sales of livestock, produce, grains, and other products you raised"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_18",
+          "line_id": "3a",
+          "label": "3a Cooperative distributions (Form(s) 1099-PATR)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cooperative_distributions_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3a",
+            "Cooperative distributions (Form(s) 1099-PATR)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_19",
+          "line_id": "3b",
+          "label": "3b Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cooperative_distributions_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3b",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_20",
+          "line_id": "4a",
+          "label": "4a Agricultural program payments (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "agricultural_program_payments_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4a",
+            "Agricultural program payments (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_21",
+          "line_id": "4b",
+          "label": "4b Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "agricultural_program_payments_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4b",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_22",
+          "line_id": "5a",
+          "label": "5a Commodity Credit Corporation (CCC) loans reported under election",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ccc_loans_reported_under_election",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5a",
+            "Commodity Credit Corporation (CCC) loans reported under election"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_23",
+          "line_id": "5b",
+          "label": "b CCC loans forfeited",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ccc_loans_forfeited_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "CCC loans forfeited",
+            "5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_24",
+          "line_id": "5c",
+          "label": "5c Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ccc_loans_forfeited_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5c",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_25",
+          "line_id": "6a",
+          "label": "6 Crop insurance proceeds and federal crop disaster payments (see instructions): a Amount received in 2025",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "crop_insurance_proceeds_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Crop insurance proceeds and federal crop disaster payments (see instructions):",
+            "a",
+            "Amount received in 2025",
+            "6a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_26",
+          "line_id": "6b",
+          "label": "6b Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "crop_insurance_proceeds_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6b",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_27",
+          "line_id": "6c",
+          "label": "c If election to defer to 2026 is attached, check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "election_to_defer_crop_insurance_proceeds_attached",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "If election to defer to 2026 is attached, check here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_28",
+          "line_id": "6d",
+          "label": "6d Amount deferred from 2024",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "crop_insurance_proceeds_deferred_from_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6d",
+            "Amount deferred from 2024"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_29",
+          "line_id": "7",
+          "label": "7 Custom hire (machine work) income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "custom_hire_machine_work_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Custom hire (machine work) income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_30",
+          "line_id": "8",
+          "label": "8 Other income, including federal and state gasoline or fuel tax credit or refund (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Other income, including federal and state gasoline or fuel tax credit or refund (see instructions) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_31",
+          "line_id": "9",
+          "label": "9 Gross income. Add amounts in the right column (lines 1c, 2, 3b, 4b, 5a, 5c, 6b, 6d, 7, and 8). If you use the accrual method, enter the amount from Part III, line 50. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_farm_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Gross income. Add amounts in the right column (lines 1c, 2, 3b, 4b, 5a, 5c, 6b, 6d, 7, and 8). If you use the",
+            "accrual method, enter the amount from Part III, line 50. See instructions ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_32",
+          "line_id": "10",
+          "label": "10 Car and truck expenses (see instructions). Also attach Form 4562",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "car_and_truck_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Car",
+            "and",
+            "truck",
+            "expenses",
+            "(see",
+            "instructions). Also attach Form 4562"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_33",
+          "line_id": "11",
+          "label": "11 Chemicals",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "chemicals_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Chemicals ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_34",
+          "line_id": "12",
+          "label": "12 Conservation expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "conservation_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Conservation expenses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_35",
+          "line_id": "13",
+          "label": "13 Custom hire (machine work)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "custom_hire_machine_work_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Custom hire (machine work) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_36",
+          "line_id": "14",
+          "label": "14 Depreciation and section 179 expense (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_and_section_179_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Depreciation and section 179 expense",
+            "(see instructions) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_37",
+          "line_id": "15",
+          "label": "15 Employee benefit programs other than on line 23",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "employee_benefit_programs_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Employee benefit programs other than",
+            "on line 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_38",
+          "line_id": "16",
+          "label": "16 Feed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "feed_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Feed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_39",
+          "line_id": "17",
+          "label": "17 Fertilizers and lime",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "fertilizers_and_lime_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Fertilizers and lime"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_40",
+          "line_id": "18",
+          "label": "18 Freight and trucking",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "freight_and_trucking_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Freight and trucking .",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_41",
+          "line_id": "19",
+          "label": "19 Gasoline, fuel, and oil",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gasoline_fuel_and_oil_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Gasoline, fuel, and oil .",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_42",
+          "line_id": "20",
+          "label": "20 Insurance (other than health)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_other_than_health_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Insurance (other than health)",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_43",
+          "line_id": "21a",
+          "label": "21 Interest (see instructions): a Mortgage (paid to banks, etc.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_mortgage_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Interest (see instructions):",
+            "a",
+            "Mortgage (paid to banks, etc.) .",
+            "21a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_44",
+          "line_id": "21b",
+          "label": "21 Interest (see instructions): b Other",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_other_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Other",
+            "21b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_45",
+          "line_id": "22",
+          "label": "22 Labor hired (less employment credits)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "labor_hired_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Labor hired (less employment credits)",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_46",
+          "line_id": "23",
+          "label": "23 Pension and profit-sharing plans",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pension_and_profit_sharing_plans_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Pension and profit-sharing plans .",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_47",
+          "line_id": "24a",
+          "label": "24 Rent or lease (see instructions): a Vehicles, machinery, equipment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_or_lease_vehicles_machinery_equipment_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "Rent or lease (see instructions):",
+            "a",
+            "Vehicles, machinery, equipment .",
+            "24a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_48",
+          "line_id": "24b",
+          "label": "24 Rent or lease (see instructions): b Other (land, animals, etc.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_or_lease_other_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Other (land, animals, etc.) .",
+            "24b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_49",
+          "line_id": "25",
+          "label": "25 Repairs and maintenance",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_and_maintenance_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Repairs and maintenance .",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_50",
+          "line_id": "26",
+          "label": "26 Seeds and plants",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "seeds_and_plants_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Seeds and plants"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_51",
+          "line_id": "27",
+          "label": "27 Storage and warehousing",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "storage_and_warehousing_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27",
+            "Storage and warehousing"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_52",
+          "line_id": "28",
+          "label": "28 Supplies",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Supplies"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_53",
+          "line_id": "29",
+          "label": "29 Taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_54",
+          "line_id": "30",
+          "label": "30 Utilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "Utilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_55",
+          "line_id": "31",
+          "label": "31 Veterinary, breeding, and medicine",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "veterinary_breeding_and_medicine_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Veterinary, breeding, and medicine"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_56",
+          "line_id": "32a",
+          "label": "32 Other expenses (specify): a",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.other_expense_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_a",
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_57",
+          "line_id": "32a",
+          "label": "32a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.other_expense_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_a",
+          "evidence": [
+            "32a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_58",
+          "line_id": "32b",
+          "label": "32 Other expenses (specify): b",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.other_expense_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_b",
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_59",
+          "line_id": "32b",
+          "label": "32b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.other_expense_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_b",
+          "evidence": [
+            "32b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_60",
+          "line_id": "32c",
+          "label": "32 Other expenses (specify): c",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_61",
+          "line_id": "32c",
+          "label": "32c",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_62",
+          "line_id": "32d",
+          "label": "32 Other expenses (specify): d",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_63",
+          "line_id": "32d",
+          "label": "32d",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_64",
+          "line_id": "32e",
+          "label": "32 Other expenses (specify): e",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_65",
+          "line_id": "32e",
+          "label": "32e",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_66",
+          "line_id": "32f",
+          "label": "32 Other expenses (specify): f",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_description.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Other expenses (specify):",
+            "f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_67",
+          "line_id": "32f",
+          "label": "32f",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_68",
+          "line_id": "33",
+          "label": "33 Total expenses. Add lines 10 through 32f. If line 32f is negative, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Total expenses. Add lines 10 through 32f. If line 32f is negative, see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_69",
+          "line_id": "34",
+          "label": "34 Net farm profit or (loss). Subtract line 33 from line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_farm_profit_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34",
+            "Net farm profit or (loss). Subtract line 33 from line 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_70",
+          "line_id": "36a",
+          "label": "36a All investment is at risk.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "investment_at_risk",
+          "binding": "choice_option",
+          "group_id": "investment_at_risk",
+          "option": "all_at_risk",
+          "component": null,
+          "evidence": [
+            "36",
+            "Check the box that describes your investment in this activity and see instructions for where to report your loss:",
+            "a",
+            "All investment is at risk."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_1.field_71",
+          "line_id": "36b",
+          "label": "36b Some investment is not at risk.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "investment_at_risk",
+          "binding": "choice_option",
+          "group_id": "investment_at_risk",
+          "option": "some_not_at_risk",
+          "component": null,
+          "evidence": [
+            "36",
+            "Check the box that describes your investment in this activity and see instructions for where to report your loss:",
+            "b",
+            "Some investment is not at risk."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_1",
+          "line_id": "37",
+          "label": "37 Sales of livestock, produce, grains, and other products (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_sales_livestock_produce_grains_products",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37",
+            "Sales of livestock, produce, grains, and other products (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_2",
+          "line_id": "38a",
+          "label": "38a Cooperative distributions (Form(s) 1099-PATR)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_cooperative_distributions_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38a",
+            "Cooperative distributions (Form(s) 1099-PATR)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_3",
+          "line_id": "38b",
+          "label": "38b Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_cooperative_distributions_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38b",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_4",
+          "line_id": "39a",
+          "label": "39a Agricultural program payments",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_agricultural_program_payments_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39a",
+            "Agricultural program payments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_5",
+          "line_id": "39b",
+          "label": "39b Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_agricultural_program_payments_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39b",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_6",
+          "line_id": "40a",
+          "label": "40 Commodity Credit Corporation (CCC) loans: a CCC loans reported under election",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_ccc_loans_reported_under_election",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "Commodity Credit Corporation (CCC) loans:",
+            "a",
+            "CCC loans reported under election",
+            "40a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_7",
+          "line_id": "40b",
+          "label": "b CCC loans forfeited",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_ccc_loans_forfeited_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "CCC loans forfeited",
+            "40b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_8",
+          "line_id": "40c",
+          "label": "40c Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_ccc_loans_forfeited_taxable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40c",
+            "Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_9",
+          "line_id": "41",
+          "label": "41 Crop insurance proceeds",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_crop_insurance_proceeds",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41",
+            "Crop insurance proceeds"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_10",
+          "line_id": "42",
+          "label": "42 Custom hire (machine work) income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_custom_hire_machine_work_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "42",
+            "Custom hire (machine work) income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_11",
+          "line_id": "43",
+          "label": "43 Other income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_other_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "43",
+            "Other income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_12",
+          "line_id": "44",
+          "label": "44 Add amounts in the right column for lines 37 through 43 (lines 37, 38b, 39b, 40a, 40c, 41, 42, and 43)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "accrual_income_subtotal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Add amounts in the right column for lines 37 through 43 (lines 37, 38b, 39b, 40a, 40c, 41, 42, and 43)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_13",
+          "line_id": "45",
+          "label": "45 Inventory of livestock, produce, grains, and other products at beginning of the year. Do not include sales reported on Form 4797",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_beginning_inventory",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "45",
+            "Inventory of livestock, produce, grains, and other products at beginning of the year. Do",
+            "not include sales reported on Form 4797"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_14",
+          "line_id": "46",
+          "label": "46 Cost of livestock, produce, grains, and other products purchased during the year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_cost_purchased_livestock_produce_during_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "46",
+            "Cost of livestock, produce, grains, and other products purchased during the year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_15",
+          "line_id": "47",
+          "label": "47 Add lines 45 and 46",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "accrual_cost_of_goods_available_for_sale",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "47",
+            "Add lines 45 and 46"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_16",
+          "line_id": "48",
+          "label": "48 Inventory of livestock, produce, grains, and other products at end of year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "accrual_ending_inventory",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "48",
+            "Inventory of livestock, produce, grains, and other products at end of year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_17",
+          "line_id": "49",
+          "label": "49 Cost of livestock, produce, grains, and other products sold. Subtract line 48 from line 47*",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "accrual_cost_of_goods_sold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "49",
+            "Cost of livestock, produce, grains, and other products sold. Subtract line 48 from line 47*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sf.page_2.field_18",
+          "line_id": "50",
+          "label": "50 Gross income. Subtract line 49 from line 44. Enter the result here and on Part I, line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "accrual_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "50",
+            "Gross income. Subtract line 49 from line 44. Enter the result here and on Part I, line 9"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040sf.page_1.field_31",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sf.page_1.field_31\",\"line_id\":\"9\",\"label\":\"9 Gross income. Add amounts in the right column (lines 1c, 2, 3b, 4b, 5a, 5c, 6b, 6d, 7, and 8). If you use the accrual method, enter the amount from Part III, line 50. See instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gross_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9\",\"Gross income. Add amounts in the right column (lines 1c, 2, 3b, 4b, 5a, 5c, 6b, 6d, 7, and 8). If you use the\",\"accrual method, enter the amount from Part III, line 50. See instructions .\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'gross_income'"
+    }
+  ]
+}

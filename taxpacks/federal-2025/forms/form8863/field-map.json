@@ -1,0 +1,1450 @@
+{
+  "form_id": "federal.form8863",
+  "document_id": "federal.source_documents.f8863",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.part_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "part_1",
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_3",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.part_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "part_2",
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_4",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.part_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "part_3",
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_5",
+          "line_id": "1",
+          "label": "After completing Part III for each student, enter the total of all amounts from all Parts III, line 30",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "refundable_american_opportunity_credit_student_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "After completing Part III for each student, enter the total of all amounts from all Parts III, line 30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_6",
+          "line_id": "2",
+          "label": "Enter $180,000 if married filing jointly; or $90,000 if single, head of household, or qualifying surviving spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_phaseout_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $180,000 if married filing jointly; or $90,000 if single, head of household,",
+            "or qualifying surviving spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_7",
+          "line_id": "3",
+          "label": "Enter the amount from Form 1040 or 1040-SR, line 11b. But if you’re filing Form 2555 or 4563, or you’re excluding income from Puerto Rico, see Pub. 970 for the amount to enter instead",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Form 1040 or 1040-SR, line 11b. But if you’re filing",
+            "Form 2555 or 4563, or you’re excluding income from Puerto Rico, see Pub.",
+            "970 for the amount to enter instead"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_8",
+          "line_id": "4",
+          "label": "Subtract line 3 from line 2. If zero or less, stop; you can’t take any education credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_income_limit_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 3 from line 2. If zero or less, stop; you can’t take any education",
+            "credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_9",
+          "line_id": "5",
+          "label": "Enter $20,000 if married filing jointly; or $10,000 if single, head of household, or qualifying surviving spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_phaseout_range",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $20,000 if married filing jointly; or $10,000 if single, head of household,",
+            "or qualifying surviving spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_10",
+          "line_id": "6",
+          "label": "If line 4 is: • Equal to or more than line 5, enter 1.000 on line 6; or • Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least three places).",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_phaseout_multiplier_integer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "If line 4 is:",
+            "• Equal to or more than line 5, enter 1.000 on line 6; or",
+            "• Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least",
+            "three places)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_11",
+          "line_id": "6",
+          "label": "If line 4 is: • Equal to or more than line 5, enter 1.000 on line 6; or • Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least three places).",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_phaseout_multiplier_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "If line 4 is:",
+            "• Equal to or more than line 5, enter 1.000 on line 6; or",
+            "• Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least",
+            "three places)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_12",
+          "line_id": "7",
+          "label": "Caution: If you were under age 24 at the end of the year and meet the conditions described in the instructions, you can’t take the refundable American opportunity credit; skip line 8, enter the amount from line 7 on line 9, and check this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "under_age_24_cannot_take_refundable_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 1 by line 6. Caution: If you were under age 24 at the end of the year and meet the",
+            "conditions described in the instructions, you can’t take the refundable American opportunity credit;",
+            "skip line 8, enter the amount from line 7 on line 9, and check this box ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_13",
+          "line_id": "7",
+          "label": "Multiply line 1 by line 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_tentative_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 1 by line 6. Caution: If you were under age 24 at the end of the year and meet the"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_14",
+          "line_id": "8",
+          "label": "Refundable American opportunity credit. Multiply line 7 by 40% (0.40). Enter the amount here and on Form 1040 or 1040-SR, line 29. Then go to line 9 below.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "refundable_american_opportunity_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Refundable American opportunity credit. Multiply line 7 by 40% (0.40). Enter the amount here and",
+            "on Form 1040 or 1040-SR, line 29. Then go to line 9 below."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_15",
+          "line_id": "9",
+          "label": "Subtract line 8 from line 7. Enter here and on line 2 of the Credit Limit Worksheet. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_remaining_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 8 from line 7. Enter here and on line 2 of the Credit Limit Worksheet. See instructions ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_16",
+          "line_id": "10",
+          "label": "After completing Part III for each student, enter the total of all amounts from all Parts III, line 31. If zero, skip lines 11 through 17, enter -0- on line 18, and go to line 19",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_student_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "After completing Part III for each student, enter the total of all amounts from all Parts III, line 31. If",
+            "zero, skip lines 11 through 17, enter -0- on line 18, and go to line 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_17",
+          "line_id": "11",
+          "label": "Enter the smaller of line 10 or $10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_qualifying_expenses_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 10 or $10,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_18",
+          "line_id": "12",
+          "label": "Multiply line 11 by 20% (0.20)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_tentative_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 11 by 20% (0.20) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_19",
+          "line_id": "13",
+          "label": "Enter $180,000 if married filing jointly; or $90,000 if single, head of household, or qualifying surviving spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_phaseout_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $180,000 if married filing jointly; or $90,000 if single, head of household,",
+            "or qualifying surviving spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_20",
+          "line_id": "14",
+          "label": "Enter the amount from Form 1040 or 1040-SR, line 11b. But if you’re filing Form 2555 or 4563, or you’re excluding income from Puerto Rico, see Pub. 970 for the amount to enter instead",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Form 1040 or 1040-SR, line 11b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_21",
+          "line_id": "15",
+          "label": "Subtract line 14 from line 13. If zero or less, skip lines 16 and 17, enter -0- on line 18, and go to line 19",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_income_limit_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 14 from line 13. If zero or less, skip lines 16 and 17, enter -0- on line 18, and go to line 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_22",
+          "line_id": "16",
+          "label": "Enter $20,000 if married filing jointly; or $10,000 if single, head of household, or qualifying surviving spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_phaseout_range",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter $20,000 if married filing jointly; or $10,000 if single, head of household, or qualifying surviving spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_23",
+          "line_id": "17",
+          "label": "If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_phaseout_multiplier_integer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_24",
+          "line_id": "17",
+          "label": "If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_phaseout_multiplier_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_25",
+          "line_id": "18",
+          "label": "Multiply line 12 by line 17. Enter here and on line 1 of the Credit Limit Worksheet. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lifetime_learning_credit_tentative_amount_after_phaseout",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 12 by line 17. Enter here and on line 1 of the Credit Limit Worksheet. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_1.field_26",
+          "line_id": "19",
+          "label": "Nonrefundable education credits. Enter the amount from line 7 of the Credit Limit Worksheet (see instructions) here and on Schedule 3 (Form 1040), line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonrefundable_education_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Nonrefundable education credits. Enter the amount from line 7 of the Credit Limit Worksheet (see instructions) here and on Schedule 3 (Form 1040), line 3"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_3",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_4",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_5",
+          "line_id": "20",
+          "label": "Student name (as shown on page 1 of your tax return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Student name (as shown on page 1 of your tax return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_6",
+          "line_id": "21",
+          "label": "Student social security number (as shown on page 1 of your tax return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Student social security number (as shown on page 1 of",
+            "your tax return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_7",
+          "line_id": "21",
+          "label": "Student social security number (as shown on page 1 of your tax return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Student social security number (as shown on page 1 of",
+            "your tax return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_8",
+          "line_id": "21",
+          "label": "Student social security number (as shown on page 1 of your tax return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Student social security number (as shown on page 1 of",
+            "your tax return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_9",
+          "line_id": "22a",
+          "label": "Name of first educational institution",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Educational institution information (see instructions)",
+            "a Name of first educational institution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_10",
+          "line_id": "22a(1)",
+          "label": "(1) Address. Number and street (or P.O. box). City, town or post office, state, and ZIP code. If a foreign address, see instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(1) Address. Number and street (or P.O. box). City, town or",
+            "post office, state, and ZIP code. If a foreign address, see",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_11",
+          "line_id": "22a(2)",
+          "label": "(2) Did the student receive Form 1098-T from this institution for 2025? Yes",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "first_educational_institution_received_form_1098t_current_year",
+          "binding": "choice_option",
+          "group_id": "first_educational_institution_received_form_1098t_current_year",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "(2) Did the student receive Form 1098-T",
+            "from this institution for 2025?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_12",
+          "line_id": "22a(2)",
+          "label": "(2) Did the student receive Form 1098-T from this institution for 2025? No",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "first_educational_institution_received_form_1098t_current_year",
+          "binding": "choice_option",
+          "group_id": "first_educational_institution_received_form_1098t_current_year",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "(2) Did the student receive Form 1098-T",
+            "from this institution for 2025?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_13",
+          "line_id": "22a(3)",
+          "label": "(3) Did the student receive Form 1098-T from this institution for 2024 with box 7 checked? Yes",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "first_educational_institution_received_form_1098t_prior_year_box_7",
+          "binding": "choice_option",
+          "group_id": "first_educational_institution_received_form_1098t_prior_year_box_7",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "(3) Did the student receive Form 1098-T",
+            "from this institution for 2024 with box",
+            "7 checked?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_14",
+          "line_id": "22a(3)",
+          "label": "(3) Did the student receive Form 1098-T from this institution for 2024 with box 7 checked? No",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "first_educational_institution_received_form_1098t_prior_year_box_7",
+          "binding": "choice_option",
+          "group_id": "first_educational_institution_received_form_1098t_prior_year_box_7",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "(3) Did the student receive Form 1098-T",
+            "from this institution for 2024 with box",
+            "7 checked?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_15",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_1",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_16",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_2",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_17",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_3",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_18",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_4",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_19",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_5",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_20",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_6",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_21",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_7",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_22",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_8",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_23",
+          "line_id": "22a(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_educational_institution_ein.digit_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "digit_9",
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_24",
+          "line_id": "22b",
+          "label": "b Name of second educational institution (if any)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Name of second educational institution (if any)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_25",
+          "line_id": "22b(1)",
+          "label": "(1) Address. Number and street (or P.O. box). City, town or post office, state, and ZIP code. If a foreign address, see instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(1) Address. Number and street (or P.O. box). City, town or",
+            "post office, state, and ZIP code. If a foreign address, see",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_26",
+          "line_id": "22b(2)",
+          "label": "(2) Did the student receive Form 1098-T from this institution for 2025? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "second_educational_institution_received_form_1098t_current_year",
+          "binding": "choice_option",
+          "group_id": "second_educational_institution_received_form_1098t_current_year",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "(2) Did the student receive Form 1098-T",
+            "from this institution for 2025?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_27",
+          "line_id": "22b(2)",
+          "label": "(2) Did the student receive Form 1098-T from this institution for 2025? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "second_educational_institution_received_form_1098t_current_year",
+          "binding": "choice_option",
+          "group_id": "second_educational_institution_received_form_1098t_current_year",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "(2) Did the student receive Form 1098-T",
+            "from this institution for 2025?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_28",
+          "line_id": "22b(3)",
+          "label": "(3) Did the student receive Form 1098-T from this institution for 2024 with box 7 checked? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "second_educational_institution_received_form_1098t_prior_year_box_7",
+          "binding": "choice_option",
+          "group_id": "second_educational_institution_received_form_1098t_prior_year_box_7",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "(3) Did the student receive Form 1098-T",
+            "from this institution for 2024 with box",
+            "7 checked?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_29",
+          "line_id": "22b(3)",
+          "label": "(3) Did the student receive Form 1098-T from this institution for 2024 with box 7 checked? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "second_educational_institution_received_form_1098t_prior_year_box_7",
+          "binding": "choice_option",
+          "group_id": "second_educational_institution_received_form_1098t_prior_year_box_7",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "(3) Did the student receive Form 1098-T",
+            "from this institution for 2024 with box",
+            "7 checked?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_30",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_31",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_32",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_33",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_34",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_35",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_36",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_37",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_38",
+          "line_id": "22b(4)",
+          "label": "(4) Enter the institution’s employer identification number (EIN) if you’re claiming the American opportunity credit or if you checked “Yes” in (2) or (3). You can get the EIN from Form 1098-T or from the institution.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "second_educational_institution_ein.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(4)",
+            "Enter the institution’s employer identification number (EIN)",
+            "if you’re claiming the American opportunity credit or if you",
+            "checked “Yes” in (2) or (3). You can get the EIN from Form",
+            "1098-T or from the institution."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_39",
+          "line_id": "23",
+          "label": "Has the American opportunity credit been claimed for this student for any 4 prior tax years? Yes—Stop! Go to line 31 for this student.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "american_opportunity_credit_claimed_4_prior_years",
+          "binding": "choice_option",
+          "group_id": "american_opportunity_credit_claimed_4_prior_years",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "23",
+            "Has the American opportunity credit been claimed for this student for any 4 prior tax years?",
+            "Yes—Stop!",
+            "Go to line 31 for this student."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_40",
+          "line_id": "23",
+          "label": "Has the American opportunity credit been claimed for this student for any 4 prior tax years? No—Go to line 24.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "american_opportunity_credit_claimed_4_prior_years",
+          "binding": "choice_option",
+          "group_id": "american_opportunity_credit_claimed_4_prior_years",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "23",
+            "Has the American opportunity credit been claimed for this student for any 4 prior tax years?",
+            "No—Go to line 24."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_41",
+          "line_id": "24",
+          "label": "Was the student enrolled at least half-time for at least one academic period that began or is treated as having begun in 2025 at an eligible educational institution in a program leading toward a postsecondary degree, certificate, or other recognized postsecondary educational credential? See instructions. Yes—Go to line 25.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_enrolled_at_least_half_time",
+          "binding": "choice_option",
+          "group_id": "student_enrolled_at_least_half_time",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "24",
+            "Was the student enrolled at least half-time for at least one academic period that began or is treated as having begun in 2025 at an eligible educational institution in a program leading toward a postsecondary degree, certificate, or other recognized postsecondary educational credential?",
+            "See instructions.",
+            "Yes—Go to line 25."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_42",
+          "line_id": "24",
+          "label": "Was the student enrolled at least half-time for at least one academic period that began or is treated as having begun in 2025 at an eligible educational institution in a program leading toward a postsecondary degree, certificate, or other recognized postsecondary educational credential? See instructions. No—Stop! Go to line 31 for this student.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_enrolled_at_least_half_time",
+          "binding": "choice_option",
+          "group_id": "student_enrolled_at_least_half_time",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "24",
+            "Was the student enrolled at least half-time for at least one academic period that began or is treated as having begun in 2025 at an eligible educational institution in a program leading toward a postsecondary degree, certificate, or other recognized postsecondary educational credential?",
+            "See instructions.",
+            "No—Stop! Go to line 31 for this student."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_43",
+          "line_id": "25",
+          "label": "Did the student complete the first 4 years of postsecondary education before 2025? See instructions. Yes—Stop! Go to line 31 for this student.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_completed_first_4_years_postsecondary_education",
+          "binding": "choice_option",
+          "group_id": "student_completed_first_4_years_postsecondary_education",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "25",
+            "Did the student complete the first 4 years of postsecondary education before 2025?",
+            "See instructions.",
+            "Yes—Stop!",
+            "Go to line 31 for this student."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_44",
+          "line_id": "25",
+          "label": "Did the student complete the first 4 years of postsecondary education before 2025? See instructions. No—Go to line 26.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_completed_first_4_years_postsecondary_education",
+          "binding": "choice_option",
+          "group_id": "student_completed_first_4_years_postsecondary_education",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "25",
+            "Did the student complete the first 4 years of postsecondary education before 2025?",
+            "See instructions.",
+            "No—Go to line 26."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_45",
+          "line_id": "26",
+          "label": "Was the student convicted, before the end of 2025, of a felony for possession or distribution of a controlled substance? Yes—Stop! Go to line 31 for this student.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_felony_drug_conviction",
+          "binding": "choice_option",
+          "group_id": "student_felony_drug_conviction",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "26",
+            "Was the student convicted, before the end of 2025, of a felony for possession or distribution of a controlled substance?",
+            "Yes—Stop!",
+            "Go to line 31 for this student."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_46",
+          "line_id": "26",
+          "label": "Was the student convicted, before the end of 2025, of a felony for possession or distribution of a controlled substance? No—Complete lines 27 through 30 for this student.",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "student_felony_drug_conviction",
+          "binding": "choice_option",
+          "group_id": "student_felony_drug_conviction",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "26",
+            "Was the student convicted, before the end of 2025, of a felony for possession or distribution of a controlled substance?",
+            "No—Complete lines 27 through 30 for this student."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_47",
+          "line_id": "27",
+          "label": "Adjusted qualified education expenses (see instructions). Don’t enter more than $4,000",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "american_opportunity_credit_qualified_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27",
+            "Adjusted qualified education expenses (see instructions). Don’t enter more than $4,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_48",
+          "line_id": "28",
+          "label": "Subtract $2,000 from line 27. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_expenses_exceeding_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Subtract $2,000 from line 27. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_49",
+          "line_id": "29",
+          "label": "Multiply line 28 by 25% (0.25)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_percentage_of_expenses_exceeding_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Multiply line 28 by 25% (0.25)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_50",
+          "line_id": "30",
+          "label": "If line 28 is zero, enter the amount from line 27. Otherwise, add $2,000 to the amount on line 29 and enter the result. Skip line 31. Include the total of all amounts from all Parts III, line 30, on Part I, line 1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "american_opportunity_credit_student_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "If line 28 is zero, enter the amount from line 27. Otherwise, add $2,000 to the amount on line 29 and",
+            "enter the result. Skip line 31. Include the total of all amounts from all Parts III, line 30, on Part I, line 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8863.page_2.field_51",
+          "line_id": "31",
+          "label": "Adjusted qualified education expenses (see instructions). Include the total of all amounts from all Parts III, line 31, on Part II, line 10",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lifetime_learning_credit_qualified_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Adjusted qualified education expenses (see instructions). Include the total of all amounts from all",
+            "Parts III, line 31, on Part II, line 10"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_10",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_10\",\"line_id\":\"6\",\"label\":\"If line 4 is: • Equal to or more than line 5, enter 1.000 on line 6; or • Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"american_opportunity_credit_phaseout_multiplier\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"integer\",\"evidence\":[\"If line 4 is:\",\"• Equal to or more than line 5, enter 1.000 on line 6; or\",\"• Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least\",\"three places).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'american_opportunity_credit_phaseout_multiplier'"
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_11",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_11\",\"line_id\":\"6\",\"label\":\"If line 4 is: • Equal to or more than line 5, enter 1.000 on line 6; or • Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"american_opportunity_credit_phaseout_multiplier\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"If line 4 is:\",\"• Equal to or more than line 5, enter 1.000 on line 6; or\",\"• Less than line 5, divide line 4 by line 5. Enter the result as a decimal (rounded to at least\",\"three places).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'american_opportunity_credit_phaseout_multiplier'"
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_23",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_23\",\"line_id\":\"17\",\"label\":\"If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"lifetime_learning_credit_phaseout_multiplier\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If line 15 is:\",\"• Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or\",\"• Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lifetime_learning_credit_phaseout_multiplier'"
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_24",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_24\",\"line_id\":\"17\",\"label\":\"If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"lifetime_learning_credit_phaseout_multiplier\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If line 15 is:\",\"• Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or\",\"• Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lifetime_learning_credit_phaseout_multiplier'"
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_20\",\"line_id\":\"14\",\"label\":\"Enter the amount from Form 1040 or 1040-SR, line 11b. But if you’re filing Form 2555 or 4563, or you’re excluding income from Puerto Rico, see Pub. 970 for the amount to enter instead\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"lifetime_learning_credit_modified_adjusted_gross_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Form 1040 or 1040-SR, line 11b. But if you’re filing Form 2555 or 4563, or you’re excluding income from Puerto Rico, see Pub. 970 for the amount to enter instead\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 8863 line 14 says to enter the amount from Form 1040 or 1040-SR, line 11b. Form 1040 page 2 prints line 11b as 'Amount from line 11a (adjusted gross income)', and the package already publishes that value as 'adjusted_gross_income'. The field is mapped as a copy, but its semantic_id is 'lifetime_learning_credit_modified_adjusted_gross_income', which no package form publishes, so the rule falls back to asking the taxpayer. The copy should read the published adjusted_gross_income. Only the exception cases (Form 2555, Form 4563, or excluded Puerto Rico income, where Pub. 970 gives a different amount) need a taxpayer-supplied figure."
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_23\",\"line_id\":\"17\",\"label\":\"If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"lifetime_learning_credit_phaseout_multiplier_integer\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If line 15 is:\",\"• Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or\",\"• Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On Form 8863 page 1, Line 17 has two separate text widgets around a printed decimal point (`[field_23] . [field_24]`), identical to Line 6 (`[field_10] . [field_11]`). However, `page_1.field_23` and `page_1.field_24` are mapped as `value_type: rate` instead of `text`, and `llc_phaseout_multiplier_decimal_line_17` (`page_1.field_24`) returns `1` when `line_15 >= line_16` (or `val >= 1000`) and `val / 1000` (e.g., `0.5`) when `line_15 < line_16`. As a result, every Lifetime Learning Credit return below the phaseout threshold prints `1 . 1` instead of `1 . 000`, and returns inside the phaseout range print values such as `0 . 0.5` instead of `0 . 500`."
+    },
+    {
+      "field_id": "federal.source_documents.f8863.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8863.page_1.field_24\",\"line_id\":\"17\",\"label\":\"If line 15 is: • Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or • Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"lifetime_learning_credit_phaseout_multiplier_decimal\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If line 15 is:\",\"• Equal to or more than line 16, enter 1.000 on line 17 and go to line 18; or\",\"• Less than line 16, divide line 15 by line 16. Enter the result as a decimal (rounded to at least three places).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On Form 8863 page 1, Line 17 has two separate text widgets around a printed decimal point (`[field_23] . [field_24]`), identical to Line 6 (`[field_10] . [field_11]`). However, `page_1.field_23` and `page_1.field_24` are mapped as `value_type: rate` instead of `text`, and `llc_phaseout_multiplier_decimal_line_17` (`page_1.field_24`) returns `1` when `line_15 >= line_16` (or `val >= 1000`) and `val / 1000` (e.g., `0.5`) when `line_15 < line_16`. As a result, every Lifetime Learning Credit return below the phaseout threshold prints `1 . 1` instead of `1 . 000`, and returns inside the phaseout range print values such as `0 . 0.5` instead of `0 . 500`."
+    }
+  ]
+}

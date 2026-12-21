@@ -1,0 +1,465 @@
+{
+  "form_id": "federal.form8889",
+  "document_id": "federal.source_documents.f8889",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number of HSA beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hsa_beneficiary_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number of HSA beneficiary."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_3",
+          "line_id": "1",
+          "label": "Self-only",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "hdhp_coverage_type",
+          "binding": "choice_option",
+          "group_id": "hdhp_coverage_type",
+          "option": "self_only",
+          "component": null,
+          "evidence": [
+            "Self-only"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_4",
+          "line_id": "1",
+          "label": "Family",
+          "value_type": "boolean",
+          "mode": "choice",
+          "semantic_id": "hdhp_coverage_type",
+          "binding": "choice_option",
+          "group_id": "hdhp_coverage_type",
+          "option": "family",
+          "component": null,
+          "evidence": [
+            "Family"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_5",
+          "line_id": "2",
+          "label": "HSA contributions you made for 2025 (or those made on your behalf), including those made by the unextended due date of your tax return that were for 2025. Do not include employer contributions, contributions through a cafeteria plan, or rollovers. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hsa_contributions_made",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "HSA contributions you made for 2025 (or those made on your behalf), including those made by the",
+            "unextended due date of your tax return that were for 2025. Do not include employer contributions,",
+            "contributions through a cafeteria plan, or rollovers. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_6",
+          "line_id": "3",
+          "label": "If you were under age 55 at the end of 2025 and, on the first day of every month during 2025, you were, or were considered, an eligible individual with the same coverage, enter $4,300 ($8,550 for family coverage). All others, see the instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_contribution_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you were under age 55 at the end of 2025 and, on the first day of every month during 2025, you",
+            "were, or were considered, an eligible individual with the same coverage, enter $4,300 ($8,550 for",
+            "family coverage). All others, see the instructions for the amount to enter"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_7",
+          "line_id": "4",
+          "label": "Enter the amount you and your employer contributed to your Archer MSAs for 2025 from Form 8853, lines 1 and 2. If you or your spouse had family coverage under an HDHP at any time during 2025, also include any amount contributed to your spouse’s Archer MSAs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "archer_msa_contributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount you and your employer contributed to your Archer MSAs for 2025 from Form 8853,",
+            "lines 1 and 2. If you or your spouse had family coverage under an HDHP at any time during 2025, also",
+            "include any amount contributed to your spouse’s Archer MSAs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_8",
+          "line_id": "5",
+          "label": "Subtract line 4 from line 3. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_limitation_after_archer_msa",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 4 from line 3. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_9",
+          "line_id": "6",
+          "label": "Enter the amount from line 5. But if you and your spouse each have separate HSAs and had family coverage under an HDHP at any time during 2025, see the instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_limitation_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 5. But if you and your spouse each have separate HSAs and had family",
+            "coverage under an HDHP at any time during 2025, see the instructions for the amount to enter"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_10",
+          "line_id": "7",
+          "label": "If you were age 55 or older at the end of 2025, married, and you or your spouse had family coverage under an HDHP at any time during 2025, enter your additional contribution amount. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_additional_contribution_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you were age 55 or older at the end of 2025, married, and you or your spouse had family coverage",
+            "under an HDHP at any time during 2025, enter your additional contribution amount. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_11",
+          "line_id": "8",
+          "label": "Add lines 6 and 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_limitation_plus_additional_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 6 and 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_12",
+          "line_id": "9",
+          "label": "Employer contributions made to your HSAs for 2025",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hsa_employer_contributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Employer contributions made to your HSAs for 2025"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_13",
+          "line_id": "10",
+          "label": "Qualified HSA funding distributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_hsa_funding_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified HSA funding distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_14",
+          "line_id": "11",
+          "label": "Add lines 9 and 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_total_employer_and_funding_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 9 and 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_15",
+          "line_id": "12",
+          "label": "Subtract line 11 from line 8. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_limitation_after_employer_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 11 from line 8. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_16",
+          "line_id": "13",
+          "label": "HSA deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_deduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "HSA deduction (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_17",
+          "line_id": "14a",
+          "label": "Total distributions you received in 2025 from all HSAs (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hsa_total_distributions_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total distributions you received in 2025 from all HSAs (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_18",
+          "line_id": "14b",
+          "label": "Distributions included on line 14a that you rolled over to another HSA. Also include any excess contributions (and the earnings on those excess contributions) included on line 14a that were withdrawn by the due date of your return. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hsa_rollovers_and_excess_contributions_withdrawn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Distributions included on line 14a that you rolled over to another HSA. Also include any excess",
+            "contributions (and the earnings on those excess contributions) included on line 14a that were",
+            "withdrawn by the due date of your return. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_19",
+          "line_id": "14c",
+          "label": "Subtract line 14b from line 14a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_net_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 14b from line 14a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_20",
+          "line_id": "15",
+          "label": "Qualified medical expenses paid using HSA distributions (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hsa_qualified_medical_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified medical expenses paid using HSA distributions (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_21",
+          "line_id": "16",
+          "label": "Taxable HSA distributions. Subtract line 15 from line 14c. If zero or less, enter -0-. Also, include this amount in the total on Schedule 1 (Form 1040), Part I, line 8f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_taxable_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Taxable HSA distributions. Subtract line 15 from line 14c. If zero or less, enter -0-. Also, include this",
+            "amount in the total on Schedule 1 (Form 1040), Part I, line 8f",
+            "16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_22",
+          "line_id": "17a",
+          "label": "If any of the distributions included on line 16 meet any of the Exceptions to the Additional 20% Tax (see instructions), check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "hsa_distributions_exception_to_additional_tax_checkbox",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 a If any of the distributions included on line 16 meet any of the Exceptions to the Additional 20%",
+            "Tax (see instructions), check here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_23",
+          "line_id": "17b",
+          "label": "Additional 20% tax (see instructions). Enter 20% (0.20) of the distributions included on line 16 that are subject to the additional 20% tax. Also, include this amount in the total on Schedule 2 (Form 1040), Part II, line 17c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hsa_distributions_additional_tax_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Additional 20% tax (see instructions). Enter 20% (0.20) of the distributions included on line 16 that",
+            "are subject to the additional 20% tax. Also, include this amount in the total on Schedule 2 (Form",
+            "1040), Part II, line 17c",
+            "17b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_24",
+          "line_id": "18",
+          "label": "Last-month rule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "failure_to_maintain_hdhp_last_month_rule_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Last-month rule",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_25",
+          "line_id": "19",
+          "label": "Qualified HSA funding distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "failure_to_maintain_hdhp_qualified_hsa_funding_distribution_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified HSA funding distribution",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_26",
+          "line_id": "20",
+          "label": "Total income. Add lines 18 and 19. Include this amount on Schedule 1 (Form 1040), Part I, line 8f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "failure_to_maintain_hdhp_total_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total income. Add lines 18 and 19. Include this amount on Schedule 1 (Form 1040), Part I, line 8f",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8889.page_1.field_27",
+          "line_id": "21",
+          "label": "Additional tax. Multiply line 20 by 10% (0.10). Include this amount in the total on Schedule 2 (Form 1040), Part II, line 17d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "failure_to_maintain_hdhp_additional_tax_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Additional tax. Multiply line 20 by 10% (0.10). Include this amount in the total on Schedule 2 (Form",
+            "1040), Part II, line 17d",
+            "21"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

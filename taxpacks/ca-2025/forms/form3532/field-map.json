@@ -1,0 +1,490 @@
+{
+  "form_id": "ca.form3532",
+  "document_id": "ca.source_documents.2025_3532",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_2",
+          "line_id": null,
+          "label": "SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_3",
+          "line_id": "1f",
+          "label": "From:",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "hoh_marital_status_lived_with_spouse_period_start.period_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "evidence": [
+            "From:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_4",
+          "line_id": "1f",
+          "label": "To:",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "hoh_marital_status_lived_with_spouse_period_end.period_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "evidence": [
+            "To:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_5",
+          "line_id": "1f",
+          "label": "From:",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "hoh_marital_status_lived_with_spouse_period_start.period_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "evidence": [
+            "From:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_6",
+          "line_id": "1f",
+          "label": "To:",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "hoh_marital_status_lived_with_spouse_period_end.period_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "evidence": [
+            "To:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_7",
+          "line_id": "3",
+          "label": "First Name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hoh_qualifying_person_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "First Name."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_8",
+          "line_id": "3",
+          "label": "Last Name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hoh_qualifying_person_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Last Name."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_9",
+          "line_id": "3",
+          "label": "SSN.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hoh_qualifying_person_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_10",
+          "line_id": "3",
+          "label": "DOB (mm/dd/yyyy) If your qualifying person is age 19 or older in 2025, go to line 3a. If not, go to line 4..",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "hoh_qualifying_person_dob",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "DOB (mm/dd/yyyy) If your qualifying person is age 19 or older in 2025, go to line 3a. If not, go to line 4.."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_11",
+          "line_id": "3a",
+          "label": "Was your qualifying person a full time student under age 24 in 2025? Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "hoh_qualifying_person_student_under_24_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3a",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_12",
+          "line_id": "3a",
+          "label": "Was your qualifying person a full time student under age 24 in 2025? No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "hoh_qualifying_person_student_under_24_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3a",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_13",
+          "line_id": "3b",
+          "label": "Was your qualifying person permanently and totally disabled in 2025? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_permanently_disabled",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "3b",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_14",
+          "line_id": "3b",
+          "label": "Was your qualifying person permanently and totally disabled in 2025? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_permanently_disabled",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "3b",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_15",
+          "line_id": "4",
+          "label": "Enter qualifying person’s gross income in 2025. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hoh_qualifying_person_gross_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Enter qualifying person’s gross income in 2025. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_16",
+          "line_id": "5",
+          "label": "Number of days your qualifying person lived with you during 2025. See instructions.",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "hoh_qualifying_person_days_lived_with_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Number of days your qualifying person lived with you during 2025. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_17",
+          "line_id": "1a",
+          "label": "Not legally married/RDP during 2025",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "not_legally_married",
+          "component": null,
+          "evidence": [
+            "Not legally married/RDP during 2025",
+            "1a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_18",
+          "line_id": "1b",
+          "label": "Surviving spouse/RDP (my spouse/RDP died before 01/01/2025).",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "surviving_spouse",
+          "component": null,
+          "evidence": [
+            "Surviving spouse/RDP (my spouse/RDP died before 01/01/2025).",
+            "1b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_19",
+          "line_id": "1c",
+          "label": "Marriage/RDP was annulled.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "annulled",
+          "component": null,
+          "evidence": [
+            "Marriage/RDP was annulled.",
+            "1c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_20",
+          "line_id": "1d",
+          "label": "Received final decree of divorce, legal separation, dissolution, or termination of marriage/RDP by 12/31/2025.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "divorced_or_legally_separated",
+          "component": null,
+          "evidence": [
+            "Received final decree of divorce, legal separation, dissolution, or termination of marriage/RDP by 12/31/2025.",
+            "1d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_21",
+          "line_id": "1e",
+          "label": "Legally married/RDP and did not live with spouse/RDP during 2025.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "married_did_not_live_with_spouse",
+          "component": null,
+          "evidence": [
+            "Legally married/RDP and did not live with spouse/RDP during 2025.",
+            "1e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_22",
+          "line_id": "1f",
+          "label": "Legally married/RDP and lived with spouse/RDP during 2025. List the beginning and ending dates for each period when you lived together.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_marital_status",
+          "binding": "choice_option",
+          "group_id": "hoh_marital_status",
+          "option": "married_lived_with_spouse",
+          "component": null,
+          "evidence": [
+            "Legally married/RDP and lived with spouse/RDP during 2025. List the beginning and ending dates for each period when you",
+            "lived together.",
+            "1f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_23",
+          "line_id": "2a",
+          "label": "Son, daughter, stepson, or stepdaughter.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_relationship",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_relationship",
+          "option": "son_daughter_stepson_stepdaughter",
+          "component": null,
+          "evidence": [
+            "a Son, daughter, stepson, or stepdaughter.",
+            "2a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_24",
+          "line_id": "2b",
+          "label": "Grandchild, brother, sister, half brother, half sister, stepbrother, stepsister, nephew, or niece.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_relationship",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_relationship",
+          "option": "grandchild_sibling_nephew_niece",
+          "component": null,
+          "evidence": [
+            "b Grandchild, brother, sister, half brother, half sister, stepbrother, stepsister, nephew, or niece.",
+            "2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_25",
+          "line_id": "2c",
+          "label": "Eligible foster child.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_relationship",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_relationship",
+          "option": "eligible_foster_child",
+          "component": null,
+          "evidence": [
+            "c Eligible foster child.",
+            "2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_26",
+          "line_id": "2d",
+          "label": "Father, mother, stepfather, or stepmother",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_relationship",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_relationship",
+          "option": "father_mother_stepfather_stepmother",
+          "component": null,
+          "evidence": [
+            "d Father, mother, stepfather, or stepmother",
+            "2d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3532.page_1.field_27",
+          "line_id": "2e",
+          "label": "Grandfather, grandmother, son-in-law, daughter-in-law, father-in-law, mother-in-law, brother-in-law, sister-in-law, uncle, or aunt.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "hoh_qualifying_person_relationship",
+          "binding": "choice_option",
+          "group_id": "hoh_qualifying_person_relationship",
+          "option": "other_extended_relative",
+          "component": null,
+          "evidence": [
+            "e Grandfather, grandmother, son-in-law, daughter-in-law, father-in-law, mother-in-law, brother-in-law,",
+            "sister-in-law, uncle, or aunt.",
+            "2e"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3532.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3532.page_1.field_16\",\"line_id\":\"5\",\"label\":\"Number of days your qualifying person lived with you during 2025. See instructions.\",\"value_type\":\"whole_number\",\"mode\":\"user_entry\",\"semantic_id\":\"hoh_qualifying_person_days_lived_with_taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Number of days your qualifying person lived with you during 2025. See instructions.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 5 (field_16) is mapped as a raw user_entry whole number that simply asks how many days the qualifying person lived with the taxpayer in 2025. However, both the form and instructions specify that (1) in the event of a birth or death of the qualifying person during 2025 (a 365-day non-leap year), the taxpayer must enter 365 days (which is already known from field_10 when DOB is in 2025), and (2) if the taxpayer was married/RDP during 2025 and either divorced/legally separated/terminated by 12/31/2025 (line 1d) or lived with their spouse/RDP during 2025 (line 1f), Line 5 must be calculated by adding half the number of days the taxpayer, spouse/RDP, and qualifying person lived together plus all days the taxpayer and qualifying person lived together without the spouse/RDP. Failing to apply these rules can cause taxpayers with 2025 newborns to report fewer than 183 days or cause 1d/1f filers to misstate qualifying residence days."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3532.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3532.page_1.field_11\",\"line_id\":\"3a\",\"label\":\"Was your qualifying person a full time student under age 24 in 2025? Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"hoh_qualifying_person_student_under_24\",\"binding\":\"choice_option\",\"group_id\":\"hoh_qualifying_person_student_under_24\",\"option\":\"yes\",\"component\":null,\"evidence\":[\"3a\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 3a Yes (field_11) and No (field_12) check whether field_10 (DOB) is after 2006-12-31 (under age 19 in 2025) to skip line 3a, but for all qualifying persons born on or before 2006-12-31 they ask 'Was your qualifying person a full-time student under age 24 in 2025?'. Anyone born on or before 2001-12-31 is age 24 or older at the close of 2025 (such as parents on line 2d, extended relatives on line 2e, or adult children age 24+) and cannot be under age 24 in 2025. Asking the question allows a 'Yes' response that contradicts field_10."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3532.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3532.page_1.field_12\",\"line_id\":\"3a\",\"label\":\"Was your qualifying person a full time student under age 24 in 2025? No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"hoh_qualifying_person_student_under_24\",\"binding\":\"choice_option\",\"group_id\":\"hoh_qualifying_person_student_under_24\",\"option\":\"no\",\"component\":null,\"evidence\":[\"3a\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 3a Yes (field_11) and No (field_12) check whether field_10 (DOB) is after 2006-12-31 (under age 19 in 2025) to skip line 3a, but for all qualifying persons born on or before 2006-12-31 they ask 'Was your qualifying person a full-time student under age 24 in 2025?'. Anyone born on or before 2001-12-31 is age 24 or older at the close of 2025 (such as parents on line 2d, extended relatives on line 2e, or adult children age 24+) and cannot be under age 24 in 2025. Asking the question allows a 'Yes' response that contradicts field_10."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3532.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3532.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on tax return\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on tax return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Field ca.source_documents.2025_3532.page_1.field_1 is 'Name(s) as shown on tax return' on FTB 3532, which attaches to California Form 540, Form 540NR, or Form 540 2EZ. The rule correctly reads the published taxpayer name semantic values ('taxpayer.name' from Form 540, 'ca.form540nr.taxpayer.name' from Form 540NR, and 'side_2_taxpayer_name' from Form 540 2EZ), whereas the field-map entry specifies a non-existent semantic_id 'taxpayer_name'. Updating the field-map semantic_id to 'taxpayer.name' aligns it with the published Form 540 semantic value."
+    }
+  ]
+}

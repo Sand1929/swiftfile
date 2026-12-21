@@ -1,0 +1,747 @@
+{
+  "form_id": "ca.form3804cr",
+  "document_id": "ca.source_documents.2025_3804_cr",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on your California tax return (SMLLCs see instructions)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on your California tax return (SMLLCs see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_2",
+          "line_id": null,
+          "label": "SSN or ITIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_id_type",
+          "binding": "choice_option",
+          "group_id": "taxpayer_id_type",
+          "option": "ssn_or_itin",
+          "component": null,
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_3",
+          "line_id": null,
+          "label": "FEIN",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_id_type",
+          "binding": "choice_option",
+          "group_id": "taxpayer_id_type",
+          "option": "fein",
+          "component": null,
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_4",
+          "line_id": null,
+          "label": "SSN or ITIN / FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN or ITIN",
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_5",
+          "line_id": "1a",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_a",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_6",
+          "line_id": "1a",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_a",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_7",
+          "line_id": "1a",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_a",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_8",
+          "line_id": "1b",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_b",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_9",
+          "line_id": "1b",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_b",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_10",
+          "line_id": "1b",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_b",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_11",
+          "line_id": "1c",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_c",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_12",
+          "line_id": "1c",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_c",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_13",
+          "line_id": "1c",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_c",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_14",
+          "line_id": "1d",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_d",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_15",
+          "line_id": "1d",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_d",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_16",
+          "line_id": "1d",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_d",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_17",
+          "line_id": "1e",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_e",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_18",
+          "line_id": "1e",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_e",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_19",
+          "line_id": "1e",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_e",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_20",
+          "line_id": "1f",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_f",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_21",
+          "line_id": "1f",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_f",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_22",
+          "line_id": "1f",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_f",
+          "evidence": [
+            "1",
+            "(c)",
+            "PTE elective tax credit(s)",
+            "f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_23",
+          "line_id": "1g",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_g",
+          "evidence": [
+            "1",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name",
+            "g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_24",
+          "line_id": "1g",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_g",
+          "evidence": [
+            "1",
+            "(b)",
+            "Entity identification number",
+            "g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_25",
+          "line_id": "1g",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_g",
+          "evidence": [
+            "g",
+            "(c)",
+            "PTE elective tax credit(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_26",
+          "line_id": "1h",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_h",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_h",
+          "evidence": [
+            "h",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_27",
+          "line_id": "1h",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_h",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_h",
+          "evidence": [
+            "h",
+            "(b)",
+            "Entity identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_28",
+          "line_id": "1h",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_h",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_h",
+          "evidence": [
+            "h",
+            "(c)",
+            "PTE elective tax credit(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_29",
+          "line_id": "1i",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_i",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_i",
+          "evidence": [
+            "i",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_30",
+          "line_id": "1i",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_i",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_i",
+          "evidence": [
+            "i",
+            "(b)",
+            "Entity identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_31",
+          "line_id": "1i",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_i",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_i",
+          "evidence": [
+            "i",
+            "(c)",
+            "PTE elective tax credit(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_32",
+          "line_id": "1j",
+          "label": "(a) Electing qualified pass-through entity (PTE) name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_name_j",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_j",
+          "evidence": [
+            "j",
+            "(a)",
+            "Electing qualified pass-through entity (PTE) name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_33",
+          "line_id": "1j",
+          "label": "(b) Entity identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "electing_pte_id_j",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_j",
+          "evidence": [
+            "j",
+            "(b)",
+            "Entity identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_34",
+          "line_id": "1j",
+          "label": "(c) PTE elective tax credit(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pte_elective_tax_credit_j",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pte_j",
+          "evidence": [
+            "j",
+            "(c)",
+            "PTE elective tax credit(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_35",
+          "line_id": "2",
+          "label": "Total PTE elective tax credit amount. Add the amounts in column (c) and enter total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_pte_elective_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Total PTE elective tax credit amount. Add the amounts in column (c) and enter total here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_36",
+          "line_id": "1",
+          "label": "Total credit from electing qualified PTEs. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_credit_from_electing_qualified_ptes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Total credit from electing qualified PTEs. See instructions",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_37",
+          "line_id": "2",
+          "label": "Credit carryover from prior year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_carryover_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Credit carryover from prior year",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_38",
+          "line_id": "3",
+          "label": "Total available credit. Add line 1 and line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_available_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Total available credit. Add line 1 and line 2",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_39",
+          "line_id": "4",
+          "label": "Enter the amount of the credit claimed on the current year tax return. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_claimed_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Enter the amount of the credit claimed on the current year tax return. See instructions",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3804_cr.page_1.field_40",
+          "line_id": "5",
+          "label": "Credit carryover available for future years. Subtract line 4 from line 3.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_carryover_to_future_years",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Credit carryover available for future years. Subtract line 4 from line 3.",
+            "5"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3804_cr.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3804_cr.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on your California tax return (SMLLCs see instructions)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_name\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on your California tax return (SMLLCs see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The header name field is mapped as input/user_entry and asks fact('taxpayer_name'), duplicating the taxpayer name already computed and published by Form 540 (taxpayer.name) and Form 540NR (ca.form540nr.taxpayer.name). Even when the qualified taxpayer is a disregarded SMLLC owned by an individual, the instructions direct entering the owner's name as shown on the individual's California tax return (Form 540 or Form 540NR)."
+    }
+  ]
+}

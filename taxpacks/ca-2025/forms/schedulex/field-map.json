@@ -1,0 +1,502 @@
+{
+  "form_id": "ca.schedulex",
+  "document_id": "ca.source_documents.2025_540_x",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on amended tax return",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.taxpayer_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on amended tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "ca.schedulex.taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the amount you owe, as shown on the amended tax return",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulex.amount_owed_amended_return",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Enter the amount you owe, as shown on the amended tax return",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_4",
+          "line_id": "2",
+          "label": "Overpaid tax, if any, as shown on original tax return or as previously adjusted by the FTB. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.overpaid_tax_original_or_adjusted",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Overpaid tax, if any, as shown on original tax return or as previously adjusted",
+            "by the FTB. See instructions",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_5",
+          "line_id": "3",
+          "label": "Add line 1 and line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.sum_amount_owed_and_overpaid_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Add line 1 and line 2",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_6",
+          "line_id": "4",
+          "label": "Enter the refund, as shown on the amended tax return. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulex.refund_amended_return",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Enter the refund, as shown on the amended tax return. See instructions",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_7",
+          "line_id": "5",
+          "label": "Tax paid with original tax return plus additional tax paid after it was filed. Do not include penalties and interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.tax_paid_original_and_additional",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Tax paid with original tax return plus additional tax paid after it was filed.",
+            "Do not include penalties and interest",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_8",
+          "line_id": "6",
+          "label": "Add line 4 and line 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.sum_refund_and_tax_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Add line 4 and line 5",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_9",
+          "line_id": "7",
+          "label": "AMOUNT YOU OWE. If line 3 is more than line 6, subtract line 6 from line 3. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.amount_you_owe",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 AMOUNT YOU OWE. If line 3 is more than line 6, subtract line 6 from line 3. See instructions",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_10",
+          "line_id": "8a",
+          "label": "Penalties",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.penalties",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Penalties/Interest.",
+            "See instructions: Penalties 8a Interest 8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_11",
+          "line_id": "8b",
+          "label": "Interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.interest",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "See instructions: Penalties 8a Interest 8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_12",
+          "line_id": "8c",
+          "label": "Total Penalties and Interest",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.total_penalties_and_interest",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Penalties/Interest.",
+            "8c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_13",
+          "line_id": "9",
+          "label": "Refund subtotal. If line 6 is more than line 3, subtract line 3 from line 6.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.refund_subtotal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Refund subtotal. If line 6 is more than line 3, subtract line 3 from line 6.",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_14",
+          "line_id": "10",
+          "label": "Amount of line 9 you want applied to your 2026 estimated tax. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.applied_to_estimated_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Amount of line 9 you want applied to your 2026 estimated tax. See instructions.",
+            "10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_15",
+          "line_id": "11",
+          "label": "REFUND. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulex.refund",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 REFUND. See instructions.",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_16",
+          "line_id": "1a",
+          "label": "Protective claim for refund. See instructions.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_protective_claim_for_refund",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Check all that apply:",
+            "Protective claim for refund.",
+            "a",
+            "See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_17",
+          "line_id": "1b",
+          "label": "Reservation source income adjustments",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_reservation_source_income_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Check all that apply:",
+            "b",
+            "Reservation source income adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_18",
+          "line_id": "1c",
+          "label": "Pass-through entity adjustments",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_pass_through_entity_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Check all that apply:",
+            "c",
+            "Pass-through entity adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_19",
+          "line_id": "1d",
+          "label": "Federal audit and/or adjustments",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_federal_audit_and_or_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Check all that apply:",
+            "d",
+            "Federal audit and/or adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_20",
+          "line_id": "1e",
+          "label": "FTB audit contact",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_ftb_audit_contact",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e",
+            "FTB audit contact"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_21",
+          "line_id": "1g",
+          "label": "Error on original return",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_error_on_original_return",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "g",
+            "Error on original return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_22",
+          "line_id": "1h",
+          "label": "Credit adjustment",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_credit_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h",
+            "Credit adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_23",
+          "line_id": "1i",
+          "label": "Earned income tax credit / Young child tax credit / Foster youth tax credit",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_earned_income_tax_credit_young_child_tax_credit_foster_youth_tax_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Earned income tax credit/",
+            "i",
+            "Young child tax credit/Foster",
+            "youth tax credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_24",
+          "line_id": "1j",
+          "label": "Disaster loss",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_disaster_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "j",
+            "Disaster loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_25",
+          "line_id": "1k",
+          "label": "Military HR 100",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_military_hr_100",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "k",
+            "Military HR 100"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_26",
+          "line_id": "1l",
+          "label": "Informal claim",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_informal_claim",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "l",
+            "Informal claim"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_27",
+          "line_id": "1m",
+          "label": "Other. See instructions.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.reason_other",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "m",
+            "Other. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540_x.page_1.field_28",
+          "line_id": "2",
+          "label": "Provide further explanation of reason(s) for amending below. If needed, attach a separate sheet that includes your name and SSN or ITIN. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulex.explanation_of_reasons_for_amending",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Provide further explanation of reason(s) for amending below. If needed, attach a separate sheet that includes your name and SSN or ITIN.",
+            "See instructions."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_540_x.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_x.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on amended tax return\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.schedulex.taxpayer_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on amended tax return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Field ca.source_documents.2025_540_x.page_1.field_1 ('Name(s) as shown on amended tax return') is mapped with binding 'copy' and mode 'copied' to 'ca.schedulex.taxpayer_name', which is not a published semantic value from another form. Because Schedule X attaches to an amended Form 540, Form 540 2EZ, or Form 540NR and combines primary and spouse names, the field cannot be a single-source copy and should be mapped as binding 'output' and mode 'calculated'."
+    }
+  ]
+}

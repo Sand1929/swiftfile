@@ -1,0 +1,36 @@
+"""Data models for deterministic digital document ingestion (v1, no OCR)."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Any, Literal
+
+SupportedDocType = Literal[
+    "w2",
+    "1099_int",
+    "1099_div",
+    "1099_b",
+    "1099_nec",
+    "1099_g",
+    "1099_r",
+    "unknown",
+]
+
+
+@dataclass(frozen=True)
+class ParsedDocumentCandidate:
+    """A candidate source document parsed from a user file awaiting side-by-side confirmation."""
+
+    doc_type: SupportedDocType
+    payload: dict[str, Any]
+    extracted_fields: tuple[str, ...] = ()
+    warnings: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class IngestionResult:
+    source_path: str
+    file_kind: Literal["pdf", "csv", "txf", "unknown"]
+    is_scanned_pdf: bool
+    candidates: tuple[ParsedDocumentCandidate, ...] = ()
+    warnings: tuple[str, ...] = ()

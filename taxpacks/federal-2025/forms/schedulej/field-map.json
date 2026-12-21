@@ -1,0 +1,495 @@
+{
+  "form_id": "federal.schedulej",
+  "document_id": "federal.source_documents.f1040sj",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number (SSN)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number (SSN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the taxable income from your 2025 Form 1040, 1040-SR, or 1040-NR, line 15",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Enter the taxable income from your 2025 Form 1040, 1040-SR, or 1040-NR, line 15 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_4",
+          "line_id": "2a",
+          "label": "Enter your elected farm income. See instructions. Do not enter more than the amount on line 1",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.elected_farm_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2a",
+            "Enter your elected farm income. See instructions. Do not enter more than the amount on line 1 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_5",
+          "line_id": "2b",
+          "label": "Capital gain included on line 2a: Excess, if any, of net long-term capital gain over net short-term capital loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.elected_farm_income_excess_net_long_term_capital_gain",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Capital gain included on line 2a:",
+            "b",
+            "Excess, if any, of net long-term capital gain over net short-term capital loss .",
+            "2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_6",
+          "line_id": "2c",
+          "label": "Capital gain included on line 2a: Unrecaptured section 1250 gain",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.elected_farm_income_unrecaptured_section_1250_gain",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Capital gain included on line 2a:",
+            "c",
+            "Unrecaptured section 1250 gain",
+            "2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_7",
+          "line_id": "3",
+          "label": "Subtract line 2a from line 1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.taxable_income_less_elected_farm_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Subtract line 2a from line 1 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_8",
+          "line_id": "4",
+          "label": "Figure the tax on the amount on line 3 using the 2025 tax rates. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax_on_line_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Figure the tax on the amount on line 3 using the 2025 tax rates. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_9",
+          "line_id": "5",
+          "label": "If you used Schedule J to figure your tax for: • 2024, enter the amount from your 2024 Schedule J, line 11. • 2023 but not 2024, enter the amount from your 2023 Schedule J, line 15. • 2022 but not 2023 or 2024, enter the amount from your 2022 Schedule J, line 3. Otherwise, enter the taxable income from your 2022 Form 1040, 1040-SR, or 1040-NR, line 15. If zero or less, see instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2022_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "If you used Schedule J to figure your tax for:",
+            "• 2024, enter the amount from your 2024 Schedule J, line 11.",
+            "• 2023 but not 2024, enter the amount from your 2023 Schedule J, line 15.",
+            "• 2022 but not 2023 or 2024, enter the amount from your 2022 Schedule J,\nline 3.",
+            "Otherwise, enter the taxable income from your 2022 Form 1040, 1040-SR,\nor 1040-NR, line 15. If zero or less, see instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_10",
+          "line_id": "6",
+          "label": "Divide the amount on line 2a by 3.0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.elected_farm_income_divided_by_three",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Divide the amount on line 2a by 3.0 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_11",
+          "line_id": "7",
+          "label": "Combine lines 5 and 6. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.base_year_2022_taxable_income_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Combine lines 5 and 6. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_12",
+          "line_id": "8",
+          "label": "Figure the tax on the amount on line 7 using the 2022 tax rates. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax_on_line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Figure the tax on the amount on line 7 using the 2022 tax rates. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_13",
+          "line_id": "9",
+          "label": "If you used Schedule J to figure your tax for: • 2024, enter the amount from your 2024 Schedule J, line 15. • 2023 but not 2024, enter the amount from your 2023 Schedule J, line 3. Otherwise, enter the taxable income from your 2023 Form 1040, 1040-SR, or 1040-NR, line 15. If zero or less, see instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2023_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "If you used Schedule J to figure your tax for:",
+            "• 2024, enter the amount from your 2024 Schedule J, line 15.",
+            "• 2023 but not 2024, enter the amount from your 2023 Schedule J, line 3.",
+            "Otherwise, enter the taxable income from your 2023 Form 1040, 1040-SR,",
+            "or 1040-NR, line 15. If zero or less, see instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_14",
+          "line_id": "10",
+          "label": "Enter the amount from line 6",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "schedulej.elected_farm_income_divided_by_three",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Enter the amount from line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_15",
+          "line_id": "11",
+          "label": "Combine lines 9 and 10. If less than zero, enter as a negative amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.base_year_2023_taxable_income_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Combine lines 9 and 10. If less than zero, enter as a negative amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_16",
+          "line_id": "12",
+          "label": "Figure the tax on the amount on line 11 using the 2023 tax rates. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax_on_line_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Figure the tax on the amount on line 11 using the 2023 tax rates. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_17",
+          "line_id": "13",
+          "label": "If you used Schedule J to figure your tax for 2024, enter the amount from your 2024 Schedule J, line 3. Otherwise, enter the taxable income from your 2024 Form 1040, 1040-SR, or 1040-NR, line 15. If zero or less, see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2024_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "If you used Schedule J to figure your tax for 2024, enter the amount from your",
+            "2024 Schedule J, line 3. Otherwise, enter the taxable income from your 2024",
+            "Form 1040, 1040-SR, or 1040-NR, line 15. If zero or less, see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_18",
+          "line_id": "14",
+          "label": "Enter the amount from line 6",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "schedulej.elected_farm_income_divided_by_three",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Enter the amount from line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_19",
+          "line_id": "15",
+          "label": "Combine lines 13 and 14. If less than zero, enter as a negative amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.base_year_2024_taxable_income_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Combine lines 13 and 14. If less than zero, enter as a negative amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_20",
+          "line_id": "16",
+          "label": "Figure the tax on the amount on line 15 using the 2024 tax rates. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax_on_line_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Figure the tax on the amount on line 15 using the 2024 tax rates. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_1.field_21",
+          "line_id": "17",
+          "label": "Add lines 4, 8, 12, and 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax_sum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Add lines 4, 8, 12, and 16"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_1",
+          "line_id": "18",
+          "label": "Amount from line 17",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "schedulej.tax_sum",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Amount from line 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_2",
+          "line_id": "19",
+          "label": "If you used Schedule J to figure your tax for: • 2024, enter the amount from your 2024 Schedule J, line 12. • 2023 but not 2024, enter the amount from your 2023 Schedule J, line 16. • 2022 but not 2023 or 2024, enter the amount from your 2022 Schedule J, line 4. Otherwise, enter the tax from your 2022 Form 1040, 1040-SR, or 1040-NR, line 16.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2022_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "If you used Schedule J to figure your tax for:",
+            "• 2024, enter the amount from your 2024 Schedule J, line 12.",
+            "• 2023 but not 2024, enter the amount from your 2023 Schedule J, line 16.",
+            "• 2022 but not 2023 or 2024, enter the amount from your 2022 Schedule J,\nline 4.",
+            "Otherwise, enter the tax from your 2022 Form 1040, 1040-SR, or 1040-NR,\nline 16."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_3",
+          "line_id": "20",
+          "label": "If you used Schedule J to figure your tax for: • 2024, enter the amount from your 2024 Schedule J, line 16. • 2023 but not 2024, enter the amount from your 2023 Schedule J, line 4. Otherwise, enter the tax from your 2023 Form 1040, 1040-SR, or 1040-NR, line 16.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2023_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "If you used Schedule J to figure your tax for:",
+            "• 2024, enter the amount from your 2024 Schedule J, line 16.",
+            "• 2023 but not 2024, enter the amount from your 2023 Schedule J, line 4.",
+            "Otherwise, enter the tax from your 2023 Form 1040, 1040-SR, or 1040-NR,\nline 16."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_4",
+          "line_id": "21",
+          "label": "If you used Schedule J to figure your tax for 2024, enter the amount from your 2024 Schedule J, line 4. Otherwise, enter the tax from your 2024 Form 1040, 1040-SR, or 1040-NR, line 16*",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulej.base_year_2024_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "If you used Schedule J to figure your tax for 2024, enter the amount from your\n2024 Schedule J, line 4. Otherwise, enter the tax from your 2024 Form 1040,\n1040-SR, or 1040-NR, line 16* ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_5",
+          "line_id": "22",
+          "label": "Add lines 19 through 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.base_years_tax_sum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Add lines 19 through 21 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sj.page_2.field_6",
+          "line_id": "23",
+          "label": "Tax. Subtract line 22 from line 18. Also include this amount on Form 1040, 1040-SR, or 1040-NR, line 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedulej.tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Tax. Subtract line 22 from line 18. Also include this amount on Form 1040, 1040-SR, or 1040-NR,\nline 16 ."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

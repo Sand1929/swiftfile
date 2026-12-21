@@ -1,0 +1,763 @@
+{
+  "form_id": "federal.schedule3",
+  "document_id": "federal.source_documents.f1040s3",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_3",
+          "line_id": "1",
+          "label": "Foreign tax credit. Attach Form 1116 if required",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule3_line1_foreign_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Foreign tax credit. Attach Form 1116 if required"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_4",
+          "line_id": "2",
+          "label": "Credit for child and dependent care expenses from Form 2441, line 11. Attach Form 2441",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "child_and_dependent_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Credit for child and dependent care expenses from Form 2441, line 11. Attach Form 2441"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_5",
+          "line_id": "3",
+          "label": "Education credits from Form 8863, line 19",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nonrefundable_education_credits",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Education credits from Form 8863, line 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_6",
+          "line_id": "4",
+          "label": "Retirement savings contributions credit. Attach Form 8880",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "saver_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Retirement savings contributions credit. Attach Form 8880"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_7",
+          "line_id": "5a",
+          "label": "Residential clean energy credit from Form 5695, line 15",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "residential_clean_energy_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5a",
+            "Residential clean energy credit from Form 5695, line 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_8",
+          "line_id": "5b",
+          "label": "Energy efficient home improvement credit from Form 5695, line 32",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "energy_efficient_home_improvement_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5b",
+            "Energy efficient home improvement credit from Form 5695, line 32"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_9",
+          "line_id": "6a",
+          "label": "General business credit. Attach Form 3800",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "general_business_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "General business credit. Attach Form 3800",
+            "6a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_10",
+          "line_id": "6b",
+          "label": "Credit for prior year minimum tax. Attach Form 8801",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_minimum_tax_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for prior year minimum tax. Attach Form 8801",
+            "6b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_11",
+          "line_id": "6c",
+          "label": "Adoption credit. Attach Form 8839",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adoption_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Adoption credit. Attach Form 8839",
+            "6c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_12",
+          "line_id": "6d",
+          "label": "Credit for the elderly or disabled. Attach Schedule R",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "credit_for_elderly_or_disabled",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for the elderly or disabled. Attach Schedule R",
+            "6d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_13",
+          "line_id": "6e",
+          "label": "Reserved for future use",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Reserved for future use",
+            "6e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_14",
+          "line_id": "6f",
+          "label": "Clean vehicle credit. Attach Form 8936",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "clean_vehicle_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Clean vehicle credit. Attach Form 8936",
+            "6f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_15",
+          "line_id": "6g",
+          "label": "Mortgage interest credit. Attach Form 8396",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Mortgage interest credit. Attach Form 8396",
+            "6g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_16",
+          "line_id": "6h",
+          "label": "District of Columbia first-time homebuyer credit. Attach Form 8859",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "district_of_columbia_first_time_homebuyer_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "District of Columbia first-time homebuyer credit. Attach Form 8859",
+            "6h"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_17",
+          "line_id": "6i",
+          "label": "Qualified electric vehicle credit. Attach Form 8834",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_electric_vehicle_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified electric vehicle credit. Attach Form 8834",
+            "6i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_18",
+          "line_id": "6j",
+          "label": "Alternative fuel vehicle refueling property credit. Attach Form 8911",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alternative_fuel_vehicle_refueling_property_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Alternative fuel vehicle refueling property credit. Attach Form 8911",
+            "6j"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_19",
+          "line_id": "6k",
+          "label": "Credit to holders of tax credit bonds. Attach Form 8912",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_to_holders_of_tax_credit_bonds",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit to holders of tax credit bonds. Attach Form 8912",
+            "6k"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_20",
+          "line_id": "6l",
+          "label": "Amount on Form 8978, line 14. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "negative_form_8978_adjustment_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Amount on Form 8978, line 14. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_21",
+          "line_id": "6m",
+          "label": "Credit for previously owned clean vehicles. Attach Form 8936",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "previously_owned_clean_vehicles_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for previously owned clean vehicles. Attach Form 8936",
+            "6m"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_22",
+          "line_id": "6z",
+          "label": "Other nonrefundable credits. List type and amount",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other nonrefundable credits. List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_23",
+          "line_id": "6z",
+          "label": "Other nonrefundable credits. List type and amount",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other nonrefundable credits. List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_24",
+          "line_id": "7",
+          "label": "Total other nonrefundable credits. Add lines 6a through 6z",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_nonrefundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Total other nonrefundable credits. Add lines 6a through 6z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_25",
+          "line_id": "8",
+          "label": "Add lines 1 through 4, 5a, 5b, and 7. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 20",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_nonrefundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Add lines 1 through 4, 5a, 5b, and 7. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_26",
+          "line_id": "9",
+          "label": "Net premium tax credit. Attach Form 8962",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_ptc",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Net premium tax credit. Attach Form 8962"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_27",
+          "line_id": "10",
+          "label": "Amount paid with request for extension to file (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "extension_payment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Amount paid with request for extension to file (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_28",
+          "line_id": "11",
+          "label": "Excess social security and tier 1 RRTA tax withheld",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excess_social_security_and_tier_1_rrta_tax_withheld",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Excess social security and tier 1 RRTA tax withheld"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_29",
+          "line_id": "12",
+          "label": "Credit for federal tax on fuels. Attach Form 4136",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_for_federal_tax_on_fuels",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Credit for federal tax on fuels. Attach Form 4136"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_30",
+          "line_id": "13a",
+          "label": "Form 2439",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "form_2439_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Form 2439",
+            "13a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_31",
+          "line_id": "13b",
+          "label": "Section 1341 credit for repayment of amounts included in income from earlier years",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_1341_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Section 1341 credit for repayment of amounts included in income from earlier",
+            "years",
+            "13b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_32",
+          "line_id": "13c",
+          "label": "Net elective payment election amount from Form 3800, Part III, line 6, column (j)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_elective_payment_election_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Net elective payment election amount from Form 3800, Part III, line 6, column (j)",
+            "13c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_33",
+          "line_id": "13d",
+          "label": "Deferred amount of net 965 tax liability (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deferred_net_965_tax_liability",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Deferred amount of net 965 tax liability (see instructions)",
+            "13d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_34",
+          "line_id": "13z",
+          "label": "Other refundable credits (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_refundable_credits_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other refundable credits (see instructions):",
+            "13z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_35",
+          "line_id": "13z",
+          "label": "Other refundable credits (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_refundable_credits",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other refundable credits (see instructions):",
+            "13z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_36",
+          "line_id": "14",
+          "label": "Total other payments or refundable credits. Add lines 13a through 13z",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_payments_or_refundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total other payments or refundable credits. Add lines 13a through 13z",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s3.page_1.field_37",
+          "line_id": "15",
+          "label": "Add lines 9 through 12 and 14. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_payments_and_refundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 9 through 12 and 14. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 31",
+            "15"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_25",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_25\",\"line_id\":\"8\",\"label\":\"Add lines 1 through 4, 5a, 5b, and 7. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 20\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_nonrefundable_credits\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"8\",\"Add lines 1 through 4, 5a, 5b, and 7. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 20\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_nonrefundable_credits'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_37",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_37\",\"line_id\":\"15\",\"label\":\"Add lines 9 through 12 and 14. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 31\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_other_payments_and_refundable_credits\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Add lines 9 through 12 and 14. Enter here and on Form 1040, 1040-SR, or 1040-NR, line 31\",\"15\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_other_payments_and_refundable_credits'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_20\",\"line_id\":\"6l\",\"label\":\"Amount on Form 8978, line 14. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"form_8978_line_14_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Amount on Form 8978, line 14. See instructions\",\"6l\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The rule for line 6l does not just record an answer. It asks for the signed Form 8978 line 14 amount, then runs the worksheet: the smaller of Form 1040/1040-SR line 18 (tax_before_credits) and the negative amount entered as a positive number. If the Form 8978 amount is positive, it leaves 6l blank. The field is still mapped input/user_entry with semantic_id form_8978_line_14_credit, the same ID the rule uses to ask for the raw Form 8978 amount. So the widget's mode contradicts its rule, and the published 6l value shares an ID with a raw input that can be negative or positive. As a user_entry field, the rule must ask the taxpayer, so the worksheet result can be lost or replaced by the raw signed amount. The field must be calculated and publish its own ID, while the raw Form 8978 line 14 amount stays a separate fact."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_22\",\"line_id\":\"6z\",\"label\":\"Other nonrefundable credits. List type and amount\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"other_nonrefundable_credits_description\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Other nonrefundable credits. List type and amount:\",\"6z\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2025 instructions state 'Line 6z. Leave line 6z blank.' The rules still ask the taxpayer for a 6z type and amount. Any amount entered flows into line 7, line 8 and Form 1040 line 20, and it also triggers Schedule 3 applicability. This can create a nonrefundable credit the form does not allow."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_23\",\"line_id\":\"6z\",\"label\":\"Other nonrefundable credits. List type and amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"other_nonrefundable_credits\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Other nonrefundable credits. List type and amount:\",\"6z\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2025 instructions state 'Line 6z. Leave line 6z blank.' The rules still ask the taxpayer for a 6z type and amount. Any amount entered flows into line 7, line 8 and Form 1040 line 20, and it also triggers Schedule 3 applicability. This can create a nonrefundable credit the form does not allow."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_22\",\"line_id\":\"6z\",\"label\":\"Other nonrefundable credits. List type and amount\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"other_nonrefundable_credits_description\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Other nonrefundable credits. List type and amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say 'Line 6z. Leave line 6z blank.' Both line 6z widgets (description field_22 and amount field_23) are mapped output/calculated and publish semantic IDs whose rules always return nothing. Line 7 (field_24) still adds field_23. The line must be informational with no semantic ID, and line 7 must stop reading it."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_23\",\"line_id\":\"6z\",\"label\":\"Other nonrefundable credits. List type and amount\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_nonrefundable_credits\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Other nonrefundable credits. List type and amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say 'Line 6z. Leave line 6z blank.' Both line 6z widgets (description field_22 and amount field_23) are mapped output/calculated and publish semantic IDs whose rules always return nothing. Line 7 (field_24) still adds field_23. The line must be informational with no semantic ID, and line 7 must stop reading it."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_3\",\"line_id\":\"1\",\"label\":\"Foreign tax credit. Attach Form 1116 if required\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"foreign_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"Foreign tax credit. Attach Form 1116 if required\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 1116 line 35 is a calculated line, and it prints 'This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040), line 1.' The Schedule 3 rule for line 1 instead asks the taxpayer for 'foreign_tax_credit', even though Form 1116 already calculates that amount. The Schedule 3 instructions give one exception: a taxpayer who meets all five listed requirements doesn't need Form 1116. In that case line 1 is the smaller of total foreign taxes or Form 1040 line 16 plus Schedule 2 line 1a. Either way, line 1 is calculated, not a free taxpayer entry."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_4",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_4\",\"line_id\":\"2\",\"label\":\"Credit for child and dependent care expenses from Form 2441, line 11. Attach Form 2441\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"child_and_dependent_care_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Credit for child and dependent care expenses from Form 2441, line 11. Attach Form 2441\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 3 line 2 prints 'Credit for child and dependent care expenses from Form 2441, line 11. Attach Form 2441'. Form 2441 line 11 prints 'Enter the smaller of line 9c or line 10 here and on Schedule 3 (Form 1040), line 2'. Form 2441 is a package form that calculates this amount. The Schedule 3 line 2 field is mapped as a taxpayer input (user_entry) with fact(...), so it asks the taxpayer instead of copying Form 2441 line 11. It must be a copied value that reads the published child_and_dependent_care_credit amount."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_5\",\"line_id\":\"3\",\"label\":\"Education credits from Form 8863, line 19\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"education_credits\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3\",\"Education credits from Form 8863, line 19\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 8863 line 19 prints 'Nonrefundable education credits. Enter the amount from line 7 of the Credit Limit Worksheet (see instructions) here and on Schedule 3 (Form 1040), line 3'. In the package, that line is mapped as a calculated output with semantic_id nonrefundable_education_credits (federal.source_documents.f8863.page_1.field_26). Schedule 3 line 3 prints 'Education credits from Form 8863, line 19', but its field map and rule treat it as a user_entry input that asks the taxpayer for 'education_credits'. Because the amount comes from Form 8863, line 3 should be a copied value that reads nonrefundable_education_credits from federal.form8863."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_6\",\"line_id\":\"4\",\"label\":\"Retirement savings contributions credit. Attach Form 8880\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"retirement_savings_contributions_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4\",\"Retirement savings contributions credit. Attach Form 8880\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 8880 line 12 prints 'Credit for qualified retirement savings contributions. Enter the smaller of line 10 or line 11 here and on Schedule 3 (Form 1040), line 4'. Schedule 3 line 4, 'Retirement savings contributions credit. Attach Form 8880', is therefore the Form 8880 line 12 amount, and Form 8880 is part of the package. The Schedule 3 field is mapped as input/user_entry, and its rule asks the taxpayer for the amount. It should instead copy the value Form 8880 publishes for line 12 ('saver_credit')."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_7\",\"line_id\":\"5a\",\"label\":\"Residential clean energy credit from Form 5695, line 15\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"residential_clean_energy_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5a\",\"Residential clean energy credit from Form 5695, line 15\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 5695 line 15 calculates the residential clean energy credit as the smaller of line 13 or line 14, and it prints 'Also include this amount on Schedule 3 (Form 1040), line 5a'. Schedule 3 line 5a is labeled 'Residential clean energy credit from Form 5695, line 15'. The field map treats line 5a as a taxpayer entry, so the rule asks for an amount the package already computes on Form 5695. Line 5a should copy the Form 5695 line 15 value instead."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_8\",\"line_id\":\"5b\",\"label\":\"Energy efficient home improvement credit from Form 5695, line 32\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"energy_efficient_home_improvement_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5b\",\"Energy efficient home improvement credit from Form 5695, line 32\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 3 line 5b is printed as 'Energy efficient home improvement credit from Form 5695, line 32'. Form 5695 line 32 computes that amount ('Enter the smaller of line 30 or line 31') and says 'Also include this amount on Schedule 3 (Form 1040), line 5b'. Form 5695 is a package form that publishes 'energy_efficient_home_improvement_credit', so line 5b should copy that value instead of asking the taxpayer for it. The current mapping (input/user_entry) and the fact() rule are wrong."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_26\",\"line_id\":\"9\",\"label\":\"Net premium tax credit. Attach Form 8962\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"net_premium_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9\",\"Net premium tax credit. Attach Form 8962\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 8962 is part of the package. Its line 26 reads: \"Net PTC. ... Enter the difference here and on Schedule 3 (Form 1040), line 9.\" Schedule 3 line 9 reads \"Net premium tax credit. Attach Form 8962\". The Schedule 3 line 9 field is mapped as a user_entry input, and its rule asks the taxpayer for the amount. It treats Form 8962 as an external form instead of reading the net_ptc value that federal.form8962 publishes from line 26. The field should be copied from Form 8962 line 26."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_6\",\"line_id\":\"4\",\"label\":\"Retirement savings contributions credit. Attach Form 8880\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"retirement_savings_contributions_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4\",\"Retirement savings contributions credit. Attach Form 8880\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Form 8880 line 12 says to enter the credit on Schedule 3 (Form 1040), line 4. The rule for Schedule 3 line 4 correctly reads 'saver_credit', which is the semantic_id of Form 8880 line 12 (field_20). The problem is in the field map. Schedule 3 line 4 is mapped as a copy with semantic_id 'retirement_savings_contributions_credit', but no source field produces that ID. Copy fields in this artifact set reuse the source's semantic_id; for example, Form 8880 line 8 copies 'adjusted_gross_income'. So the mapped copy semantic and the rule disagree. The fix is to set the field map's semantic_id to 'saver_credit' to match the Form 8880 line 12 output the rule already reads. The rule itself needs no change."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_26\",\"line_id\":\"9\",\"label\":\"Net premium tax credit. Attach Form 8962\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"net_premium_tax_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9\",\"Net premium tax credit. Attach Form 8962\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Schedule 3 line 9 is mapped as a copy with semantic_id 'net_premium_tax_credit', but no field produces that ID. Form 8962 line 26 is the source. Its printed text says 'Net PTC... Enter the difference here and on Schedule 3 (Form 1040), line 9', and the Form 8962 field map gives it semantic_id 'net_ptc'. The rule correctly reads 'net_ptc'. The mismatch is in the Schedule 3 field map's semantic_id, so the copied source and the rule disagree. The field map should use 'net_ptc' so the copy binding points to Form 8962 line 26."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_5\",\"line_id\":\"3\",\"label\":\"Education credits from Form 8863, line 19\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"education_credits\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3\",\"Education credits from Form 8863, line 19\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Form 8863 line 19 prints 'Nonrefundable education credits ... here and on Schedule 3 (Form 1040), line 3'. In the Form 8863 field map, line 19 (field_26) publishes the semantic_id 'nonrefundable_education_credits'. The Schedule 3 rule for line 3 already reads that value, which is correct. The Schedule 3 field map instead records the copied semantic_id as 'education_credits', which does not match the source line's published ID. The mismatch is real. The fix is to change the field map's semantic_id to the published ID; the rule itself needs no change."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s3.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s3.page_1.field_2\",\"line_id\":null,\"label\":\"Your social security number\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"primary_ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your social security number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Widget field_2 ('Your social security number') is mapped with semantic_id 'primary_ssn' and its rule calls fact(context, 'primary_ssn', ...), whereas Form 1040, Form 1040-SR, and the other package schedules use 'taxpayer_ssn'. This causes the taxpayer to be asked for their SSN a second time when filing Schedule 3 and can leave Schedule 3's SSN inconsistent with the main return."
+    }
+  ]
+}

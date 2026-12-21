@@ -1,0 +1,470 @@
+{
+  "form_id": "federal.form8959",
+  "document_id": "federal.source_documents.f8959",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_3",
+          "line_id": "1",
+          "label": "Medicare wages and tips from Form W-2, box 5. If you have more than one Form W-2, enter the total of the amounts from box 5",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "medicare_wages_and_tips_w2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Medicare wages and tips from Form W-2, box 5. If you have more than one",
+            "Form W-2, enter the total of the amounts from box 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_4",
+          "line_id": "2",
+          "label": "Unreported tips from Form 4137, line 6",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unreported_tips_form_4137",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Unreported tips from Form 4137, line 6 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_5",
+          "line_id": "3",
+          "label": "Wages from Form 8919, line 6",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_from_form_8919_line_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Wages from Form 8919, line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_6",
+          "line_id": "4",
+          "label": "Add lines 1 through 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_medicare_wages_and_tips",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add lines 1 through 3 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_7",
+          "line_id": "5",
+          "label": "Enter the following amount for your filing status: Married filing jointly $250,000 Married filing separately $125,000 Single, Head of household, or Qualifying surviving spouse $200,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_threshold_wages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the following amount for your filing status:",
+            "Single, Head of household, or Qualifying surviving spouse . . . $200,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_8",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 4. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medicare_wages_exceeding_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 5 from line 4. If zero or less, enter -0- ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_9",
+          "line_id": "7",
+          "label": "Additional Medicare Tax on Medicare wages. Multiply line 6 by 0.9% (0.009). Enter here and go to Part II",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_on_wages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Additional Medicare Tax on Medicare wages. Multiply line 6 by 0.9% (0.009). Enter here and go to",
+            "Part II ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_10",
+          "line_id": "8",
+          "label": "Self-employment income from Schedule SE (Form 1040), Part I, line 6. If you had a loss, enter -0-",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_self_employment_and_church_earnings",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Self-employment income from Schedule SE (Form 1040), Part I, line 6. If you",
+            "had a loss, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_11",
+          "line_id": "9",
+          "label": "Enter the following amount for your filing status: Married filing jointly $250,000 Married filing separately $125,000 Single, Head of household, or Qualifying surviving spouse $200,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_threshold_se_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the following amount for your filing status:",
+            "Married filing jointly . . . . . . . . . . . . . . . $250,000",
+            "Married filing separately . . . . . . . . . . . . . $125,000",
+            "Single, Head of household, or Qualifying surviving spouse . . . $200,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_12",
+          "line_id": "10",
+          "label": "Enter the amount from line 4",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_medicare_wages_and_tips",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Enter the amount from line 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_13",
+          "line_id": "11",
+          "label": "Subtract line 10 from line 9. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_se_medicare_tax_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Subtract line 10 from line 9. If zero or less, enter -0- ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_14",
+          "line_id": "12",
+          "label": "Subtract line 11 from line 8. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "se_income_subject_to_additional_medicare_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Subtract line 11 from line 8. If zero or less, enter -0- ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_15",
+          "line_id": "13",
+          "label": "Additional Medicare Tax on self-employment income. Multiply line 12 by 0.9% (0.009). Enter here and go to Part III",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_on_se_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Additional Medicare Tax on self-employment income. Multiply line 12 by 0.9% (0.009). Enter here and",
+            "go to Part III ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_16",
+          "line_id": "14",
+          "label": "Railroad retirement (RRTA) compensation and tips from Form(s) W-2, box 14 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rrta_compensation_and_tips",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Railroad retirement (RRTA) compensation and tips from Form(s) W-2, box 14",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_17",
+          "line_id": "15",
+          "label": "Enter the following amount for your filing status: Married filing jointly $250,000 Married filing separately $125,000 Single, Head of household, or Qualifying surviving spouse $200,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rrta_medicare_tax_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the following amount for your filing status:",
+            "Married filing jointly . . . . . . . . . . . . . . . $250,000",
+            "Married filing separately . . . . . . . . . . . . . $125,000",
+            "Single, Head of household, or Qualifying surviving spouse . . . $200,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_18",
+          "line_id": "16",
+          "label": "Subtract line 15 from line 14. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rrta_compensation_exceeding_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Subtract line 15 from line 14. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_19",
+          "line_id": "17",
+          "label": "Additional Medicare Tax on railroad retirement (RRTA) compensation. Multiply line 16 by 0.9% (0.009). Enter here and go to Part IV",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_on_rrta_compensation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Additional Medicare Tax on railroad retirement (RRTA) compensation. Multiply line 16 by 0.9% (0.009).",
+            "Enter here and go to Part IV ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_20",
+          "line_id": "18",
+          "label": "Add lines 7, 13, and 17. Also include this amount on Schedule 2 (Form 1040), line 11 (Form 1040-SS filers, see instructions), and go to Part V",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_additional_medicare_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Add lines 7, 13, and 17. Also include this amount on Schedule 2 (Form 1040), line 11 (Form 1040-SS",
+            "filers, see instructions), and go to Part V ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_21",
+          "line_id": "19",
+          "label": "Medicare tax withheld from Form W-2, box 6. If you have more than one Form W-2, enter the total of the amounts from box 6",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "medicare_tax_withheld_w2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Medicare tax withheld from Form W-2, box 6. If you have more than one Form",
+            "W-2, enter the total of the amounts from box 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_22",
+          "line_id": "20",
+          "label": "Enter the amount from line 1",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "medicare_wages_from_line_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Enter the amount from line 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_23",
+          "line_id": "21",
+          "label": "Multiply line 20 by 1.45% (0.0145). This is your regular Medicare tax withholding on Medicare wages",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "regular_medicare_tax_withholding_on_wages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Multiply line 20 by 1.45% (0.0145). This is your regular Medicare tax",
+            "withholding on Medicare wages"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_24",
+          "line_id": "22",
+          "label": "Subtract line 21 from line 19. If zero or less, enter -0-. This is your Additional Medicare Tax withholding on Medicare wages",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_withholding_on_wages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Subtract line 21 from line 19. If zero or less, enter -0-. This is your Additional Medicare Tax",
+            "withholding on Medicare wages"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_25",
+          "line_id": "23",
+          "label": "Additional Medicare Tax withholding on railroad retirement (RRTA) compensation from Form W-2, box 14 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "additional_medicare_tax_withholding_on_rrta",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Additional Medicare Tax withholding on railroad retirement (RRTA) compensation from Form W-2, box",
+            "14 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8959.page_1.field_26",
+          "line_id": "24",
+          "label": "Total Additional Medicare Tax withholding. Add lines 22 and 23. Also include this amount with federal income tax withholding on Form 1040, 1040-SR, or 1040-NR, line 25c (Form 1040-SS filers, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_additional_medicare_tax_withholding",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "Total Additional Medicare Tax withholding. Add lines 22 and 23. Also include this amount with",
+            "federal income tax withholding on Form 1040, 1040-SR, or 1040-NR, line 25c (Form 1040-SS filers,",
+            "see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8959.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8959.page_1.field_5\",\"line_id\":\"3\",\"label\":\"Wages from Form 8919, line 6\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"wages_form_8919\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Wages from Form 8919, line 6 .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 8959 line 3 reports 'Wages from Form 8919, line 6' (including spouse's Form 8919 line 6 on a joint return), which is the exact same amount collected on Form 1040 line 1g and Form 1040-SR line 1g under the canonical fact ID 'wages_from_form_8919_line_6'. Because field_5 is mapped to and reads a separate fact ID 'wages_form_8919', the taxpayer is prompted twice for the same figure and can enter inconsistent or omitted Form 8919 wages on Form 8959, altering Part I (lines 4, 6, 7), Part II (lines 10–13), and total Additional Medicare Tax (line 18)."
+    }
+  ]
+}

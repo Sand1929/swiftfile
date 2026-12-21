@@ -1,0 +1,4374 @@
+{
+  "form_id": "federal.form8949",
+  "document_id": "federal.source_documents.f8949",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number or taxpayer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number or taxpayer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_3",
+          "line_id": null,
+          "label": "(A) Short-term transactions reported on Form(s) 1099-B showing basis was reported to the IRS (see Note above)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "A",
+          "component": null,
+          "evidence": [
+            "(A) Short-term transactions reported on Form(s) 1099-B showing basis was reported to the IRS (see Note above)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_4",
+          "line_id": null,
+          "label": "(B) Short-term transactions reported on Form(s) 1099-B showing basis was not reported to the IRS",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "B",
+          "component": null,
+          "evidence": [
+            "(B) Short-term transactions reported on Form(s) 1099-B showing basis was not reported to the IRS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_5",
+          "line_id": null,
+          "label": "(C) Short-term transactions, other than digital asset transactions, not reported to you on Form 1099-B or Form 1099-DA",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "C",
+          "component": null,
+          "evidence": [
+            "(C) Short-term transactions, other than digital asset transactions, not reported to you on Form 1099-B or Form 1099-DA"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_6",
+          "line_id": null,
+          "label": "(G) Short-term transactions reported on Form(s) 1099-DA showing basis was reported to the IRS (see Note above)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "G",
+          "component": null,
+          "evidence": [
+            "(G) Short-term transactions reported on Form(s) 1099-DA showing basis was reported to the IRS (see Note above)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_7",
+          "line_id": null,
+          "label": "(H) Short-term transactions reported on Form(s) 1099-DA showing basis was not reported to the IRS",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "H",
+          "component": null,
+          "evidence": [
+            "(H) Short-term transactions reported on Form(s) 1099-DA showing basis was not reported to the IRS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_8",
+          "line_id": null,
+          "label": "(I) Short-term digital asset transactions not reported to you on Form 1099-DA or Form 1099-B",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "short_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "short_term_applicable_box",
+          "option": "I",
+          "component": null,
+          "evidence": [
+            "(I) Short-term digital asset transactions not reported to you on Form 1099-DA or Form 1099-B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_9",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_10",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_11",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_12",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_13",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_14",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_15",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_16",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "transaction_1",
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_17",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_18",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_19",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_20",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_21",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_22",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_23",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_24",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_25",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_26",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_27",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_28",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_29",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_30",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_31",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_32",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_33",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_34",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_35",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_36",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_37",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_38",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_39",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_40",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_41",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_42",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_43",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_44",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_45",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_46",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_47",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_48",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_49",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_50",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_51",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_52",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_53",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_54",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_55",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_56",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_57",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_58",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_59",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_60",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_61",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_62",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_63",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_64",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_65",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_66",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_67",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_68",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_69",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_70",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_71",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_72",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_73",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_74",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_75",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_76",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_77",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_78",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_79",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_80",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_81",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_82",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_83",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date sold or"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_84",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_85",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_86",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_87",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_88",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_89",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_90",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_91",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_92",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_93",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_94",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_95",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_96",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gain_or_loss_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_97",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_total_proceeds_sales_price",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 1b (if Box A or Box G",
+            "above is checked), line 2 (if Box B or Box H above is",
+            "checked), or line 3 (if Box C or Box I above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_98",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_total_cost_or_other_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 1b (if Box A or Box G",
+            "above is checked), line 2 (if Box B or Box H above is",
+            "checked), or line 3 (if Box C or Box I above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_99",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 1b (if Box A or Box G",
+            "above is checked), line 2 (if Box B or Box H above is",
+            "checked), or line 3 (if Box C or Box I above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_100",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_total_adjustment_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 1b (if Box A or Box G",
+            "above is checked), line 2 (if Box B or Box H above is",
+            "checked), or line 3 (if Box C or Box I above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_1.field_101",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_total_gain_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 1b (if Box A or Box G",
+            "above is checked), line 2 (if Box B or Box H above is",
+            "checked), or line 3 (if Box C or Box I above is checked)"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return. Name and SSN or taxpayer identification no. not required if shown on other side",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return. Name and SSN or taxpayer identification no. not required if shown on other side"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_2",
+          "line_id": null,
+          "label": "Social security number or taxpayer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number or taxpayer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_3",
+          "line_id": null,
+          "label": "(D) Long-term transactions reported on Form(s) 1099-B showing basis was reported to the IRS (see Note above)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "D",
+          "component": null,
+          "evidence": [
+            "(D) Long-term transactions reported on Form(s) 1099-B showing basis was reported to the IRS (see Note above)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_4",
+          "line_id": null,
+          "label": "(E) Long-term transactions reported on Form(s) 1099-B showing basis was not reported to the IRS",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "E",
+          "component": null,
+          "evidence": [
+            "(E) Long-term transactions reported on Form(s) 1099-B showing basis was not reported to the IRS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_5",
+          "line_id": null,
+          "label": "(F) Long-term transactions, other than digital asset transactions, not reported to you on Form 1099-B or Form 1099-DA",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "F",
+          "component": null,
+          "evidence": [
+            "(F) Long-term transactions, other than digital asset transactions, not reported to you on Form 1099-B or Form 1099-DA"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_6",
+          "line_id": null,
+          "label": "(J) Long-term transactions reported on Form(s) 1099-DA showing basis was reported to the IRS (see Note above)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "J",
+          "component": null,
+          "evidence": [
+            "(J) Long-term transactions reported on Form(s) 1099-DA showing basis was reported to the IRS (see Note above)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_7",
+          "line_id": null,
+          "label": "(K) Long-term transactions reported on Form(s) 1099-DA showing basis was not reported to the IRS",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "K",
+          "component": null,
+          "evidence": [
+            "(K) Long-term transactions reported on Form(s) 1099-DA showing basis was not reported to the IRS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_8",
+          "line_id": null,
+          "label": "(L) Long-term digital asset transactions not reported to you on Form 1099-DA or Form 1099-B",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "long_term_applicable_box",
+          "binding": "choice_option",
+          "group_id": "long_term_applicable_box",
+          "option": "L",
+          "component": null,
+          "evidence": [
+            "(L) Long-term digital asset transactions not reported to you on Form 1099-DA or Form 1099-B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_9",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_10",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_11",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_12",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_13",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_14",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_15",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_16",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_17",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_18",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_19",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_20",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_21",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_22",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_23",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_24",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_25",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_26",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_27",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_28",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_29",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_30",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_31",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_32",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_33",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_34",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_35",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_36",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_37",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_38",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_39",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_40",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_41",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_42",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_43",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_44",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_45",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_46",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_47",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_48",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_49",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_50",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_51",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_52",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_53",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_54",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_55",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_56",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_57",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_58",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_59",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_60",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_61",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_62",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_63",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_64",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_65",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_66",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_67",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_68",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_69",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_70",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_71",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_72",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_73",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_74",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_75",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold or",
+            "disposed of",
+            "(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_76",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)",
+            "Proceeds",
+            "(sales price)",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_77",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis",
+            "See the Note below",
+            "and see Column (e)",
+            "in the separate",
+            "instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_78",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)",
+            "Code(s) from",
+            "instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_79",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_20",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)",
+            "Amount of",
+            "adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_80",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)",
+            "Gain or (loss)",
+            "Subtract column (e)",
+            "from column (d) and",
+            "combine the result",
+            "with column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_81",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_82",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date acquired"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_83",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_84",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_85",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_86",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_87",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_21",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_88",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_89",
+          "line_id": "1",
+          "label": "1 (a) Description of property (Example: 100 sh. XYZ Co.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "description_of_property.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(a)\nDescription of property\n(Example: 100 sh. XYZ Co.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_90",
+          "line_id": "1",
+          "label": "1 (b) Date acquired (Mo., day, yr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "date_acquired.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(b)\nDate acquired\n(Mo., day, yr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_91",
+          "line_id": "1",
+          "label": "1 (c) Date sold or disposed of (Mo., day, yr.)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_sold_or_disposed.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Date sold or"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_92",
+          "line_id": "1",
+          "label": "1 (d) Proceeds (sales price) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "proceeds_sales_price.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(d)\nProceeds\n(sales price)\n(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_93",
+          "line_id": "1",
+          "label": "1 (e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_or_other_basis.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_94",
+          "line_id": "1",
+          "label": "1 (f) Code(s) from instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_code.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(f)\nCode(s) from\ninstructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_95",
+          "line_id": "1",
+          "label": "1 (g) Amount of adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustment_amount.occurrence_22",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(g)\nAmount of\nadjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_96",
+          "line_id": "1",
+          "label": "1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gain_or_loss_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_97",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_total_proceeds_sales_price",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 8b (if Box D or Box J",
+            "above is checked), line 9 (if Box E or Box K above is",
+            "checked), or line 10 (if Box F or Box L above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_98",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_total_cost_or_other_basis",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 8b (if Box D or Box J",
+            "above is checked), line 9 (if Box E or Box K above is",
+            "checked), or line 10 (if Box F or Box L above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_99",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 8b (if Box D or Box J",
+            "above is checked), line 9 (if Box E or Box K above is",
+            "checked), or line 10 (if Box F or Box L above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_100",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_total_adjustment_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 8b (if Box D or Box J",
+            "above is checked), line 9 (if Box E or Box K above is",
+            "checked), or line 10 (if Box F or Box L above is checked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8949.page_2.field_101",
+          "line_id": "2",
+          "label": "2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_total_gain_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Totals. Add the amounts in columns (d), (e), (g), and (h)",
+            "(subtract negative amounts). Enter each total here and",
+            "include on your Schedule D, line 8b (if Box D or Box J",
+            "above is checked), line 9 (if Box E or Box K above is",
+            "checked), or line 10 (if Box F or Box L above is checked)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_16",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_16\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"transaction_1\",\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_24",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_24\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_2\",\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_32",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_32\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_40",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_40\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_48",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_48\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_56",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_56\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_64",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_64\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_72",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_72\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_80",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_80\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_88",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_88\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_96",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_96\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_16",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_16\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_24",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_24\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_32",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_32\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_40",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_40\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_48",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_48\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_56",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_56\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_64",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_64\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_72",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_72\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_80",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_80\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\",\"Gain or (loss)\",\"Subtract column (e)\",\"from column (d) and\",\"combine the result\",\"with column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_88",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_88\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_96",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_96\",\"line_id\":\"1\",\"label\":\"1 (h) Gain or (loss) Subtract column (e) from column (d) and combine the result with column (g).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(h)\\nGain or (loss)\\nSubtract column (e)\\nfrom column (d) and\\ncombine the result\\nwith column (g).\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_100",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_100\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_adjustment_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 1b (if Box A or Box G\",\"above is checked), line 2 (if Box B or Box H above is\",\"checked), or line 3 (if Box C or Box I above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_adjustment_amount'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_100",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_100\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_adjustment_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 8b (if Box D or Box J\",\"above is checked), line 9 (if Box E or Box K above is\",\"checked), or line 10 (if Box F or Box L above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_adjustment_amount'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_98",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_98\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_cost_or_other_basis\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 1b (if Box A or Box G\",\"above is checked), line 2 (if Box B or Box H above is\",\"checked), or line 3 (if Box C or Box I above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_cost_or_other_basis'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_98",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_98\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_cost_or_other_basis\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 8b (if Box D or Box J\",\"above is checked), line 9 (if Box E or Box K above is\",\"checked), or line 10 (if Box F or Box L above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_cost_or_other_basis'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_101",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_101\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 1b (if Box A or Box G\",\"above is checked), line 2 (if Box B or Box H above is\",\"checked), or line 3 (if Box C or Box I above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_101",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_101\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 8b (if Box D or Box J\",\"above is checked), line 9 (if Box E or Box K above is\",\"checked), or line 10 (if Box F or Box L above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_gain_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_97",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_97\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 1b (if Box A or Box G above is checked), line 2 (if Box B or Box H above is checked), or line 3 (if Box C or Box I above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_proceeds_sales_price\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 1b (if Box A or Box G\",\"above is checked), line 2 (if Box B or Box H above is\",\"checked), or line 3 (if Box C or Box I above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_proceeds_sales_price'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_97",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_97\",\"line_id\":\"2\",\"label\":\"2 Totals. Add the amounts in columns (d), (e), (g), and (h) (subtract negative amounts). Enter each total here and include on your Schedule D, line 8b (if Box D or Box J above is checked), line 9 (if Box E or Box K above is checked), or line 10 (if Box F or Box L above is checked)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_proceeds_sales_price\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Totals. Add the amounts in columns (d), (e), (g), and (h)\",\"(subtract negative amounts). Enter each total here and\",\"include on your Schedule D, line 8b (if Box D or Box J\",\"above is checked), line 9 (if Box E or Box K above is\",\"checked), or line 10 (if Box F or Box L above is checked)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_proceeds_sales_price'"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_10",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_11",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_13",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_14",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_16",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_50",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_51",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_53",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_54",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_56",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_66",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_67",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_69",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_70",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_72",
+      "page": 1,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_66",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_67",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_69",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_70",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_72",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_82",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_83",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_85",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_86",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_88",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_90",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)\nDate acquired\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_91",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(c)\nDate sold or\ndisposed of\n(Mo., day, yr.)",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_93",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(e)\nCost or other basis\nSee the Note below\nand see Column (e)\nin the separate\ninstructions.",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_94",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(f)\nCode(s) from\ninstructions",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_96",
+      "page": 2,
+      "code": "noncontiguous_evidence",
+      "evidence": "(h)\nGain or (loss)\nSubtract column (e)\nfrom column (d) and\ncombine the result\nwith column (g).",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_10\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"transaction_1\",\"evidence\":[\"1\",\"(b)\\nDate acquired\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_18\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"row_2\",\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_26\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_34",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_34\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_42",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_42\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_5\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_50",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_50\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_6\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\\nDate acquired\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_58",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_58\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_7\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_66",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_66\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_8\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\\nDate acquired\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_74",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_74\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_9\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_90",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_90\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_11\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_10",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_10\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_12\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_18",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_18\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_13\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_26",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_26\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_14\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_34",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_34\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_15\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_42",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_42\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_16\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_50",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_50\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_17\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_58",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_58\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_18\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_66",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_66\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_19\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\\nDate acquired\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_74",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_74\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_20\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\",\"Date acquired\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_82",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_82\",\"line_id\":\"1\",\"label\":\"1 (b) Date acquired (Mo., day, yr.)\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"date_acquired.occurrence_21\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(b)\\nDate acquired\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): On 20 of the 22 transaction rows (Part I rows 1–9 and 11, and Part II rows 1–10), column (b) Date acquired is mapped and prompted with value_type 'date', while only Part I row 10 (field_82) and Part II row 11 (field_90) are typed 'text'. The Form 8949 instructions for Column (b) explicitly direct taxpayers to enter 'INHERITED' for inherited property (reported on Part II) and 'VARIOUS' for blocks of stock or digital assets acquired on various dates. Requiring a strict date type prevents taxpayers from entering these required text values."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_83",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_83\",\"line_id\":\"1\",\"label\":\"1 (c) Date sold or disposed of (Mo., day, yr.)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"date_sold_or_disposed.occurrence_10\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(c)\",\"Date sold or\",\"disposed of\",\"(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (c) Date sold or disposed of is mapped and queried as value_type 'date' on 20 of the 22 rows, but Part I row 10 (page_1.field_83) and Part II row 11 (page_2.field_91) are mapped and queried as value_type 'text'. Unlike column (b), the instructions for column (c) call for the trade/disposition date (or leaving it blank for summary/QOF rows), so all 22 rows should consistently use 'date'."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_91",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_91\",\"line_id\":\"1\",\"label\":\"1 (c) Date sold or disposed of (Mo., day, yr.)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"date_sold_or_disposed.occurrence_22\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"(c)\\nDate sold or\\ndisposed of\\n(Mo., day, yr.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column (c) Date sold or disposed of is mapped and queried as value_type 'date' on 20 of the 22 rows, but Part I row 10 (page_1.field_83) and Part II row 11 (page_2.field_91) are mapped and queried as value_type 'text'. Unlike column (b), the instructions for column (c) call for the trade/disposition date (or leaving it blank for summary/QOF rows), so all 22 rows should consistently use 'date'."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) shown on return\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_name.occurrence_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) shown on return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Page 1 field_1 asks for fact 'taxpayer_name.occurrence_1' and page 2 field_1 asks for a separate fact 'taxpayer_name.occurrence_2', causing the taxpayer to be asked twice for 'Name(s) shown on return' on Form 8949 and preventing reuse of the 'taxpayer_name' fact already shared by Schedule D and Schedule A (unlike SSN, which properly reuses 'taxpayer_ssn' on both pages). Page 2 even states that Name and SSN are not required if shown on the other side."
+    },
+    {
+      "field_id": "federal.source_documents.f8949.page_2.field_1",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8949.page_2.field_1\",\"line_id\":null,\"label\":\"Name(s) shown on return. Name and SSN or taxpayer identification no. not required if shown on other side\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_name.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) shown on return. Name and SSN or taxpayer identification no. not required if shown on other side\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Page 1 field_1 asks for fact 'taxpayer_name.occurrence_1' and page 2 field_1 asks for a separate fact 'taxpayer_name.occurrence_2', causing the taxpayer to be asked twice for 'Name(s) shown on return' on Form 8949 and preventing reuse of the 'taxpayer_name' fact already shared by Schedule D and Schedule A (unlike SSN, which properly reuses 'taxpayer_ssn' on both pages). Page 2 even states that Name and SSN are not required if shown on the other side."
+    }
+  ]
+}

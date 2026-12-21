@@ -1,0 +1,1904 @@
+{
+  "form_id": "ca.form3514",
+  "document_id": "ca.source_documents.2025_3514",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_3",
+          "line_id": null,
+          "label": "If you are separated from your spouse/registered domestic partner (RDP), filing a separate return, and meet the requirements to claim the California Earned Income Tax Credit (EITC) (see instructions), check here.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "separated_filing_separately_claiming_caleitc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you are separated from your spouse/registered domestic partner (RDP), filing a separate return, and meet the requirements to claim",
+            "the California Earned Income Tax Credit (EITC) (see instructions), check here. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_4",
+          "line_id": "1a",
+          "label": "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "irs_previously_disallowed_federal_eic",
+          "binding": "choice_option",
+          "group_id": "irs_previously_disallowed_federal_eic",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? . .",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_5",
+          "line_id": "1a",
+          "label": "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "irs_previously_disallowed_federal_eic",
+          "binding": "choice_option",
+          "group_id": "irs_previously_disallowed_federal_eic",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? . .",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_6",
+          "line_id": "1b",
+          "label": "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "ftb_previously_disallowed_california_eitc",
+          "binding": "choice_option",
+          "group_id": "ftb_previously_disallowed_california_eitc",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? . . . . . . . . . . . . . . . .",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_7",
+          "line_id": "1b",
+          "label": "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "ftb_previously_disallowed_california_eitc",
+          "binding": "choice_option",
+          "group_id": "ftb_previously_disallowed_california_eitc",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? . . . . . . . . . . . . . . . .",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_8",
+          "line_id": "2",
+          "label": "2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "form3514_federal_adjusted_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_9",
+          "line_id": "3",
+          "label": "3 Federal EIC (federal Form 1040 or 1040-SR, line 27a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_earned_income_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Federal EIC (federal Form 1040 or 1040-SR, line 27a) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_10",
+          "line_id": "4",
+          "label": "4 Investment Income. See instructions for Step 2 – Investment Income",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "investment_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Investment Income. See instructions for Step 2 – Investment Income . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_11",
+          "line_id": "5",
+          "label": "5 First name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "5 First name."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_12",
+          "line_id": "6",
+          "label": "6 Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "6 Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_13",
+          "line_id": "7",
+          "label": "7 SSN or ITIN. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_ssn_or_itin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "7 SSN or ITIN.",
+            "See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_14",
+          "line_id": "8",
+          "label": "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly), skip line 9a and line 9b; go to line 10.",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
+            "skip line 9a and line 9b; go to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_15",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_1_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_1_student_under_24",
+          "option": "yes",
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_16",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_1_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_1_student_under_24",
+          "option": "no",
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_17",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_1_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_1_permanently_disabled",
+          "option": "yes",
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_18",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_1_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_1_permanently_disabled",
+          "option": "no",
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_19",
+          "line_id": "10",
+          "label": "10 Child’s relationship to you. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_relationship",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "10 Child’s relationship to you. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_20",
+          "line_id": "11",
+          "label": "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr.",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_days_lived_in_california",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_21",
+          "line_id": "5",
+          "label": "5 First name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "5 First name. . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_22",
+          "line_id": "6",
+          "label": "6 Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "6 Last name . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_23",
+          "line_id": "7",
+          "label": "7 SSN or ITIN. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_ssn_or_itin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "7 SSN or ITIN.",
+            "See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_24",
+          "line_id": "8",
+          "label": "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly), skip line 9a and line 9b; go to line 10.",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
+            "skip line 9a and line 9b; go to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_25",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_2_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_2_student_under_24",
+          "option": "yes",
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_26",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_2_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_2_student_under_24",
+          "option": "no",
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_27",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_2_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_2_permanently_disabled",
+          "option": "yes",
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_28",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_2_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_2_permanently_disabled",
+          "option": "no",
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_29",
+          "line_id": "10",
+          "label": "10 Child’s relationship to you. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_relationship",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "10 Child’s relationship to you. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_30",
+          "line_id": "11",
+          "label": "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr.",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_days_lived_in_california",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_31",
+          "line_id": "5",
+          "label": "5 First name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "5 First name."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_32",
+          "line_id": "6",
+          "label": "6 Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "6 Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_33",
+          "line_id": "7",
+          "label": "7 SSN or ITIN. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_ssn_or_itin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "7 SSN or ITIN.",
+            "See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_34",
+          "line_id": "8",
+          "label": "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly), skip line 9a and line 9b; go to line 10.",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
+            "skip line 9a and line 9b; go to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_35",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_3_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_3_student_under_24",
+          "option": "yes",
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_36",
+          "line_id": "9a",
+          "label": "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)? If yes, go to line 10. If no, go to line 9b. See instructions. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_3_student_under_24",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_3_student_under_24",
+          "option": "no",
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
+            "If yes, go to line 10. If no, go to line 9b. See instructions.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_37",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_3_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_3_permanently_disabled",
+          "option": "yes",
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_38",
+          "line_id": "9b",
+          "label": "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here. The child is not a qualifying child. No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_3_permanently_disabled",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_3_permanently_disabled",
+          "option": "no",
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
+            "The child is not a qualifying child.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_39",
+          "line_id": "10",
+          "label": "10 Child’s relationship to you. See instructions.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_relationship",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "10 Child’s relationship to you. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_1.field_40",
+          "line_id": "11",
+          "label": "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr.",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_days_lived_in_california",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_1",
+          "line_id": "12a",
+          "label": "12 Child’s physical address during 2025. See instructions. a Street address (number, street, and apt. no./ste. no.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "12 Child’s physical address during 2025. See instructions.",
+            "a Street address (number, street, and apt. no./ste. no.)",
+            "Child 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_2",
+          "line_id": "12b",
+          "label": "b City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "b City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_3",
+          "line_id": "12c",
+          "label": "c State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "c State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_4",
+          "line_id": "12d",
+          "label": "d ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_1_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "d ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_5",
+          "line_id": "12a",
+          "label": "a Street address (number, street, and apt. no./ste. no.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "a Street address (number, street, and apt. no./ste. no.)",
+            "Child 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_6",
+          "line_id": "12b",
+          "label": "b City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "b City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_7",
+          "line_id": "12c",
+          "label": "c State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "c State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_8",
+          "line_id": "12d",
+          "label": "d ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_2_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "d ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_9",
+          "line_id": "12a",
+          "label": "a Street address (number, street, and apt. no./ste. no.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "a Street address (number, street, and apt. no./ste. no.)",
+            "Child 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_10",
+          "line_id": "12b",
+          "label": "b City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Child 3",
+            "b City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_11",
+          "line_id": "12c",
+          "label": "c State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Child 3",
+            "c State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_12",
+          "line_id": "12d",
+          "label": "d ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_3_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Child 3",
+            "d ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_13",
+          "line_id": "13",
+          "label": "13 Wages, salaries, tips, and other employee compensation, subject to California withholding. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_wages_salaries_tips",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Wages, salaries, tips, and other employee compensation, subject to California withholding. See instructions . .",
+            "• 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_14",
+          "line_id": "14",
+          "label": "14 IHSS payments. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "in_home_supportive_services_payments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 IHSS payments. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_15",
+          "line_id": "15",
+          "label": "15 Prison inmate wages and/or pension or annuity from a nonqualified deferred compensation plan or a nongovernmental IRC Section 457 plan. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "inmate_wages_or_nonqualified_deferred_compensation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Prison inmate wages and/or pension or annuity from a nonqualified deferred compensation plan or a",
+            "nongovernmental IRC Section 457 plan. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_16",
+          "line_id": "16",
+          "label": "16 Subtract line 14 and line 15 from line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "california_wages_less_ihss_and_inmate_wages",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 Subtract line 14 and line 15 from line 13 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "16",
+            "•"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_17",
+          "line_id": "17",
+          "label": "17 Nontaxable combat pay. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nontaxable_combat_pay",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 Nontaxable combat pay. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_18",
+          "line_id": "18",
+          "label": "18 Business income or (loss). Enter amount from Worksheet 3, line 5. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "business_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 Business income or (loss). Enter amount from Worksheet 3, line 5. See instructions . . . . . . . . . . . .",
+            "18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_19",
+          "line_id": "18a",
+          "label": "a Business name.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Business name. . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_20",
+          "line_id": "18b",
+          "label": "b Business address Street address (number, street, and apt. no./ste. no.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Street address (number, street, and apt. no./ste. no.)",
+            "b Business address . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_21",
+          "line_id": "18b",
+          "label": "City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_22",
+          "line_id": "18b",
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_23",
+          "line_id": "18b",
+          "label": "ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_24",
+          "line_id": "18c",
+          "label": "c Business license number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_license_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Business license number . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_25",
+          "line_id": "18d",
+          "label": "d SEIN.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_sein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d SEIN. . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_26",
+          "line_id": "18e",
+          "label": "e Business code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Business code . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_27",
+          "line_id": "19",
+          "label": "19 California earned income. Add line 16, line 17, and line 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "california_earned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 California earned income. Add line 16, line 17, and line 18 . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_2.field_28",
+          "line_id": "20",
+          "label": "20 California EITC. Enter amount from California Earned Income Tax Credit Worksheet, Part III, line 6. This amount should also be entered on Form 540, line 75; or Form 540 2EZ, line 23a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "california_earned_income_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 California EITC. Enter amount from California Earned Income Tax Credit Worksheet, Part III, line 6.",
+            "This amount should also be entered on Form 540, line 75; or Form 540 2EZ, line 23a . . . . . . . . . . . . . . . . . .",
+            "20"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_1",
+          "line_id": "21",
+          "label": "21 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_eitc_ca_exemption_credit_percentage_integer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "21 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_2",
+          "line_id": "21",
+          "label": "21 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_eitc_ca_exemption_credit_percentage_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "21 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_3",
+          "line_id": "22",
+          "label": "22 Part-year resident EITC. Multiply line 20 by line 21. This amount should also be entered on Form 540NR, line 85",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_resident_california_earned_income_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Part-year resident EITC. Multiply line 20 by line 21.",
+            "This amount should also be entered on Form 540NR, line 85 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_4",
+          "line_id": "23",
+          "label": "23 California earned income. Enter the amount from form FTB 3514, line 19. If the amount entered here is greater than $0, do not complete line 23a or line 23b and continue on to line 24",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "california_earned_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23. California earned income. Enter the amount from form FTB 3514, line 19. If the amount entered here",
+            "is greater than $0, do not complete line 23a or line 23b and continue on to line 24 . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_5",
+          "line_id": "23a",
+          "label": "a Total wages, salaries, tips, and other employee compensation. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_total_wages_salaries_tips",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Total wages, salaries, tips, and other employee compensation. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_6",
+          "line_id": "23b",
+          "label": "b If your total net loss exceeds $35,640 or your federal AGI exceeds $32,900, check the box. See instructions",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_net_loss_or_agi_exceeds_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If your total net loss exceeds $35,640 or your federal AGI exceeds $32,900"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_7",
+          "line_id": "24",
+          "label": "24 Available Young Child Tax Credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "available_young_child_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Available Young Child Tax Credit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+            "1,189"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_8",
+          "line_id": "25",
+          "label": "25 Excess earned income over threshold. Subtract $27,425 from line 23",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_excess_earned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Excess earned income over threshold. Subtract $27,425 from line 23 . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_9",
+          "line_id": "26",
+          "label": "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_excess_income_divided_by_100",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_10",
+          "line_id": "26",
+          "label": "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_excess_income_divided_by_100_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round . . . . . . . . . . . .",
+            "."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_11",
+          "line_id": "27",
+          "label": "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places, do not round (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_reduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places,",
+            "do not round",
+            "◼27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_12",
+          "line_id": "27",
+          "label": "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places, do not round (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit_reduction_amount_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places,",
+            "do not round",
+            "."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_13",
+          "line_id": "28",
+          "label": "28 Young Child Tax Credit. This amount should also be entered on Form 540, line 76; or Form 540 2EZ, line 23b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "young_child_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28 Young Child Tax Credit.",
+            "This amount should also be entered on Form 540, line 76; or Form 540 2EZ, line 23b",
+            "• 28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_14",
+          "line_id": "29",
+          "label": "29 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_yctc_ca_exemption_credit_percentage_integer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_15",
+          "line_id": "29",
+          "label": "29 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_yctc_ca_exemption_credit_percentage_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_16",
+          "line_id": "30",
+          "label": "30 Part-year resident YCTC. Multiply line 28 by line 29. This amount should also be entered on Form 540NR, line 86",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_resident_young_child_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30 Part-year resident YCTC. Multiply line 28 by line 29.",
+            "This amount should also be entered on Form 540NR, line 86",
+            "• 30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_17",
+          "line_id": "31a",
+          "label": "31 Who is claiming the FYTC? a Primary Taxpayer: My name is the first name listed on this return",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foster_youth_tax_credit_claimed_by_primary_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31 Who is claiming the FYTC? If both spouses/RDPs qualify, you must each check the box that applies to you. See instructions.",
+            "a Primary Taxpayer: My name is the first name listed on this return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_18",
+          "line_id": "31b",
+          "label": "b Spouse/RDP: My name is listed as the spouse/RDP on this joint return",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foster_youth_tax_credit_claimed_by_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Spouse/RDP: My name is listed as the spouse/RDP on this joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_19",
+          "line_id": "32a",
+          "label": "32 Qualifying foster youth information. Primary Taxpayer a First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_foster_youth_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary_taxpayer",
+          "evidence": [
+            "32 Qualifying foster youth information. See instructions.",
+            "Primary Taxpayer",
+            "a First name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_20",
+          "line_id": "32b",
+          "label": "32 Qualifying foster youth information. Primary Taxpayer b Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_foster_youth_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary_taxpayer",
+          "evidence": [
+            "Primary Taxpayer",
+            "b Last name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_21",
+          "line_id": "32a",
+          "label": "32 Qualifying foster youth information. Spouse/RDP a First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_foster_youth_spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "32 Qualifying foster youth information. See instructions.",
+            "Spouse/RDP",
+            "a First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_3.field_22",
+          "line_id": "32b",
+          "label": "32 Qualifying foster youth information. Spouse/RDP b Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_foster_youth_spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "32 Qualifying foster youth information. See instructions.",
+            "Spouse/RDP",
+            "b Last name"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_1",
+          "line_id": "33a",
+          "label": "33 To better assist us in verifying your eligibility, please check the applicable box(es) below. See instructions. a Primary Taxpayer: By checking the box and signing the tax return to which this form is attached, I certify that I am the primary taxpayer listed on this return and voluntarily consent and authorize the California Department of Social Services and any of its affiliated programs (including, but not limited to, CalWORKS and CalFRESH) to confirm or deny, and disclose relevant information to the State of California Franchise Tax Board regarding, my eligibility for the FYTC",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foster_youth_tax_credit_consent_primary_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33 To better assist us in verifying your eligibility, please check the applicable box(es) below. See instructions.",
+            "a Primary Taxpayer: By checking the box and signing the tax return to which this",
+            "form is attached, I certify that I am the primary taxpayer listed on this return and",
+            "voluntarily consent and authorize the California Department of Social Services",
+            "and any of its affiliated programs (including, but not limited to, CalWORKS and",
+            "CalFRESH) to confirm or deny, and disclose relevant information to the State of",
+            "California Franchise Tax Board regarding, my eligibility for the FYTC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_2",
+          "line_id": "33b",
+          "label": "b Spouse/RDP: By checking the box and signing the tax return to which this form is attached, I certify that I am the spouse/RDP listed on this joint return and voluntarily consent and authorize the California Department of Social Services and any of its affiliated programs (including, but not limited to, CalWORKS and CalFRESH) to confirm or deny, and disclose relevant information to the State of California Franchise Tax Board regarding, my eligibility for the FYTC",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foster_youth_tax_credit_consent_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Spouse/RDP: By checking the box and signing the tax return to which this form is",
+            "attached, I certify that I am the spouse/RDP listed on this joint return and voluntarily",
+            "consent and authorize the California Department of Social Services and any of",
+            "its affiliated programs (including, but not limited to, CalWORKS and CalFRESH)",
+            "to confirm or deny, and disclose relevant information to the State of California",
+            "Franchise Tax Board regarding, my eligibility for the FYTC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_3",
+          "line_id": "34",
+          "label": "34 California earned income. Enter the amount from form FTB 3514, line 19",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "california_earned_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34 California earned income. Enter the amount from form FTB 3514, line 19",
+            "34"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_4",
+          "line_id": "35",
+          "label": "35 Available Foster Youth Tax Credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "available_foster_youth_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35 Available Foster Youth Tax Credit",
+            "35"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_5",
+          "line_id": "36",
+          "label": "36 Excess earned income over threshold. Subtract $27,425 from line 34",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit_excess_earned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36 Excess earned income over threshold. Subtract $27,425 from line 34",
+            "36"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_6",
+          "line_id": "37",
+          "label": "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit_excess_income_divided_by_100",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round",
+            "37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_7",
+          "line_id": "37",
+          "label": "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit_excess_income_divided_by_100_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round",
+            "37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_8",
+          "line_id": "38",
+          "label": "38 Reduction amount (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit_reduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "38 Reduction amount",
+            "◼38"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_9",
+          "line_id": "38",
+          "label": "38 Reduction amount (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit_reduction_amount_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "38 Reduction amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_10",
+          "line_id": "39",
+          "label": "39 Foster Youth Tax Credit. This amount should also be entered on Form 540, line 77; or Form 540 2EZ, line 23c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foster_youth_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39 Foster Youth Tax Credit.",
+            "This amount should also be entered on Form 540, line 77; or Form 540 2EZ, line 23c",
+            "39"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_11",
+          "line_id": "40",
+          "label": "40 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_fytc_ca_exemption_credit_percentage_integer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer",
+          "evidence": [
+            "40 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_12",
+          "line_id": "40",
+          "label": "40 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "part_year_fytc_ca_exemption_credit_percentage_decimal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal",
+          "evidence": [
+            "40 CA exemption credit percentage from Form 540NR, line 38. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3514.page_4.field_13",
+          "line_id": "41",
+          "label": "41 Part-year resident FYTC. Multiply line 39 by line 40. This amount should also be entered on Form 540NR, line 87",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_resident_foster_youth_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41 Part-year resident FYTC. Multiply line 39 by line 40. This amount should also be entered on",
+            "Form 540NR, line 87"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3514.page_4.field_7",
+      "page": 4,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_4.field_7\",\"line_id\":\"37\",\"label\":\"37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round (decimal)\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"foster_youth_tax_credit_excess_income_divided_by_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round\",\"37\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'foster_youth_tax_credit_excess_income_divided_by_100'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_4.field_9",
+      "page": 4,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_4.field_9\",\"line_id\":\"38\",\"label\":\"38 Reduction amount (decimal)\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"foster_youth_tax_credit_reduction_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"38 Reduction amount\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'foster_youth_tax_credit_reduction_amount'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_10",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_10\",\"line_id\":\"26\",\"label\":\"26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round (decimal)\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"young_child_tax_credit_excess_income_divided_by_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round . . . . . . . . . . . .\",\".\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'young_child_tax_credit_excess_income_divided_by_100'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_12",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_12\",\"line_id\":\"27\",\"label\":\"27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places, do not round (decimal)\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"young_child_tax_credit_reduction_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places,\",\"do not round\",\".\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'young_child_tax_credit_reduction_amount'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_6",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_6\",\"line_id\":\"23b\",\"label\":\"b If your total net loss exceeds $35,640 or your federal AGI exceeds $32,900, check the box. See instructions\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"young_child_tax_credit_net_loss_or_agi_exceeds_threshold\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b If your total net loss exceeds $35,640 or your federal AGI exceeds $32,900,\",\"check the box. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 23b is checked if total net loss exceeds $35,640 or federal AGI exceeds $32,900. Federal AGI is already entered on line 2 (page_1 field_8). The rule asks the taxpayer one combined yes/no question, so the answer can contradict line 2. If line 2 is above $32,900 and the taxpayer answers 'No', the YCTC zero-earned-income path wrongly allows the credit. If line 2 is below the limit and the taxpayer answers 'Yes', the credit is wrongly denied."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_1",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_1\",\"line_id\":\"21\",\"label\":\"21 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.integer\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":\"integer\",\"evidence\":[\"21 CA exemption credit percentage from Form 540NR, line 38. See instructions . . . .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_2",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_2\",\"line_id\":\"21\",\"label\":\"21 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.decimal\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"21 CA exemption credit percentage from Form 540NR, line 38. See instructions . . . .\",\".\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_14",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_14\",\"line_id\":\"29\",\"label\":\"29 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.integer\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"29 CA exemption credit percentage from Form 540NR, line 38. See instructions\",\"29\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_15",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_15\",\"line_id\":\"29\",\"label\":\"29 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.decimal\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"29 CA exemption credit percentage from Form 540NR, line 38. See instructions\",\".\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_4.field_11",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_4.field_11\",\"line_id\":\"40\",\"label\":\"40 CA exemption credit percentage from Form 540NR, line 38. See instructions (integer)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.integer\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":\"integer\",\"evidence\":[\"40 CA exemption credit percentage from Form 540NR, line 38. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_4.field_12",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_4.field_12\",\"line_id\":\"40\",\"label\":\"40 CA exemption credit percentage from Form 540NR, line 38. See instructions (decimal)\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.ca_exemption_credit_percentage.decimal\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":\"decimal\",\"evidence\":[\"40 CA exemption credit percentage from Form 540NR, line 38. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 21 (page_3.field_1/field_2), 29 (page_3.field_14/field_15), and 40 (page_4.field_11/field_12) are mapped as copy/copied from Form 540NR, line 38 (ca.form540nr.ca_exemption_credit_percentage.integer/.decimal) and never implement Worksheet 4. Because Form 540NR, line 38 returns no_value whenever total taxable income on Form 540NR, line 19 is $0 (common for low-income EITC, YCTC, and FYTC part-year residents whose standard deduction exceeds AGI), lines 21, 29, and 40 return no_value. Lines 22 (page_3.field_3), 30 (page_3.field_16), and 41 (page_4.field_13) immediately return no_value when line 21/29/40 integer is None, rendering their internal Worksheet 4 fallback unreachable dead code and wiping out the taxpayer's entire Part-Year Resident EITC, YCTC, and FYTC. In addition, when line 21/29/40 integer is '0', lines 22, 30, and 41 ignore the decimal digits on lines 21, 29, and 40 and recompute an unrounded ratio instead of multiplying by the percentage entered on lines 21, 29, and 40."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_3.field_5",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_3.field_5\",\"line_id\":\"23a\",\"label\":\"a Total wages, salaries, tips, and other employee compensation. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"young_child_tax_credit_total_wages_salaries_tips\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"a Total wages, salaries, tips, and other employee compensation. See instructions . .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): When California earned income on line 23 is $0 or less, the Line 23a instructions require adding Form FTB 3514 line 13, Form FTB 3514 line 17, any unelected nontaxable combat pay not reported on line 17, and wages not subject to California withholding (such as out-of-state wages); if line 23a exceeds $35,640, the taxpayer does not qualify for the YCTC. Currently page_3.field_5 is mapped as input/user_entry and asks the taxpayer for the total from scratch without reading line 13 (page_2.field_13) or line 17 (page_2.field_17). A taxpayer who entered more than $35,640 of wages on line 13 (offset by a business loss on line 18 so line 19 <= $0) can enter a contradictory or lower value on line 23a and improperly claim the $1,189 YCTC."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_1.field_8\",\"line_id\":\"2\",\"label\":\"2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"federal_agi\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b) . . . . . . . . . . . . . . . . . .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form FTB 3514 line 2 (page_1.field_8) asks the taxpayer for federal_agi, whereas Form 540 line 13 already collects the exact same federal Form 1040 or 1040-SR line 11b amount under the key input fact ID federal_adjusted_gross_income. Using a different fact ID prompts Form 540 filers for their federal AGI twice and allows conflicting values between Form 540 line 13 and Form FTB 3514 line 2, directly affecting EITC (line 20) and YCTC (lines 23b and 28)."
+    },
+    {
+      "field_id": "ca.source_documents.2025_3514.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3514.page_1.field_8\",\"line_id\":\"2\",\"label\":\"2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"federal_adjusted_gross_income\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 540 line 13 collects federal AGI under 'federal_adjusted_gross_income', whereas Form 540NR line 13 collects federal AGI under 'ca.form540nr.federal_agi' (and Form 540 2EZ has no federal AGI line). Because page_1.field_8 is mapped input/user_entry with semantic_id 'federal_adjusted_gross_income' and unconditionally asks fact('federal_adjusted_gross_income'), Form 540NR filers are prompted for federal AGI a second time and may produce a value contradicting Form 540NR line 13 or leave Form 3514 line 2 blank when only Form 540NR line 13 is provided."
+    }
+  ]
+}

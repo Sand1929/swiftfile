@@ -1,0 +1,242 @@
+import { useEffect, useState } from "react";
+import { DocumentsScreen } from "./components/DocumentsScreen";
+import { FormsInspectorScreen } from "./components/FormsInspectorScreen";
+import { ProfileScreen } from "./components/ProfileScreen";
+import { ReviewAndFileScreen } from "./components/ReviewAndFileScreen";
+import { StateAndQuestionsScreen } from "./components/StateAndQuestionsScreen";
+import { SummaryBanner } from "./components/SummaryBanner";
+import { dialogs, swiftfileApi } from "./ipc/client";
+import type { ReturnEvaluationSummary, TaxReturnInput } from "./types/swiftfile";
+
+type NavSection = "profile" | "documents" | "questions" | "forms" | "review";
+
+const INITIAL_RETURN: TaxReturnInput = {
+  tax_year: 2025,
+  filing_status: "single",
+  primary_filer: {
+    id: "filer_1",
+    first_name: "Jane",
+    middle_initial: null,
+    last_name: "Doe",
+    suffix: null,
+    date_of_birth: "1990-05-10",
+    tin: { value: "123-45-6789", type: "ssn" },
+    is_blind: false,
+    can_be_claimed_as_dependent: false,
+    occupation: null,
+  },
+  spouse: null,
+  address: {
+    line1: "123 Market St",
+    line2: null,
+    city: "San Francisco",
+    state: "CA",
+    postal_code: "94105",
+  },
+  dependents: [],
+  state_residencies: [{ state: "CA", status: "full_year" }],
+  w2s: [
+    {
+      id: "w2_1",
+      filer_id: "filer_1",
+      employer_name: "Acme Corp",
+      employer_ein: "12-3456789",
+      box1_wages: 8500000,
+      box2_federal_income_tax_withheld: 1200000,
+      box3_social_security_wages: 8500000,
+      box4_social_security_tax_withheld: 527000,
+      box5_medicare_wages: 8500000,
+      box6_medicare_tax_withheld: 123250,
+      box10_dependent_care_benefits: 0,
+      box12_codes: [],
+      box12_items: [],
+      box13_statutory_employee: false,
+      box13_retirement_plan: false,
+      box13_third_party_sick_pay: false,
+      box14_items: [],
+      state_rows: [{ state: "CA", box16_state_wages: 8500000, box17_state_income_tax: 450000 }],
+    },
+  ],
+  form1099_ints: [],
+  form1099_divs: [],
+  form1099_bs: [],
+  form1099_necs: [],
+  form1099_rs: [],
+  form1099_gs: [],
+  form1098s: [],
+  elections: {},
+  manual_facts: { "ca.had_full_year_health_care_coverage": true },
+  manual_choices: {},
+  manual_rows: {},
+};
+
+export function App() {
+  const [section, setSection] = useState<NavSection>("profile");
+  const [model, setModel] = useState<TaxReturnInput>(INITIAL_RETURN);
+  const [evaluation, setEvaluation] = useState<ReturnEvaluationSummary | null>(null);
+  const [evaluating, setEvaluating] = useState(false);
+  const [engineError, setEngineError] = useState<string | null>(null);
+
+  const [fileModal, setFileModal] = useState<"open" | "save" | null>(null);
+  const [filePath, setFilePath] = useState("");
+  const [passphrase, setPassphrase] = useState("");
+  const [fileStatus, setFileStatus] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    const timer = window.setTimeout(async () => {
+      setEvaluating(true);
+      try {
+        const res = await swiftfileApi.evaluateReturn(model);
+        if (!cancelled) {
+          setEvaluation(res);
+          setEngineError(null);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setEngineError(err instanceof Error ? err.message : String(err));
+        }
+      } finally {
+        if (!cancelled) setEvaluating(false);
+      }
+    }, 250);
+
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, [model]);
+
+  const handleOpenFileModal = async (mode: "open" | "save") => {
+    setFileStatus(null);
+    setPassphrase("");
+    try {
+      const picked =
+        mode === "open"
+          ? await dialogs.pickOpenReturnFile()
+          : await dialogs.pickSaveReturnFile(model.tax_year);
+      if (!picked) return;
+      setFilePath(picked);
+      setFileModal(mode);
+    } catch (err) {
+      setEngineError(err instanceof Error ? err.message : String(err));
+    }
+  };
+
+  const handleFileSubmit = async () => {
+    setFileStatus(null);
+    try {
+      if (fileModal === "save") {
+        await swiftfileApi.saveReturn(filePath, passphrase, model);
+        setFileStatus("Saved encrypted .swiftfile return.");
+      } else if (fileModal === "open") {
+        const opened = await swiftfileApi.openReturn(filePath, passphrase);
+        setModel(opened.return_input);
+        setEvaluation(opened.evaluation);
+        setFileModal(null);
+      }
+    } catch (err) {
+      setFileStatus(err instanceof Error ? err.message : String(err));
+    }
+  };
+
+  return (
+    <div className="app-shell">
+      <SummaryBanner
+        taxYear={model.tax_year}
+        evaluation={evaluation}
+        evaluating={evaluating}
+        onOpenModal={(mode) => {
+          void handleOpenFileModal(mode);
+        }}
+      />
+
+      <div className="workspace">
+        <nav className="sidebar">
+          <button
+            className={`nav-btn ${section === "profile" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("profile")}
+          >
+            1. Profile &amp; Residency
+          </button>
+          <button
+            className={`nav-btn ${section === "documents" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("documents")}
+          >
+            2. W-2 &amp; 1099 Documents
+          </button>
+          <button
+            className={`nav-btn ${section === "questions" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("questions")}
+          >
+            3. State &amp; Questions
+          </button>
+          <button
+            className={`nav-btn ${section === "forms" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("forms")}
+          >
+            4. Forms &amp; Line Trace
+          </button>
+          <button
+            className={`nav-btn ${section === "review" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("review")}
+          >
+            5. Review &amp; File
+          </button>
+        </nav>
+
+        <main className="content">
+          {engineError && (
+            <div className="alert error">
+              <strong>Engine Notice:</strong> {engineError}
+            </div>
+          )}
+
+          {section === "profile" && <ProfileScreen model={model} onChange={setModel} />}
+          {section === "documents" && <DocumentsScreen model={model} onChange={setModel} />}
+          {section === "questions" && (
+            <StateAndQuestionsScreen model={model} evaluation={evaluation} onChange={setModel} />
+          )}
+          {section === "forms" && <FormsInspectorScreen evaluation={evaluation} />}
+          {section === "review" && <ReviewAndFileScreen evaluation={evaluation} />}
+        </main>
+      </div>
+
+      {fileModal && (
+        <div className="modal-backdrop">
+          <div className="modal-box">
+            <h3 style={{ marginTop: 0 }}>
+              {fileModal === "save" ? "Save Encrypted .swiftfile Return" : "Open .swiftfile Return"}
+            </h3>
+            <p className="mono" style={{ fontSize: "0.78rem", color: "var(--muted)", wordBreak: "break-all" }}>
+              {filePath}
+            </p>
+            <label className="field" style={{ marginBottom: "0.75rem" }}>
+              Passphrase (Argon2id + AES-256-GCM)
+              <input
+                type="password"
+                autoFocus
+                value={passphrase}
+                onChange={(e) => setPassphrase(e.target.value)}
+              />
+            </label>
+            {fileStatus && <div className="alert info">{fileStatus}</div>}
+            <div className="btn-row" style={{ justifyContent: "flex-end" }}>
+              <button className="btn" type="button" onClick={() => setFileModal(null)}>
+                Cancel
+              </button>
+              <button className="btn primary" type="button" onClick={handleFileSubmit}>
+                {fileModal === "save" ? "Encrypt & Save" : "Unlock & Open"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

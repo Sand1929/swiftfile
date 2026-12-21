@@ -1,0 +1,772 @@
+{
+  "form_id": "federal.schedule8812",
+  "document_id": "federal.source_documents.f1040s8",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the amount from line 11a of your Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Enter the amount from line 11a of your Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_4",
+          "line_id": "2a",
+          "label": "Enter income from Puerto Rico that you excluded",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excluded_puerto_rico_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2a",
+            "Enter income from Puerto Rico that you excluded"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_5",
+          "line_id": "2b",
+          "label": "Enter the amounts from lines 45 and 50 of your Form 2555",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_earned_income_and_housing_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Enter the amounts from lines 45 and 50 of your Form 2555",
+            "2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_6",
+          "line_id": "2c",
+          "label": "Enter the amount from line 15 of your Form 4563",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "american_samoa_income_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c",
+            "Enter the amount from line 15 of your Form 4563",
+            "2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_7",
+          "line_id": "2d",
+          "label": "Add lines 2a through 2c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_excluded_income_modifications",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d",
+            "Add lines 2a through 2c",
+            "2d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_8",
+          "line_id": "3",
+          "label": "Add lines 1 and 2d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modified_adjusted_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Add lines 1 and 2d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_9",
+          "line_id": "4",
+          "label": "Number of qualifying children under age 17 with the required social security number",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_children_under_17_count",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Number of qualifying children under age 17 with the required social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_10",
+          "line_id": "5",
+          "label": "Multiply line 4 by $2,200",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_children_credit_initial_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Multiply line 4 by $2,200"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_11",
+          "line_id": "6",
+          "label": "Number of other dependents, including any qualifying children who are not under age 17 or who do not have the required social security number",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "other_dependents_count",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Number of other dependents, including any qualifying children who are not under age",
+            "17 or who do not have the required social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_12",
+          "line_id": "7",
+          "label": "Multiply line 6 by $500",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_dependents_credit_initial_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Multiply line 6 by $500"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_13",
+          "line_id": "8",
+          "label": "Add lines 5 and 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_child_and_other_dependents_credit_initial_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Add lines 5 and 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_14",
+          "line_id": "9",
+          "label": "Enter the amount shown below for your filing status. • Married filing jointly—$400,000 • All other filing statuses—$200,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_phaseout_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Enter the amount shown below for your filing status.",
+            "• Married filing jointly—$400,000",
+            "• All other filing statuses—$200,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_15",
+          "line_id": "10",
+          "label": "Subtract line 9 from line 3. • If zero or less, enter -0-. • If more than zero and not a multiple of $1,000, enter the next multiple of $1,000. For example, if the result is $425, enter $1,000; if the result is $1,025, enter $2,000, etc.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_phaseout_excess_rounded",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Subtract line 9 from line 3.",
+            "• If zero or less, enter -0-.",
+            "• If more than zero and not a multiple of $1,000, enter the next multiple of $1,000. For",
+            "example, if the result is $425, enter $1,000; if the result is $1,025, enter $2,000, etc."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_16",
+          "line_id": "11",
+          "label": "Multiply line 10 by 5% (0.05)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_phaseout_reduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Multiply line 10 by 5% (0.05)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_17",
+          "line_id": "12",
+          "label": "Is the amount on line 8 more than the amount on line 11? Yes. Subtract line 11 from line 8. Enter the result.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_tentative_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Is the amount on line 8 more than the amount on line 11?",
+            "Yes. Subtract line 11 from line 8. Enter the result."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_18",
+          "line_id": "12",
+          "label": "No. Stop here. You cannot take the child tax credit, credit for other dependents, or additional child tax credit.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_8_not_more_than_line_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Yes. Subtract line 11 from line 8. Enter the result."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_19",
+          "line_id": "12",
+          "label": "Yes. Subtract line 11 from line 8. Enter the result.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_8_more_than_line_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Yes. Subtract line 11 from line 8. Enter the result."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_20",
+          "line_id": "13",
+          "label": "Enter the amount from Credit Limit Worksheet A",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_limit_worksheet_a_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Enter the amount from Credit Limit Worksheet A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_1.field_21",
+          "line_id": "14",
+          "label": "Enter the smaller of line 12 or line 13. This is your child tax credit and credit for other dependents",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_and_credit_for_other_dependents",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Enter the smaller of line 12 or line 13. This is your child tax credit and credit for other dependents"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_1",
+          "line_id": "15",
+          "label": "Reserved for future use",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Reserved for future use"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_2",
+          "line_id": "16a",
+          "label": "Subtract line 14 from line 12. If zero, stop here; you cannot take the additional child tax credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "child_tax_credit_remaining_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16a",
+            "Subtract line 14 from line 12. If zero, stop here; you cannot take the additional child tax credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_3",
+          "line_id": "16b",
+          "label": "Number of qualifying children under age 17 with the required social security number:",
+          "value_type": "whole_number",
+          "mode": "copied",
+          "semantic_id": "qualifying_children_under_17_count",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Number of qualifying children under age 17 with the required social security number:",
+            "TIP: The number of children you use for this line is the same as the number of children you used for line 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_4",
+          "line_id": "16b",
+          "label": "Enter the result. If zero, stop here; you cannot claim the additional child tax credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_children_additional_credit_maximum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "x $1,700.",
+            "Enter the result. If zero, stop here; you cannot claim the additional child tax credit",
+            "16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_5",
+          "line_id": "17",
+          "label": "Enter the smaller of line 16a or line 16b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_child_tax_credit_tentative_maximum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Enter the smaller of line 16a or line 16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_6",
+          "line_id": "18a",
+          "label": "Earned income (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "earned_income_for_actc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18a",
+            "Earned income (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_7",
+          "line_id": "18b",
+          "label": "Nontaxable combat pay (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nontaxable_combat_pay",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Nontaxable combat pay (see instructions)",
+            "18b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_8",
+          "line_id": "19",
+          "label": "No. Leave line 19 blank and enter -0- on line 20.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_18a_not_more_than_2500",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "No. Leave line 19 blank and enter -0- on line 20."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_9",
+          "line_id": "19",
+          "label": "Yes. Subtract $2,500 from the amount on line 18a. Enter the result",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_18a_more_than_2500",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "No. Leave line 19 blank and enter -0- on line 20."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_10",
+          "line_id": "19",
+          "label": "Yes. Subtract $2,500 from the amount on line 18a. Enter the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "earned_income_excess_over_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Yes. Subtract $2,500 from the amount on line 18a. Enter the result",
+            "19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_11",
+          "line_id": "20",
+          "label": "Multiply the amount on line 19 by 15% (0.15) and enter the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_child_tax_credit_earned_income_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Multiply the amount on line 19 by 15% (0.15) and enter the result"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_12",
+          "line_id": "20",
+          "label": "No. If you are a bona fide resident of Puerto Rico, go to line 21.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_16b_less_than_5100",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Otherwise, go to line 21."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_13",
+          "line_id": "20",
+          "label": "Yes. If line 20 is equal to or more than line 17, skip Part II-B",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "line_16b_5100_or_more",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Otherwise, go to line 21."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_14",
+          "line_id": "21",
+          "label": "Withheld social security, Medicare, and Additional Medicare taxes from Form(s) W-2, boxes 4 and 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "withheld_social_security_and_medicare_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Withheld social security, Medicare, and Additional Medicare taxes from Form(s) W-2,"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_15",
+          "line_id": "22",
+          "label": "Enter the total of the amounts from Schedule 1 (Form 1040), line 15; Schedule 2 (Form 1040), line 5; Schedule 2 (Form 1040), line 6; and Schedule 2 (Form 1040), line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_social_security_and_medicare_taxes_from_schedules",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Enter the total of the amounts from Schedule 1 (Form 1040), line 15; Schedule 2 (Form",
+            "1040), line 5; Schedule 2 (Form 1040), line 6; and Schedule 2 (Form 1040), line 13 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_16",
+          "line_id": "23",
+          "label": "Add lines 21 and 22",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_social_security_and_medicare_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Add lines 21 and 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_17",
+          "line_id": "24",
+          "label": "1040 and 1040-SR filers: Enter the total of the amounts from Form 1040 or 1040-SR, line 27a, and Schedule 3 (Form 1040), line 11. 1040-NR filers: Enter the amount from Schedule 3 (Form 1040), line 11.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "earned_income_credit_and_other_payments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "1040 and",
+            "1040-SR filers:",
+            "Enter the total of the amounts from Form 1040 or 1040-SR, line 27a,",
+            "and Schedule 3 (Form 1040), line 11.",
+            "1040-NR filers: Enter the amount from Schedule 3 (Form 1040), line 11."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_18",
+          "line_id": "25",
+          "label": "Subtract line 24 from line 23. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_social_security_and_medicare_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Subtract line 24 from line 23. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_19",
+          "line_id": "26",
+          "label": "Enter the larger of line 20 or line 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_child_tax_credit_earned_income_or_excess_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Enter the larger of line 20 or line 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040s8.page_2.field_20",
+          "line_id": "27",
+          "label": "This is your additional child tax credit. Enter this amount on Form 1040, 1040-SR, or 1040-NR, line 28",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_child_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27",
+            "This is your additional child tax credit. Enter this amount on Form 1040, 1040-SR, or 1040-NR, line 28"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040s8.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_1.field_18\",\"line_id\":\"12\",\"label\":\"No. Stop here. You cannot take the child tax credit, credit for other dependents, or additional child tax credit.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_8_more_than_line_11\",\"binding\":\"choice_option\",\"group_id\":\"is_line_8_more_than_line_11\",\"option\":\"no\",\"component\":null,\"evidence\":[\"No. Stop here. You cannot take the child tax credit, credit for other dependents, or additional child tax credit.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): 'Is the amount on line 8 more than the amount on line 11?' is answered by two amounts this form already calculates. Asking the taxpayer lets the checked box contradict line 12, which is computed from the actual comparison."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_1.field_19\",\"line_id\":\"12\",\"label\":\"Yes. Subtract line 11 from line 8. Enter the result.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_8_more_than_line_11\",\"binding\":\"choice_option\",\"group_id\":\"is_line_8_more_than_line_11\",\"option\":\"yes\",\"component\":null,\"evidence\":[\"Yes. Subtract line 11 from line 8. Enter the result.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): 'Is the amount on line 8 more than the amount on line 11?' is answered by two amounts this form already calculates. Asking the taxpayer lets the checked box contradict line 12, which is computed from the actual comparison."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_2.field_8",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_2.field_8\",\"line_id\":\"19\",\"label\":\"No. Leave line 19 blank and enter -0- on line 20.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_18a_more_than_2500\",\"binding\":\"choice_option\",\"group_id\":\"is_line_18a_more_than_2500\",\"option\":\"no\",\"component\":null,\"evidence\":[\"19\",\"Is the amount on line 18a more than $2,500?\",\"No. Leave line 19 blank and enter -0- on line 20.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 18a is calculated from the Earned Income Worksheet, so whether it exceeds $2,500 is known. Asking the taxpayer can contradict lines 19 and 20, which are computed from line 18a."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_2.field_9",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_2.field_9\",\"line_id\":\"19\",\"label\":\"Yes. Subtract $2,500 from the amount on line 18a. Enter the result\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_18a_more_than_2500\",\"binding\":\"choice_option\",\"group_id\":\"is_line_18a_more_than_2500\",\"option\":\"yes\",\"component\":null,\"evidence\":[\"19\",\"Is the amount on line 18a more than $2,500?\",\"Yes. Subtract $2,500 from the amount on line 18a. Enter the result\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 18a is calculated from the Earned Income Worksheet, so whether it exceeds $2,500 is known. Asking the taxpayer can contradict lines 19 and 20, which are computed from line 18a."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_2.field_12",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_2.field_12\",\"line_id\":null,\"label\":\"No. If you are a bona fide resident of Puerto Rico, go to line 21. Otherwise, skip Part II-B and enter the smaller of line 17 or line 20 on line 27.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_16b_5100_or_more\",\"binding\":\"choice_option\",\"group_id\":\"is_line_16b_5100_or_more\",\"option\":\"no\",\"component\":null,\"evidence\":[\"No. If you are a bona fide resident of Puerto Rico, go to line 21. Otherwise, skip Part II-B and enter the\",\"smaller of line 17 or line 20 on line 27.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 16b is the computed amount of qualifying children times $1,700, so whether it is $5,100 or more is known. Asking the taxpayer can contradict line 16b and send line 27 down the wrong path."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_2.field_13",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_2.field_13\",\"line_id\":null,\"label\":\"Yes. If line 20 is equal to or more than line 17, skip Part II-B and enter the amount from line 17 on line 27. Otherwise, go to line 21.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"is_line_16b_5100_or_more\",\"binding\":\"choice_option\",\"group_id\":\"is_line_16b_5100_or_more\",\"option\":\"yes\",\"component\":null,\"evidence\":[\"Yes. If line 20 is equal to or more than line 17, skip Part II-B and enter the amount from line 17 on line 27.\",\"Otherwise, go to line 21.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 16b is the computed amount of qualifying children times $1,700, so whether it is $5,100 or more is known. Asking the taxpayer can contradict line 16b and send line 27 down the wrong path."
+    },
+    {
+      "field_id": "federal.source_documents.f1040s8.page_2.field_14",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040s8.page_2.field_14\",\"line_id\":\"21\",\"label\":\"Withheld social security, Medicare, and Additional Medicare taxes from Form(s) W-2, boxes 4 and 6. If married filing jointly, include your spouse’s amounts with yours. If your employer withheld or you paid Additional Medicare Tax or tier 1 RRTA taxes, or if you are a bona fide resident of Puerto Rico, see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"withheld_social_security_and_medicare_taxes\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"21\",\"Withheld social security, Medicare, and Additional Medicare taxes from Form(s) W-2,\",\"boxes 4 and 6. If married filing jointly, include your spouse’s amounts with yours. If\",\"your employer withheld or you paid Additional Medicare Tax or tier 1 RRTA taxes, or\",\"if you are a bona fide resident of Puerto Rico, see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 21 (page_2.field_14) is mapped as input/user_entry and simply asks for a single money fact 'withheld_social_security_and_medicare_taxes', completely ignoring the Additional Medicare Tax and RRTA Tax Worksheet in the Schedule 8812 instructions (page 9). Form 8959 is a package form that publishes 'additional_medicare_tax_on_wages' (line 7), 'additional_medicare_tax_on_se_income' (line 13), 'additional_medicare_tax_on_rrta_compensation' (line 17), and 'additional_medicare_tax_withholding_on_wages' (line 22). For taxpayers with 3+ qualifying children (or bona fide residents of Puerto Rico) whose employer withheld or who paid Additional Medicare Tax (such as MFJ filers with MAGI between $250,000 and $400,000, below the CTC phaseout threshold) or Tier 1 RRTA taxes, line 21 must be calculated via that worksheet: (W-2 box 4 + W-2 box 6 + Form 8959 line 7 - Form 8959 line 22) + 0.5 * Form 8959 line 13 + RRTA employee/representative taxes and Form 8959 line 17. Mapping line 21 as user_entry also prevents gating it on Part II-B applicability."
+    }
+  ]
+}

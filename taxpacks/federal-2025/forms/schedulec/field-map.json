@@ -1,0 +1,1866 @@
+{
+  "form_id": "federal.schedulec",
+  "document_id": "federal.source_documents.f1040sc",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_1",
+          "line_id": null,
+          "label": "Name of proprietor",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "name_of_proprietor",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name of proprietor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number (SSN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "proprietor_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number (SSN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_3",
+          "line_id": "A",
+          "label": "A Principal business or profession, including product or service (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_business_or_profession",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "A Principal business or profession, including product or service (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_4",
+          "line_id": "B",
+          "label": "B Enter code from instructions",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "principal_business_activity_code",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "B Enter code from instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_5",
+          "line_id": "C",
+          "label": "C Business name. If no separate business name, leave blank.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "C Business name. If no separate business name, leave blank."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_6",
+          "line_id": "D",
+          "label": "D Employer ID number (EIN) (see instr.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_id_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "D Employer ID number (EIN) (see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_7",
+          "line_id": "E",
+          "label": "E Business address (including suite or room no.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Business address (including suite or room no.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_8",
+          "line_id": "E",
+          "label": "City, town or post office, state, and ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_city_state_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "City, town or post office, state, and ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_9",
+          "line_id": "F",
+          "label": "F Accounting method: (1) Cash",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal.schedulec.accounting_method",
+          "binding": "choice_option",
+          "group_id": "federal.schedulec.accounting_method",
+          "option": "cash",
+          "component": null,
+          "evidence": [
+            "F",
+            "Accounting method:",
+            "(1)",
+            "Cash"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_10",
+          "line_id": "F",
+          "label": "F Accounting method: (2) Accrual",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal.schedulec.accounting_method",
+          "binding": "choice_option",
+          "group_id": "federal.schedulec.accounting_method",
+          "option": "accrual",
+          "component": null,
+          "evidence": [
+            "(2)",
+            "Accrual"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_11",
+          "line_id": "F",
+          "label": "F Accounting method: (3) Other (specify)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal.schedulec.accounting_method",
+          "binding": "choice_option",
+          "group_id": "federal.schedulec.accounting_method",
+          "option": "other",
+          "component": null,
+          "evidence": [
+            "(3)",
+            "Other (specify)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_12",
+          "line_id": "F",
+          "label": "F Other (specify)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_accounting_method_specification",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other (specify)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_13",
+          "line_id": "G",
+          "label": "G Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on losses - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "material_participation",
+          "binding": "choice_option",
+          "group_id": "material_participation",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "G",
+            "Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on losses",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_14",
+          "line_id": "G",
+          "label": "G Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on losses - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "material_participation",
+          "binding": "choice_option",
+          "group_id": "material_participation",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "G",
+            "Did you “materially participate” in the operation of this business during 2025? If “No,” see instructions for limit on losses",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_15",
+          "line_id": "H",
+          "label": "H If you started or acquired this business during 2025, check here",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "started_or_acquired_business_during_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "H",
+            "If you started or acquired this business during 2025, check here ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_16",
+          "line_id": "I",
+          "label": "I Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "required_to_file_1099",
+          "binding": "choice_option",
+          "group_id": "required_to_file_1099",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "I",
+            "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions .",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_17",
+          "line_id": "I",
+          "label": "I Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "required_to_file_1099",
+          "binding": "choice_option",
+          "group_id": "required_to_file_1099",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "I",
+            "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions .",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_18",
+          "line_id": "J",
+          "label": "J If “Yes,” did you or will you file required Form(s) 1099? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_or_will_file_required_1099",
+          "binding": "choice_option",
+          "group_id": "filed_or_will_file_required_1099",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "If “Yes,” did you or will you file required Form(s) 1099?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_19",
+          "line_id": "J",
+          "label": "J If “Yes,” did you or will you file required Form(s) 1099? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_or_will_file_required_1099",
+          "binding": "choice_option",
+          "group_id": "filed_or_will_file_required_1099",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "If “Yes,” did you or will you file required Form(s) 1099?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_20",
+          "line_id": "1",
+          "label": "1 Check the box if this income was reported to you on Form W-2 and the “Statutory employee” box on that form was checked",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "statutory_employee",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Gross receipts or sales. See instructions for line 1 and check the box if this income was reported to you on",
+            "Form W-2 and the “Statutory employee” box on that form was checked"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_21",
+          "line_id": "1",
+          "label": "1 Gross receipts or sales",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_receipts_or_sales",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Gross receipts or sales. See instructions for line 1 and check the box if this income was reported to you on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_22",
+          "line_id": "2",
+          "label": "2 Returns and allowances",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "returns_and_allowances",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Returns and allowances"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_23",
+          "line_id": "3",
+          "label": "3 Subtract line 2 from line 1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_receipts_less_returns",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 2 from line 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_24",
+          "line_id": "4",
+          "label": "4 Cost of goods sold (from line 42)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_cost_of_goods_sold",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Cost of goods sold (from line 42)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_25",
+          "line_id": "5",
+          "label": "5 Gross profit. Subtract line 4 from line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_profit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Gross profit. Subtract line 4 from line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_26",
+          "line_id": "6",
+          "label": "6 Other income, including federal and state gasoline or fuel tax credit or refund (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Other income, including federal and state gasoline or fuel tax credit or refund (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_27",
+          "line_id": "7",
+          "label": "7 Gross income. Add lines 5 and 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Gross income. Add lines 5 and 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_28",
+          "line_id": "8",
+          "label": "8 Advertising",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "advertising_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Advertising"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_29",
+          "line_id": "9",
+          "label": "9 Car and truck expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "car_and_truck_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Car and truck expenses",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_30",
+          "line_id": "10",
+          "label": "10 Commissions and fees",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "commissions_and_fees_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Commissions and fees"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_31",
+          "line_id": "11",
+          "label": "11 Contract labor (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contract_labor_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "Contract labor (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_32",
+          "line_id": "12",
+          "label": "12 Depletion",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depletion_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12",
+            "Depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_33",
+          "line_id": "13",
+          "label": "13 Depreciation and section 179 expense deduction (not included in Part III) (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_and_section_179_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Depreciation and section 179",
+            "expense",
+            "deduction",
+            "(not",
+            "included in Part III) (see",
+            "instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_34",
+          "line_id": "14",
+          "label": "14 Employee benefit programs (other than on line 19)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "employee_benefit_programs_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Employee benefit programs",
+            "(other than on line 19)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_35",
+          "line_id": "15",
+          "label": "15 Insurance (other than health)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_expense_other_than_health",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Insurance (other than health)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_36",
+          "line_id": "16a",
+          "label": "16 Interest (see instructions): a Mortgage (paid to banks, etc.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Interest (see instructions):",
+            "a",
+            "Mortgage (paid to banks, etc.)",
+            "16a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_37",
+          "line_id": "16b",
+          "label": "16 Interest (see instructions): b Other",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "Interest (see instructions):",
+            "b",
+            "Other",
+            "16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_38",
+          "line_id": "17",
+          "label": "17 Legal and professional services",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "legal_and_professional_services_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17",
+            "Legal and professional services"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_39",
+          "line_id": "18",
+          "label": "18 Office expense (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "office_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Office expense (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_40",
+          "line_id": "19",
+          "label": "19 Pension and profit-sharing plans",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pension_and_profit_sharing_plans_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Pension and profit-sharing plans"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_41",
+          "line_id": "20a",
+          "label": "20 Rent or lease (see instructions): a Vehicles, machinery, and equipment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_or_lease_vehicles_machinery_and_equipment_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Rent or lease (see instructions):",
+            "a",
+            "Vehicles, machinery, and equipment",
+            "20a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_42",
+          "line_id": "20b",
+          "label": "20 Rent or lease (see instructions): b Other business property",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rent_or_lease_other_business_property_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20",
+            "Rent or lease (see instructions):",
+            "b",
+            "Other business property",
+            "20b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_43",
+          "line_id": "21",
+          "label": "21 Repairs and maintenance",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_and_maintenance_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Repairs and maintenance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_44",
+          "line_id": "22",
+          "label": "22 Supplies (not included in Part III)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Supplies (not included in Part III)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_45",
+          "line_id": "23",
+          "label": "23 Taxes and licenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_and_licenses_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Taxes and licenses"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_46",
+          "line_id": "24a",
+          "label": "24 Travel and meals: a Travel",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "travel_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "Travel and meals:",
+            "a",
+            "Travel",
+            "24a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_47",
+          "line_id": "24b",
+          "label": "24 Travel and meals: b Deductible meals (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_meals_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "Travel and meals:",
+            "b",
+            "Deductible meals (see instructions)",
+            "24b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_48",
+          "line_id": "25",
+          "label": "25 Utilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Utilities",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_49",
+          "line_id": "26",
+          "label": "26 Wages (less employment credits)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_less_employment_credits_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Wages (less employment credits)",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_50",
+          "line_id": "27a",
+          "label": "27a Energy efficient commercial bldgs deduction (attach Form 7205)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "energy_efficient_commercial_buildings_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 a",
+            "Energy efficient commercial bldgs",
+            "deduction (attach Form 7205) .",
+            "27a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_51",
+          "line_id": "27b",
+          "label": "27b Other expenses (from line 48)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_other_expenses",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Other expenses (from line 48) .",
+            "27b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_52",
+          "line_id": "28",
+          "label": "28 Total expenses before expenses for business use of home. Add lines 8 through 27b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses_before_home_business_use",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Total expenses before expenses for business use of home. Add lines 8 through 27b .",
+            "28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_53",
+          "line_id": "29",
+          "label": "29 Tentative profit or (loss). Subtract line 28 from line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_profit_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Tentative profit or (loss). Subtract line 28 from line 7 .",
+            "29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_54",
+          "line_id": "30",
+          "label": "30 Simplified method filers only: Enter the total square footage of (a) your home:",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "simplified_method_home_total_square_footage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Simplified method filers only: Enter the total square footage of (a) your home:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_55",
+          "line_id": "30",
+          "label": "30 and (b) the part of your home used for business:",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "simplified_method_business_square_footage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "and (b) the part of your home used for business:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_56",
+          "line_id": "30",
+          "label": "30 Expenses for business use of your home. Do not report these expenses elsewhere. Attach Form 8829 unless using the simplified method. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "expenses_for_business_use_of_home",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "Expenses for business use of your home. Do not report these expenses elsewhere. Attach Form 8829",
+            "unless using the simplified method. See instructions.",
+            "Method Worksheet in the instructions to figure the amount to enter on line 30 .",
+            "30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_57",
+          "line_id": "31",
+          "label": "31 Net profit or (loss). Subtract line 30 from line 29.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_profit_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Net profit or (loss). Subtract line 30 from line 29.",
+            "31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_58",
+          "line_id": "32a",
+          "label": "32a All investment is at risk.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "schedule_c_investment_at_risk",
+          "binding": "choice_option",
+          "group_id": "investment_at_risk",
+          "option": "all_investment_at_risk",
+          "component": null,
+          "evidence": [
+            "32a",
+            "All investment is at risk."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_1.field_59",
+          "line_id": "32b",
+          "label": "32b Some investment is not at risk.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "schedule_c_investment_at_risk",
+          "binding": "choice_option",
+          "group_id": "investment_at_risk",
+          "option": "some_investment_not_at_risk",
+          "component": null,
+          "evidence": [
+            "32b",
+            "Some investment is not\nat risk."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_1",
+          "line_id": "33a",
+          "label": "33 Method(s) used to value closing inventory: a Cost",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "inventory_valuation_method_cost",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Method(s) used to",
+            "value closing inventory:",
+            "a",
+            "Cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_2",
+          "line_id": "33b",
+          "label": "33 Method(s) used to value closing inventory: b Lower of cost or market",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "inventory_valuation_method_lower_of_cost_or_market",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Method(s) used to",
+            "value closing inventory:",
+            "b",
+            "Lower of cost or market"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_3",
+          "line_id": "33c",
+          "label": "33 Method(s) used to value closing inventory: c Other (attach explanation)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "inventory_valuation_method_other",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Method(s) used to",
+            "value closing inventory:",
+            "c",
+            "Other (attach explanation)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_4",
+          "line_id": "34",
+          "label": "34 Was there any change in determining quantities, costs, or valuations between opening and closing inventory? If “Yes,” attach explanation - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "change_in_inventory_quantities_costs_or_valuations",
+          "binding": "choice_option",
+          "group_id": "change_in_inventory_quantities_costs_or_valuations",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "34",
+            "Was there any change in determining quantities, costs, or valuations between opening and closing inventory?",
+            "If “Yes,” attach explanation .",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_5",
+          "line_id": "34",
+          "label": "34 Was there any change in determining quantities, costs, or valuations between opening and closing inventory? If “Yes,” attach explanation - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "change_in_inventory_quantities_costs_or_valuations",
+          "binding": "choice_option",
+          "group_id": "change_in_inventory_quantities_costs_or_valuations",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "34",
+            "Was there any change in determining quantities, costs, or valuations between opening and closing inventory?",
+            "If “Yes,” attach explanation .",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_6",
+          "line_id": "35",
+          "label": "35 Inventory at beginning of year. If different from last year’s closing inventory, attach explanation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "inventory_at_beginning_of_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Inventory at beginning of year. If different from last year’s closing inventory, attach explanation ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_7",
+          "line_id": "36",
+          "label": "36 Purchases less cost of items withdrawn for personal use",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchases_less_cost_of_items_withdrawn_for_personal_use",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Purchases less cost of items withdrawn for personal use"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_8",
+          "line_id": "37",
+          "label": "37 Cost of labor. Do not include any amounts paid to yourself",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cost_of_labor",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37",
+            "Cost of labor. Do not include any amounts paid to yourself ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_9",
+          "line_id": "38",
+          "label": "38 Materials and supplies",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "materials_and_supplies_cogs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38",
+            "Materials and supplies"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_10",
+          "line_id": "39",
+          "label": "39 Other costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_cogs_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39",
+            "Other costs ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_11",
+          "line_id": "40",
+          "label": "40 Add lines 35 through 39",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "cogs_total_costs_added",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "Add lines 35 through 39"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_12",
+          "line_id": "41",
+          "label": "41 Inventory at end of year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "inventory_at_end_of_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41",
+            "Inventory at end of year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_13",
+          "line_id": "42",
+          "label": "42 Cost of goods sold. Subtract line 41 from line 40. Enter the result here and on line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_cost_of_goods_sold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "42",
+            "Cost of goods sold. Subtract line 41 from line 40. Enter the result here and on line 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_14",
+          "line_id": "43",
+          "label": "43 When did you place your vehicle in service for business purposes? (month/day/year) - Month",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_placed_in_service_date.month",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "month",
+          "evidence": [
+            "43",
+            "When did you place your vehicle in service for business purposes? (month/day/year)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_15",
+          "line_id": "43",
+          "label": "43 When did you place your vehicle in service for business purposes? (month/day/year) - Day",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_placed_in_service_date.day",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "day",
+          "evidence": [
+            "43",
+            "When did you place your vehicle in service for business purposes? (month/day/year)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_16",
+          "line_id": "43",
+          "label": "43 When did you place your vehicle in service for business purposes? (month/day/year) - Year",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_placed_in_service_date.year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "year",
+          "evidence": [
+            "43",
+            "When did you place your vehicle in service for business purposes? (month/day/year)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_17",
+          "line_id": "44a",
+          "label": "44 Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for: a Business",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_business_miles",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for:",
+            "a",
+            "Business"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_18",
+          "line_id": "44b",
+          "label": "44 Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for: b Commuting (see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_commuting_miles",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for:",
+            "b Commuting (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_19",
+          "line_id": "44c",
+          "label": "44 Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for: c Other",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_other_miles",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Of the total number of miles you drove your vehicle during 2025, enter the number of miles you used your vehicle for:",
+            "c Other"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_20",
+          "line_id": "45",
+          "label": "45 Was your vehicle available for personal use during off-duty hours? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_available_for_personal_use_off_duty",
+          "binding": "choice_option",
+          "group_id": "vehicle_available_for_personal_use_off_duty",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "45",
+            "Was your vehicle available for personal use during off-duty hours?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_21",
+          "line_id": "45",
+          "label": "45 Was your vehicle available for personal use during off-duty hours? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_available_for_personal_use_off_duty",
+          "binding": "choice_option",
+          "group_id": "vehicle_available_for_personal_use_off_duty",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "45",
+            "Was your vehicle available for personal use during off-duty hours?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_22",
+          "line_id": "46",
+          "label": "46 Do you (or your spouse) have another vehicle available for personal use? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "another_vehicle_available_for_personal_use",
+          "binding": "choice_option",
+          "group_id": "another_vehicle_available_for_personal_use",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "46",
+            "Do you (or your spouse) have another vehicle available for personal use?.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_23",
+          "line_id": "46",
+          "label": "46 Do you (or your spouse) have another vehicle available for personal use? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "another_vehicle_available_for_personal_use",
+          "binding": "choice_option",
+          "group_id": "another_vehicle_available_for_personal_use",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "46",
+            "Do you (or your spouse) have another vehicle available for personal use?.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_24",
+          "line_id": "47a",
+          "label": "47a Do you have evidence to support your deduction? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_deduction_evidence_support",
+          "binding": "choice_option",
+          "group_id": "vehicle_deduction_evidence_support",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "47a",
+            "Do you have evidence to support your deduction?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_25",
+          "line_id": "47a",
+          "label": "47a Do you have evidence to support your deduction? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_deduction_evidence_support",
+          "binding": "choice_option",
+          "group_id": "vehicle_deduction_evidence_support",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "47a",
+            "Do you have evidence to support your deduction?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_26",
+          "line_id": "47b",
+          "label": "47b If “Yes,” is the evidence written? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_evidence_written",
+          "binding": "choice_option",
+          "group_id": "vehicle_evidence_written",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "b",
+            "If “Yes,” is the evidence written?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_27",
+          "line_id": "47b",
+          "label": "47b If “Yes,” is the evidence written? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "vehicle_evidence_written",
+          "binding": "choice_option",
+          "group_id": "vehicle_evidence_written",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "b",
+            "If “Yes,” is the evidence written?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_28",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_1_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_1",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_29",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_1",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_30",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_2_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_2",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_31",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_2_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_2",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_32",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_3_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_3",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_33",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_3_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_3",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_34",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_4_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_4",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_35",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_4_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_4",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_36",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_5_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_5",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_37",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_5_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_5",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_38",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_6_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_6",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_39",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_6_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_expense_6",
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_40",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_7_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_41",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_7_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_42",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_8_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_43",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_8_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_44",
+          "line_id": null,
+          "label": "Part V Other Expenses - description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_9_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_45",
+          "line_id": null,
+          "label": "Part V Other Expenses - amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expense_9_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Part V",
+            "Other Expenses. List below business expenses not included on lines 8-27a, or line 30."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sc.page_2.field_46",
+          "line_id": "48",
+          "label": "48 Total other expenses. Enter here and on line 27b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "48",
+            "Total other expenses. Enter here and on line 27b"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040sc.page_1.field_58",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sc.page_1.field_58\",\"line_id\":\"32a\",\"label\":\"32a All investment is at risk.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"investment_at_risk\",\"binding\":\"choice_option\",\"group_id\":\"investment_at_risk\",\"option\":\"all_investment_at_risk\",\"component\":null,\"evidence\":[\"32a\",\"All investment is at risk.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Schedule C line 32 ('If you have a loss, check the box that describes your investment in this activity': 32a All investment is at risk / 32b Some investment is not at risk) and Schedule F line 36 ('Check the box that describes your investment in this activity': a All investment is at risk / b Some investment is not at risk) are separate questions. Each one asks about its own activity: the Schedule C business or the Schedule F farm. A taxpayer can have both, and the answers can differ; for example, the business is fully at risk but the farm is not. The Schedule C field map gives fields 58 and 59 the same shared input id 'investment_at_risk' that Schedule F uses. The two forms also use different option names, so the wiring layer treats them as one conflicting input. The Schedule C mapping matches the printed wording, but its input id should not be shared across forms. Giving Schedule C its own semantic_id fixes the conflict and keeps the two activities' answers separate."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sc.page_1.field_59",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sc.page_1.field_59\",\"line_id\":\"32b\",\"label\":\"32b Some investment is not at risk.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"investment_at_risk\",\"binding\":\"choice_option\",\"group_id\":\"investment_at_risk\",\"option\":\"some_investment_not_at_risk\",\"component\":null,\"evidence\":[\"32b\",\"Some investment is not\\nat risk.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Schedule C line 32 ('If you have a loss, check the box that describes your investment in this activity': 32a All investment is at risk / 32b Some investment is not at risk) and Schedule F line 36 ('Check the box that describes your investment in this activity': a All investment is at risk / b Some investment is not at risk) are separate questions. Each one asks about its own activity: the Schedule C business or the Schedule F farm. A taxpayer can have both, and the answers can differ; for example, the business is fully at risk but the farm is not. The Schedule C field map gives fields 58 and 59 the same shared input id 'investment_at_risk' that Schedule F uses. The two forms also use different option names, so the wiring layer treats them as one conflicting input. The Schedule C mapping matches the printed wording, but its input id should not be shared across forms. Giving Schedule C its own semantic_id fixes the conflict and keeps the two activities' answers separate."
+    }
+  ]
+}

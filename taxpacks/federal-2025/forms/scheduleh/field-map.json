@@ -1,0 +1,1359 @@
+{
+  "form_id": "federal.scheduleh",
+  "document_id": "federal.source_documents.f1040sh",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_1",
+          "line_id": null,
+          "label": "Name of employer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name of employer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_2",
+          "line_id": null,
+          "label": "Social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_3",
+          "line_id": null,
+          "label": "Employer identification number (EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Employer identification number (EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_4",
+          "line_id": "A",
+          "label": "Yes. Skip lines B and C and go to line 1.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_cash_wages_threshold",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_cash_wages_threshold",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "A",
+            "Did you pay any one household employee cash wages of $2,800 or more in 2025? (If any household employee was your spouse,",
+            "Yes. Skip lines B and C and go to line 1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_5",
+          "line_id": "A",
+          "label": "No. Go to line B.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_cash_wages_threshold",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_cash_wages_threshold",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "A",
+            "Did you pay any one household employee cash wages of $2,800 or more in 2025? (If any household employee was your spouse,",
+            "No. Go to line B."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_6",
+          "line_id": "B",
+          "label": "Yes. Skip line C and go to line 7.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "withheld_federal_income_tax_household_employee",
+          "binding": "choice_option",
+          "group_id": "withheld_federal_income_tax_household_employee",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "B",
+            "Did you withhold federal income tax during 2025 for any household employee?",
+            "Yes. Skip line C and go to line 7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_7",
+          "line_id": "B",
+          "label": "No. Go to line C.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "withheld_federal_income_tax_household_employee",
+          "binding": "choice_option",
+          "group_id": "withheld_federal_income_tax_household_employee",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "B",
+            "Did you withhold federal income tax during 2025 for any household employee?",
+            "No. Go to line C."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_8",
+          "line_id": "C",
+          "label": "No. Stop. Don’t file this schedule.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_quarterly_wages_1000_or_more",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_quarterly_wages_1000_or_more",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "C",
+            "Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?",
+            "No. Stop. Don’t file this schedule."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_9",
+          "line_id": "C",
+          "label": "Yes. Skip lines 1–9 and go to line 10.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_quarterly_wages_1000_or_more",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_quarterly_wages_1000_or_more",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "C",
+            "Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?",
+            "Yes. Skip lines 1–9 and go to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_10",
+          "line_id": "1",
+          "label": "Total cash wages subject to social security tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cash_wages_subject_to_social_security_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1",
+            "Total cash wages subject to social security tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_11",
+          "line_id": "2",
+          "label": "Social security tax. Multiply line 1 by 12.4% (0.124)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "social_security_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2",
+            "Social security tax. Multiply line 1 by 12.4% (0.124) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_12",
+          "line_id": "3",
+          "label": "Total cash wages subject to Medicare tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cash_wages_subject_to_medicare_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Total cash wages subject to Medicare tax ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_13",
+          "line_id": "4",
+          "label": "Medicare tax. Multiply line 3 by 2.9% (0.029)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medicare_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Medicare tax. Multiply line 3 by 2.9% (0.029)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_14",
+          "line_id": "5",
+          "label": "Total cash wages subject to Additional Medicare Tax withholding",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cash_wages_subject_to_additional_medicare_tax_withholding",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Total cash wages subject to Additional Medicare Tax withholding ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_15",
+          "line_id": "6",
+          "label": "Additional Medicare Tax withholding. Multiply line 5 by 0.9% (0.009)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_medicare_tax_withholding",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Additional Medicare Tax withholding. Multiply line 5 by 0.9% (0.009)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_16",
+          "line_id": "7",
+          "label": "Federal income tax withheld, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_income_tax_withheld_household_employee",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "Federal income tax withheld, if any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_17",
+          "line_id": "8",
+          "label": "Total social security, Medicare, and federal income taxes. Add lines 2, 4, 6, and 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_social_security_medicare_and_federal_income_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Total social security, Medicare, and federal income taxes. Add lines 2, 4, 6, and 7 ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_18",
+          "line_id": "9",
+          "label": "Yes. Go to line 10.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "Yes. Go to line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_1.field_19",
+          "line_id": "9",
+          "label": "No. Stop. Include the amount from line 8 above on Schedule 2 (Form 1040), line 9. If you’re not required to file Form 1040, see the line 9 instructions.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
+          "binding": "choice_option",
+          "group_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "No. Stop. Include the amount from line 8 above on Schedule 2 (Form 1040), line 9. If you’re not required to file Form 1040,",
+            "see the line 9 instructions."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_1",
+          "line_id": "10",
+          "label": "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction state, see instructions and check “No” - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_unemployment_contributions_one_state",
+          "binding": "choice_option",
+          "group_id": "paid_unemployment_contributions_one_state",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "10",
+            "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_2",
+          "line_id": "10",
+          "label": "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction state, see instructions and check “No” - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_unemployment_contributions_one_state",
+          "binding": "choice_option",
+          "group_id": "paid_unemployment_contributions_one_state",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "10",
+            "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_3",
+          "line_id": "11",
+          "label": "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_all_state_unemployment_contributions_by_deadline",
+          "binding": "choice_option",
+          "group_id": "paid_all_state_unemployment_contributions_by_deadline",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "11",
+            "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_4",
+          "line_id": "11",
+          "label": "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "paid_all_state_unemployment_contributions_by_deadline",
+          "binding": "choice_option",
+          "group_id": "paid_all_state_unemployment_contributions_by_deadline",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "11",
+            "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_5",
+          "line_id": "12",
+          "label": "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
+          "binding": "choice_option",
+          "group_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "12",
+            "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_6",
+          "line_id": "12",
+          "label": "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
+          "binding": "choice_option",
+          "group_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "12",
+            "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_7",
+          "line_id": "13",
+          "label": "Name of the state where you paid unemployment contributions",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state_paid_unemployment_contributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13",
+            "Name of the state where you paid unemployment contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_8",
+          "line_id": "14",
+          "label": "Contributions paid to your state unemployment fund",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contributions_paid_to_state_unemployment_fund",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14",
+            "Contributions paid to your state unemployment fund"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_9",
+          "line_id": "15",
+          "label": "Total cash wages subject to FUTA tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cash_wages_subject_to_futa_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15",
+            "Total cash wages subject to FUTA tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_10",
+          "line_id": "16",
+          "label": "FUTA tax. Multiply line 15 by 0.6% (0.006). Enter the result here, skip Section B, and go to line 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_tax_section_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16",
+            "FUTA tax. Multiply line 15 by 0.6% (0.006). Enter the result here, skip Section B, and go to line 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_11",
+          "line_id": "17",
+          "label": "(a) Name of state",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state_name.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "17",
+            "(a)",
+            "Name of state"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_12",
+          "line_id": "17",
+          "label": "(b) Taxable wages (as defined in state act)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_taxable_wages.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(b)",
+            "Taxable wages",
+            "(as defined in",
+            "state act)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_13",
+          "line_id": "17",
+          "label": "(c) State experience rate period - From",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate_period_from.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(c)",
+            "State experience",
+            "rate period",
+            "From"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_14",
+          "line_id": "17",
+          "label": "(c) State experience rate period - To",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate_period_to.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(c)",
+            "State experience",
+            "rate period",
+            "To"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_15",
+          "line_id": "17",
+          "label": "(d) State experience rate",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(d)",
+            "State",
+            "experience",
+            "rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_16",
+          "line_id": "17",
+          "label": "(e) Multiply col. (b) by 0.054",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_wages_multiplied_by_054_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(e)",
+            "Multiply col. (b)",
+            "by 0.054"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_17",
+          "line_id": "17",
+          "label": "(f) Multiply col. (b) by col. (d)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_wages_multiplied_by_state_experience_rate_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(f)",
+            "Multiply col. (b)",
+            "by col. (d)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_18",
+          "line_id": "17",
+          "label": "(g) Subtract col. (f) from col. (e). If zero or less, enter -0-.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_additional_credit_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(g)",
+            "Subtract col. (f)",
+            "from col. (e).",
+            "If zero or less,",
+            "enter -0-."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_19",
+          "line_id": "17",
+          "label": "(h) Contributions paid to state unemployment fund",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_unemployment_contributions_paid.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "evidence": [
+            "(h)",
+            "Contributions",
+            "paid to state",
+            "unemployment fund"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_20",
+          "line_id": "17",
+          "label": "(a) Name of state",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state_name.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(a)",
+            "Name of state"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_21",
+          "line_id": "17",
+          "label": "(b) Taxable wages (as defined in state act)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_taxable_wages.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(b)",
+            "Taxable wages",
+            "(as defined in",
+            "state act)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_22",
+          "line_id": "17",
+          "label": "(c) State experience rate period - From",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate_period_from.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(c)",
+            "State experience",
+            "rate period",
+            "From"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_23",
+          "line_id": "17",
+          "label": "(c) State experience rate period - To",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate_period_to.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(c)",
+            "State experience",
+            "rate period",
+            "To"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_24",
+          "line_id": "17",
+          "label": "(d) State experience rate",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "state_experience_rate.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(d)",
+            "State",
+            "experience",
+            "rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_25",
+          "line_id": "17",
+          "label": "(e) Multiply col. (b) by 0.054",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_wages_multiplied_by_054_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(e)",
+            "Multiply col. (b)",
+            "by 0.054"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_26",
+          "line_id": "17",
+          "label": "(f) Multiply col. (b) by col. (d)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_wages_multiplied_by_state_experience_rate_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(f)",
+            "Multiply col. (b)",
+            "by col. (d)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_27",
+          "line_id": "17",
+          "label": "(g) Subtract col. (f) from col. (e). If zero or less, enter -0-.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_additional_credit_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(g)",
+            "Subtract col. (f)",
+            "from col. (e).",
+            "If zero or less,",
+            "enter -0-."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_28",
+          "line_id": "17",
+          "label": "(h) Contributions paid to state unemployment fund",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_unemployment_contributions_paid.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "evidence": [
+            "17",
+            "(h)",
+            "Contributions",
+            "paid to state",
+            "unemployment fund"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_29",
+          "line_id": "18",
+          "label": "Totals - col. (g)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_additional_credit_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Totals",
+            "(g)",
+            "Subtract col. (f)",
+            "from col. (e).",
+            "If zero or less,",
+            "enter -0-."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_30",
+          "line_id": "18",
+          "label": "Totals - col. (h)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "state_unemployment_contributions_paid_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18",
+            "Totals",
+            "(h)",
+            "Contributions",
+            "paid to state",
+            "unemployment fund"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_31",
+          "line_id": "19",
+          "label": "Add columns (g) and (h) of line 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_state_contributions_and_additional_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Add columns (g) and (h) of line 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_32",
+          "line_id": "20",
+          "label": "Total cash wages subject to FUTA tax (see the line 15 instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cash_wages_subject_to_futa_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total cash wages subject to FUTA tax (see the line 15 instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_33",
+          "line_id": "21",
+          "label": "Multiply line 20 by 6.0% (0.06)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_tax_before_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21",
+            "Multiply line 20 by 6.0% (0.06)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_34",
+          "line_id": "22",
+          "label": "Multiply line 20 by 5.4% (0.054)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maximum_futa_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Multiply line 20 by 5.4% (0.054)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_35",
+          "line_id": "23",
+          "label": "If you paid state unemployment contributions late or you’re in a credit reduction state, see instructions and check here",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "paid_state_unemployment_contributions_late_or_credit_reduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(If you paid state unemployment contributions late or you’re in a credit reduction state, see instructions and check here)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_36",
+          "line_id": "23",
+          "label": "Enter the smaller of line 19 or line 22.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_futa_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Enter the smaller of line 19 or line 22."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_37",
+          "line_id": "24",
+          "label": "FUTA tax. Subtract line 23 from line 21. Enter the result here and go to line 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "futa_tax_section_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "FUTA tax. Subtract line 23 from line 21. Enter the result here and go to line 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_38",
+          "line_id": "25",
+          "label": "Enter the amount from line 8. If you checked the “Yes” box on line C of page 1, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_social_security_medicare_and_federal_income_taxes_line_25",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Enter the amount from line 8. If you checked the “Yes” box on line C of page 1, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_39",
+          "line_id": "26",
+          "label": "Add line 16 (or line 24) and line 25",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_household_employment_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Add line 16 (or line 24) and line 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_40",
+          "line_id": "27",
+          "label": "Yes. Stop. Include the amount from line 26 above on Schedule 2 (Form 1040), line 9. Don’t complete Part IV below.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "required_to_file_form_1040",
+          "binding": "choice_option",
+          "group_id": "required_to_file_form_1040",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "27",
+            "Are you required to file Form 1040?",
+            "Yes. Stop. Include the amount from line 26 above on Schedule 2 (Form 1040), line 9. Don’t complete Part IV below."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_41",
+          "line_id": "27",
+          "label": "No. You may have to complete Part IV. See instructions for details.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "required_to_file_form_1040",
+          "binding": "choice_option",
+          "group_id": "required_to_file_form_1040",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "27",
+            "Are you required to file Form 1040?",
+            "No. You may have to complete Part IV. See instructions for details."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_42",
+          "line_id": null,
+          "label": "Address (number and street) or P.O. box if mail isn’t delivered to street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Address (number and street) or P.O. box if mail isn’t delivered to street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_43",
+          "line_id": null,
+          "label": "Apt., room, or suite no.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_apt_room_or_suite_no",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Apt., room, or suite no."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_44",
+          "line_id": null,
+          "label": "City, town, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "City, town, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_45",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_46",
+          "line_id": null,
+          "label": "ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "employer_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_47",
+          "line_id": null,
+          "label": "Preparer’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Paid",
+            "Preparer’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_48",
+          "line_id": null,
+          "label": "Check if self-employed",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "preparer_self_employed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Check if",
+            "self-employed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_49",
+          "line_id": null,
+          "label": "PTIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_ptin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "PTIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_50",
+          "line_id": null,
+          "label": "Firm’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Firm’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_51",
+          "line_id": null,
+          "label": "Firm’s address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Firm’s address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_52",
+          "line_id": null,
+          "label": "Firm’s EIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Firm’s EIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sh.page_2.field_53",
+          "line_id": null,
+          "label": "Phone no.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Phone no."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_18",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_18\",\"line_id\":\"17\",\"label\":\"(g) Subtract col. (f) from col. (e). If zero or less, enter -0-.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"futa_additional_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_1\",\"evidence\":[\"(g)\",\"Subtract col. (f)\",\"from col. (e).\",\"If zero or less,\",\"enter -0-.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'futa_additional_credit'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_27",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_27\",\"line_id\":\"17\",\"label\":\"(g) Subtract col. (f) from col. (e). If zero or less, enter -0-.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"futa_additional_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_2\",\"evidence\":[\"17\",\"(g)\",\"Subtract col. (f)\",\"from col. (e).\",\"If zero or less,\",\"enter -0-.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'futa_additional_credit'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_16",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_16\",\"line_id\":\"17\",\"label\":\"(e) Multiply col. (b) by 0.054\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"taxable_wages_multiplied_by_054\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_1\",\"evidence\":[\"(e)\",\"Multiply col. (b)\",\"by 0.054\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'taxable_wages_multiplied_by_054'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_25",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_25\",\"line_id\":\"17\",\"label\":\"(e) Multiply col. (b) by 0.054\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"taxable_wages_multiplied_by_054\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_2\",\"evidence\":[\"17\",\"(e)\",\"Multiply col. (b)\",\"by 0.054\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'taxable_wages_multiplied_by_054'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_17",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_17\",\"line_id\":\"17\",\"label\":\"(f) Multiply col. (b) by col. (d)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"taxable_wages_multiplied_by_state_experience_rate\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_1\",\"evidence\":[\"(f)\",\"Multiply col. (b)\",\"by col. (d)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'taxable_wages_multiplied_by_state_experience_rate'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_26",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_26\",\"line_id\":\"17\",\"label\":\"(f) Multiply col. (b) by col. (d)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"taxable_wages_multiplied_by_state_experience_rate\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"row_2\",\"evidence\":[\"17\",\"(f)\",\"Multiply col. (b)\",\"by col. (d)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'taxable_wages_multiplied_by_state_experience_rate'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_7",
+      "page": 2,
+      "code": "table_line_input",
+      "evidence": "line 13",
+      "message": "line 13 is mapped as a user-entered input, but lookup table federal.scheduleh.state_postal_abbreviations (State Names and Postal Abbreviations) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_35",
+      "page": 2,
+      "code": "table_line_input",
+      "evidence": "line 23",
+      "message": "line 23 is mapped as a user-entered input, but lookup table federal.scheduleh.worksheet_2 (Worksheet 2. Household Employers in a Credit Reduction State) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_35",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_35\",\"line_id\":\"23\",\"label\":\"(If you paid state unemployment contributions late or you’re in a credit reduction state, see instructions and check here)\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"paid_state_unemployment_contributions_late_or_credit_reduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"23\",\"(If you paid state unemployment contributions late or you’re in a credit reduction state, see instructions\",\"and check here)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The line 23 box must be checked when the taxpayer paid state contributions late (Worksheet 1) or is in a credit-reduction state (Worksheet 2). The field_36 rule already determines both conditions: whether any contributions were paid after the due date, and whether any state has a reduction rate above zero. Asking the box as a separate boolean fact can contradict the amount computed on line 23."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sh.page_2.field_32",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sh.page_2.field_32\",\"line_id\":\"20\",\"label\":\"Total cash wages subject to FUTA tax (see the line 15 instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"cash_wages_subject_to_futa_tax_section_b\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"20\",\"Total cash wages subject to FUTA tax (see the line 15 instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 20 asks for the same amount as line 15: total cash wages subject to FUTA tax, figured under the line 15 instructions. The artifacts treat it as a separate question with its own ID (cash_wages_subject_to_futa_tax_section_b), while line 15 is also asked every time. The taxpayer therefore answers the same question twice, and the two answers can disagree. Also, lines 15 and 16 are filled even when a \"No\" on line 10, 11, or 12 sends the taxpayer to Section B, so the printed form shows a Section A FUTA tax that does not apply."
+    }
+  ]
+}

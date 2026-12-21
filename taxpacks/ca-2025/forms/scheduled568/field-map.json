@@ -1,0 +1,3641 @@
+{
+  "form_id": "ca.scheduled568",
+  "document_id": "ca.source_documents.2025_568_d",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_1",
+          "line_id": null,
+          "label": "Name as shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "llc_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_2",
+          "line_id": null,
+          "label": "California Secretary of State (SOS) file number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca_sos_file_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "California Secretary of State (SOS) file number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_3",
+          "line_id": null,
+          "label": "FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_4",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_5",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_6",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_7",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_8",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_9",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_10",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_11",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_12",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_13",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_14",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_15",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_16",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_17",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_18",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_19",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_20",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_21",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_22",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_23",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_24",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_25",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_26",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_27",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_28",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_29",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_30",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_31",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_32",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_33",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_34",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_35",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_36",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_37",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_38",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_39",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_40",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_41",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_42",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_43",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_44",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_45",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_46",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_47",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_48",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_49",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_50",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_51",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_52",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_53",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_54",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_55",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_56",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_57",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "1",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_58",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_59",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_60",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_61",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_62",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_63",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_64",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_65",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_66",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_67",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_68",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_69",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "1",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_70",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_71",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_72",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_73",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_74",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_75",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_76",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_77",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_78",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_79",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_80",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_81",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_13",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_82",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_83",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_84",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_85",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_86",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_87",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_88",
+          "line_id": "1",
+          "label": "Part I Line 1 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.description.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_89",
+          "line_id": "1",
+          "label": "Part I Line 1 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_acquired.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_90",
+          "line_id": "1",
+          "label": "Part I Line 1 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.date_sold.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_91",
+          "line_id": "1",
+          "label": "Part I Line 1 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.sales_price.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_92",
+          "line_id": "1",
+          "label": "Part I Line 1 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_capital_gain_loss.cost_or_basis.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_93",
+          "line_id": "1",
+          "label": "Part I Line 1 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss.gain_or_loss_row_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_94",
+          "line_id": "1",
+          "label": "1 Enter line 1, column (f) totals here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gain_loss_line_1_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Enter line 1, column (f) totals here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_95",
+          "line_id": "2",
+          "label": "2 Short-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_d_568.short_term_installment_sale_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Short-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_96",
+          "line_id": "3",
+          "label": "3 LLC’s share of net short-term capital gain (loss), including gains (losses) from LLCs, partnerships, fiduciaries, and S corporations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "share_of_net_short_term_capital_gain_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 LLC’s share of net short-term capital gain (loss), including gains (losses) from LLCs, partnerships, fiduciaries,",
+            "and S corporations"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_97",
+          "line_id": "4",
+          "label": "4 Net short-term capital gain (loss). Add line 1, line 2, and line 3. Enter total here and on Schedule K (568), line 8 or line 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_short_term_capital_gain_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Net short-term capital gain (loss). Add line 1, line 2, and line 3. Enter total here and on Schedule K (568), line 8 or line 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_98",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_99",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_100",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_101",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_102",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_103",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "5",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_104",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "5",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_105",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_106",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_107",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_108",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_109",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_110",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_111",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_112",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_113",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_114",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_115",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "5",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_116",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_117",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_118",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_119",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_120",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_121",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "5",
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_122",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_123",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_124",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_125",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_126",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_127",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_5",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_128",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_129",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_130",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_131",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_132",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_133",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_6",
+          "evidence": [
+            "Part II",
+            "5",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_134",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Part II Long-Term Capital Gains and Losses – Assets Held More Than One Year. See instructions. (Use additional sheets if necessary.)",
+            "5",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_135",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_136",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_137",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Sales price",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_138",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Cost or other basis",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_139",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_7",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_140",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_141",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_142",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_143",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_144",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_145",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_8",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_146",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_147",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_148",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_149",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_150",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_151",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_9",
+          "evidence": [
+            "5",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_152",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "5",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_153",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_154",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_155",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_156",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_157",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_10",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_158",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co.",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_159",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_160",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_161",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Sales price",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_162",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Cost or other basis",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_163",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_11",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_164",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co.",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_165",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_166",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_167",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Sales price",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_168",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Cost or other basis",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_169",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_12",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_170",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "5",
+            "(a)",
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_171",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(b)",
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_172",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(c)",
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_173",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(d)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_174",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(e)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_175",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_13",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_13",
+          "evidence": [
+            "(f)",
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_176",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co.",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_177",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_178",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_179",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_180",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_181",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_14",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_182",
+          "line_id": "5",
+          "label": "Part II Line 5 (a) Description of property Example: 100 shares 7% preferred of “Z” Co.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.description.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Description of property",
+            "Example: 100 shares 7% preferred of “Z” Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_183",
+          "line_id": "5",
+          "label": "Part II Line 5 (b) Date acquired (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_acquired.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Date acquired",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_184",
+          "line_id": "5",
+          "label": "Part II Line 5 (c) Date sold (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.date_sold.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Date sold",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_185",
+          "line_id": "5",
+          "label": "Part II Line 5 (d) Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.sales_price.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_186",
+          "line_id": "5",
+          "label": "Part II Line 5 (e) Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gain_loss.cost_or_basis.property_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_187",
+          "line_id": "5",
+          "label": "Part II Line 5 (f) Gain or loss col. (d) minus col. (e)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss.gain_or_loss_row_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_15",
+          "evidence": [
+            "Gain or loss",
+            "col. (d) minus col. (e)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_188",
+          "line_id": "5",
+          "label": "5 Enter line 5, column (f) totals here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_loss_line_5_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Enter line 5, column (f) totals here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_189",
+          "line_id": "6",
+          "label": "6 Long-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gain_from_installment_sales",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Long-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_190",
+          "line_id": "7",
+          "label": "7 LLC’s share of net long-term capital gain (loss), including gains (losses) from LLCs, partnerships, fiduciaries, and S corporations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "share_of_net_long_term_capital_gain_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 LLC’s share of net long-term capital gain (loss), including gains (losses) from LLCs, partnerships, fiduciaries,",
+            "and S corporations"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_191",
+          "line_id": "8",
+          "label": "8 Capital gain distributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Capital gain distributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_568_d.page_1.field_192",
+          "line_id": "9",
+          "label": "9 Net long-term capital gain (loss). Add line 5, line 6, line 7, and line 8. Enter total here and on Schedule K (568), line 9 or line 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_long_term_capital_gain_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Net long-term capital gain (loss). Add line 5, line 6, line 7, and line 8. Enter total here and on Schedule K (568), line 9 or line 11"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_103",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_103\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_1\",\"evidence\":[\"5\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_109",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_109\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_2\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_115",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_115\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_3\",\"evidence\":[\"5\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_121",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_121\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_4\",\"evidence\":[\"5\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_127",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_127\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_5\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_133",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_133\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_6\",\"evidence\":[\"Part II\",\"5\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_139",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_139\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_7\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\",\"5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_145",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_145\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_8\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_151",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_151\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_9\",\"evidence\":[\"5\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_157",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_157\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_10\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_163",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_163\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_11\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\",\"5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_169",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_169\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_12\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\",\"5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_175",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_175\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_13\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_181",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_181\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_14\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_187",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_187\",\"line_id\":\"5\",\"label\":\"Part II Line 5 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"long_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_15\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'long_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_9",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_9\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_1\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_15",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_15\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_2\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_21",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_21\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_3\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_27",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_27\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_4\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_33",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_33\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_5\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_39\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_6\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_45",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_45\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_7\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_51",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_51\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_8\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_57",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_57\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_9\",\"evidence\":[\"1\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_63",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_63\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_10\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_69",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_69\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_11\",\"evidence\":[\"1\",\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_75",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_75\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_12\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_81",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_81\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_13\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_87",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_87\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_14\",\"evidence\":[\"(f)\",\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_93",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_93\",\"line_id\":\"1\",\"label\":\"Part I Line 1 (f) Gain or loss col. (d) minus col. (e)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"short_term_capital_gain_loss.gain_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_15\",\"evidence\":[\"Gain or loss\",\"col. (d) minus col. (e)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'short_term_capital_gain_loss.gain_or_loss'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_95",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_95\",\"line_id\":\"2\",\"label\":\"2 Short-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"short_term_capital_gain_from_installment_sales\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Short-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule D (568) line 2 prints 'Short-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37', and FTB 3805E line 26 says 'Enter the result here and on Schedule D (540, 540NR, 541, 565, 568, or 100S)'. The package form ca.form3805e publishes these lines as installment_sale.installment_sale_gain_after_recapture (line 26) and installment_sale.related_party_installment_sale_gain_after_recapture (line 37). No form publishes 'short_term_capital_gain_from_installment_sales', so the current copy rule falls back to asking the taxpayer. Line 2 takes only the short-term portion, and line 6 takes the long-term portion of the same 3805E lines. A plain copy of one published value therefore cannot express line 2. It must be a calculated line that reads the published 3805E values and selects the short-term sales."
+    },
+    {
+      "field_id": "ca.source_documents.2025_568_d.page_1.field_189",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_568_d.page_1.field_189\",\"line_id\":\"6\",\"label\":\"6 Long-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"long_term_capital_gain_from_installment_sales\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6 Long-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule D (568) line 6 prints 'Long-term capital gain from installment sales, from form FTB 3805E, line 26 or line 37'. FTB 3805E is in the package. Its line 26 says to enter the result 'here and on Schedule D (... 568 ...)', and line 37 has the same instruction. Both lines are published as installment_sale.installment_sale_gain_after_recapture and installment_sale.related_party_installment_sale_gain_after_recapture. The line 6 rule copies 'long_term_capital_gain_from_installment_sales', which no package form publishes, so it falls back to asking the taxpayer. FTB 3805E does not split gains into short-term and long-term. Line 2 (short-term) and line 6 (long-term) of Schedule D both point to the same 3805E lines, so line 6 cannot be a plain one-to-one copy. It must be calculated from the published 3805E values, using the holding period to decide where the gain goes."
+    }
+  ]
+}

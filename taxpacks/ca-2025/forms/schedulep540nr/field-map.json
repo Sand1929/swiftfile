@@ -1,0 +1,3342 @@
+{
+  "form_id": "ca.schedulep540nr",
+  "document_id": "ca.source_documents.2025_540nr_p",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Form 540NR",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on Form 540NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.taxpayer.ssn_or_itin",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_3",
+          "line_id": "1",
+          "label": "If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard deduction from Form 540NR, line 18, and go to line 6",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.itemized_or_standard_deduction",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard",
+            "deduction from Form 540NR, line 18, and go to line 6",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_4",
+          "line_id": "2",
+          "label": "Medical and dental expenses. Enter the smaller of federal Schedule A (Form 1040), line 4, or 2½% (.025) of federal Form 1040 or 1040-SR, line 11b. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.medical_and_dental_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Medical and dental expenses. Enter the smaller of federal Schedule A (Form 1040), line 4, or 2½% (.025)",
+            "of federal Form 1040 or 1040-SR, line 11b. See instructions",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_5",
+          "line_id": "3",
+          "label": "Personal property taxes and real property taxes. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.personal_and_real_property_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Personal property taxes and real property taxes. See instructions",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_6",
+          "line_id": "4",
+          "label": "Certain interest on a home mortgage not used to buy, build, or improve your home. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.home_mortgage_interest_not_used_to_buy_build_improve",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Certain interest on a home mortgage not used to buy, build, or improve your home. See instructions",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_7",
+          "line_id": "5",
+          "label": "Miscellaneous itemized deductions. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_miscellaneous_deductions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Miscellaneous itemized deductions. See instructions",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_8",
+          "line_id": "6",
+          "label": "Refund of personal property taxes and real property taxes (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.personal_and_real_property_tax_refund",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Refund of personal property taxes and real property taxes. See instructions",
+            "6",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_9",
+          "line_id": "7",
+          "label": "Investment interest expense adjustment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.investment_interest_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Investment interest expense adjustment. See instructions",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_10",
+          "line_id": "8",
+          "label": "Post-1986 depreciation. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.post_1986_depreciation_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Post-1986 depreciation. See instructions",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_11",
+          "line_id": "9",
+          "label": "Adjusted gain or loss. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.adjusted_gain_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 Adjusted gain or loss. See instructions",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_12",
+          "line_id": "10",
+          "label": "Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.incentive_and_california_qualified_stock_options",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions",
+            "10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_13",
+          "line_id": "11",
+          "label": "Passive activities adjustment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.passive_activities_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Passive activities adjustment. See instructions",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_14",
+          "line_id": "12",
+          "label": "Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.beneficiaries_of_estates_and_trusts",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_15",
+          "line_id": "13a",
+          "label": "Circulation expenditures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.circulation_expenditures",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Circulation expenditures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_16",
+          "line_id": "13b",
+          "label": "Depletion",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.depletion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_17",
+          "line_id": "13c",
+          "label": "Installment sales",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.installment_sales",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Installment sales"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_18",
+          "line_id": "13d",
+          "label": "Intangible drilling costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.intangible_drilling_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Intangible drilling costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_19",
+          "line_id": "13e",
+          "label": "Long-term contracts",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.long_term_contracts",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Long-term contracts"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_20",
+          "line_id": "13f",
+          "label": "Loss limitations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.loss_limitations",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "f",
+            "Loss limitations"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_21",
+          "line_id": "13g",
+          "label": "Mining costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.mining_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "g Mining costs",
+            "g _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_22",
+          "line_id": "13h",
+          "label": "Patron’s adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.patrons_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h Patron’s adjustment",
+            "h _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_23",
+          "line_id": "13i",
+          "label": "Pollution control facilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.pollution_control_facilities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "i",
+            "Pollution control facilities",
+            "i _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_24",
+          "line_id": "13j",
+          "label": "Research and experimental costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.research_and_experimental_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "j",
+            "Research and experimental costs",
+            "j _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_25",
+          "line_id": "13k",
+          "label": "Tax shelter farm activities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.tax_shelter_farm_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "k Tax shelter farm activities",
+            "k _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_26",
+          "line_id": "13l",
+          "label": "Related adjustments",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.related_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "l",
+            "Related adjustments",
+            "l _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_27",
+          "line_id": "13",
+          "label": "Add amounts on line a through line l, and enter total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.other_adjustments_and_preferences",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add amounts on line a through line l, and enter total here",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_28",
+          "line_id": "14",
+          "label": "Total Adjustments and Preferences. Combine line 1 through line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.total_adjustments_and_preferences",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Total Adjustments and Preferences. Combine line 1 through line 13",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_29",
+          "line_id": "15",
+          "label": "Enter taxable income from Form 540NR, line 19. See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.total_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Enter taxable income from Form 540NR, line 19. See instructions",
+            "15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_30",
+          "line_id": "16",
+          "label": "Net operating loss (NOL) deduction from Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column B. Enter as a positive amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.net_operating_loss_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "16 Net operating loss (NOL) deduction from Schedule CA (540NR), Part Il, Section B, line 9b1, line 9b2, and line 9b3,",
+            "column B. Enter as a positive amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_31",
+          "line_id": "17",
+          "label": "AMTI exclusion. See instructions (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.amti_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "17 AMTI exclusion. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_32",
+          "line_id": "18",
+          "label": "If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip this line and go to line 19. If you itemized deductions and your federal AGI is more than the amount for your filing status, see instructions (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.itemized_deductions_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "18 If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip this line",
+            "and go to line 19. If you itemized deductions and your federal AGI is more than the amount for your filing status,",
+            "see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_33",
+          "line_id": "19",
+          "label": "Combine line 14 through line 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.combine_line_14_through_line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19 Combine line 14 through line 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_34",
+          "line_id": "20",
+          "label": "Alternative minimum tax NOL deduction. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.alternative_minimum_tax_nol_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Alternative minimum tax NOL deduction. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_1.field_35",
+          "line_id": "21",
+          "label": "Alternative Minimum Taxable Income. Subtract line 20 from line 19 (if married/RDP filing separately and line 21 is more than $479,188, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.alternative_minimum_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Alternative Minimum Taxable Income. Subtract line 20 from line 19 (if married/RDP filing separately and line 21",
+            "is more than $479,188, see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_1",
+          "line_id": "22",
+          "label": "Exemption Amount. (If this schedule is for certain children under age 24, see instructions.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Exemption Amount. (If this schedule is for certain children under age 24, see instructions.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_2",
+          "line_id": "23",
+          "label": "Subtract line 22 from Part I, line 21. If zero or less, enter - 0 -. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.amti_less_exemption",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Subtract line 22 from Part I, line 21. If zero or less, enter 0 . See instructions.",
+            "- -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_3",
+          "line_id": "24",
+          "label": "Total Tentative Minimum Tax (TMT). Multiply line 23 by 7% (.07)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.total_tentative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Total Tentative Minimum Tax (TMT). Multiply line 23 by 7% (.07)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_4",
+          "line_id": "25",
+          "label": "California adjusted gross income (AGI) from Schedule CA (540NR), Part IV, line 1",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income_ca_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "California adjusted gross income (AGI) from Schedule CA (540NR), Part IV, line 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_5",
+          "line_id": "26",
+          "label": "NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E. Enter as a positive number",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_nol_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26 NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E.",
+            "Enter as a positive number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_6",
+          "line_id": "27",
+          "label": "Alternative Minimum Tax Income (AMTI) exclusion. See instructions (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_amti_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27 Alternative Minimum Tax Income (AMTI) exclusion. See instructions",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_7",
+          "line_id": "28",
+          "label": "Combine line 25 through line 27",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.combine_line_25_through_line_27",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28 Combine line 25 through line 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_8",
+          "line_id": "29a",
+          "label": "Investment interest expense",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_investment_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Investment interest expense"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_9",
+          "line_id": "29b",
+          "label": "Post-1986 depreciation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_post_1986_depreciation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Post-1986 depreciation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_10",
+          "line_id": "29c",
+          "label": "Adjusted gain or loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_adjusted_gain_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Adjusted gain or loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_11",
+          "line_id": "29d",
+          "label": "Incentive stock options and CQSOs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_incentive_and_california_qualified_stock_options",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Incentive stock options and CQSOs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_12",
+          "line_id": "29e",
+          "label": "Passive activities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_passive_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Passive activities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_13",
+          "line_id": "29f",
+          "label": "Beneficiaries of estates & trusts",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_beneficiaries_of_estates_and_trusts",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "f",
+            "Beneficiaries of estates & trusts"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_14",
+          "line_id": "29g",
+          "label": "Circulation expenditures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_circulation_expenditures",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "g Circulation expenditures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_15",
+          "line_id": "29h",
+          "label": "Depletion",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_depletion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "h Depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_16",
+          "line_id": "29i",
+          "label": "Installment sales",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_installment_sales",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "i",
+            "Installment sales"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_17",
+          "line_id": "29j",
+          "label": "Intangible drilling costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_intangible_drilling_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "j",
+            "Intangible drilling costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_18",
+          "line_id": "29k",
+          "label": "Long-term contracts",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_long_term_contracts",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "k Long-term contracts"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_19",
+          "line_id": "29l",
+          "label": "Loss limitations",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_loss_limitations",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "l",
+            "Loss limitations"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_20",
+          "line_id": "29m",
+          "label": "Mining costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_mining_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "m Mining costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_21",
+          "line_id": "29n",
+          "label": "Patron’s adjustment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_patrons_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "n Patron’s adjustment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_22",
+          "line_id": "29o",
+          "label": "Pollution control facilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_pollution_control_facilities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "o Pollution control facilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_23",
+          "line_id": "29p",
+          "label": "Research and experimental costs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_research_and_experimental_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "p Research and experimental costs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_24",
+          "line_id": "29q",
+          "label": "Tax shelter farm activities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_tax_shelter_farm_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "q Tax shelter farm activities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_25",
+          "line_id": "29r",
+          "label": "Related adjustments",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.california_related_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "r Related adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_26",
+          "line_id": "29",
+          "label": "Add amounts on line a through line r, and enter total here",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_adjustments_and_preferences",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add amounts on line a through line r, and enter total here",
+            "29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_27",
+          "line_id": "30",
+          "label": "Combine line 28 and line 29",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.combine_line_28_and_line_29",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30 Combine line 28 and line 29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_28",
+          "line_id": "31",
+          "label": "California Alternative Minimum Tax (AMT) net operating loss (NOL) deduction. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_alternative_minimum_tax_nol_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31 California Alternative Minimum Tax (AMT) net operating loss (NOL) deduction. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_29",
+          "line_id": "32",
+          "label": "California AMT AGI. Subtract line 31 from line 30. If you did not itemize deductions, enter the result here and on line 40 and skip line 33 through line 39. If you itemized deductions, enter the result here and continue to line 33",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_amt_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32 California AMT AGI. Subtract line 31 from line 30. If you did not itemize deductions, enter the result here and on line 40",
+            "and skip line 33 through line 39. If you itemized deductions, enter the result here and continue to line 33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_30",
+          "line_id": "33",
+          "label": "Itemized deductions (before federal AGI limitation and proration). Enter the amount from Schedule CA (540NR), Part III, line 28",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_itemized_deductions_combined",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33 Itemized deductions (before federal AGI limitation and proration). Enter the amount from Schedule CA (540NR),",
+            "Part III, line 28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_31",
+          "line_id": "34a",
+          "label": "Medical and dental expense, enter amount from Part I, line 2",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.medical_and_dental_expenses",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "a Medical and dental expense, enter amount from Part I, line 2",
+            "a _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_32",
+          "line_id": "34b",
+          "label": "Personal property taxes and real property taxes, enter amount from Part I, line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.itemized_deductions_personal_property_taxes_and_real_property_taxes",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Personal property taxes and real property taxes, enter amount from Part I, line 3",
+            "b _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_33",
+          "line_id": "34c",
+          "label": "Interest on home mortgage, enter amount from Part I, line 4",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.itemized_deductions_interest_on_home_mortgage",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "c Interest on home mortgage, enter amount from Part I, line 4",
+            "c _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_34",
+          "line_id": "34d",
+          "label": "Miscellaneous itemized deductions, enter amount from Part I, line 5",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.itemized_deductions_miscellaneous_itemized_deductions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "d Miscellaneous itemized deductions, enter amount from Part I, line 5",
+            "d _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_35",
+          "line_id": "34e",
+          "label": "Investment interest expense adjustment, enter amount from Part I, line 7",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.itemized_deductions_investment_interest_expense_adjustment",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "e Investment interest expense adjustment, enter amount from Part I, line 7",
+            "e _____________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_36",
+          "line_id": "34",
+          "label": "Combine amounts on line a through line e, and enter total here (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.total_itemized_deductions_included_in_part_i",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Combine amounts on line a through line e, and enter total here",
+            "34",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_37",
+          "line_id": "35",
+          "label": "Total AMT Itemized Deductions. Combine line 33 and line 34",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.total_amt_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35 Total AMT Itemized Deductions. Combine line 33 and line 34",
+            "35"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_38",
+          "line_id": "36",
+          "label": "Total AMTI. Enter the amount from Part I, line 21",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.alternative_minimum_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36 Total AMTI. Enter the amount from Part I, line 21",
+            "36"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_39",
+          "line_id": "37",
+          "label": "Total AMT AGI. Add line 35 and line 36",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.total_amt_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37 Total AMT AGI. Add line 35 and line 36",
+            "37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_40",
+          "line_id": "38",
+          "label": "AMT Itemized Deduction Percentage. Divide line 32 by line 37. Do not enter more than 1.0000",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.amt_itemized_deduction_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38 AMT Itemized Deduction Percentage. Divide line 32 by line 37. Do not enter more than 1.0000",
+            "38",
+            "___ . ___ ___ ___ ___"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_41",
+          "line_id": "39",
+          "label": "Prorated AMT Itemized Deductions. Multiply line 35 by line 38",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.prorated_amt_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39",
+            "Prorated AMT Itemized Deductions. Multiply line 35 by line 38"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_42",
+          "line_id": "40",
+          "label": "California AMTI. Subtract line 39 from line 32",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_amti",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "California AMTI. Subtract line 39 from line 32"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_43",
+          "line_id": "41",
+          "label": "Total TMT. Enter the amount from line 24",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.total_tentative_minimum_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41",
+            "Total TMT. Enter the amount from line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_44",
+          "line_id": "42",
+          "label": "California AMT Rate. Divide line 41 by amount from Part I, line 21",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_amt_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "42",
+            "California AMT Rate. Divide line 41 by amount from Part I, line 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_45",
+          "line_id": "43",
+          "label": "California TMT. Multiply line 40 by line 42",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.california_tmt",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "43",
+            "California TMT. Multiply line 40 by line 42"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_46",
+          "line_id": "44",
+          "label": "Regular Tax. Enter the amount from Form 540NR, line 37",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.ca_tax_before_exemption_credits",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "44",
+            "Regular Tax. Enter the amount from Form 540NR, line 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_2.field_47",
+          "line_id": "45",
+          "label": "Alternative Minimum Tax. Subtract line 44 from line 43. If zero or less, enter - 0 - here and on Form 540NR, line 71. Continue to Part III to figure your allowable credits. (If you have a carryover credit for solar energy or commercial solar energy, also enter the result on Side 3, Part III, Section C, line 23 or 24). If you make estimated tax payments for taxable year 2026, enter amount from line 45 on the 2026 Form 540-ES, California Estimated Tax Worksheet, line 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.alternative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "45",
+            "Alternative Minimum Tax. Subtract line 44 from line 43. If zero or less, enter 0 here and on Form 540NR, line 71.",
+            "Continue to Part III to figure your allowable credits. (If you have a carryover credit for solar energy or commercial solar\nenergy, also enter the result on Side 3, Part III, Section C, line 23 or 24). If you make estimated tax payments for\ntaxable year 2026, enter amount from line 45 on the 2026 Form 540-ES, California Estimated Tax Worksheet, line 16"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_1",
+          "line_id": "1",
+          "label": "Enter the amount from Form 540NR, line 42",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.total_tax_before_credits",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1 Enter the amount from Form 540NR, line 42",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_2",
+          "line_id": "2",
+          "label": "Enter the tentative minimum tax from Side 2, Part II, line 43",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.california_tmt",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Enter the tentative minimum tax from Side 2, Part II, line 43",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_3",
+          "line_id": "3",
+          "label": "Subtract line 2 from line 1. If zero or less enter - 0 - and see instructions. This is your excess tax which may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.excess_tax_offset_by_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Subtract line 2 from line 1. If zero or less enter 0 and see instructions.",
+            "- -",
+            "This is your excess tax which may be offset by credits",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_4",
+          "line_id": "4",
+          "label": "Code: 162 Prison inmate labor credit (FTB 3507), (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.prison_inmate_labor_credit_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "4",
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_5",
+          "line_id": "4",
+          "label": "Code: 162 Prison inmate labor credit (FTB 3507), (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.prison_inmate_labor_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "4",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_6",
+          "line_id": "4",
+          "label": "Code: 162 Prison inmate labor credit (FTB 3507), (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_prison_inmate_labor_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Code: 162 Prison inmate labor credit (FTB 3507)",
+            "4",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_7",
+          "line_id": "5",
+          "label": "Code: 232 Child and dependent care expenses credit (FTB 3506), (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "child_and_dependent_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "5",
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_8",
+          "line_id": "5",
+          "label": "Code: 232 Child and dependent care expenses credit (FTB 3506), (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.child_and_dependent_care_expenses_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "5",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_9",
+          "line_id": "5",
+          "label": "Code: 232 Child and dependent care expenses credit (FTB 3506), (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_child_and_dependent_care_expenses_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
+            "5",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_10",
+          "line_id": "6",
+          "label": "Line 6 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_code_line_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "6 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_11",
+          "line_id": "6",
+          "label": "Line 6 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_name_line_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_12",
+          "line_id": "6",
+          "label": "Line 6 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_amount_line_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_13",
+          "line_id": "6",
+          "label": "Line 6 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_used_line_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_14",
+          "line_id": "6",
+          "label": "Line 6 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_tax_balance_line_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_15",
+          "line_id": "6",
+          "label": "Line 6 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_carryover_line_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_6",
+          "evidence": [
+            "(d)",
+            "Credit",
+            "carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_16",
+          "line_id": "7",
+          "label": "Line 7 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_code_line_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "7 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_17",
+          "line_id": "7",
+          "label": "Line 7 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_name_line_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_18",
+          "line_id": "7",
+          "label": "Line 7 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_amount_line_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(a)\nCredit\namount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_19",
+          "line_id": "7",
+          "label": "Line 7 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_used_line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(b)*\nCredit used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_20",
+          "line_id": "7",
+          "label": "Line 7 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_tax_balance_line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(c)\nTax balance that\n\nmay be offset\n\nby credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_21",
+          "line_id": "7",
+          "label": "Line 7 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_carryover_line_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_7",
+          "evidence": [
+            "(d)\nCredit\ncarryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_22",
+          "line_id": "8",
+          "label": "Line 8 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_code_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "8 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_23",
+          "line_id": "8",
+          "label": "Line 8 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_name_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_24",
+          "line_id": "8",
+          "label": "Line 8 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_amount_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_25",
+          "line_id": "8",
+          "label": "Line 8 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_used_line_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_26",
+          "line_id": "8",
+          "label": "Line 8 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_tax_balance_line_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_27",
+          "line_id": "8",
+          "label": "Line 8 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_carryover_line_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_8",
+          "evidence": [
+            "(d)",
+            "Credit",
+            "carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_28",
+          "line_id": "9",
+          "label": "Line 9 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_code_line_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "9 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_29",
+          "line_id": "9",
+          "label": "Line 9 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_name_line_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_30",
+          "line_id": "9",
+          "label": "Line 9 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_amount_line_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_31",
+          "line_id": "9",
+          "label": "Line 9 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_used_line_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_32",
+          "line_id": "9",
+          "label": "Line 9 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_tax_balance_line_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_33",
+          "line_id": "9",
+          "label": "Line 9 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_a2_credit_carryover_line_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_9",
+          "evidence": [
+            "(d)",
+            "Credit",
+            "carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_34",
+          "line_id": "10",
+          "label": "10 Code: 188 Credit for prior year alternative minimum tax",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188 Credit for prior year alternative minimum tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_35",
+          "line_id": "10",
+          "label": "10 Code: 188 Credit for prior year alternative minimum tax, (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.credit_for_prior_year_alternative_minimum_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188 Credit for prior year alternative minimum tax",
+            "(a)\nCredit\namount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_36",
+          "line_id": "10",
+          "label": "10 Code: 188 Credit for prior year alternative minimum tax, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.credit_for_prior_year_alternative_minimum_tax_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188 Credit for prior year alternative minimum tax",
+            "(b)*\nCredit used\nthis year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_37",
+          "line_id": "10",
+          "label": "10 Code: 188 Credit for prior year alternative minimum tax, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_credit_for_prior_year_alternative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188 Credit for prior year alternative minimum tax",
+            "(c)\nTax balance that\nmay be offset\nby credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_38",
+          "line_id": "10",
+          "label": "10 Code: 188 Credit for prior year alternative minimum tax, (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.credit_for_prior_year_alternative_minimum_tax_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Code: 188 Credit for prior year alternative minimum tax",
+            "(d)\nCredit\ncarryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_39",
+          "line_id": "11",
+          "label": "11 If Part III, line 3 is zero, enter the amount from line 1. If line 3 is more than zero, enter the total of line 2 and the last entry in column (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_before_section_b_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 If Part III, line 3 is zero, enter the amount from line 1. If line 3 is more than\nzero, enter the total of line 2 and the last entry in column (c) . . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_40",
+          "line_id": "12",
+          "label": "12 Code: 170 Credit for joint custody head of household, Credit from Form 540NR",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.joint_custody_head_of_household_credit_from_540nr",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "Credit from",
+            "Form 540NR,",
+            "See line 51 instructions on Form 540NR."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_41",
+          "line_id": "12",
+          "label": "12 Code: 170 Credit for joint custody head of household, Credit percentage",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.joint_custody_head_of_household_credit_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_42",
+          "line_id": "12",
+          "label": "12 Code: 170 Credit for joint custody head of household, (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.joint_custody_head_of_household_credit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(a)",
+            "Credit",
+            "amount",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_43",
+          "line_id": "12",
+          "label": "12 Code: 170 Credit for joint custody head of household, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.joint_custody_head_of_household_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_44",
+          "line_id": "12",
+          "label": "12 Code: 170 Credit for joint custody head of household, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_joint_custody_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Code: 170 Credit for joint custody head of household",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_45",
+          "line_id": "13",
+          "label": "13 Code: 173 Credit for dependent parent, Credit from Form 540NR",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.dependent_parent_credit_from_540nr",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit from",
+            "Form 540NR,",
+            "See line 52 instructions on Form 540NR."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_46",
+          "line_id": "13",
+          "label": "13 Code: 173 Credit for dependent parent, Credit percentage",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.dependent_parent_credit_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_47",
+          "line_id": "13",
+          "label": "13 Code: 173 Credit for dependent parent, (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.dependent_parent_credit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(a)",
+            "Credit",
+            "amount",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_48",
+          "line_id": "13",
+          "label": "13 Code: 173 Credit for dependent parent, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.dependent_parent_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_49",
+          "line_id": "13",
+          "label": "13 Code: 173 Credit for dependent parent, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_dependent_parent_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Code: 173 Credit for dependent parent",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_50",
+          "line_id": "14",
+          "label": "14 Code: 163 Credit for senior head of household, Credit from Form 540NR",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.senior_head_of_household_credit_from_540nr",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "See line 53 instructions on Form 540NR."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_51",
+          "line_id": "14",
+          "label": "14 Code: 163 Credit for senior head of household, Credit percentage",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.senior_head_of_household_credit_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_52",
+          "line_id": "14",
+          "label": "14 Code: 163 Credit for senior head of household, (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.senior_head_of_household_credit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_53",
+          "line_id": "14",
+          "label": "14 Code: 163 Credit for senior head of household, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.senior_head_of_household_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_54",
+          "line_id": "14",
+          "label": "14 Code: 163 Credit for senior head of household, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_senior_head_of_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 Code: 163 Credit for senior head of household",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_55",
+          "line_id": "15",
+          "label": "15 Nonrefundable renter’s credit, (a) Credit amount",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.nonrefundable_renters_credit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter’s credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_56",
+          "line_id": "15",
+          "label": "15 Nonrefundable renter’s credit, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.nonrefundable_renters_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter’s credit",
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_57",
+          "line_id": "15",
+          "label": "15 Nonrefundable renter’s credit, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_nonrefundable_renters_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "15 Nonrefundable renter’s credit",
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_58",
+          "line_id": "16",
+          "label": "Line 16 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_code_line_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "16 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_59",
+          "line_id": "16",
+          "label": "Line 16 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_name_line_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_60",
+          "line_id": "16",
+          "label": "Line 16 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_amount_line_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_61",
+          "line_id": "16",
+          "label": "Line 16 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_used_line_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_62",
+          "line_id": "16",
+          "label": "Line 16 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_tax_balance_line_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_63",
+          "line_id": "16",
+          "label": "Line 16 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_carryover_line_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_16",
+          "evidence": [
+            "(d)",
+            "Credit",
+            "carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_64",
+          "line_id": "17",
+          "label": "Line 17 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_code_line_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "17 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_65",
+          "line_id": "17",
+          "label": "Line 17 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_name_line_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_66",
+          "line_id": "17",
+          "label": "Line 17 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_amount_line_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "(a)\nCredit\namount",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_67",
+          "line_id": "17",
+          "label": "Line 17 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_used_line_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "(b)*\nCredit used\nthis year",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_68",
+          "line_id": "17",
+          "label": "Line 17 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_tax_balance_line_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "(c)\nTax balance that\nmay be offset\nby credits",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_69",
+          "line_id": "17",
+          "label": "Line 17 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_carryover_line_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_17",
+          "evidence": [
+            "(d)\nCredit\ncarryover",
+            "17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_70",
+          "line_id": "18",
+          "label": "Line 18 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_code_line_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "18 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_71",
+          "line_id": "18",
+          "label": "Line 18 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_name_line_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_72",
+          "line_id": "18",
+          "label": "Line 18 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_amount_line_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "(a)",
+            "Credit",
+            "amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_73",
+          "line_id": "18",
+          "label": "Line 18 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_used_line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "(b)*",
+            "Credit used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_74",
+          "line_id": "18",
+          "label": "Line 18 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_tax_balance_line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "(c)",
+            "Tax balance that",
+            "may be offset",
+            "by credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_75",
+          "line_id": "18",
+          "label": "Line 18 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_carryover_line_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_18",
+          "evidence": [
+            "(d)",
+            "Credit",
+            "carryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_76",
+          "line_id": "19",
+          "label": "Line 19 Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_code_line_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19 Code:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_77",
+          "line_id": "19",
+          "label": "Line 19 Credit Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_name_line_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "Credit Name:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_78",
+          "line_id": "19",
+          "label": "Line 19 (a) Credit amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_amount_line_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19",
+            "(a)\nCredit\namount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_79",
+          "line_id": "19",
+          "label": "Line 19 (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_used_line_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19",
+            "(b)*\nCredit used\nthis year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_80",
+          "line_id": "19",
+          "label": "Line 19 (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_tax_balance_line_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19",
+            "(c)\nTax balance that\nmay be offset\nby credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_81",
+          "line_id": "19",
+          "label": "Line 19 (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.section_b2_credit_carryover_line_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "line_19",
+          "evidence": [
+            "19",
+            "(d)\nCredit\ncarryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_82",
+          "line_id": "20",
+          "label": "Code: 187 Other state tax credit, (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "schedule_s.part_2.other_state_tax_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "B3 Other state tax credit",
+            "20 Code: 187 Other state tax credit",
+            "(a)\nCredit\namount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_83",
+          "line_id": "20",
+          "label": "Code: 187 Other state tax credit, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.other_state_tax_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Code: 187 Other state tax credit",
+            "(b)*\nCredit used\nthis year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_84",
+          "line_id": "20",
+          "label": "Code: 187 Other state tax credit, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_other_state_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "20 Code: 187 Other state tax credit",
+            "(c)\nTax balance that\nmay be offset\nby credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_85",
+          "line_id": "21",
+          "label": "21 Code: 242 Pass-through entity elective tax credit, (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_available_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_86",
+          "line_id": "21",
+          "label": "21 Code: 242 Pass-through entity elective tax credit, (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.pass_through_entity_elective_tax_credit_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_87",
+          "line_id": "21",
+          "label": "21 Code: 242 Pass-through entity elective tax credit, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_pass_through_entity_elective_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_88",
+          "line_id": "21",
+          "label": "21 Code: 242 Pass-through entity elective tax credit, (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.pass_through_entity_elective_tax_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "21 Code: 242 Pass-through entity elective tax credit",
+            ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_89",
+          "line_id": "22",
+          "label": "22 Enter your alternative minimum tax from Side 2, Part II, line 45, (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.alternative_minimum_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22 Enter your alternative minimum tax from Side 2, Part II, line 45",
+            ". . . . . . . . . . . . . . . 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_90",
+          "line_id": "23",
+          "label": "23 Code: 180 Solar energy credit carryover from Section B2, column (d), (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.solar_energy_credit_carryover_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            ". . . . . . . . . . 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_91",
+          "line_id": "23",
+          "label": "23 Code: 180 Solar energy credit carryover from Section B2, column (d), (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.solar_energy_credit_carryover_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            ". . . . . . . . . . 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_92",
+          "line_id": "23",
+          "label": "23 Code: 180 Solar energy credit carryover from Section B2, column (d), (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            ". . . . . . . . . . 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_93",
+          "line_id": "23",
+          "label": "23 Code: 180 Solar energy credit carryover from Section B2, column (d), (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.solar_energy_credit_carryover_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
+            ". . . . . . . . . . 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_94",
+          "line_id": "24",
+          "label": "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d), (a) Credit amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.commercial_solar_energy_credit_carryover_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
+            "(a)\nCredit\namount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_95",
+          "line_id": "24",
+          "label": "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d), (b) Credit used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.commercial_solar_energy_credit_carryover_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
+            "(b)*\nCredit used\nthis year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_96",
+          "line_id": "24",
+          "label": "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d), (c) Tax balance that may be offset by credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_commercial_solar_energy_credit_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
+            "(c)\nTax balance that\nmay be offset\nby credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_97",
+          "line_id": "24",
+          "label": "24 Code: 181 Commercial solar energy credit carryover from Section B2, column (d), (d) Credit carryover",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca.schedulep540nr.commercial_solar_energy_credit_carryover_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
+            "(d)\nCredit\ncarryover"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_p.page_3.field_98",
+          "line_id": "25",
+          "label": "25 Adjusted AMT. Enter the balance from line 24, column (c) here and on Form 540NR, line 71",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "ca.schedulep540nr.tax_balance_after_commercial_solar_energy_credit_carryover",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25 Adjusted AMT. Enter the balance from line 24, column (c) here and on\nForm 540NR, line 71",
+            "25"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_36",
+      "page": 3,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)*\nCredit used\nthis year",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_67",
+      "page": 3,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)*\nCredit used\nthis year",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_79",
+      "page": 3,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)*\nCredit used\nthis year",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_83",
+      "page": 3,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)*\nCredit used\nthis year",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_95",
+      "page": 3,
+      "code": "noncontiguous_evidence",
+      "evidence": "(b)*\nCredit used\nthis year",
+      "message": "Evidence is similar to, but not an exact contiguous match of, extracted text"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_22",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ca.schedulep540nr.post_1986_depreciation_table (Post-1986 Depreciation System Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_23",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ca.schedulep540nr.post_1986_depreciation_table (Post-1986 Depreciation System Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_24",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ca.schedulep540nr.post_1986_depreciation_table (Post-1986 Depreciation System Table) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_70",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 18",
+      "message": "line 18 is mapped as a user-entered input, but lookup table ca.schedulep540nr.line_18_thresholds (Itemized Deductions Limitation Federal AGI Thresholds) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_71",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 18",
+      "message": "line 18 is mapped as a user-entered input, but lookup table ca.schedulep540nr.line_18_thresholds (Itemized Deductions Limitation Federal AGI Thresholds) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_72",
+      "page": 3,
+      "code": "table_line_input",
+      "evidence": "line 18",
+      "message": "line 18 is mapped as a user-entered input, but lookup table ca.schedulep540nr.line_18_thresholds (Itemized Deductions Limitation Federal AGI Thresholds) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_34",
+      "page": 3,
+      "code": "instruction_mapping_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_34\",\"line_id\":\"10\",\"label\":\"10 Code: 188 Credit for prior year alternative minimum tax\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":null,\"binding\":\"unresolved\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10 Code: 188 Credit for prior year alternative minimum tax\",\"____________________ 10\"],\"reason\":\"The field is an entry space over an underline following the preprinted credit name on line 10, with no visible label or instruction indicating what value should be entered.\"}",
+      "message": "Instruction evidence corrected an unresolved field mapping"
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_1.field_30",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_1.field_30\",\"line_id\":\"16\",\"label\":\"Net operating loss (NOL) deduction from Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column B. Enter as a positive amount\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.schedulep540nr.net_operating_loss_deduction\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16 Net operating loss (NOL) deduction from Schedule CA (540NR), Part Il, Section B, line 9b1, line 9b2, and line 9b3,\",\"column B. Enter as a positive amount\",\"16\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule P (540NR) line 16 says to take the NOL deduction from Schedule CA (540NR), Part II, Section B, lines 9b1, 9b2, and 9b3, column B. Those column B widgets exist on Schedule CA (540NR) page 3 and are mapped as field_1 (disaster_loss_deduction_subtractions), field_4 (nol_deduction_ftb_3805v_subtractions), and field_7 (nol_deduction_other_forms_subtractions). The line 16 rule instead calls fact() for its own semantic ID, ca.schedulep540nr.net_operating_loss_deduction, which no package form publishes, so the rule asks the taxpayer. The value should be computed from the three Schedule CA (540NR) column B amounts."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_40",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_40\",\"line_id\":\"12\",\"label\":\"12 Code: 170 Credit for joint custody head of household, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.joint_custody_head_of_household_credit_from_form_540nr\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12 Code: 170 Credit for joint custody head of household\",\"Credit from\",\"Form 540NR,\",\"See line 51 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule P (540NR) line 12 field_40 sits under the 'Credit from Form 540NR' column, which prints 'See line 51 instructions on Form 540NR.' Form 540NR line 51, 'Credit for joint custody head of household', is in the package. It is mapped as a calculated output that publishes semantic_id ca.form540nr.joint_custody_head_of_household_credit. The booklet's Schedule P worksheet also says 'Enter the amount from Form 540NR, line 51.' Field_40 is currently a user_entry input whose rule asks the taxpayer, so it is not wired to the published value. It should copy Form 540NR line 51."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_45",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_45\",\"line_id\":\"13\",\"label\":\"13 Code: 173 Credit for dependent parent, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.dependent_parent_credit_from_form_540nr\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13 Code: 173 Credit for dependent parent\",\"Credit from\",\"Form 540NR,\",\"See line 52 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule P (540NR) Part III line 13 prints 'Credit from Form 540NR, ____ See line 52 instructions on Form 540NR.' That amount is Form 540NR line 52, 'Credit for dependent parent'. The Form 540NR field map publishes line 52 (page_2.field_32) as a calculated output with semantic_id ca.form540nr.dependent_parent_credit. The Schedule P field (page_3.field_45) is instead mapped as input/user_entry, so its rule asks the taxpayer for a value the package already computes. It should copy the Form 540NR line 52 value."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_2.field_5",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_2.field_5\",\"line_id\":\"26\",\"label\":\"NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E. Enter as a positive number\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.schedulep540nr.california_nol_adjustment\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"26 NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E.\",\"Enter as a positive number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule P (540NR) line 26 prints 'NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E. Enter as a positive number'. The value comes from Schedule CA (540NR), not Form 540NR. The field is mapped as copy/copied of 'ca.schedulep540nr.california_nol_adjustment'. No package form publishes that ID, so the rule falls back to asking the taxpayer. Schedule CA (540NR) page 3 prints lines 9b1, 9b2 and 9b3 with column E (CA Amounts) widgets field_3, field_6 and field_9. Their published semantics are disaster_loss_deduction_ca_amount, nol_deduction_ftb_3805v_ca_amount and nol_deduction_other_forms_ca_amount. Line 26 should be calculated from those three column E amounts, entered as a positive number, rather than copied from a value nobody publishes or asked of the taxpayer."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_50",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_50\",\"line_id\":\"14\",\"label\":\"14 Code: 163 Credit for senior head of household, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.senior_head_of_household_credit_from_form_540nr\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14 Code: 163 Credit for senior head of household\",\"Credit from\",\"Form 540NR,\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule P (540NR) line 14 column (a), 'Credit from Form 540NR', is the senior head of household credit figured with the Form 540NR line 53 instructions. Those instructions say to enter the amount from Form 540NR line 19, multiply it by 2% (.02), and enter the result or $1,860, whichever is less. Form 540NR line 19 is a published package value. Asking the taxpayer for the dollar amount ignores that calculation. The field should not copy Form 540NR line 53 itself. The 540NR booklet says that when Schedule P (540NR) is completed, 'do not enter an amount on line 51 through line 53'; the Schedule P instructions likewise say 'Do not complete Form 540NR, line 51 through line 54.' So line 53 is blank for these filers. Column (a) must be calculated from Form 540NR line 19, gated on the taxpayer's eligibility for the credit."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_2.field_4",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_2.field_4\",\"line_id\":\"25\",\"label\":\"California adjusted gross income (AGI) from Schedule CA (540NR), Part IV, line 1\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"adjusted_gross_income_ca_law_amount\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"25 California adjusted gross income (AGI) from Schedule CA (540NR), Part IV, line 1\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 25 asks for California AGI from Schedule CA (540NR), Part IV, line 1. Part IV, line 1 is California AGI from Part II, line 27, column E (CA Amounts). The field instead copies 'adjusted_gross_income_ca_law_amount', which is column D: AGI from all sources under California law. For nonresidents and part-year residents this overstates line 28, line 30, line 32, line 38 and line 40 (California AMTI). That inflates California TMT on line 43 and AMT on line 45, and it also overstates line 2 of Part III."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_50",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_50\",\"line_id\":\"14\",\"label\":\"14 Code: 163 Credit for senior head of household, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"ca.schedulep540nr.senior_head_of_household_credit_from_form_540nr\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14 Code: 163 Credit for senior head of household\",\"Credit from\",\"Form 540NR,\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 'Credit from Form 540NR' box on line 14 should hold the credit computed on Form 540NR, line 53. Form 540NR publishes this as 'ca.form540nr.senior_head_of_household_credit'. The rule instead asks for an election plus a worksheet rate and maximum, then rebuilds the credit. This can contradict the amount Form 540NR computes. Lines 12 and 13 already copy their Form 540NR values; line 14 should do the same."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_55",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_55\",\"line_id\":\"15\",\"label\":\"15 Nonrefundable renter’s credit, (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.nonrefundable_renters_credit_amount\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15 Nonrefundable renter’s credit\",\"(a)\",\"Credit\",\"amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The renter's credit is computed on Form 540NR, line 61, which publishes 'ca.form540nr.nonrefundable_renters_credit'. Asking the taxpayer for it again can produce a different amount than Form 540NR. That changes line 15(b) and every later column (c) balance."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_41",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_41\",\"line_id\":\"12\",\"label\":\"12 Code: 170 Credit for joint custody head of household, Credit percentage\",\"value_type\":\"rate\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.joint_custody_head_of_household_credit_percentage\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12 Code: 170 Credit for joint custody head of household\",\"Credit\",\"Percentage\",\"See line 51 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The percentage on lines 12, 13 and 14 is the Form 540NR line 55 worksheet credit percentage. Per the 540NR instructions, that is the CA Exemption Credit Percentage from Form 540NR line 38, entered as 1.0000 if more than 1. Form 540NR publishes line 38 as ca.form540nr.ca_exemption_credit_percentage.integer and .decimal. The current rules ask the taxpayer for a rate three separate times. Each answer can contradict the computed line 38 value and changes the prorated credit."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_46",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_46\",\"line_id\":\"13\",\"label\":\"13 Code: 173 Credit for dependent parent, Credit percentage\",\"value_type\":\"rate\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.dependent_parent_credit_percentage\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13 Code: 173 Credit for dependent parent\",\"Credit\",\"Percentage\",\"See line 52 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The percentage on lines 12, 13 and 14 is the Form 540NR line 55 worksheet credit percentage. Per the 540NR instructions, that is the CA Exemption Credit Percentage from Form 540NR line 38, entered as 1.0000 if more than 1. Form 540NR publishes line 38 as ca.form540nr.ca_exemption_credit_percentage.integer and .decimal. The current rules ask the taxpayer for a rate three separate times. Each answer can contradict the computed line 38 value and changes the prorated credit."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_51",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_51\",\"line_id\":\"14\",\"label\":\"14 Code: 163 Credit for senior head of household, Credit percentage\",\"value_type\":\"rate\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.senior_head_of_household_credit_percentage\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14 Code: 163 Credit for senior head of household\",\"Credit\",\"Percentage\",\"___ . ___ ___ ___ ___\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The percentage on lines 12, 13 and 14 is the Form 540NR line 55 worksheet credit percentage. Per the 540NR instructions, that is the CA Exemption Credit Percentage from Form 540NR line 38, entered as 1.0000 if more than 1. Form 540NR publishes line 38 as ca.form540nr.ca_exemption_credit_percentage.integer and .decimal. The current rules ask the taxpayer for a rate three separate times. Each answer can contradict the computed line 38 value and changes the prorated credit."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_40",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_40\",\"line_id\":\"12\",\"label\":\"12 Code: 170 Credit for joint custody head of household, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.joint_custody_head_of_household_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12 Code: 170 Credit for joint custody head of household\",\"Credit from\",\"Form 540NR,\",\"See line 51 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part III, Section B1, lines 12, 13, and 14 (page_3.field_40, field_45, and field_50) are mapped as copies of ca.form540nr.joint_custody_head_of_household_credit (line 51), ca.form540nr.dependent_parent_credit (line 52), and ca.form540nr.senior_head_of_household_credit (line 53). However, both Form 540NR instructions and Schedule P (540NR) instructions prohibit entering amounts on Form 540NR lines 51 through 53 when Schedule P (540NR) is filed, and ca.form540nr accordingly returns no_value on lines 51–53 whenever files_schedule_p is true. As a result, Schedule P (540NR) lines 12–14 (and Form 540NR line 55, which reads Schedule P lines 12b–14b) evaluate to blank/$0, completely eliminating all three credits for Schedule P (540NR) filers. In addition, line 14 column (a) (field_52) caps the prorated credit at the copied credit rather than $1,860 per the Form 540NR line 55 worksheet."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_45",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_45\",\"line_id\":\"13\",\"label\":\"13 Code: 173 Credit for dependent parent, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.dependent_parent_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Credit from\",\"Form 540NR,\",\"See line 52 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part III, Section B1, lines 12, 13, and 14 (page_3.field_40, field_45, and field_50) are mapped as copies of ca.form540nr.joint_custody_head_of_household_credit (line 51), ca.form540nr.dependent_parent_credit (line 52), and ca.form540nr.senior_head_of_household_credit (line 53). However, both Form 540NR instructions and Schedule P (540NR) instructions prohibit entering amounts on Form 540NR lines 51 through 53 when Schedule P (540NR) is filed, and ca.form540nr accordingly returns no_value on lines 51–53 whenever files_schedule_p is true. As a result, Schedule P (540NR) lines 12–14 (and Form 540NR line 55, which reads Schedule P lines 12b–14b) evaluate to blank/$0, completely eliminating all three credits for Schedule P (540NR) filers. In addition, line 14 column (a) (field_52) caps the prorated credit at the copied credit rather than $1,860 per the Form 540NR line 55 worksheet."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_50",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_50\",\"line_id\":\"14\",\"label\":\"14 Code: 163 Credit for senior head of household, Credit from Form 540NR\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.senior_head_of_household_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"See line 53 instructions on Form 540NR.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part III, Section B1, lines 12, 13, and 14 (page_3.field_40, field_45, and field_50) are mapped as copies of ca.form540nr.joint_custody_head_of_household_credit (line 51), ca.form540nr.dependent_parent_credit (line 52), and ca.form540nr.senior_head_of_household_credit (line 53). However, both Form 540NR instructions and Schedule P (540NR) instructions prohibit entering amounts on Form 540NR lines 51 through 53 when Schedule P (540NR) is filed, and ca.form540nr accordingly returns no_value on lines 51–53 whenever files_schedule_p is true. As a result, Schedule P (540NR) lines 12–14 (and Form 540NR line 55, which reads Schedule P lines 12b–14b) evaluate to blank/$0, completely eliminating all three credits for Schedule P (540NR) filers. In addition, line 14 column (a) (field_52) caps the prorated credit at the copied credit rather than $1,860 per the Form 540NR line 55 worksheet."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_1.field_7\",\"line_id\":\"5\",\"label\":\"Miscellaneous itemized deductions. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.miscellaneous_itemized_deductions\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Miscellaneous itemized deductions. See instructions\",\"5\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part I, line 5 (Miscellaneous itemized deductions) is mapped as input/user_entry and asks the taxpayer with fact(...) instead of reading the published value net_miscellaneous_deductions from ca.scheduleca540nr (Schedule CA (540NR), Part III, line 25). In addition, it does not skip line 5 when the taxpayer took the standard deduction on Part I, line 1, which can cause both the standard deduction and miscellaneous itemized deductions to be added in line 14."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_1.field_34",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_1.field_34\",\"line_id\":\"20\",\"label\":\"Alternative minimum tax NOL deduction. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.alternative_minimum_tax_nol_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"20 Alternative minimum tax NOL deduction. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Instructions for Part I, line 20 require entering the lesser of the Step 2 AMT NOL carryover or 90% of Part I, line 19; instructions for Part II, line 31 require entering the California-source AMT NOL deduction, not more than 90% of Part II, line 30. Both fields (page_1.field_34 and page_2.field_28) are mapped as input/user_entry and accept an uncapped user entry, forcing the taxpayer to manually compute 90% of lines 19 and 30 (which are calculated by this schedule) and failing to enforce the 90% limit or $0 floor when line 19 or line 30 is zero or less."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_2.field_28",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_2.field_28\",\"line_id\":\"31\",\"label\":\"California Alternative Minimum Tax (AMT) net operating loss (NOL) deduction. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca.schedulep540nr.california_alternative_minimum_tax_nol_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"31 California Alternative Minimum Tax (AMT) net operating loss (NOL) deduction. See instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Instructions for Part I, line 20 require entering the lesser of the Step 2 AMT NOL carryover or 90% of Part I, line 19; instructions for Part II, line 31 require entering the California-source AMT NOL deduction, not more than 90% of Part II, line 30. Both fields (page_1.field_34 and page_2.field_28) are mapped as input/user_entry and accept an uncapped user entry, forcing the taxpayer to manually compute 90% of lines 19 and 30 (which are calculated by this schedule) and failing to enforce the 90% limit or $0 floor when line 19 or line 30 is zero or less."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_3.field_55",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_3.field_55\",\"line_id\":\"15\",\"label\":\"15 Nonrefundable renter’s credit, (a) Credit amount\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.nonrefundable_renters_credit\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15 Nonrefundable renter’s credit\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part III, line 15, column (a) is mapped as copy/copied from ca.form540nr.nonrefundable_renters_credit (Form 540NR, line 61). However, Form 540NR, line 61 copies Schedule P (540NR), Part III, line 15(b) (ca.schedulep540nr.nonrefundable_renters_credit_used), which is already capped by the remaining tax balance and returns no_value when that balance is $0. As a result, whenever the remaining tax balance before line 15 is less than the qualified renter's credit, line 15(a) erroneously displays the reduced amount used this year (or is left blank if the balance is $0) instead of the full credit available to offset tax required by the column (a) instructions."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on Form 540NR\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.schedulep540nr.taxpayer_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on Form 540NR\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): page_1.field_1 ('Name(s) as shown on Form 540NR') and page_1.field_2 ('Your SSN or ITIN') are mapped copy/copied with Schedule P-local semantic IDs (ca.schedulep540nr.taxpayer_name and ca.schedulep540nr.taxpayer_ssn) and prompt the taxpayer with separate fact(...) calls. Form 540NR publishes ca.form540nr.taxpayer.name (and has ca.form540nr.spouse.first_name/middle_initial/last_name/suffix for joint returns) and defines the shared input fact ca.form540nr.taxpayer.ssn_or_itin. Re-asking these identifiers duplicates questions and allows Schedule P's header to contradict Form 540NR."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_p.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_p.page_1.field_2\",\"line_id\":null,\"label\":\"Your SSN or ITIN\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.schedulep540nr.taxpayer_ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): page_1.field_1 ('Name(s) as shown on Form 540NR') and page_1.field_2 ('Your SSN or ITIN') are mapped copy/copied with Schedule P-local semantic IDs (ca.schedulep540nr.taxpayer_name and ca.schedulep540nr.taxpayer_ssn) and prompt the taxpayer with separate fact(...) calls. Form 540NR publishes ca.form540nr.taxpayer.name (and has ca.form540nr.spouse.first_name/middle_initial/last_name/suffix for joint returns) and defines the shared input fact ca.form540nr.taxpayer.ssn_or_itin. Re-asking these identifiers duplicates questions and allows Schedule P's header to contradict Form 540NR."
+    }
+  ]
+}

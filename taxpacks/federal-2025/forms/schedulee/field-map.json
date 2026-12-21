@@ -1,0 +1,3409 @@
+{
+  "form_id": "federal.schedulee",
+  "document_id": "federal.source_documents.f1040se",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_3",
+          "line_id": "A",
+          "label": "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "made_payments_requiring_1099",
+          "binding": "choice_option",
+          "group_id": "made_payments_requiring_1099",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "A",
+            "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_4",
+          "line_id": "A",
+          "label": "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "made_payments_requiring_1099",
+          "binding": "choice_option",
+          "group_id": "made_payments_requiring_1099",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "A",
+            "Did you make any payments in 2025 that would require you to file Form(s) 1099? See instructions",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_5",
+          "line_id": "B",
+          "label": "If “Yes,” did you or will you file required Form(s) 1099? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_required_1099",
+          "binding": "choice_option",
+          "group_id": "filed_required_1099",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "B",
+            "If “Yes,” did you or will you file required Form(s) 1099?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_6",
+          "line_id": "B",
+          "label": "If “Yes,” did you or will you file required Form(s) 1099? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "filed_required_1099",
+          "binding": "choice_option",
+          "group_id": "filed_required_1099",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "B",
+            "If “Yes,” did you or will you file required Form(s) 1099?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_7",
+          "line_id": "1a",
+          "label": "Physical address of each property (street, city, state, ZIP code) A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_property_address.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1a",
+            "Physical address of each property (street, city, state, ZIP code)",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_8",
+          "line_id": "1a",
+          "label": "Physical address of each property (street, city, state, ZIP code) B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_property_address.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1a",
+            "Physical address of each property (street, city, state, ZIP code)",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_9",
+          "line_id": "1a",
+          "label": "Physical address of each property (street, city, state, ZIP code) C",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_property_address.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1a",
+            "Physical address of each property (street, city, state, ZIP code)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_10",
+          "line_id": "1b",
+          "label": "Type of Property (from list below) A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_type_code.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1b",
+            "Type of Property",
+            "(from list below)",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_11",
+          "line_id": "1b",
+          "label": "Type of Property (from list below) B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_type_code.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1b",
+            "Type of Property",
+            "(from list below)",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_12",
+          "line_id": "1b",
+          "label": "Type of Property (from list below) C",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_type_code.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1b",
+            "Type of Property",
+            "(from list below)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_13",
+          "line_id": "2",
+          "label": "Fair Rental Days A",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "fair_rental_days.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "2",
+            "Fair Rental",
+            "Days",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_14",
+          "line_id": "2",
+          "label": "Personal Use Days A",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "personal_use_days.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "2",
+            "Personal Use",
+            "Days",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_15",
+          "line_id": "2",
+          "label": "Check the QJV box only if you meet the requirements to file as a qualified joint venture A",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualified_joint_venture.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "2",
+            "QJV",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_16",
+          "line_id": "2",
+          "label": "Fair Rental Days B",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "fair_rental_days.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "2",
+            "Fair Rental",
+            "Days",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_17",
+          "line_id": "2",
+          "label": "Personal Use Days B",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "personal_use_days.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "2",
+            "Personal Use",
+            "Days",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_18",
+          "line_id": "2",
+          "label": "Check the QJV box only if you meet the requirements to file as a qualified joint venture B",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualified_joint_venture.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "2",
+            "QJV",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_19",
+          "line_id": "2",
+          "label": "Fair Rental Days C",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "fair_rental_days.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "2",
+            "Fair Rental",
+            "Days",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_20",
+          "line_id": "2",
+          "label": "Personal Use Days C",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "personal_use_days.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "2",
+            "Personal Use",
+            "Days",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_21",
+          "line_id": "2",
+          "label": "Check the QJV box only if you meet the requirements to file as a qualified joint venture C",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualified_joint_venture.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "2",
+            "QJV",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_22",
+          "line_id": "1b",
+          "label": "Type of Property: 8 Other (describe)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_property_type_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1b",
+            "Type of Property:",
+            "8 Other (describe)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_23",
+          "line_id": "3",
+          "label": "Rents received A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rents_received.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "3",
+            "Rents received",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_24",
+          "line_id": "3",
+          "label": "Rents received B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rents_received.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "3",
+            "Rents received",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_25",
+          "line_id": "3",
+          "label": "Rents received C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rents_received.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "3",
+            "Rents received",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_26",
+          "line_id": "4",
+          "label": "Royalties received A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "royalties_received.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "4",
+            "Royalties received",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_27",
+          "line_id": "4",
+          "label": "Royalties received B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "royalties_received.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "4",
+            "Royalties received",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_28",
+          "line_id": "4",
+          "label": "Royalties received C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "royalties_received.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "4",
+            "Royalties received",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_29",
+          "line_id": "5",
+          "label": "Advertising A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "advertising_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "5",
+            "Advertising",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_30",
+          "line_id": "5",
+          "label": "Advertising B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "advertising_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "5",
+            "Advertising",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_31",
+          "line_id": "5",
+          "label": "Advertising C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "advertising_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "5",
+            "Advertising",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_32",
+          "line_id": "6",
+          "label": "Auto and travel (see instructions) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "auto_and_travel_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "6",
+            "Auto and travel (see instructions)",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_33",
+          "line_id": "6",
+          "label": "Auto and travel (see instructions) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "auto_and_travel_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "6",
+            "Auto and travel (see instructions)",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_34",
+          "line_id": "6",
+          "label": "Auto and travel (see instructions) C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "auto_and_travel_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "6",
+            "Auto and travel (see instructions)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_35",
+          "line_id": "7",
+          "label": "Cleaning and maintenance A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cleaning_and_maintenance_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "7",
+            "Cleaning and maintenance",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_36",
+          "line_id": "7",
+          "label": "Cleaning and maintenance B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cleaning_and_maintenance_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "7",
+            "Cleaning and maintenance",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_37",
+          "line_id": "7",
+          "label": "Cleaning and maintenance C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cleaning_and_maintenance_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "7",
+            "Cleaning and maintenance",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_38",
+          "line_id": "8",
+          "label": "Commissions A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "commissions_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "8",
+            "Commissions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_39",
+          "line_id": "8",
+          "label": "Commissions B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "commissions_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "8",
+            "Commissions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_40",
+          "line_id": "8",
+          "label": "Commissions C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "commissions_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "8",
+            "Commissions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_41",
+          "line_id": "9",
+          "label": "Insurance A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "9",
+            "Insurance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_42",
+          "line_id": "9",
+          "label": "Insurance B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "9",
+            "Insurance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_43",
+          "line_id": "9",
+          "label": "Insurance C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "9",
+            "Insurance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_44",
+          "line_id": "10",
+          "label": "Legal and other professional fees A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "legal_and_professional_fees_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "10",
+            "Legal and other professional fees"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_45",
+          "line_id": "10",
+          "label": "Legal and other professional fees B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "legal_and_professional_fees_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "10",
+            "Legal and other professional fees"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_46",
+          "line_id": "10",
+          "label": "Legal and other professional fees C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "legal_and_professional_fees_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "10",
+            "Legal and other professional fees"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_47",
+          "line_id": "11",
+          "label": "Management fees A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "management_fees_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "11",
+            "Management fees",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_48",
+          "line_id": "11",
+          "label": "Management fees B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "management_fees_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "11",
+            "Management fees",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_49",
+          "line_id": "11",
+          "label": "Management fees C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "management_fees_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "11",
+            "Management fees",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_50",
+          "line_id": "12",
+          "label": "Mortgage interest paid to banks, etc. (see instructions) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "12",
+            "Mortgage interest paid to banks, etc. (see instructions)",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_51",
+          "line_id": "12",
+          "label": "Mortgage interest paid to banks, etc. (see instructions) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "12",
+            "Mortgage interest paid to banks, etc. (see instructions)",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_52",
+          "line_id": "12",
+          "label": "Mortgage interest paid to banks, etc. (see instructions) C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "12",
+            "Mortgage interest paid to banks, etc. (see instructions)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_53",
+          "line_id": "13",
+          "label": "Other interest A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "13",
+            "Other interest",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_54",
+          "line_id": "13",
+          "label": "Other interest B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "13",
+            "Other interest",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_55",
+          "line_id": "13",
+          "label": "Other interest C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "13",
+            "Other interest",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_56",
+          "line_id": "14",
+          "label": "Repairs A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "14",
+            "Repairs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_57",
+          "line_id": "14",
+          "label": "Repairs B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "14",
+            "Repairs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_58",
+          "line_id": "14",
+          "label": "Repairs C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "14",
+            "Repairs"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_59",
+          "line_id": "15",
+          "label": "Supplies A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "15",
+            "Supplies"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_60",
+          "line_id": "15",
+          "label": "Supplies B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "15",
+            "Supplies"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_61",
+          "line_id": "15",
+          "label": "Supplies C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "15",
+            "Supplies"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_62",
+          "line_id": "16",
+          "label": "Taxes A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "16",
+            "Taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_63",
+          "line_id": "16",
+          "label": "Taxes B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "16",
+            "Taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_64",
+          "line_id": "16",
+          "label": "Taxes C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "16",
+            "Taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_65",
+          "line_id": "17",
+          "label": "Utilities A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "17",
+            "Utilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_66",
+          "line_id": "17",
+          "label": "Utilities B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "17",
+            "Utilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_67",
+          "line_id": "17",
+          "label": "Utilities C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "17",
+            "Utilities"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_68",
+          "line_id": "18",
+          "label": "Depreciation expense or depletion A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_or_depletion_expense.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "18",
+            "Depreciation expense or depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_69",
+          "line_id": "18",
+          "label": "Depreciation expense or depletion B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_or_depletion_expense.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "18",
+            "Depreciation expense or depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_70",
+          "line_id": "18",
+          "label": "Depreciation expense or depletion C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_or_depletion_expense.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "18",
+            "Depreciation expense or depletion"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_71",
+          "line_id": "19",
+          "label": "Other (list)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "19",
+            "Other (list)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_72",
+          "line_id": "19",
+          "label": "Other expenses A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_amount.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "19",
+            "Other (list)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_73",
+          "line_id": "19",
+          "label": "Other expenses B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_amount.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "19",
+            "Other (list)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_74",
+          "line_id": "19",
+          "label": "Other expenses C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_amount.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "19",
+            "Other (list)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_75",
+          "line_id": "20",
+          "label": "Total expenses. Add lines 5 through 19 A",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses_property_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "20",
+            "Total expenses. Add lines 5 through 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_76",
+          "line_id": "20",
+          "label": "Total expenses. Add lines 5 through 19 B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses_property_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "20",
+            "Total expenses. Add lines 5 through 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_77",
+          "line_id": "20",
+          "label": "Total expenses. Add lines 5 through 19 C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses_property_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "20",
+            "Total expenses. Add lines 5 through 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_78",
+          "line_id": "21",
+          "label": "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 A",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_or_royalty_income_or_loss_property_a",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "21",
+            "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If",
+            "result is a (loss), see instructions to find out if you must",
+            "file Form 6198"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_79",
+          "line_id": "21",
+          "label": "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_or_royalty_income_or_loss_property_b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "21",
+            "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If",
+            "result is a (loss), see instructions to find out if you must",
+            "file Form 6198"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_80",
+          "line_id": "21",
+          "label": "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_or_royalty_income_or_loss_property_c",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "21",
+            "Subtract line 20 from line 3 (rents) and/or 4 (royalties). If",
+            "result is a (loss), see instructions to find out if you must",
+            "file Form 6198"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_81",
+          "line_id": "22",
+          "label": "Deductible rental real estate loss after limitation, if any, on Form 8582 (see instructions) (subtracted) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_rental_real_estate_loss.property_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "22",
+            "Deductible rental real estate loss after limitation, if any,",
+            "on Form 8582 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_82",
+          "line_id": "22",
+          "label": "Deductible rental real estate loss after limitation, if any, on Form 8582 (see instructions) (subtracted) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_rental_real_estate_loss.property_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "22",
+            "Deductible rental real estate loss after limitation, if any,",
+            "on Form 8582 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_83",
+          "line_id": "22",
+          "label": "Deductible rental real estate loss after limitation, if any, on Form 8582 (see instructions) (subtracted) C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_rental_real_estate_loss.property_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "22",
+            "Deductible rental real estate loss after limitation, if any,",
+            "on Form 8582 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_84",
+          "line_id": "23a",
+          "label": "Total of all amounts reported on line 3 for all rental properties",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_rents_received",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total of all amounts reported on line 3 for all rental properties",
+            "23a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_85",
+          "line_id": "23b",
+          "label": "Total of all amounts reported on line 4 for all royalty properties",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_royalties_received",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total of all amounts reported on line 4 for all royalty properties",
+            "23b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_86",
+          "line_id": "23c",
+          "label": "Total of all amounts reported on line 12 for all properties",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_mortgage_interest_expense",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total of all amounts reported on line 12 for all properties",
+            "23c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_87",
+          "line_id": "23d",
+          "label": "Total of all amounts reported on line 18 for all properties",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_depreciation_or_depletion_expense",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total of all amounts reported on line 18 for all properties",
+            "23d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_88",
+          "line_id": "23e",
+          "label": "Total of all amounts reported on line 20 for all properties",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_expenses_all_properties",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total of all amounts reported on line 20 for all properties",
+            "23e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_89",
+          "line_id": "24",
+          "label": "Income. Add positive amounts shown on line 21. Do not include any losses",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_and_royalty_positive_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Income. Add positive amounts shown on line 21. Do not include any losses",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_90",
+          "line_id": "25",
+          "label": "Losses. Add royalty losses from line 21 and rental real estate losses from line 22. Enter total losses here (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_rental_real_estate_and_royalty_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Losses. Add royalty losses from line 21 and rental real estate losses from line 22. Enter total losses here",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_1.field_91",
+          "line_id": "26",
+          "label": "Total rental real estate and royalty income or (loss). Combine lines 24 and 25. Enter the result here. If Parts II, III, and IV, and line 40 on page 2 do not apply to you, also enter this amount on Schedule 1 (Form 1040), line 5. Otherwise, include this amount in the total on line 41 on page 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_rental_real_estate_and_royalty_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Total rental real estate and royalty income or (loss). Combine lines 24 and 25. Enter the result",
+            "here. If Parts II, III, and IV, and line 40 on page 2 do not apply to you, also enter this amount on",
+            "Schedule 1 (Form 1040), line 5. Otherwise, include this amount in the total on line 41 on page 2",
+            "26"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return. Do not enter name and social security number if shown on other side.",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return. Do not enter name and social security number if shown on other side."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_3",
+          "line_id": "27",
+          "label": "Are you reporting any loss not allowed in a prior year due to the at-risk or basis limitations, a prior year unallowed loss from a passive activity (if that loss was not reported on Form 8582), or unreimbursed partnership expenses? If you answered “Yes,” see instructions before completing this section Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "reporting_prior_year_unallowed_loss_or_unreimbursed_expenses",
+          "binding": "choice_option",
+          "group_id": "reporting_prior_year_unallowed_loss_or_unreimbursed_expenses",
+          "option": "yes",
+          "component": null,
+          "evidence": [
+            "27",
+            "Are you reporting any loss not allowed in a prior year due to the at-risk or basis limitations, a prior year unallowed loss from a",
+            "passive activity (if that loss was not reported on Form 8582), or unreimbursed partnership expenses? If you answered “Yes,”",
+            "see instructions before completing this section",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_4",
+          "line_id": "27",
+          "label": "Are you reporting any loss not allowed in a prior year due to the at-risk or basis limitations, a prior year unallowed loss from a passive activity (if that loss was not reported on Form 8582), or unreimbursed partnership expenses? If you answered “Yes,” see instructions before completing this section No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "reporting_prior_year_unallowed_loss_or_unreimbursed_expenses",
+          "binding": "choice_option",
+          "group_id": "reporting_prior_year_unallowed_loss_or_unreimbursed_expenses",
+          "option": "no",
+          "component": null,
+          "evidence": [
+            "27",
+            "Are you reporting any loss not allowed in a prior year due to the at-risk or basis limitations, a prior year unallowed loss from a",
+            "passive activity (if that loss was not reported on Form 8582), or unreimbursed partnership expenses? If you answered “Yes,”",
+            "see instructions before completing this section",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_5",
+          "line_id": "28",
+          "label": "(a) Name A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_name.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(a) Name",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_6",
+          "line_id": "28",
+          "label": "(b) Enter P for partnership; S for S corporation A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_type_code.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(b) Enter P for",
+            "partnership; S",
+            "for S corporation",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_7",
+          "line_id": "28",
+          "label": "(c) Check if foreign partnership A",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_foreign_partnership.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(c) Check if",
+            "foreign",
+            "partnership",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_8",
+          "line_id": "28",
+          "label": "(d) Employer identification number A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_ein.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(d) Employer",
+            "identification number",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_9",
+          "line_id": "28",
+          "label": "(e) Check if basis computation is required A",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_basis_computation_required.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(e) Check if",
+            "basis computation",
+            "is required",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_10",
+          "line_id": "28",
+          "label": "(f) Check if any amount is not at risk A",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_any_amount_not_at_risk.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "(f) Check if",
+            "any amount is",
+            "not at risk",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_11",
+          "line_id": "28",
+          "label": "(a) Name B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_name.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(a) Name",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_12",
+          "line_id": "28",
+          "label": "(b) Enter P for partnership; S for S corporation B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_type_code.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(b) Enter P for",
+            "partnership; S",
+            "for S corporation",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_13",
+          "line_id": "28",
+          "label": "(c) Check if foreign partnership B",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_foreign_partnership.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(c) Check if",
+            "foreign",
+            "partnership",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_14",
+          "line_id": "28",
+          "label": "(d) Employer identification number B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_ein.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(d) Employer",
+            "identification number",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_15",
+          "line_id": "28",
+          "label": "(e) Check if basis computation is required B",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_basis_computation_required.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(e) Check if",
+            "basis computation",
+            "is required",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_16",
+          "line_id": "28",
+          "label": "(f) Check if any amount is not at risk B",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_any_amount_not_at_risk.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "(f) Check if",
+            "any amount is",
+            "not at risk",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_17",
+          "line_id": "28",
+          "label": "(a) Name C",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_name.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(a) Name",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_18",
+          "line_id": "28",
+          "label": "(b) Enter P for partnership; S for S corporation C",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_type_code.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(b) Enter P for",
+            "partnership; S",
+            "for S corporation",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_19",
+          "line_id": "28",
+          "label": "(c) Check if foreign partnership C",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_foreign_partnership.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(c) Check if",
+            "foreign",
+            "partnership",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_20",
+          "line_id": "28",
+          "label": "(d) Employer identification number C",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_ein.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(d) Employer",
+            "identification number",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_21",
+          "line_id": "28",
+          "label": "(e) Check if basis computation is required C",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_basis_computation_required.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(e) Check if",
+            "basis computation",
+            "is required",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_22",
+          "line_id": "28",
+          "label": "(f) Check if any amount is not at risk C",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_any_amount_not_at_risk.entity_c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_c",
+          "evidence": [
+            "28",
+            "(f) Check if",
+            "any amount is",
+            "not at risk",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_23",
+          "line_id": "28",
+          "label": "(a) Name D",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_name.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(a) Name",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_24",
+          "line_id": "28",
+          "label": "(b) Enter P for partnership; S for S corporation D",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_type_code.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(b) Enter P for",
+            "partnership; S",
+            "for S corporation",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_25",
+          "line_id": "28",
+          "label": "(c) Check if foreign partnership D",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_foreign_partnership.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(c) Check if",
+            "foreign",
+            "partnership",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_26",
+          "line_id": "28",
+          "label": "(d) Employer identification number D",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_ein.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(d) Employer",
+            "identification number",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_27",
+          "line_id": "28",
+          "label": "(e) Check if basis computation is required D",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_basis_computation_required.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(e) Check if",
+            "basis computation",
+            "is required",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_28",
+          "line_id": "28",
+          "label": "(f) Check if any amount is not at risk D",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_any_amount_not_at_risk.entity_d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_d",
+          "evidence": [
+            "28",
+            "(f) Check if",
+            "any amount is",
+            "not at risk",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_29",
+          "line_id": "28",
+          "label": "(g) Passive loss allowed (attach Form 8582 if required) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_loss_allowed.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "A",
+            "(g) Passive loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_30",
+          "line_id": "28",
+          "label": "(h) Passive income from Schedule K-1 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "A",
+            "(h) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_31",
+          "line_id": "28",
+          "label": "(i) Nonpassive loss allowed (see Schedule K-1) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_loss_allowed.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "A",
+            "(i) Nonpassive loss allowed",
+            "(see Schedule K-1)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_32",
+          "line_id": "28",
+          "label": "(j) Section 179 expense deduction from Form 4562 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_179_expense_deduction.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "A",
+            "(j) Section 179 expense",
+            "deduction from Form 4562"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_33",
+          "line_id": "28",
+          "label": "(k) Nonpassive income from Schedule K-1 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_income.entity_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_a",
+          "evidence": [
+            "28",
+            "A",
+            "(k) Nonpassive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_34",
+          "line_id": "28",
+          "label": "(g) Passive loss allowed (attach Form 8582 if required) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_loss_allowed.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "B",
+            "(g) Passive loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_35",
+          "line_id": "28",
+          "label": "(h) Passive income from Schedule K-1 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "B",
+            "(h) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_36",
+          "line_id": "28",
+          "label": "(i) Nonpassive loss allowed (see Schedule K-1) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_loss_allowed.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "B",
+            "(i) Nonpassive loss allowed",
+            "(see Schedule K-1)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_37",
+          "line_id": "28",
+          "label": "(j) Section 179 expense deduction from Form 4562 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_179_expense_deduction.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "B",
+            "(j) Section 179 expense",
+            "deduction from Form 4562"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_38",
+          "line_id": "28",
+          "label": "(k) Nonpassive income from Schedule K-1 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_income.entity_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_b",
+          "evidence": [
+            "28",
+            "B",
+            "(k) Nonpassive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_39",
+          "line_id": "28",
+          "label": "(g) Passive loss allowed (attach Form 8582 if required) C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_loss_allowed.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g) Passive loss allowed",
+            "(attach Form 8582 if required)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_40",
+          "line_id": "28",
+          "label": "(h) Passive income from Schedule K-1 C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(h) Passive income",
+            "from Schedule K-1",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_41",
+          "line_id": "28",
+          "label": "(i) Nonpassive loss allowed (see Schedule K-1) C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_loss_allowed.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(i) Nonpassive loss allowed",
+            "(see Schedule K-1)",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_42",
+          "line_id": "28",
+          "label": "(j) Section 179 expense deduction from Form 4562 C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_179_expense_deduction.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(j) Section 179 expense",
+            "deduction from Form 4562",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_43",
+          "line_id": "28",
+          "label": "(k) Nonpassive income from Schedule K-1 C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_income.occurrence_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(k) Nonpassive income",
+            "from Schedule K-1",
+            "C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_44",
+          "line_id": "28",
+          "label": "(g) Passive loss allowed (attach Form 8582 if required) D",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_loss_allowed.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(g) Passive loss allowed",
+            "(attach Form 8582 if required)",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_45",
+          "line_id": "28",
+          "label": "(h) Passive income from Schedule K-1 D",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(h) Passive income",
+            "from Schedule K-1",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_46",
+          "line_id": "28",
+          "label": "(i) Nonpassive loss allowed (see Schedule K-1) D",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_loss_allowed.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(i) Nonpassive loss allowed",
+            "(see Schedule K-1)",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_47",
+          "line_id": "28",
+          "label": "(j) Section 179 expense deduction from Form 4562 D",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_179_expense_deduction.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(j) Section 179 expense",
+            "deduction from Form 4562",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_48",
+          "line_id": "28",
+          "label": "(k) Nonpassive income from Schedule K-1 D",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_income.occurrence_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(k) Nonpassive income",
+            "from Schedule K-1",
+            "D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_49",
+          "line_id": "29a",
+          "label": "29a Totals (g) Passive loss allowed",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29a Totals",
+            "(g) Passive loss allowed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_50",
+          "line_id": "29a",
+          "label": "29a Totals (h) Passive income from Schedule K-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_passive_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29a Totals",
+            "(h) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_51",
+          "line_id": "29a",
+          "label": "29a Totals (i) Nonpassive loss allowed",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29a Totals",
+            "(i) Nonpassive loss allowed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_52",
+          "line_id": "29a",
+          "label": "29a Totals (j) Section 179 expense deduction from Form 4562",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29a Totals",
+            "(j) Section 179 expense",
+            "deduction from Form 4562"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_53",
+          "line_id": "29a",
+          "label": "29a Totals (k) Nonpassive income from Schedule K-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_nonpassive_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29a Totals",
+            "(k) Nonpassive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_54",
+          "line_id": "29b",
+          "label": "29b Totals (g) Passive loss allowed (attach Form 8582 if required)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_passive_loss_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(g) Passive loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_55",
+          "line_id": "29b",
+          "label": "29b Totals (h) Passive income from Schedule K-1",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(h) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_56",
+          "line_id": "29b",
+          "label": "29b Totals (i) Nonpassive loss allowed (see Schedule K-1)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_nonpassive_loss_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(i) Nonpassive loss allowed",
+            "(see Schedule K-1)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_57",
+          "line_id": "29b",
+          "label": "29b Totals (j) Section 179 expense deduction from Form 4562",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_section_179_expense_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(j) Section 179 expense",
+            "deduction from Form 4562"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_58",
+          "line_id": "29b",
+          "label": "29b Totals (k) Nonpassive income from Schedule K-1",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(k) Nonpassive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_59",
+          "line_id": "30",
+          "label": "Add columns (h) and (k) of line 29a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_partnership_and_s_corp_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "Add columns (h) and (k) of line 29a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_60",
+          "line_id": "31",
+          "label": "Add columns (g), (i), and (j) of line 29b (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_partnership_and_s_corp_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Add columns (g), (i), and (j) of line 29b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_61",
+          "line_id": "32",
+          "label": "Total partnership and S corporation income or (loss). Combine lines 30 and 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_partnership_and_s_corp_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Total partnership and S corporation income or (loss). Combine lines 30 and 31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_62",
+          "line_id": "33",
+          "label": "(a) Name A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_name.a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "A",
+          "evidence": [
+            "33",
+            "(a) Name",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_63",
+          "line_id": "33",
+          "label": "(b) Employer identification number A",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_ein.a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "A",
+          "evidence": [
+            "33",
+            "(b) Employer",
+            "identification number",
+            "A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_64",
+          "line_id": "33",
+          "label": "(a) Name B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_name.b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "B",
+          "evidence": [
+            "33",
+            "(a) Name",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_65",
+          "line_id": "33",
+          "label": "(b) Employer identification number B",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_ein.b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "B",
+          "evidence": [
+            "33",
+            "(b) Employer",
+            "identification number",
+            "B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_66",
+          "line_id": "33",
+          "label": "(c) Passive deduction or loss allowed (attach Form 8582 if required) A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_deduction_or_loss_allowed.estate_or_trust_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_a",
+          "evidence": [
+            "33",
+            "A",
+            "(c) Passive deduction or loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_67",
+          "line_id": "33",
+          "label": "(d) Passive income from Schedule K-1 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.estate_or_trust_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_a",
+          "evidence": [
+            "33",
+            "A",
+            "(d) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_68",
+          "line_id": "33",
+          "label": "(e) Deduction or loss from Schedule K-1 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_deduction_or_loss.estate_or_trust_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_a",
+          "evidence": [
+            "33",
+            "A",
+            "(e) Deduction or loss",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_69",
+          "line_id": "33",
+          "label": "(f) Other income from Schedule K-1 A",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income.estate_or_trust_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_a",
+          "evidence": [
+            "33",
+            "A",
+            "(f) Other income from",
+            "Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_70",
+          "line_id": "33",
+          "label": "(c) Passive deduction or loss allowed (attach Form 8582 if required) B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_deduction_or_loss_allowed.estate_or_trust_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_b",
+          "evidence": [
+            "33",
+            "B",
+            "(c) Passive deduction or loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_71",
+          "line_id": "33",
+          "label": "(d) Passive income from Schedule K-1 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income.estate_or_trust_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_b",
+          "evidence": [
+            "33",
+            "B",
+            "(d) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_72",
+          "line_id": "33",
+          "label": "(e) Deduction or loss from Schedule K-1 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_deduction_or_loss.estate_or_trust_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_b",
+          "evidence": [
+            "33",
+            "B",
+            "(e) Deduction or loss",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_73",
+          "line_id": "33",
+          "label": "(f) Other income from Schedule K-1 B",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income.estate_or_trust_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "estate_or_trust_b",
+          "evidence": [
+            "33",
+            "B",
+            "(f) Other income from",
+            "Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_74",
+          "line_id": "34a",
+          "label": "34a Totals (c) Passive deduction or loss allowed",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34a Totals",
+            "(c) Passive deduction or loss allowed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_75",
+          "line_id": "34a",
+          "label": "34a Totals (d) Passive income from Schedule K-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_passive_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34a Totals",
+            "(d) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_76",
+          "line_id": "34a",
+          "label": "34a Totals (e) Deduction or loss from Schedule K-1",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34a Totals",
+            "(e) Deduction or loss",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_77",
+          "line_id": "34a",
+          "label": "34a Totals (f) Other income from Schedule K-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_other_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34a Totals",
+            "(f) Other income from",
+            "Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_78",
+          "line_id": "34b",
+          "label": "34b Totals (c) Passive deduction or loss allowed (attach Form 8582 if required)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_passive_deduction_or_loss_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(c) Passive deduction or loss allowed",
+            "(attach Form 8582 if required)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_79",
+          "line_id": "34b",
+          "label": "34b Totals (d) Passive income from Schedule K-1",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(d) Passive income",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_80",
+          "line_id": "34b",
+          "label": "34b Totals (e) Deduction or loss from Schedule K-1",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_nonpassive_deduction_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(e) Deduction or loss",
+            "from Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_81",
+          "line_id": "34b",
+          "label": "34b Totals (f) Other income from Schedule K-1",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b Totals",
+            "(f) Other income from",
+            "Schedule K-1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_82",
+          "line_id": "35",
+          "label": "Add columns (d) and (f) of line 34a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Add columns (d) and (f) of line 34a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_83",
+          "line_id": "36",
+          "label": "Add columns (c) and (e) of line 34b (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Add columns (c) and (e) of line 34b",
+            "36 ( )"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_84",
+          "line_id": "37",
+          "label": "Total estate and trust income or (loss). Combine lines 35 and 36",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_estate_and_trust_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37",
+            "Total estate and trust income or (loss). Combine lines 35 and 36"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_85",
+          "line_id": "38",
+          "label": "(a) Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "remic_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38",
+            "(a) Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_86",
+          "line_id": "38",
+          "label": "(b) Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "remic_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(b) Employer",
+            "identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_87",
+          "line_id": "38",
+          "label": "(c) Excess inclusion from Schedules Q, line 2c (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_excess_inclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(c) Excess inclusion from",
+            "Schedules Q, line 2c",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_88",
+          "line_id": "38",
+          "label": "(d) Taxable income (net loss) from Schedules Q, line 1b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_taxable_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(d) Taxable income",
+            "(net loss) from",
+            "Schedules Q, line 1b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_89",
+          "line_id": "38",
+          "label": "(e) Income from Schedules Q, line 3b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "(e) Income from",
+            "Schedules Q, line 3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_90",
+          "line_id": "39",
+          "label": "Combine columns (d) and (e) only. Enter the result here and include in the total on line 41 below",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_remic_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39",
+            "Combine columns (d) and (e) only. Enter the result here and include in the total on line 41 below"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_91",
+          "line_id": "40",
+          "label": "Net farm rental income or (loss) from Form 4835. Also, complete line 42 below",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_farm_rental_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "Net farm rental income or (loss) from Form 4835. Also, complete line 42 below"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_92",
+          "line_id": "41",
+          "label": "Total income or (loss). Combine lines 26, 32, 37, 39, and 40. Enter the result here and on Schedule 1 (Form 1040), line 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_supplemental_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "41",
+            "Total income or (loss). Combine lines 26, 32, 37, 39, and 40. Enter the result here and on Schedule",
+            "1 (Form 1040), line 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_93",
+          "line_id": "42",
+          "label": "Reconciliation of farming and fishing income. Enter your gross farming and fishing income reported on Form 4835, line 7; Schedule K-1 (Form 1065), box 14, code B; Schedule K-1 (Form 1120-S), box 17, code AN; and Schedule K-1 (Form 1041), box 14, code F. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_farming_and_fishing_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "42",
+            "Reconciliation of farming and fishing income. Enter your gross",
+            "farming and fishing income reported on Form 4835, line 7; Schedule K-1",
+            "(Form 1065), box 14, code B; Schedule K-1 (Form 1120-S), box 17, code",
+            "AN; and Schedule K-1 (Form 1041), box 14, code F. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040se.page_2.field_94",
+          "line_id": "43",
+          "label": "Reconciliation for real estate professionals. If you were a real estate professional (see instructions), enter the net income or (loss) you reported anywhere on Form 1040, Form 1040-SR, or Form 1040-NR from all rental real estate activities in which you materially participated under the passive activity loss rules",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "real_estate_professionals_net_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "43",
+            "Reconciliation for real estate professionals. If you were a real estate",
+            "professional (see instructions), enter the net income or (loss) you",
+            "reported anywhere on Form 1040, Form 1040-SR, or Form 1040-NR",
+            "from all rental real estate activities in which you materially participated",
+            "under the passive activity loss rules"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_78",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_78\",\"line_id\":\"21\",\"label\":\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 A\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_or_royalty_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_a\",\"evidence\":[\"21\",\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If\",\"result is a (loss), see instructions to find out if you must\",\"file Form 6198\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_or_royalty_income_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_79",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_79\",\"line_id\":\"21\",\"label\":\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 B\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_or_royalty_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_b\",\"evidence\":[\"21\",\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If\",\"result is a (loss), see instructions to find out if you must\",\"file Form 6198\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_or_royalty_income_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_80",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_80\",\"line_id\":\"21\",\"label\":\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If result is a (loss), see instructions to find out if you must file Form 6198 C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_or_royalty_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_c\",\"evidence\":[\"21\",\"Subtract line 20 from line 3 (rents) and/or 4 (royalties). If\",\"result is a (loss), see instructions to find out if you must\",\"file Form 6198\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_or_royalty_income_or_loss'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_75",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_75\",\"line_id\":\"20\",\"label\":\"Total expenses. Add lines 5 through 19 A\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_a\",\"evidence\":[\"20\",\"Total expenses. Add lines 5 through 19\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_expenses'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_76",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_76\",\"line_id\":\"20\",\"label\":\"Total expenses. Add lines 5 through 19 B\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_b\",\"evidence\":[\"20\",\"Total expenses. Add lines 5 through 19\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_expenses'"
+    },
+    {
+      "field_id": "federal.source_documents.f1040se.page_1.field_77",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040se.page_1.field_77\",\"line_id\":\"20\",\"label\":\"Total expenses. Add lines 5 through 19 C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_c\",\"evidence\":[\"20\",\"Total expenses. Add lines 5 through 19\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_expenses'"
+    }
+  ]
+}

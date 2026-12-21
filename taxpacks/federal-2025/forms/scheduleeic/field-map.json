@@ -1,0 +1,886 @@
+{
+  "form_id": "federal.scheduleeic",
+  "document_id": "federal.source_documents.f1040sei",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_3",
+          "line_id": "1",
+          "label": "Child 1 1 Child’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_name.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "1 Child’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_4",
+          "line_id": "1",
+          "label": "Child 2 1 Child’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_name.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "1 Child’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_5",
+          "line_id": "1",
+          "label": "Child 3 1 Child’s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_name.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "1 Child’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_6",
+          "line_id": "2",
+          "label": "Child 1 2 Child’s SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "2 Child’s SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_7",
+          "line_id": "2",
+          "label": "Child 2 2 Child’s SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "2 Child’s SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_8",
+          "line_id": "2",
+          "label": "Child 3 2 Child’s SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "2 Child’s SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_9",
+          "line_id": "3",
+          "label": "Child 1 3 Child’s year of birth Year digit 1",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_1.child_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_10",
+          "line_id": "3",
+          "label": "Child 1 3 Child’s year of birth Year digit 2",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_2.child_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_11",
+          "line_id": "3",
+          "label": "Child 1 3 Child’s year of birth Year digit 3",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_3.child_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_12",
+          "line_id": "3",
+          "label": "Child 1 3 Child’s year of birth Year digit 4",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_4.child_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_13",
+          "line_id": "3",
+          "label": "Child 2 3 Child’s year of birth Year digit 1",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_1.child_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_14",
+          "line_id": "3",
+          "label": "Child 2 3 Child’s year of birth Year digit 2",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_2.child_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_15",
+          "line_id": "3",
+          "label": "Child 2 3 Child’s year of birth Year digit 3",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_3.child_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_16",
+          "line_id": "3",
+          "label": "Child 2 3 Child’s year of birth Year digit 4",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_4.child_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_17",
+          "line_id": "3",
+          "label": "Child 3 3 Child’s year of birth Year digit 1",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_1.child_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_18",
+          "line_id": "3",
+          "label": "Child 3 3 Child’s year of birth Year digit 2",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_2.child_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_19",
+          "line_id": "3",
+          "label": "Child 3 3 Child’s year of birth Year digit 3",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_3.child_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_20",
+          "line_id": "3",
+          "label": "Child 3 3 Child’s year of birth Year digit 4",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "qualifying_child_birth_year_digit_4.child_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "3 Child’s year of birth",
+            "Year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_21",
+          "line_id": "4a",
+          "label": "Child 1 4a ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_1",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_1",
+          "option": "yes",
+          "component": "child_1",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_22",
+          "line_id": "4a",
+          "label": "Child 1 4a ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_1",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_1",
+          "option": "no",
+          "component": "child_1",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_23",
+          "line_id": "4a",
+          "label": "Child 2 4a ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_2",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_2",
+          "option": "yes",
+          "component": "child_2",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_24",
+          "line_id": "4a",
+          "label": "Child 2 4a ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_2",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_2",
+          "option": "no",
+          "component": "child_2",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_25",
+          "line_id": "4a",
+          "label": "Child 3 4a ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_3",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_3",
+          "option": "yes",
+          "component": "child_3",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_26",
+          "line_id": "4a",
+          "label": "Child 3 4a ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_student_under_24_and_younger.child_3",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_student_under_24_and_younger_child_3",
+          "option": "no",
+          "component": "child_3",
+          "evidence": [
+            "4a Was the child under age 24 at the end of"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_27",
+          "line_id": "4b",
+          "label": "Child 1 4b ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_1",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_1",
+          "option": "yes",
+          "component": "child_1",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_28",
+          "line_id": "4b",
+          "label": "Child 1 4b ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_1",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_1",
+          "option": "no",
+          "component": "child_1",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_29",
+          "line_id": "4b",
+          "label": "Child 2 4b ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_2",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_2",
+          "option": "yes",
+          "component": "child_2",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_30",
+          "line_id": "4b",
+          "label": "Child 2 4b ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_2",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_2",
+          "option": "no",
+          "component": "child_2",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_31",
+          "line_id": "4b",
+          "label": "Child 3 4b ... Yes.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_3",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_3",
+          "option": "yes",
+          "component": "child_3",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_32",
+          "line_id": "4b",
+          "label": "Child 3 4b ... No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "qualifying_child_permanently_and_totally_disabled.child_3",
+          "binding": "choice_option",
+          "group_id": "qualifying_child_permanently_and_totally_disabled_child_3",
+          "option": "no",
+          "component": "child_3",
+          "evidence": [
+            "b Was the child permanently and totally"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_33",
+          "line_id": "5",
+          "label": "Child 1 5 Child’s relationship to you (for example, son, daughter, grandchild, niece, nephew, eligible foster child, etc.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "5 Child’s relationship to you",
+            "(for example, son, daughter, grandchild,",
+            "niece, nephew, eligible foster child, etc.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_34",
+          "line_id": "5",
+          "label": "Child 2 5 Child’s relationship to you (for example, son, daughter, grandchild, niece, nephew, eligible foster child, etc.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "5 Child’s relationship to you",
+            "(for example, son, daughter, grandchild,",
+            "niece, nephew, eligible foster child, etc.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_35",
+          "line_id": "5",
+          "label": "Child 3 5 Child’s relationship to you (for example, son, daughter, grandchild, niece, nephew, eligible foster child, etc.)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "5 Child’s relationship to you",
+            "(for example, son, daughter, grandchild,",
+            "niece, nephew, eligible foster child, etc.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_36",
+          "line_id": "6",
+          "label": "Child 1 6 Number of months child lived with you in the United States during 2025",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer_in_us.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "evidence": [
+            "Child 1",
+            "6 Number of months child lived",
+            "with you in the United States",
+            "during 2025",
+            "months"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_37",
+          "line_id": "6",
+          "label": "Child 2 6 Number of months child lived with you in the United States during 2025",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer_in_us.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "evidence": [
+            "Child 2",
+            "6 Number of months child lived",
+            "with you in the United States",
+            "during 2025",
+            "months"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f1040sei.page_1.field_38",
+          "line_id": "6",
+          "label": "Child 3 6 Number of months child lived with you in the United States during 2025",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer_in_us.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "evidence": [
+            "Child 3",
+            "6 Number of months child lived",
+            "with you in the United States",
+            "during 2025",
+            "months"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_21",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_21\",\"line_id\":\"4a\",\"label\":\"Child 1 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"yes\",\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_22",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_22\",\"line_id\":\"4a\",\"label\":\"Child 1 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"no\",\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_23",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_23\",\"line_id\":\"4a\",\"label\":\"Child 2 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"yes\",\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_24",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_24\",\"line_id\":\"4a\",\"label\":\"Child 2 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"no\",\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_25",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_25\",\"line_id\":\"4a\",\"label\":\"Child 3 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"yes\",\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_26",
+      "page": 1,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_26\",\"line_id\":\"4a\",\"label\":\"Child 3 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger\",\"option\":\"no\",\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_21\",\"line_id\":\"4a\",\"label\":\"Child 1 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_1\",\"option\":\"yes\",\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_22\",\"line_id\":\"4a\",\"label\":\"Child 1 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_1\",\"option\":\"no\",\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_23\",\"line_id\":\"4a\",\"label\":\"Child 2 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_2\",\"option\":\"yes\",\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_24\",\"line_id\":\"4a\",\"label\":\"Child 2 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_2\",\"option\":\"no\",\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_25",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_25\",\"line_id\":\"4a\",\"label\":\"Child 3 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_3\",\"option\":\"yes\",\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_26\",\"line_id\":\"4a\",\"label\":\"Child 3 4a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_student_under_24_and_younger\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_student_under_24_and_younger_child_3\",\"option\":\"no\",\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"4a Was the child under age 24 at the end of\",\"2025, a student, and younger than you (or\",\"your spouse if filing jointly)?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All six line 4a checkboxes (fields 21–26) read the single choice 'qualifying_child_student_under_24_and_younger' with no child suffix, and every rule uses the Child 1 label. Each child's column is a separate question, so one answer gets checked for all three children. When the children differ (for example, a 20-year-old student and a 22-year-old non-student), Child 2 and Child 3 are reported wrong. The form then shows a child as qualifying, or not qualifying, incorrectly."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_27",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_27\",\"line_id\":\"4b\",\"label\":\"Child 1 4b Was the child permanently and totally disabled during any part of 2025? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_1\",\"option\":\"yes\",\"component\":\"child_1\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_28",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_28\",\"line_id\":\"4b\",\"label\":\"Child 1 4b Was the child permanently and totally disabled during any part of 2025? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_1\",\"option\":\"no\",\"component\":\"child_1\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_29",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_29\",\"line_id\":\"4b\",\"label\":\"Child 2 4b Was the child permanently and totally disabled during any part of 2025? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_2\",\"option\":\"yes\",\"component\":\"child_2\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_30",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_30\",\"line_id\":\"4b\",\"label\":\"Child 2 4b Was the child permanently and totally disabled during any part of 2025? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_2\",\"option\":\"no\",\"component\":\"child_2\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_31",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_31\",\"line_id\":\"4b\",\"label\":\"Child 3 4b Was the child permanently and totally disabled during any part of 2025? Yes.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_3\",\"option\":\"yes\",\"component\":\"child_3\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"Yes.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_32",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_32\",\"line_id\":\"4b\",\"label\":\"Child 3 4b Was the child permanently and totally disabled during any part of 2025? No.\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"qualifying_child_permanently_and_totally_disabled\",\"binding\":\"choice_option\",\"group_id\":\"qualifying_child_permanently_and_totally_disabled_child_3\",\"option\":\"no\",\"component\":\"child_3\",\"evidence\":[\"b Was the child permanently and totally\",\"disabled during any part of 2025?\",\"No.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 27–32 all read the single choice 'qualifying_child_permanently_and_totally_disabled'. A disabled child's Yes would be checked for every child, and a non-disabled answer would mark every child as 'not a qualifying child'. Each column needs its own answer."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_12\",\"line_id\":\"3\",\"label\":\"Child 1 3 Child’s year of birth Year digit 4\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_4.child_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Schedule EIC line 3 prints 'Child’s year of birth' with one 'Year' label over four digit boxes for Child 1 (field_9 through field_12). Field_12 is the fourth digit of that one year. The field map treats it as a separate taxpayer input, 'qualifying_child_birth_year_digit_4.child_1'. The rule instead asks for the whole year once, through the fact 'qualifying_child_birth_year.child_1', and fills the box with year % 10. The mapping and the rule disagree. The rule's approach matches the printed form, because the taxpayer gives a single year and the boxes only split its digits. The field should therefore be a calculated output derived from the full birth year, not a user_entry input."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_14",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_14\",\"line_id\":\"3\",\"label\":\"Child 2 3 Child’s year of birth Year digit 2\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_2.child_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 of Schedule EIC prints 'Child's year of birth' with a 'Year' label above four single-digit boxes per child. For Child 2 these are field_13 through field_16, and field_14 is the second digit. The field map treats field_14 as a separate taxpayer input, 'qualifying_child_birth_year_digit_2.child_2'. The rule never asks for that fact. It asks for the whole four-digit year, 'qualifying_child_birth_year.child_2', and derives the second digit as year // 100 % 10, which is the correct digit. So the map and the rule disagree. The printed form has one year split across four boxes, so asking for the full year once and splitting it is the right design. The field map should mark this digit box as calculated from that year, not as its own user entry."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_17",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_17\",\"line_id\":\"3\",\"label\":\"Child 3 3 Child’s year of birth Year digit 1\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_1.child_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 prints 'Child's year of birth' for Child 3 as one four-digit year split across four boxes ([field_17]–[field_20]). The rule asks the taxpayer for the whole year (fact 'qualifying_child_birth_year.child_3') and fills field_17 with its first digit. That is the right way to handle a split-digit year. The problem is the field map: it declares a separate taxpayer input 'qualifying_child_birth_year_digit_1.child_3' that the rule never asks for. The fix is to map field_17 to the whole-year input the rule already uses."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_20\",\"line_id\":\"3\",\"label\":\"Child 3 3 Child’s year of birth Year digit 4\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_4.child_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Schedule EIC line 3 prints one 'Year' entry for Child 3, split into four single-digit comb boxes (field_17 to field_20). The taxpayer supplies the four-digit year once. The rule asks for the whole-year fact 'qualifying_child_birth_year.child_3' and writes its last digit (year % 10) into field_20. It never asks for the declared per-digit input 'qualifying_child_birth_year_digit_4.child_3'. The field map wrongly treats this box as a separate taxpayer entry. It is a value derived from the child's year of birth, so it should be mapped as a calculated output, and the rule's mode should change to match."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_9\",\"line_id\":\"3\",\"label\":\"Child 1 3 Child’s year of birth Year digit 1\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_1.child_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 on Schedule EIC prints 'Child’s year of birth' with 'Year' followed by four separate one-digit boxes for each child (field_9 to field_12 for Child 1). The taxpayer knows the whole four-digit year, not a separate first digit. The rule correctly asks for the fact 'qualifying_child_birth_year.child_1' and derives the thousands digit from it, so it never asks for the input the field map declares ('qualifying_child_birth_year_digit_1.child_1' as user_entry). The mismatch is real. The rule's approach is right; the field map is wrong. field_9 is a value computed from the asked year, so it should be mapped as a calculated output rather than a taxpayer entry."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_11\",\"line_id\":\"3\",\"label\":\"Child 1 3 Child’s year of birth Year digit 3\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_3.child_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 prints 'Child’s year of birth' as a 'Year' entry split into four single-digit boxes per child. For Child 1 these are field_9 through field_12, so field_11 is the third digit. The rule asks the taxpayer for the full four-digit year (fact 'qualifying_child_birth_year.child_1') and computes the third digit as year // 10 % 10, which is correct. The field map instead declares field_11 as a separate taxpayer input ('qualifying_child_birth_year_digit_3.child_1') that the rule never asks for. The rule's approach matches the printed form: the taxpayer gives one year, and each box shows one of its digits. The field map is the part that is wrong: field_11 should be a calculated output."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_18\",\"line_id\":\"3\",\"label\":\"Child 3 3 Child’s year of birth Year digit 2\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_2.child_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 prints 'Child's year of birth' with one 'Year' entry per child. For Child 3, the year is split into four digit boxes (field_17 to field_20); field_18 is the second digit. The field map makes field_18 a taxpayer input with semantic_id 'qualifying_child_birth_year_digit_2.child_3'. The rule never asks for that input. It asks for the whole four-digit year ('qualifying_child_birth_year.child_3') and takes the second digit (year // 100 % 10). The derivation is sound because the taxpayer enters one year and the form splits it into boxes. The mismatch is real, though: the field map should mark field_18 as a value calculated from the Child 3 birth-year fact, not as a separate digit input."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_19\",\"line_id\":\"3\",\"label\":\"Child 3 3 Child’s year of birth Year digit 3\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_3.child_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Line 3 'Child's year of birth' prints the Child 3 year as four separate one-digit boxes, widgets field_17 through field_20. field_19 is the third digit box. The rule asks for the whole four-digit year (qualifying_child_birth_year.child_3) and returns its tens digit, year // 10 % 10. That is the correct value for the third box. The field map, however, declares field_19 as its own taxpayer input (user_entry, semantic_id qualifying_child_birth_year_digit_3.child_3), and the rule never asks for that input. The map and rule disagree. Asking the taxpayer for one digit makes no sense, so the rule is right and the field map should mark this box as calculated from the full year."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_10\",\"line_id\":\"3\",\"label\":\"Child 1 3 Child’s year of birth Year digit 2\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_2.child_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_1\",\"evidence\":[\"Child 1\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Line 3 'Child's year of birth' prints four single-digit 'Year' boxes for each child (field_17 to field_20 for Child 3). In the field map, field_17, Child 3's first digit box, has the semantic_id 'qualifying_child_birth_year.child_3' with value_type text. That is the same id the rules use for the taxpayer's whole four-digit year, which they declare as whole_number. The rules for lines 3, 4a and 4b read it as a number, compare it with 2006, and split it into digits. The matching boxes for Child 1 and Child 2 use 'qualifying_child_birth_year_digit_1.child_N', so field_17's id is a copy slip. It turns the year fact into a text input that collides with the whole_number year fact. Every line 3 digit box is computed by the rules from the one year fact. The field map, however, marks most digit boxes as user_entry and only a few (field_12, field_14, field_20) as calculated. All digit boxes should be calculated outputs with their own digit ids. The taxpayer-facing input should be the four-digit year fact 'qualifying_child_birth_year.child_N' (whole_number) that the rules ask for."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_13\",\"line_id\":\"3\",\"label\":\"Child 2 3 Child’s year of birth Year digit 1\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_1.child_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Line 3 'Child's year of birth' prints four single-digit 'Year' boxes for each child (field_17 to field_20 for Child 3). In the field map, field_17, Child 3's first digit box, has the semantic_id 'qualifying_child_birth_year.child_3' with value_type text. That is the same id the rules use for the taxpayer's whole four-digit year, which they declare as whole_number. The rules for lines 3, 4a and 4b read it as a number, compare it with 2006, and split it into digits. The matching boxes for Child 1 and Child 2 use 'qualifying_child_birth_year_digit_1.child_N', so field_17's id is a copy slip. It turns the year fact into a text input that collides with the whole_number year fact. Every line 3 digit box is computed by the rules from the one year fact. The field map, however, marks most digit boxes as user_entry and only a few (field_12, field_14, field_20) as calculated. All digit boxes should be calculated outputs with their own digit ids. The taxpayer-facing input should be the four-digit year fact 'qualifying_child_birth_year.child_N' (whole_number) that the rules ask for."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_15\",\"line_id\":\"3\",\"label\":\"Child 2 3 Child’s year of birth Year digit 3\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_3.child_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Line 3 'Child's year of birth' prints four single-digit 'Year' boxes for each child (field_17 to field_20 for Child 3). In the field map, field_17, Child 3's first digit box, has the semantic_id 'qualifying_child_birth_year.child_3' with value_type text. That is the same id the rules use for the taxpayer's whole four-digit year, which they declare as whole_number. The rules for lines 3, 4a and 4b read it as a number, compare it with 2006, and split it into digits. The matching boxes for Child 1 and Child 2 use 'qualifying_child_birth_year_digit_1.child_N', so field_17's id is a copy slip. It turns the year fact into a text input that collides with the whole_number year fact. Every line 3 digit box is computed by the rules from the one year fact. The field map, however, marks most digit boxes as user_entry and only a few (field_12, field_14, field_20) as calculated. All digit boxes should be calculated outputs with their own digit ids. The taxpayer-facing input should be the four-digit year fact 'qualifying_child_birth_year.child_N' (whole_number) that the rules ask for."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_16\",\"line_id\":\"3\",\"label\":\"Child 2 3 Child’s year of birth Year digit 4\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year_digit_4.child_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_2\",\"evidence\":[\"Child 2\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Line 3 'Child's year of birth' prints four single-digit 'Year' boxes for each child (field_17 to field_20 for Child 3). In the field map, field_17, Child 3's first digit box, has the semantic_id 'qualifying_child_birth_year.child_3' with value_type text. That is the same id the rules use for the taxpayer's whole four-digit year, which they declare as whole_number. The rules for lines 3, 4a and 4b read it as a number, compare it with 2006, and split it into digits. The matching boxes for Child 1 and Child 2 use 'qualifying_child_birth_year_digit_1.child_N', so field_17's id is a copy slip. It turns the year fact into a text input that collides with the whole_number year fact. Every line 3 digit box is computed by the rules from the one year fact. The field map, however, marks most digit boxes as user_entry and only a few (field_12, field_14, field_20) as calculated. All digit boxes should be calculated outputs with their own digit ids. The taxpayer-facing input should be the four-digit year fact 'qualifying_child_birth_year.child_N' (whole_number) that the rules ask for."
+    },
+    {
+      "field_id": "federal.source_documents.f1040sei.page_1.field_17",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f1040sei.page_1.field_17\",\"line_id\":\"3\",\"label\":\"Child 3 3 Child’s year of birth Year digit 1\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"qualifying_child_birth_year.child_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"child_3\",\"evidence\":[\"Child 3\",\"3 Child’s year of birth\",\"Year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Line 3 'Child's year of birth' prints four single-digit 'Year' boxes for each child (field_17 to field_20 for Child 3). In the field map, field_17, Child 3's first digit box, has the semantic_id 'qualifying_child_birth_year.child_3' with value_type text. That is the same id the rules use for the taxpayer's whole four-digit year, which they declare as whole_number. The rules for lines 3, 4a and 4b read it as a number, compare it with 2006, and split it into digits. The matching boxes for Child 1 and Child 2 use 'qualifying_child_birth_year_digit_1.child_N', so field_17's id is a copy slip. It turns the year fact into a text input that collides with the whole_number year fact. Every line 3 digit box is computed by the rules from the one year fact. The field map, however, marks most digit boxes as user_entry and only a few (field_12, field_14, field_20) as calculated. All digit boxes should be calculated outputs with their own digit ids. The taxpayer-facing input should be the four-digit year fact 'qualifying_child_birth_year.child_N' (whole_number) that the rules ask for."
+    }
+  ]
+}

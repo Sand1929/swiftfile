@@ -1,0 +1,370 @@
+{
+  "form_id": "federal.form8880",
+  "document_id": "federal.source_documents.f8880",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_3",
+          "line_id": "1",
+          "label": "Traditional and Roth IRA contributions, and ABLE account contributions by the designated beneficiary for 2025. Do not include rollover contributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ira_and_able_contributions.you",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "you",
+          "evidence": [
+            "Traditional and Roth IRA contributions, and ABLE account contributions by the",
+            "designated beneficiary for 2025. Do not include rollover contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_4",
+          "line_id": "1",
+          "label": "Traditional and Roth IRA contributions, and ABLE account contributions by the designated beneficiary for 2025. Do not include rollover contributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ira_and_able_contributions.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "Traditional and Roth IRA contributions, and ABLE account contributions by the",
+            "designated beneficiary for 2025. Do not include rollover contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_5",
+          "line_id": "2",
+          "label": "Elective deferrals to a 401(k) or other qualified employer plan, voluntary employee contributions, and 501(c)(18)(D) plan contributions for 2025 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "elective_deferrals_and_employer_plan_contributions.you",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "you",
+          "evidence": [
+            "Elective deferrals to a 401(k) or other qualified employer plan, voluntary employee",
+            "contributions, and 501(c)(18)(D) plan contributions for 2025 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_6",
+          "line_id": "2",
+          "label": "Elective deferrals to a 401(k) or other qualified employer plan, voluntary employee contributions, and 501(c)(18)(D) plan contributions for 2025 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "elective_deferrals_and_employer_plan_contributions.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "Elective deferrals to a 401(k) or other qualified employer plan, voluntary employee",
+            "contributions, and 501(c)(18)(D) plan contributions for 2025 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_7",
+          "line_id": "3",
+          "label": "Add lines 1 and 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_retirement_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "you",
+          "evidence": [
+            "Add lines 1 and 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_8",
+          "line_id": "3",
+          "label": "Add lines 1 and 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_retirement_contributions_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "Add lines 1 and 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_9",
+          "line_id": "4",
+          "label": "Certain distributions received after 2022 and before the due date (including extensions) of your 2025 tax return (see instructions). If married filing jointly, include both spouses’ amounts in both columns. See instructions for an exception",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "recent_distributions_received.you",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "you",
+          "evidence": [
+            "Certain distributions received after 2022 and before the due date (including",
+            "extensions) of your 2025 tax return (see instructions). If married filing jointly, include",
+            "both spouses’ amounts in both columns. See instructions for an exception"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_10",
+          "line_id": "4",
+          "label": "Certain distributions received after 2022 and before the due date (including extensions) of your 2025 tax return (see instructions). If married filing jointly, include both spouses’ amounts in both columns. See instructions for an exception",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "recent_distributions_received.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "Certain distributions received after 2022 and before the due date (including",
+            "extensions) of your 2025 tax return (see instructions). If married filing jointly, include",
+            "both spouses’ amounts in both columns. See instructions for an exception"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_11",
+          "line_id": "5",
+          "label": "Subtract line 4 from line 3. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "contributions_minus_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "evidence": [
+            "Subtract line 4 from line 3. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_12",
+          "line_id": "5",
+          "label": "Subtract line 4 from line 3. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "contributions_minus_distributions_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "Subtract line 4 from line 3. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_13",
+          "line_id": "6",
+          "label": "In each column, enter the smaller of line 5 or $2,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_contributions_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "evidence": [
+            "In each column, enter the smaller of line 5 or $2,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_14",
+          "line_id": "6",
+          "label": "In each column, enter the smaller of line 5 or $2,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_contributions_limit_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "evidence": [
+            "In each column, enter the smaller of line 5 or $2,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_15",
+          "line_id": "7",
+          "label": "Add the amounts on line 6. If zero, stop; you can’t take this credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualifying_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Add the amounts on line 6. If zero, stop; you can’t take this credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_16",
+          "line_id": "8",
+          "label": "Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a*",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "form8880_modified_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_17",
+          "line_id": "9",
+          "label": "Enter the applicable decimal amount from the table below.",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "applicable_decimal_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the applicable decimal amount from the table below."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_18",
+          "line_id": "10",
+          "label": "Multiply line 7 by line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Multiply line 7 by line 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_19",
+          "line_id": "11",
+          "label": "Limitation based on tax liability. Enter the amount from the Credit Limit Worksheet in the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_limit_tax_liability",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Limitation based on tax liability. Enter the amount from the Credit Limit Worksheet in the instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f8880.page_1.field_20",
+          "line_id": "12",
+          "label": "Credit for qualified retirement savings contributions. Enter the smaller of line 10 or line 11 here and on Schedule 3 (Form 1040), line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "saver_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Credit for qualified retirement savings contributions. Enter the smaller of line 10 or line 11 here",
+            "and on Schedule 3 (Form 1040), line 4"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f8880.page_1.field_12",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8880.page_1.field_12\",\"line_id\":\"5\",\"label\":\"Subtract line 4 from line 3. If zero or less, enter -0-\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"contributions_minus_distributions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Subtract line 4 from line 3. If zero or less, enter -0-\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'contributions_minus_distributions'"
+    },
+    {
+      "field_id": "federal.source_documents.f8880.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8880.page_1.field_14\",\"line_id\":\"6\",\"label\":\"In each column, enter the smaller of line 5 or $2,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"qualifying_contributions_limit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"In each column, enter the smaller of line 5 or $2,000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'qualifying_contributions_limit'"
+    },
+    {
+      "field_id": "federal.source_documents.f8880.page_1.field_8",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8880.page_1.field_8\",\"line_id\":\"3\",\"label\":\"Add lines 1 and 2\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_retirement_contributions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Add lines 1 and 2\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_retirement_contributions'"
+    },
+    {
+      "field_id": "federal.source_documents.f8880.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f8880.page_1.field_16\",\"line_id\":\"8\",\"label\":\"Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a*\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"adjusted_gross_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Form 1040, 1040-SR, or 1040-NR, line 11a*\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 8 is mapped as copy/copied directly from Form 1040/1040-SR line 11a (adjusted_gross_income). However, both the Line 8 footnote on page 1 and the Caution under Who Can Take This Credit on page 2 require refiguring AGI per Pub. 590-A if the taxpayer claims any exclusion or deduction for foreign earned income, foreign housing, income from Puerto Rico, or income from American Samoa. Copying raw AGI understates Line 8 for taxpayers claiming those exclusions or deductions, giving them a higher Line 9 rate or allowing a credit when their refigured AGI exceeds the limit."
+    }
+  ]
+}

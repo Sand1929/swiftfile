@@ -1,0 +1,1358 @@
+{
+  "form_id": "ca.form3885a",
+  "document_id": "ca.source_documents.2025_3885a",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on tax return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_2",
+          "line_id": null,
+          "label": "SSN or ITIN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_tin",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_3",
+          "line_id": "1",
+          "label": "This form is being completed for a passive activity.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "activity_type",
+          "binding": "choice_option",
+          "group_id": "activity_type",
+          "option": "passive",
+          "component": null,
+          "evidence": [
+            "1",
+            "This form is being completed for a passive activity."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_4",
+          "line_id": "1",
+          "label": "This form is being completed for a nonpassive activity.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "activity_type",
+          "binding": "choice_option",
+          "group_id": "activity_type",
+          "option": "nonpassive",
+          "component": null,
+          "evidence": [
+            "This form is being completed for a nonpassive activity."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_5",
+          "line_id": null,
+          "label": "Business or activity to which form FTB 3885A relates",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_or_activity",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Business or activity to which form FTB 3885A relates"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_6",
+          "line_id": "2",
+          "label": "Enter the amount from line 12 of the Tangible Property Expense Worksheet in the instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tangible_property_expense_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "2 Enter the amount from line 12 of the Tangible Property Expense Worksheet in the instructions . . . . . . . . . . . . . . . .",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_7",
+          "line_id": "3",
+          "label": "(a) Description of property placed in service",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "Part Thr ee . Depreciation",
+            "3",
+            "(a)",
+            "Description of property",
+            "placed in service"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_8",
+          "line_id": "3",
+          "label": "(b) Date placed in service mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "(b)",
+            "Date placed in",
+            "service",
+            "mm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_9",
+          "line_id": "3",
+          "label": "(c) California basis for depreciation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_basis.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "(c)",
+            "California basis",
+            "for depreciation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_10",
+          "line_id": "3",
+          "label": "(d) Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "(d)",
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_11",
+          "line_id": "3",
+          "label": "(e) Life or rate",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_life_or_rate.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "(e)",
+            "Life or",
+            "rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_12",
+          "line_id": "3",
+          "label": "(f) California depreciation deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_deduction_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "evidence": [
+            "(f)",
+            "California",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_13",
+          "line_id": "3",
+          "label": "(a) Description of property placed in service",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(a)",
+            "Description of property",
+            "placed in service"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_14",
+          "line_id": "3",
+          "label": "(b) Date placed in service mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(b)",
+            "Date placed in",
+            "service",
+            "mm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_15",
+          "line_id": "3",
+          "label": "(c) California basis for depreciation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_basis.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(c)",
+            "California basis",
+            "for depreciation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_16",
+          "line_id": "3",
+          "label": "(d) Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(d)",
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_17",
+          "line_id": "3",
+          "label": "(e) Life or rate",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_life_or_rate.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(e)",
+            "Life or",
+            "rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_18",
+          "line_id": "3",
+          "label": "(f) California depreciation deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_deduction_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "evidence": [
+            "3",
+            "(f)",
+            "California",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_19",
+          "line_id": "3",
+          "label": "(a) Description of property placed in service",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "3",
+            "(a)",
+            "Description of property",
+            "placed in service"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_20",
+          "line_id": "3",
+          "label": "(b) Date placed in service mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "(b)",
+            "Date placed in",
+            "service",
+            "mm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_21",
+          "line_id": "3",
+          "label": "(c) California basis for depreciation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_basis.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "(c)",
+            "California basis",
+            "for depreciation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_22",
+          "line_id": "3",
+          "label": "(d) Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "(d)",
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_23",
+          "line_id": "3",
+          "label": "(e) Life or rate",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_life_or_rate.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "(e)",
+            "Life or",
+            "rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_24",
+          "line_id": "3",
+          "label": "(f) California depreciation deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_deduction_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "evidence": [
+            "(f)",
+            "California",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_25",
+          "line_id": "3",
+          "label": "(a) Description of property placed in service",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(a)\nDescription of property",
+            "placed in service",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_26",
+          "line_id": "3",
+          "label": "(b) Date placed in service mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(b)\nDate placed in",
+            "service\nmm/dd/yyyy",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_27",
+          "line_id": "3",
+          "label": "(c) California basis for depreciation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_basis.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(c)\nCalifornia basis\nfor depreciation",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_28",
+          "line_id": "3",
+          "label": "(d) Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(d)\nMethod",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_29",
+          "line_id": "3",
+          "label": "(e) Life or rate",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_life_or_rate.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(e)\nLife or",
+            "rate",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_30",
+          "line_id": "3",
+          "label": "(f) California depreciation deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_deduction_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "evidence": [
+            "(f)\nCalifornia\ndepreciation deduction",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_31",
+          "line_id": "4",
+          "label": "Add the amounts on line 3, column (f)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_line_3_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Add the amounts on line 3, column (f) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_32",
+          "line_id": "5",
+          "label": "California depreciation for assets placed in service prior to 2025.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_prior_year_assets",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 California depreciation for assets placed in service prior to 2025. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_33",
+          "line_id": "6",
+          "label": "Total California depreciation from this activity. Add the amounts on line 2, line 4, and line 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_california_depreciation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 Total California depreciation from this activity. Add the amounts on line 2, line 4, and line 5 . . . . . . . . . . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_34",
+          "line_id": "7",
+          "label": "Total federal depreciation from this activity. Enter depreciation from federal Form 4562, line 22",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_federal_depreciation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Total federal depreciation from this activity. Enter depreciation from federal Form 4562, line 22 . . . . . . . . . . . . . 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_35",
+          "line_id": "8a",
+          "label": "8 a If line 6 is more than line 7, enter the difference here and see instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_excess_california_over_federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 a If line 6 is more than line 7, enter the difference here and see instructions.",
+            "8a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_36",
+          "line_id": "8b",
+          "label": "b If line 6 is less than line 7, enter the difference here and see instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_excess_federal_over_california",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b If line 6 is less than line 7, enter the difference here and see instructions.",
+            "8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_37",
+          "line_id": "9",
+          "label": "(a) Description of cost",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "cost_description.amortization_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(a)",
+            "Description of cost",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_38",
+          "line_id": "9",
+          "label": "(b) Date amortization begins mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_amortization_begins.amortization_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(b)",
+            "Date amortization",
+            "begins",
+            "mm/dd/yyyy",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_39",
+          "line_id": "9",
+          "label": "(c) California basis for amortization",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_amortization_basis.amortization_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(c)",
+            "California basis",
+            "for amortization",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_40",
+          "line_id": "9",
+          "label": "(d) Code section",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_code_section.amortization_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(d)",
+            "Code",
+            "section",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_41",
+          "line_id": "9",
+          "label": "(e) Period or percentage",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_period_or_percentage.amortization_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(e)",
+            "Period or",
+            "percentage",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_42",
+          "line_id": "9",
+          "label": "(f) California amortization deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_deduction_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_1",
+          "evidence": [
+            "(f)",
+            "California",
+            "amortization deduction",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_43",
+          "line_id": "9",
+          "label": "(a) Description of cost",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "cost_description.amortization_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(a)\nDescription of cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_44",
+          "line_id": "9",
+          "label": "(b) Date amortization begins mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_amortization_begins.amortization_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(b)\nDate amortization",
+            "begins\nmm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_45",
+          "line_id": "9",
+          "label": "(c) California basis for amortization",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_amortization_basis.amortization_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(c)\nCalifornia basis\nfor amortization"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_46",
+          "line_id": "9",
+          "label": "(d) Code section",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_code_section.amortization_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(d)\nCode\nsection"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_47",
+          "line_id": "9",
+          "label": "(e) Period or percentage",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_period_or_percentage.amortization_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(e)\nPeriod or\npercentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_48",
+          "line_id": "9",
+          "label": "(f) California amortization deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_deduction_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_2",
+          "evidence": [
+            "9",
+            "(f)\nCalifornia\namortization deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_49",
+          "line_id": "9",
+          "label": "(a) Description of cost",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "cost_description.amortization_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(a)\nDescription of cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_50",
+          "line_id": "9",
+          "label": "(b) Date amortization begins mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_amortization_begins.amortization_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(b)\nDate amortization",
+            "begins\nmm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_51",
+          "line_id": "9",
+          "label": "(c) California basis for amortization",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_amortization_basis.amortization_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(c)\nCalifornia basis\nfor amortization"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_52",
+          "line_id": "9",
+          "label": "(d) Code section",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_code_section.amortization_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(d)\nCode\nsection"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_53",
+          "line_id": "9",
+          "label": "(e) Period or percentage",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_period_or_percentage.amortization_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(e)\nPeriod or\npercentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_54",
+          "line_id": "9",
+          "label": "(f) California amortization deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_deduction_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_3",
+          "evidence": [
+            "9",
+            "(f)\nCalifornia\namortization deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_55",
+          "line_id": "9",
+          "label": "(a) Description of cost",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "cost_description.amortization_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(a)\nDescription of cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_56",
+          "line_id": "9",
+          "label": "(b) Date amortization begins mm/dd/yyyy",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_amortization_begins.amortization_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(b)\nDate amortization",
+            "begins\nmm/dd/yyyy"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_57",
+          "line_id": "9",
+          "label": "(c) California basis for amortization",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "california_amortization_basis.amortization_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(c)\nCalifornia basis\nfor amortization"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_58",
+          "line_id": "9",
+          "label": "(d) Code section",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_code_section.amortization_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(d)\nCode\nsection"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_59",
+          "line_id": "9",
+          "label": "(e) Period or percentage",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "amortization_period_or_percentage.amortization_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(e)\nPeriod or\npercentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_60",
+          "line_id": "9",
+          "label": "(f) California amortization deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_deduction_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "amortization_4",
+          "evidence": [
+            "(f)\nCalifornia\namortization deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_61",
+          "line_id": "10",
+          "label": "Total California amortization from this activity. Add the amounts on line 9, column (f)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_line_9_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Total California amortization from this activity. Add the amounts on line 9, column (f) . . . . . . . . . . . . . . . . . . . . 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_62",
+          "line_id": "11",
+          "label": "California amortization of costs that began before 2025.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amortization_prior_year_costs",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 California amortization of costs that began before 2025. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_63",
+          "line_id": "12",
+          "label": "Total California amortization from this activity. Add the amounts on line 10 and line 11.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_california_amortization",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12 Total California amortization from this activity. Add the amounts on line 10 and line 11. . . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_64",
+          "line_id": "13",
+          "label": "Total federal amortization from this activity. Enter amortization from federal Form 4562, line 44.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_federal_amortization",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "13 Total federal amortization from this activity. Enter amortization from federal Form 4562, line 44. . . . . . . . . . . . . . 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_65",
+          "line_id": "14a",
+          "label": "14 a If line 12 is more than line 13, enter the difference here and see instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_excess_california_over_federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "14 a If line 12 is more than line 13, enter the difference here and see instructions.",
+            "14a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_3885a.page_1.field_66",
+          "line_id": "14b",
+          "label": "b If line 12 is less than line 13, enter the difference here and see instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amortization_excess_federal_over_california",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b If line 12 is less than line 13, enter the difference here and see instructions.",
+            "14b"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_42",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_42\",\"line_id\":\"9\",\"label\":\"(f) California amortization deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"amortization_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"amortization_1\",\"evidence\":[\"(f)\",\"California\",\"amortization deduction\",\"9\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'amortization_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_48",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_48\",\"line_id\":\"9\",\"label\":\"(f) California amortization deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"amortization_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"amortization_2\",\"evidence\":[\"9\",\"(f)\\nCalifornia\\namortization deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'amortization_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_54",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_54\",\"line_id\":\"9\",\"label\":\"(f) California amortization deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"amortization_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"amortization_3\",\"evidence\":[\"9\",\"(f)\\nCalifornia\\namortization deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'amortization_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_60",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_60\",\"line_id\":\"9\",\"label\":\"(f) California amortization deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"amortization_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"amortization_4\",\"evidence\":[\"(f)\\nCalifornia\\namortization deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'amortization_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_12",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_12\",\"line_id\":\"3\",\"label\":\"(f) California depreciation deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"depreciation_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_1\",\"evidence\":[\"(f)\",\"California\",\"depreciation deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'depreciation_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_18",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_18\",\"line_id\":\"3\",\"label\":\"(f) California depreciation deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"depreciation_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_2\",\"evidence\":[\"3\",\"(f)\",\"California\",\"depreciation deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'depreciation_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_24",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_24\",\"line_id\":\"3\",\"label\":\"(f) California depreciation deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"depreciation_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_3\",\"evidence\":[\"(f)\",\"California\",\"depreciation deduction\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'depreciation_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_30",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_3885a.page_1.field_30\",\"line_id\":\"3\",\"label\":\"(f) California depreciation deduction\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"depreciation_deduction\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"property_4\",\"evidence\":[\"(f)\\nCalifornia\\ndepreciation deduction\",\"3\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'depreciation_deduction'"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_7",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_8",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_9",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_10",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_11",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_13",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_14",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_15",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_16",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_17",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_19",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_20",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_21",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_22",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_23",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_25",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_26",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_27",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_28",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "ca.source_documents.2025_3885a.page_1.field_29",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "line 3",
+      "message": "line 3 is mapped as a user-entered input, but lookup table ca.form3885a.passenger_automobile_depreciation_limits (Depreciation limitations for passenger automobiles placed in service in 2025), ca.form3885a.trucks_and_vans_depreciation_limits (Depreciation limitations for trucks and vans placed in service in 2025) produces it; confirm it is not computed from the table"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+"""Canonical input models and fact store for SwiftFile."""
+
+from swiftfile.model.base import SwiftFileModel
+from swiftfile.model.facts import Fact, FactId, FactStore, FactValue
+from swiftfile.model.money import ZERO_CENTS, Cents, NonNegativeCents, dollars
+from swiftfile.model.source_documents import (
+    W2,
+    Box12Entry,
+    Box14Entry,
+    CapitalAssetLot,
+    Ein,
+    Form1098,
+    Form1099B,
+    Form1099DIV,
+    Form1099G,
+    Form1099INT,
+    Form1099NEC,
+    Form1099R,
+    StateWithholdingRow,
+    W2StateRow,
+)
+from swiftfile.model.taxpayer import (
+    Address,
+    Dependent,
+    Filer,
+    FilingStatus,
+    ResidencyStatus,
+    StateResidency,
+    TaxReturnInput,
+    Tin,
+    TinType,
+)
+
+__all__ = [
+    "W2",
+    "ZERO_CENTS",
+    "Address",
+    "Box12Entry",
+    "Box14Entry",
+    "CapitalAssetLot",
+    "Cents",
+    "Dependent",
+    "Ein",
+    "Fact",
+    "FactId",
+    "FactStore",
+    "FactValue",
+    "Filer",
+    "FilingStatus",
+    "Form1098",
+    "Form1099B",
+    "Form1099DIV",
+    "Form1099G",
+    "Form1099INT",
+    "Form1099NEC",
+    "Form1099R",
+    "NonNegativeCents",
+    "ResidencyStatus",
+    "StateResidency",
+    "StateWithholdingRow",
+    "SwiftFileModel",
+    "TaxReturnInput",
+    "Tin",
+    "TinType",
+    "W2StateRow",
+    "dollars",
+]

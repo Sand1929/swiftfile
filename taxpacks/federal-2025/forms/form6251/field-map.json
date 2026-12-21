@@ -1,0 +1,1118 @@
+{
+  "form_id": "federal.form6251",
+  "document_id": "federal.source_documents.f6251",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) shown on Form 1040, 1040-SR, or 1040-NR",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) shown on Form 1040, 1040-SR, or 1040-NR"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_2",
+          "line_id": null,
+          "label": "Your social security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Your social security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_3",
+          "line_id": "1a",
+          "label": "Subtract Schedule 1-A (Form 1040), line 37, from Form 1040, 1040-SR, or 1040-NR, line 14",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_income_less_schedule_1a_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "1a",
+            "Subtract Schedule 1-A (Form 1040), line 37, from Form 1040, 1040-SR, or",
+            "1040-NR, line 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_4",
+          "line_id": "1b",
+          "label": "Subtract line 1a from Form 1040, 1040-SR, or 1040-NR, line 11b (if less than zero, enter as a negative amount)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amti_starting_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b",
+            "Subtract line 1a from Form 1040, 1040-SR, or 1040-NR, line 11b (if less than zero, enter as a negative",
+            "amount)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_5",
+          "line_id": "2a",
+          "label": "If filing Schedule A (Form 1040), enter the taxes from Schedule A, line 7; otherwise, enter the amount from Form 1040 or 1040-SR, line 12e",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_taxes_or_standard_deduction_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If filing Schedule A (Form 1040), enter the taxes from Schedule A, line 7; otherwise, enter the amount from",
+            "Form 1040 or 1040-SR, line 12e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_6",
+          "line_id": "2b",
+          "label": "Tax refund from Schedule 1 (Form 1040), line 1 or line 8z (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_tax_refund_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Tax refund from Schedule 1 (Form 1040), line 1 or line 8z"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_7",
+          "line_id": "2c",
+          "label": "Investment interest expense (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_interest_expense_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Investment interest expense (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_8",
+          "line_id": "2d",
+          "label": "Depletion (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depletion_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Depletion (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_9",
+          "line_id": "2e",
+          "label": "Net operating loss deduction from Schedule 1 (Form 1040), line 8a. Enter as a positive amount",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "net_operating_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Net operating loss deduction from Schedule 1 (Form 1040), line 8a. Enter as a positive amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_10",
+          "line_id": "2f",
+          "label": "Alternative tax net operating loss deduction (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "alternative_tax_net_operating_loss_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Alternative tax net operating loss deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_11",
+          "line_id": "2g",
+          "label": "Interest from specified private activity bonds exempt from the regular tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "private_activity_bond_interest_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Interest from specified private activity bonds exempt from the regular tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_12",
+          "line_id": "2h",
+          "label": "Qualified small business stock, see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_small_business_stock_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Qualified small business stock, see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_13",
+          "line_id": "2i",
+          "label": "Exercise of incentive stock options (excess of AMT income over regular tax income)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "incentive_stock_options_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Exercise of incentive stock options (excess of AMT income over regular tax income)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_14",
+          "line_id": "2j",
+          "label": "Estates and trusts (amount from Schedule K-1 (Form 1041), box 12, code A)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estates_and_trusts_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Estates and trusts (amount from Schedule K-1 (Form 1041), box 12, code A)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_15",
+          "line_id": "2k",
+          "label": "Disposition of property (difference between AMT and regular tax gain or loss)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_of_property_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Disposition of property (difference between AMT and regular tax gain or loss)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_16",
+          "line_id": "2l",
+          "label": "Depreciation on assets placed in service after 1986 (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_post1986_assets_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Depreciation on assets placed in service after 1986 (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_17",
+          "line_id": "2m",
+          "label": "Passive activities (difference between AMT and regular tax income or loss)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_activities_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Passive activities (difference between AMT and regular tax income or loss)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_18",
+          "line_id": "2n",
+          "label": "Loss limitations (difference between AMT and regular tax income or loss)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "loss_limitations_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Loss limitations (difference between AMT and regular tax income or loss)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_19",
+          "line_id": "2o",
+          "label": "Circulation costs (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "circulation_costs_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Circulation costs (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_20",
+          "line_id": "2p",
+          "label": "Long-term contracts (difference between AMT and regular tax income)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_contracts_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Long-term contracts (difference between AMT and regular tax income)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_21",
+          "line_id": "2q",
+          "label": "Mining costs (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mining_costs_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Mining costs (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_22",
+          "line_id": "2r",
+          "label": "Research and experimental costs (difference between regular tax and AMT)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "research_experimental_costs_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Research and experimental costs (difference between regular tax and AMT)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_23",
+          "line_id": "2s",
+          "label": "Income from certain installment sales before January 1, 1987 (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "installment_sales_pre1987_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Income from certain installment sales before January 1, 1987"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_24",
+          "line_id": "2t",
+          "label": "Intangible drilling costs preference",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "intangible_drilling_costs_preference",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Intangible drilling costs preference"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_25",
+          "line_id": "3",
+          "label": "Other adjustments, including income-based related adjustments",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_amt_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3",
+            "Other adjustments, including income-based related adjustments"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_26",
+          "line_id": "4",
+          "label": "Alternative minimum taxable income. Combine lines 1b through 3. (If married filing separately and line 4 is more than $900,350, see instructions.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4",
+            "Alternative minimum taxable income. Combine lines 1b through 3. (If married filing separately and line 4 is",
+            "more than $900,350, see instructions.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_27",
+          "line_id": "5",
+          "label": "Exemption. If line 4 is over the amount shown above for your filing status, see instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5",
+            "Exemption.",
+            "If line 4 is over the amount shown above for your filing status, see instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_28",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 4. If more than zero, go to line 7. If zero or less, enter -0- here and on lines 7, 9, and 11, and go to line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amti_less_exemption",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6",
+            "Subtract line 5 from line 4. If more than zero, go to line 7. If zero or less, enter -0- here and on lines 7, 9, and 11, and go to line 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_29",
+          "line_id": "7",
+          "label": "If line 6 is $239,100 or less ($119,550 or less if married filing separately), multiply line 6 by 26% (0.26). Otherwise, multiply line 6 by 28% (0.28) and subtract $4,782 ($2,391 if married filing separately) from the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_tax_before_foreign_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7",
+            "• All others: If line 6 is $239,100 or less ($119,550 or less if married filing separately), multiply",
+            "line 6 by 26% (0.26). Otherwise, multiply line 6 by 28% (0.28) and subtract $4,782 ($2,391 if",
+            "married filing separately) from the result."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_30",
+          "line_id": "8",
+          "label": "Alternative minimum tax foreign tax credit (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_tax_foreign_tax_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8",
+            "Alternative minimum tax foreign tax credit (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_31",
+          "line_id": "9",
+          "label": "Tentative minimum tax. Subtract line 8 from line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9",
+            "Tentative minimum tax. Subtract line 8 from line 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_32",
+          "line_id": "10",
+          "label": "Add Form 1040 or 1040-SR, line 16 (minus any tax from Form 4972), and Schedule 2 (Form 1040), line 1z. Subtract from the result Schedule 3 (Form 1040), line 1 and any negative amount reported on Form 8978, line 14 (treated as a positive number). If zero or less, enter -0-. If you used Schedule J to figure your tax on Form 1040 or 1040-SR, line 16, refigure that tax without using Schedule J before completing this line. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "regular_tax_before_amt",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10",
+            "Add Form 1040 or 1040-SR, line 16 (minus any tax from Form 4972), and Schedule 2 (Form 1040), line 1z."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_1.field_33",
+          "line_id": "11",
+          "label": "AMT. Subtract line 10 from line 9. If zero or less, enter -0-. Enter here and on Schedule 2 (Form 1040), line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "alternative_minimum_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11",
+            "AMT. Subtract line 10 from line 9. If zero or less, enter -0-. Enter here and on Schedule 2 (Form 1040), line 2"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_1",
+          "line_id": "12",
+          "label": "Enter the amount from Form 6251, line 6. If you are filing Form 2555, enter the amount from line 3 of the worksheet in the instructions for line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_amti_starting_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Form 6251, line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_2",
+          "line_id": "13",
+          "label": "Enter the amount from line 4 of the Qualified Dividends and Capital Gain Tax Worksheet in the Instructions for Form 1040 or the amount from line 13 of the Schedule D Tax Worksheet in the Instructions for Schedule D (Form 1040), whichever applies (as refigured for the AMT, if necessary). See instructions. If you are filing Form 2555, see instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_dividends_and_capital_gains_amt",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 4 of the Qualified Dividends and Capital Gain Tax Worksheet in the Instructions",
+            "for Form 1040 or the amount from line 13 of the Schedule D Tax Worksheet in the Instructions for Schedule",
+            "D (Form 1040), whichever applies (as refigured for the AMT, if necessary). See instructions. If you are filing",
+            "Form 2555, see instructions for the amount to enter ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_3",
+          "line_id": "14",
+          "label": "Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See instructions. If you are filing Form 2555, see instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_unrecaptured_section_1250_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_4",
+          "line_id": "15",
+          "label": "If you did not complete a Schedule D Tax Worksheet for the regular tax or the AMT, enter the amount from line 13. Otherwise, add lines 13 and 14, and enter the smaller of that result or the amount from line 10 of the Schedule D Tax Worksheet (as refigured for the AMT, if necessary). If you are filing Form 2555, see instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_limit_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If you did not complete a Schedule D Tax Worksheet for the regular tax or the AMT, enter the amount from",
+            "line 13. Otherwise, add lines 13 and 14, and enter the smaller of that result or the amount from line 10 of",
+            "the Schedule D Tax Worksheet (as refigured for the AMT, if necessary). If you are filing Form 2555, see",
+            "instructions for the amount to enter ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_5",
+          "line_id": "16",
+          "label": "Enter the smaller of line 12 or line 15",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_amti_or_capital_gains_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the smaller of line 12 or line 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_6",
+          "line_id": "17",
+          "label": "Subtract line 16 from line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amti_subject_to_regular_amt_rates",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 16 from line 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_7",
+          "line_id": "18",
+          "label": "If line 17 is $239,100 or less ($119,550 or less if married filing separately), multiply line 17 by 26% (0.26). Otherwise, multiply line 17 by 28% (0.28) and subtract $4,782 ($2,391 if married filing separately) from the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_amti_subject_to_regular_amt_rates",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "If line 17 is $239,100 or less ($119,550 or less if married filing separately), multiply line 17 by 26% (0.26).",
+            "Otherwise, multiply line 17 by 28% (0.28) and subtract $4,782 ($2,391 if married filing separately) from the result"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_8",
+          "line_id": "19",
+          "label": "Enter: • $96,700 if married filing jointly or qualifying surviving spouse, • $48,350 if single or married filing separately, or • $64,750 if head of household.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "zero_percent_capital_gains_rate_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter:",
+            "• $96,700 if married filing jointly or qualifying surviving spouse,",
+            "• $48,350 if single or married filing separately, or",
+            "• $64,750 if head of household."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_9",
+          "line_id": "20",
+          "label": "Enter the amount from line 5 of the Qualified Dividends and Capital Gain Tax Worksheet or the amount from line 14 of the Schedule D Tax Worksheet, whichever applies (as figured for the regular tax). If you did not complete either worksheet for the regular tax, enter the amount from Form 1040 or 1040-SR, line 15; if zero or less, enter -0-. If you are filing Form 2555, see instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "regular_tax_taxable_income_taxed_at_zero_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the amount from line 5 of the Qualified Dividends and Capital Gain Tax Worksheet or the amount from",
+            "line 14 of the Schedule D Tax Worksheet, whichever applies (as figured for the regular tax). If you did not",
+            "complete either worksheet for the regular tax, enter the amount from Form 1040 or 1040-SR, line 15; if zero",
+            "or less, enter -0-. If you are filing Form 2555, see instructions for the amount to enter ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_10",
+          "line_id": "21",
+          "label": "Subtract line 20 from line 19. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_zero_percent_rate_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Subtract line 20 from line 19. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_11",
+          "line_id": "22",
+          "label": "Enter the smaller of line 12 or line 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_capital_gains_amti_or_qualified_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "22",
+            "Enter the smaller of line 12 or line 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_12",
+          "line_id": "23",
+          "label": "Enter the smaller of line 21 or line 22. This amount is taxed at 0%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_amount_taxed_at_zero_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "23",
+            "Enter the smaller of line 21 or line 22. This amount is taxed at 0%"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_13",
+          "line_id": "24",
+          "label": "Subtract line 23 from line 22",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_remaining_after_zero_percent_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "24",
+            "Subtract line 23 from line 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_14",
+          "line_id": "25",
+          "label": "Enter: • $533,400 if single, • $300,000 if married filing separately, • $600,050 if married filing jointly or qualifying surviving spouse, or • $566,700 if head of household.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "fifteen_percent_capital_gains_rate_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "25",
+            "Enter:",
+            "• $533,400 if single,",
+            "• $300,000 if married filing separately,",
+            "• $600,050 if married filing jointly or qualifying surviving spouse, or",
+            "• $566,700 if head of household."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_15",
+          "line_id": "26",
+          "label": "Enter the amount from line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_zero_percent_rate_threshold_copy",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "26",
+            "Enter the amount from line 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_16",
+          "line_id": "27",
+          "label": "Enter the amount from line 5 of the Qualified Dividends and Capital Gain Tax Worksheet or the amount from line 21 of the Schedule D Tax Worksheet, whichever applies (as figured for the regular tax). If you did not complete either worksheet for the regular tax, enter the amount from Form 1040 or 1040-SR, line 15; if zero or less, enter -0-. If you are filing Form 2555, see instructions for the amount to enter",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "regular_tax_taxable_income_taxed_at_zero_or_fifteen_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "27",
+            "Enter the amount from line 5 of the Qualified Dividends and Capital Gain Tax Worksheet or the amount from",
+            "line 21 of the Schedule D Tax Worksheet, whichever applies (as figured for the regular tax). If you did not",
+            "complete either worksheet for the regular tax, enter the amount from Form 1040 or 1040-SR, line 15; if zero",
+            "or less, enter -0-. If you are filing Form 2555, see instructions for the amount to enter"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_17",
+          "line_id": "28",
+          "label": "Add line 26 and line 27",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "sum_of_remaining_zero_percent_threshold_and_regular_tax_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "28",
+            "Add line 26 and line 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_18",
+          "line_id": "29",
+          "label": "Subtract line 28 from line 25. If zero or less, enter -0-",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_fifteen_percent_rate_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "29",
+            "Subtract line 28 from line 25. If zero or less, enter -0-"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_19",
+          "line_id": "30",
+          "label": "Enter the smaller of line 24 or line 29",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_amount_taxed_at_fifteen_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "30",
+            "Enter the smaller of line 24 or line 29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_20",
+          "line_id": "31",
+          "label": "Multiply line 30 by 15% (0.15)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_capital_gains_taxed_at_fifteen_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "31",
+            "Multiply line 30 by 15% (0.15)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_21",
+          "line_id": "32",
+          "label": "Add lines 23 and 30",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "sum_of_capital_gains_taxed_at_zero_and_fifteen_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "32",
+            "Add lines 23 and 30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_22",
+          "line_id": "33",
+          "label": "Subtract line 32 from line 22",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_subject_to_twenty_percent_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "33",
+            "Subtract line 32 from line 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_23",
+          "line_id": "34",
+          "label": "Multiply line 33 by 20% (0.20)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_capital_gains_taxed_at_twenty_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "34",
+            "Multiply line 33 by 20% (0.20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_24",
+          "line_id": "35",
+          "label": "Add lines 17, 32, and 33",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "sum_of_amti_and_capital_gains_taxed_below_twenty_five_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "35",
+            "Add lines 17, 32, and 33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_25",
+          "line_id": "36",
+          "label": "Subtract line 35 from line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gains_subject_to_twenty_five_percent_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "36",
+            "Subtract line 35 from line 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_26",
+          "line_id": "37",
+          "label": "Multiply line 36 by 25% (0.25)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_capital_gains_taxed_at_twenty_five_percent",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "37",
+            "Multiply line 36 by 25% (0.25)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_27",
+          "line_id": "38",
+          "label": "Add lines 18, 31, 34, and 37",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_computation_using_maximum_capital_gains_rates",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "38",
+            "Add lines 18, 31, 34, and 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_28",
+          "line_id": "39",
+          "label": "If line 12 is $239,100 or less ($119,550 or less if married filing separately), multiply line 12 by 26% (0.26). Otherwise, multiply line 12 by 28% (0.28) and subtract $4,782 ($2,391 if married filing separately) from the result",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_amti_without_capital_gains_rates",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "39",
+            "If line 12 is $239,100 or less ($119,550 or less if married filing separately), multiply line 12 by 26% (0.26).",
+            "Otherwise, multiply line 12 by 28% (0.28) and subtract $4,782 ($2,391 if married filing separately) from the result"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "federal.source_documents.f6251.page_2.field_29",
+          "line_id": "40",
+          "label": "Enter the smaller of line 38 or line 39 here and on line 7. If you are filing Form 2555, do not enter this amount on line 7. Instead, enter it on line 4 of the worksheet in the instructions for line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amt_tax_from_capital_gains_tax_computation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "40",
+            "Enter the smaller of line 38 or line 39 here and on line 7. If you are filing Form 2555, do not enter this",
+            "amount on line 7. Instead, enter it on line 4 of the worksheet in the instructions for line 7"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "federal.source_documents.f6251.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_1.field_5\",\"line_id\":\"2a\",\"label\":\"If filing Schedule A (Form 1040), enter the taxes from Schedule A, line 7; otherwise, enter the amount from Form 1040 or 1040-SR, line 12e\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"taxes_deduction_adjustment\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If filing Schedule A (Form 1040), enter the taxes from Schedule A, line 7; otherwise, enter the amount from\",\"Form 1040 or 1040-SR, line 12e\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 6251 line 2a prints: 'If filing Schedule A (Form 1040), enter the taxes from Schedule A, line 7; otherwise, enter the amount from Form 1040 or 1040-SR, line 12e'. Both sources are package forms with calculated values. Schedule A line 7 ('Add lines 5e and 6') is mapped as output semantic 'total_taxes_paid'. Form 1040/1040-SR line 12e ('Standard deduction or itemized deductions (from Schedule A)') publishes 'standard_deduction_or_itemized_deductions'. The current rule instead copies 'taxes_deduction_adjustment', which no form publishes, so it falls back to asking the taxpayer. Because the line picks between two package values depending on whether Schedule A is filed, it should be a calculated output that reads those values, not a copy of a nonexistent fact."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_1.field_6\",\"line_id\":\"2b\",\"label\":\"Tax refund from Schedule 1 (Form 1040), line 1 or line 8z (subtracted)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"tax_refund_adjustment\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Tax refund from Schedule 1 (Form 1040), line 1 or line 8z\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): The Form 6251 instructions for line 2b say to include the refund from Schedule 1 (Form 1040), line 1, that is attributable to state or local income taxes. Schedule 1 line 1 is the taxable refunds of state and local income taxes, and the package already publishes it as 'taxable_refunds_credits_offsets_state_local_income_taxes'. No form publishes 'tax_refund_adjustment', so the rule falls back to asking the taxpayer for the whole amount instead of reading the Schedule 1 value. Only part of the line can come from the taxpayer: refunds included on Schedule 1 line 8z that relate to personal property, sales, foreign income, or real property taxes. That part needs a description from the taxpayer. The instructions also say to enter the total as a negative amount, but the current rule returns the refund unchanged (positive). Line 2b is a computed combination of these values, not a straight copy."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_1.field_9\",\"line_id\":\"2e\",\"label\":\"Net operating loss deduction from Schedule 1 (Form 1040), line 8a. Enter as a positive amount\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"net_operating_loss_deduction_adjustment\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Net operating loss deduction from Schedule 1 (Form 1040), line 8a. Enter as a positive amount\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 6251 line 2e is printed as 'Net operating loss deduction from Schedule 1 (Form 1040), line 8a. Enter as a positive amount', so it is a copy of a Schedule 1 value. Schedule 1 prints line 8a as 'Net operating loss ... 8a ( )'. The Schedule 1 field map binds that line to field federal.source_documents.f1040s1.page_1.field_16 with semantic_id 'net_operating_loss'. The Form 6251 field map instead copies 'net_operating_loss_deduction_adjustment'. No package form publishes that ID, so the copy has no provider and the rule asks the taxpayer. Line 2e should copy Schedule 1's 'net_operating_loss' value and enter it as a positive amount, using its absolute value because Schedule 1 shows it in parentheses."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_2.field_3\",\"line_id\":\"14\",\"label\":\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See instructions. If you are filing Form 2555, see instructions for the amount to enter\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"unrecaptured_section_1250_gain_amt\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See\",\"instructions. If you are filing Form 2555, see instructions for the amount to enter .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 6251 line 14 prints 'Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary).' Schedule D line 19 is mapped in federal.scheduled (page_2.field_5) under the semantic ID 'unrecaptured_section_1250_gain_worksheet_amount'. Form 6251's line 14 asks for 'unrecaptured_section_1250_gain_amt', which no form provides, so the copy never resolves and the rule falls back to asking the taxpayer. The copy should name the semantic ID that Schedule D line 19 actually carries. That way the regular-tax line 19 amount flows to line 14, and the taxpayer refigures it only when the AMT basis differs."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_2.field_1",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_2.field_1\",\"line_id\":\"12\",\"label\":\"Enter the amount from Form 6251, line 6. If you are filing Form 2555, enter the amount from line 3 of the worksheet in the instructions for line 7\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"capital_gains_amti_starting_amount\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Form 6251, line 6. If you are filing Form 2555, enter the amount from line 3 of the\",\"worksheet in the instructions for line 7 .\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 12 is printed as 'Enter the amount from Form 6251, line 6. If you are filing Form 2555, enter the amount from line 3 of the worksheet in the instructions for line 7.' Both amounts are calculated on this form: line 6 is field_28, and worksheet line 3 is line 6 plus the excluded foreign income (line 2c of that worksheet), which the line 7 rule already computes. The current rule instead asks the taxpayer with fact('capital_gains_amti_starting_amount') and is mapped as a copy with no provider. Lines 16, 17, 22, 36, and 39 all read line 12, so a wrong or missing entry feeds through line 40 into line 7 and the AMT. An entry can also contradict the computed line 6."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_2.field_3\",\"line_id\":\"14\",\"label\":\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See instructions. If you are filing Form 2555, see instructions for the amount to enter\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"unrecaptured_section_1250_gain_worksheet_amount\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 6251 line 14 is mapped as binding copy / mode copied from 'unrecaptured_section_1250_gain_worksheet_amount', but no package form publishes that value. On Schedule D, page 2, line 19 asks the taxpayer to enter the amount 'from line 18 of that worksheet'. That worksheet is in the instructions, not a package form, and the Schedule D field map binds line 19 as input/user_entry. So the copy has no provider, and the rule ends up asking the taxpayer while labeled 'copied', which is inconsistent. Form 6251 line 14 also prints '(as refigured for the AMT, if necessary)', so its amount can differ from the regular Schedule D line 19. It should be its own taxpayer input, not a copy."
+    },
+    {
+      "field_id": "federal.source_documents.f6251.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"federal.source_documents.f6251.page_2.field_3\",\"line_id\":\"14\",\"label\":\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See instructions. If you are filing Form 2555, see instructions for the amount to enter\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"amt_unrecaptured_section_1250_gain\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary). See\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 6251 line 14 prints 'Enter the amount from Schedule D (Form 1040), line 19 (as refigured for the AMT, if necessary)'. Schedule D is in the package. Its line 19 (f1040sd page_2.field_5) publishes semantic_id unrecaptured_section_1250_gain_worksheet_amount. The i6251 instructions for lines 13, 14, and 15 say that when none of the listed statements apply, the worksheets and Schedule D 'will be the same as those you used for regular tax purposes. Use the regular tax amounts to complete lines 13, 14, and 15.' The regular-tax Schedule D line 19 value is therefore the default. Only when statement (1) or (3) applies, or there is a Form 2555 AMT capital gain excess, is a refigured AMT amount used instead. The current rule is a pure user_entry fact that never reads the published Schedule D line 19 value, so the taxpayer re-enters a figure the return already holds and can contradict it. Line 14 should be calculated: it defaults to Schedule D line 19 and takes a taxpayer-supplied AMT figure only when refiguring applies."
+    }
+  ]
+}

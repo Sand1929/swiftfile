@@ -1,0 +1,2323 @@
+{
+  "form_id": "ca.scheduled540nr",
+  "document_id": "ca.source_documents.2025_540nr_d",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "ca.form540nr.taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_2",
+          "line_id": null,
+          "label": "SSN or ITIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "SSN or ITIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_3",
+          "line_id": "1a",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_a.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1",
+            "a",
+            "(a)\nDescription of property\nExample: 100 shares of \u201cZ\u201d Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_4",
+          "line_id": "1a",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_a.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1",
+            "a",
+            "(b)\nSales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_5",
+          "line_id": "1a",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_a_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1",
+            "a",
+            "(c)\nCost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_6",
+          "line_id": "1a",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_a_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1",
+            "a",
+            "(d)\nLoss\nIf (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_7",
+          "line_id": "1a",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_a_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_a",
+          "evidence": [
+            "1",
+            "a",
+            "(e)\nGain\nIf (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_8",
+          "line_id": "1b",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_b.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1",
+            "b",
+            "(a)\nDescription of property\nExample: 100 shares of \u201cZ\u201d Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_9",
+          "line_id": "1b",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_b.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1",
+            "b",
+            "(b)\nSales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_10",
+          "line_id": "1b",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_b_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1",
+            "b",
+            "(c)\nCost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_11",
+          "line_id": "1b",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_b_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1",
+            "b",
+            "(d)\nLoss\nIf (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_12",
+          "line_id": "1b",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_b_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_b",
+          "evidence": [
+            "1",
+            "b",
+            "(e)\nGain\nIf (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_13",
+          "line_id": "1c",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_c.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1",
+            "c",
+            "(a)\nDescription of property\nExample: 100 shares of \u201cZ\u201d Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_14",
+          "line_id": "1c",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_c.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1",
+            "c",
+            "(b)\nSales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_15",
+          "line_id": "1c",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_c_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1",
+            "c",
+            "(c)\nCost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_16",
+          "line_id": "1c",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_c_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1",
+            "c",
+            "(d)\nLoss\nIf (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_17",
+          "line_id": "1c",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_c_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_c",
+          "evidence": [
+            "1",
+            "c",
+            "(e)\nGain\nIf (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_18",
+          "line_id": "1d",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_d.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_d",
+          "evidence": [
+            "1",
+            "d",
+            "(a)\nDescription of property\nExample: 100 shares of \u201cZ\u201d Co."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_19",
+          "line_id": "1d",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_d.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_d",
+          "evidence": [
+            "1",
+            "d",
+            "(b)\nSales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_20",
+          "line_id": "1d",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_d_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_d",
+          "evidence": [
+            "1",
+            "d",
+            "(c)\nCost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_21",
+          "line_id": "1d",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_d_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_d",
+          "evidence": [
+            "1",
+            "d",
+            "(d)\nLoss\nIf (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_22",
+          "line_id": "1d",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_d_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_d",
+          "evidence": [
+            "1",
+            "d",
+            "(e)\nGain\nIf (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_23",
+          "line_id": "1e",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_e.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_e",
+          "evidence": [
+            "1",
+            "e",
+            "(a)",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_24",
+          "line_id": "1e",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_e.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_e",
+          "evidence": [
+            "1",
+            "e",
+            "(b)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_25",
+          "line_id": "1e",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_e_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_e",
+          "evidence": [
+            "1",
+            "e",
+            "(c)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_26",
+          "line_id": "1e",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_e_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_e",
+          "evidence": [
+            "1",
+            "e",
+            "(d)",
+            "Loss",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_27",
+          "line_id": "1e",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_e_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_e",
+          "evidence": [
+            "1",
+            "e",
+            "(e)",
+            "Gain",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_28",
+          "line_id": "1f",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_f.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_f",
+          "evidence": [
+            "1",
+            "f",
+            "(a)",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_29",
+          "line_id": "1f",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_f.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_f",
+          "evidence": [
+            "1",
+            "f",
+            "(b)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_30",
+          "line_id": "1f",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_f_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_f",
+          "evidence": [
+            "1",
+            "f",
+            "(c)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_31",
+          "line_id": "1f",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_f_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_f",
+          "evidence": [
+            "1",
+            "f",
+            "(d)",
+            "Loss",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_32",
+          "line_id": "1f",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_f_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_f",
+          "evidence": [
+            "1",
+            "f",
+            "(e)",
+            "Gain",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_33",
+          "line_id": "1g",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_g.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_g",
+          "evidence": [
+            "1",
+            "g",
+            "(a)",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_34",
+          "line_id": "1g",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_g.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_g",
+          "evidence": [
+            "1",
+            "g",
+            "(b)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_35",
+          "line_id": "1g",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_g_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_g",
+          "evidence": [
+            "1",
+            "g",
+            "(c)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_36",
+          "line_id": "1g",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_g_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_g",
+          "evidence": [
+            "1",
+            "g",
+            "(d)",
+            "Loss",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_37",
+          "line_id": "1g",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_g_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_g",
+          "evidence": [
+            "1",
+            "g",
+            "(e)",
+            "Gain",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_38",
+          "line_id": "1h",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_h.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_h",
+          "evidence": [
+            "1",
+            "h",
+            "(a)",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_39",
+          "line_id": "1h",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_h.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_h",
+          "evidence": [
+            "1",
+            "h",
+            "(b)",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_40",
+          "line_id": "1h",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_h_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_h",
+          "evidence": [
+            "1",
+            "h",
+            "(c)",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_41",
+          "line_id": "1h",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_h_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_h",
+          "evidence": [
+            "1",
+            "h",
+            "(d)",
+            "Loss",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_42",
+          "line_id": "1h",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_h_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_h",
+          "evidence": [
+            "1",
+            "h",
+            "(e)",
+            "Gain",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_43",
+          "line_id": "1i",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_i.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_i",
+          "evidence": [
+            "1",
+            "i",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_44",
+          "line_id": "1i",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_i.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_i",
+          "evidence": [
+            "1",
+            "i",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_45",
+          "line_id": "1i",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_i_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_i",
+          "evidence": [
+            "1",
+            "i",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_46",
+          "line_id": "1i",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_i_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_i",
+          "evidence": [
+            "1",
+            "i",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_47",
+          "line_id": "1i",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_i_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_i",
+          "evidence": [
+            "1",
+            "i",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_48",
+          "line_id": "1j",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_j.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_j",
+          "evidence": [
+            "1",
+            "j",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_49",
+          "line_id": "1j",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_j.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_j",
+          "evidence": [
+            "1",
+            "j",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_50",
+          "line_id": "1j",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_j_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_j",
+          "evidence": [
+            "1",
+            "j",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_51",
+          "line_id": "1j",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_j_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_j",
+          "evidence": [
+            "1",
+            "j",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_52",
+          "line_id": "1j",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_j_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_j",
+          "evidence": [
+            "1",
+            "j",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_53",
+          "line_id": "1k",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_k.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_k",
+          "evidence": [
+            "1",
+            "k",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_54",
+          "line_id": "1k",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_k.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_k",
+          "evidence": [
+            "1",
+            "k",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_55",
+          "line_id": "1k",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_k_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_k",
+          "evidence": [
+            "1",
+            "k",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_56",
+          "line_id": "1k",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_k_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_k",
+          "evidence": [
+            "1",
+            "k",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_57",
+          "line_id": "1k",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_k_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_k",
+          "evidence": [
+            "1",
+            "k",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_58",
+          "line_id": "1l",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_l.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_l",
+          "evidence": [
+            "1",
+            "l",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_59",
+          "line_id": "1l",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_l.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_l",
+          "evidence": [
+            "1",
+            "l",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_60",
+          "line_id": "1l",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_l_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_l",
+          "evidence": [
+            "1",
+            "l",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_61",
+          "line_id": "1l",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_l_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_l",
+          "evidence": [
+            "1",
+            "l",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_62",
+          "line_id": "1l",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_l_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_l",
+          "evidence": [
+            "1",
+            "l",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_63",
+          "line_id": "1m",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_m.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_m",
+          "evidence": [
+            "m",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_64",
+          "line_id": "1m",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_m.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_m",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_65",
+          "line_id": "1m",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_m_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_m",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_66",
+          "line_id": "1m",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_m_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_m",
+          "evidence": [
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_67",
+          "line_id": "1m",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_m_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_m",
+          "evidence": [
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_68",
+          "line_id": "1n",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_n.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_n",
+          "evidence": [
+            "n",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_69",
+          "line_id": "1n",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_n.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_n",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_70",
+          "line_id": "1n",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_n_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_n",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_71",
+          "line_id": "1n",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_n_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_n",
+          "evidence": [
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_72",
+          "line_id": "1n",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_n_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_n",
+          "evidence": [
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_73",
+          "line_id": "1o",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_o.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_o",
+          "evidence": [
+            "o",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_74",
+          "line_id": "1o",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_o.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_o",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_75",
+          "line_id": "1o",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_o_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_o",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_76",
+          "line_id": "1o",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_o_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_o",
+          "evidence": [
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_77",
+          "line_id": "1o",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_o_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_o",
+          "evidence": [
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_78",
+          "line_id": "1p",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_p.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_p",
+          "evidence": [
+            "p",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_79",
+          "line_id": "1p",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_p.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_p",
+          "evidence": [
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_80",
+          "line_id": "1p",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_p_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_p",
+          "evidence": [
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_81",
+          "line_id": "1p",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_p_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_p",
+          "evidence": [
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_82",
+          "line_id": "1p",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_p_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_p",
+          "evidence": [
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_83",
+          "line_id": "1q",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_q.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_q",
+          "evidence": [
+            "1",
+            "q",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_84",
+          "line_id": "1q",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_q.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_q",
+          "evidence": [
+            "1",
+            "q",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_85",
+          "line_id": "1q",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_q_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_q",
+          "evidence": [
+            "1",
+            "q",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_86",
+          "line_id": "1q",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_q_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_q",
+          "evidence": [
+            "1",
+            "q",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_87",
+          "line_id": "1q",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_q_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_q",
+          "evidence": [
+            "1",
+            "q",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_88",
+          "line_id": "1r",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_r.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_r",
+          "evidence": [
+            "1",
+            "r",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_89",
+          "line_id": "1r",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_r.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_r",
+          "evidence": [
+            "1",
+            "r",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_90",
+          "line_id": "1r",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_r_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_r",
+          "evidence": [
+            "1",
+            "r",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_91",
+          "line_id": "1r",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_r_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_r",
+          "evidence": [
+            "1",
+            "r",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_92",
+          "line_id": "1r",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_r_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_r",
+          "evidence": [
+            "1",
+            "r",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_93",
+          "line_id": "1s",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_s.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_s",
+          "evidence": [
+            "1",
+            "s",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_94",
+          "line_id": "1s",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_s.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_s",
+          "evidence": [
+            "1",
+            "s",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_95",
+          "line_id": "1s",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_s_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_s",
+          "evidence": [
+            "1",
+            "s",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_96",
+          "line_id": "1s",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_s_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_s",
+          "evidence": [
+            "1",
+            "s",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_97",
+          "line_id": "1s",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_s_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_s",
+          "evidence": [
+            "1",
+            "s",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_98",
+          "line_id": "1t",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_t.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_t",
+          "evidence": [
+            "1",
+            "t",
+            "Description of property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_99",
+          "line_id": "1t",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_t.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_t",
+          "evidence": [
+            "1",
+            "t",
+            "Sales price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_100",
+          "line_id": "1t",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_t_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_t",
+          "evidence": [
+            "1",
+            "t",
+            "Cost or other basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_101",
+          "line_id": "1t",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_t_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_t",
+          "evidence": [
+            "1",
+            "t",
+            "Loss",
+            "If (c) is more than (b),",
+            "subtract (b) from (c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_102",
+          "line_id": "1t",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_t_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_t",
+          "evidence": [
+            "1",
+            "t",
+            "Gain",
+            "If (b) is more than (c),",
+            "subtract (c) from (b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_103",
+          "line_id": "1u",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_u.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_u",
+          "evidence": [
+            "Description of property",
+            "u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_104",
+          "line_id": "1u",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_u.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_u",
+          "evidence": [
+            "Sales price",
+            "u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_105",
+          "line_id": "1u",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_u_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_u",
+          "evidence": [
+            "Cost or other basis",
+            "u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_106",
+          "line_id": "1u",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_u_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_u",
+          "evidence": [
+            "Loss",
+            "subtract (b) from (c)",
+            "u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_107",
+          "line_id": "1u",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_u_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_u",
+          "evidence": [
+            "Gain",
+            "subtract (c) from (b)",
+            "u"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_108",
+          "line_id": "1v",
+          "label": "Description of property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_v.description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_v",
+          "evidence": [
+            "Description of property",
+            "v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_109",
+          "line_id": "1v",
+          "label": "Sales price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss.property_v.sales_price",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_v",
+          "evidence": [
+            "Sales price",
+            "v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_110",
+          "line_id": "1v",
+          "label": "Cost or other basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_loss_property_v_cost_or_basis",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_v",
+          "evidence": [
+            "Cost or other basis",
+            "v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_111",
+          "line_id": "1v",
+          "label": "Loss. If (c) is more than (b), subtract (b) from (c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_v_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_v",
+          "evidence": [
+            "Loss",
+            "subtract (b) from (c)",
+            "v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_112",
+          "line_id": "1v",
+          "label": "Gain. If (b) is more than (c), subtract (c) from (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_loss_property_v_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "property_v",
+          "evidence": [
+            "Gain",
+            "subtract (c) from (b)",
+            "v"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_113",
+          "line_id": "2",
+          "label": "Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568), Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca_k1_net_capital_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the net loss on line 2, column (d) or the net gain on line 2, column (e)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_114",
+          "line_id": "2",
+          "label": "Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568), Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca_k1_net_capital_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "Enter the net loss on line 2, column (d) or the net gain on line 2, column (e)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_115",
+          "line_id": "3",
+          "label": "Capital gain distributions (federal Form 1099-DIV, box 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "3 Capital gain distributions (federal Form 1099-DIV, box 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_116",
+          "line_id": "4",
+          "label": "Total 2025 gain from all sources. Add column (e) amounts of line 1, line 2, and line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_capital_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "4 Total 2025 gain from all sources. Add column (e) amounts of line 1, line 2, and line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_117",
+          "line_id": "5",
+          "label": "2025 loss. Add column (d) amounts of line 1 and line 2 (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_current_year_capital_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "5 2025 loss. Add column (d) amounts of line 1 and line 2",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_118",
+          "line_id": "6",
+          "label": "California capital loss carryover from 2024, if any. See instructions (subtracted)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ca_capital_loss_carryover_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "6 California capital loss carryover from 2024, if any. See instructions",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_119",
+          "line_id": "7",
+          "label": "Total 2025 loss. Add line 5 and line 6 (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_capital_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "7 Total 2025 loss. Add line 5 and line 6",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_120",
+          "line_id": "8",
+          "label": "Net gain or (loss). Combine line 4 and line 7. If a loss, go to line 9. If a gain, go to line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "8 Net gain or (loss). Combine line 4 and line 7. If a loss, go to line 9. If a gain, go to line 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_121",
+          "line_id": "9",
+          "label": "If line 8 is a loss, enter the smaller of: a the loss on line 8. b $3,000 ($1,500 if married/RDP filing separately). See instructions (subtracted)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_capital_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "9 If line 8 is a loss, enter the smaller of:",
+            "a the loss on line 8.",
+            "b $3,000 ($1,500 if married/RDP filing separately). See instructions",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_122",
+          "line_id": "10",
+          "label": "Enter the gain or (loss) from federal Form 1040 or 1040-SR, line 7a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_or_loss_federal_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "10 Enter the gain or (loss) from federal Form 1040 or 1040-SR, line 7a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_123",
+          "line_id": "11",
+          "label": "Enter the California gain from line 8 or (loss) from line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ca_capital_gain_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "11 Enter the California gain from line 8 or (loss) from line 9",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_124",
+          "line_id": "12a",
+          "label": "If line 10 is more than line 11, enter the difference here and on Sch. CA (540NR), Part II, Section A, line 7a, col. B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_adjustment_subtraction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "12a If line 10 is more than line 11, enter the difference here and on Sch. CA (540NR), Part II, Section A, line 7a, col. B",
+            "12a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ca.source_documents.2025_540nr_d.page_1.field_125",
+          "line_id": "12b",
+          "label": "If line 10 is less than line 11, enter the difference here and on Sch. CA (540NR), Part II, Section A, line 7a, col. C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_adjustment_addition",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "evidence": [
+            "b If line 10 is less than line 11, enter the difference here and on Sch. CA (540NR), Part II, Section A, line 7a, col. C",
+            "12b"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ca.source_documents.2025_540nr_d.page_1.field_113",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_d.page_1.field_113\",\"line_id\":\"2\",\"label\":\"Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568), Loss\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca_k1_net_capital_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568)\",\"Loss\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say to combine the gains and losses from all California Schedules K-1 into one net figure. A net loss goes in column (d); a net gain goes in column (e). Only one column can carry an amount. The artifacts instead ask two independent questions, 'ca_k1_net_capital_loss' and 'ca_k1_net_capital_gain'. A taxpayer can answer both with nonzero amounts. Both would then flow to line 4 and line 5, which contradicts the 'net' instruction. It can also mislead a taxpayer who reports gross K-1 gains and losses. The amounts in columns (d) and (e) should be derived from one signed net K-1 capital gain or loss."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_d.page_1.field_114",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_d.page_1.field_114\",\"line_id\":\"2\",\"label\":\"Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568), Gain\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"ca_k1_net_capital_gain\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Net gain or (loss) shown on California Schedule(s) K-1 (100S, 541, 565, and 568)\",\"Gain\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions say to combine the gains and losses from all California Schedules K-1 into one net figure. A net loss goes in column (d); a net gain goes in column (e). Only one column can carry an amount. The artifacts instead ask two independent questions, 'ca_k1_net_capital_loss' and 'ca_k1_net_capital_gain'. A taxpayer can answer both with nonzero amounts. Both would then flow to line 4 and line 5, which contradicts the 'net' instruction. It can also mislead a taxpayer who reports gross K-1 gains and losses. The amounts in columns (d) and (e) should be derived from one signed net K-1 capital gain or loss."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_d.page_1.field_122",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_d.page_1.field_122\",\"line_id\":\"10\",\"label\":\"Enter the gain or (loss) from federal Form 1040 or 1040-SR, line 7a\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"federal_capital_gain_or_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10 Enter the gain or (loss) from federal Form 1040 or 1040-SR, line 7a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 asks the taxpayer for federal Form 1040 or 1040-SR, line 7a capital gain or (loss) using fact ID 'federal_capital_gain_or_loss', whereas Schedule CA (540NR), Part II, Section A, line 7a, column A asks for the exact same federal line 7a amount using fact ID 'capital_gain_or_loss_federal_amount'. Because Schedule CA (540NR) line 7a copies Schedule D (540NR) lines 12a and 12b into columns B and C and computes column D as (column A - column B + column C), asking under two different fact IDs duplicates the question and allows inconsistent or missing entries that make Schedule CA (540NR) line 7a column D disagree with Schedule D (540NR) line 11, misstating California AGI and tax."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_d.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_d.page_1.field_2\",\"line_id\":null,\"label\":\"SSN or ITIN\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"SSN or ITIN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Schedule D (540NR) header field for SSN or ITIN asks for 'taxpayer_ssn' instead of reusing Form 540NR's taxpayer identifier fact ID 'ca.form540nr.taxpayer.ssn_or_itin'. This causes a Form 540NR filer to be asked for their SSN or ITIN twice."
+    },
+    {
+      "field_id": "ca.source_documents.2025_540nr_d.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr_d.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on return\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_name\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The header field 'Name(s) as shown on return' is mapped as user_entry with semantic_id 'taxpayer_name' and asks fact(context, 'taxpayer_name', ...). Form 540NR already collects the taxpayer's (and spouse's/RDP's) name components and publishes 'ca.form540nr.taxpayer.name'. Asking for 'taxpayer_name' duplicates the name prompt on Form 540NR returns instead of copying the name(s) shown on Form 540NR."
+    }
+  ]
+}
