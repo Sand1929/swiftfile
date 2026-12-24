@@ -360,7 +360,7 @@ def payment_2_pass_through_entity_name(context):
 def payment_2_form_100s(context):
     selected = choice(
         context,
-        "payment_form_type.payment_1",
+        "payment_form_type.payment_2",
         label="Form type for PTE elective tax payment",
         description="Indicate which California return this PTE elective tax payment is for.",
         options={
@@ -383,7 +383,7 @@ def payment_2_form_100s(context):
 def payment_2_form_565(context):
     selected = choice(
         context,
-        "payment_form_type.payment_1",
+        "payment_form_type.payment_2",
         label="Form type for PTE elective tax payment",
         description="Indicate which California return this PTE elective tax payment is for.",
         options={
@@ -406,7 +406,7 @@ def payment_2_form_565(context):
 def payment_2_form_568(context):
     selected = choice(
         context,
-        "payment_form_type.payment_1",
+        "payment_form_type.payment_2",
         label="Form type for PTE elective tax payment",
         description="Indicate which California return this PTE elective tax payment is for.",
         options={

@@ -99,17 +99,32 @@ def schedule_a_filing_decision(context):
             ],
         )
 
-    # Auto-attach Schedule A whenever populated itemized deductions exceed the statutory standard deduction.
-    item_sum = dollars(0)
+    # Auto-attach Schedule A whenever estimated itemized deductions (with OBBBA SALT cap)
+    # exceed the statutory standard deduction.
+    fagi_a = semantic_value(context, "adjusted_gross_income", type="money")
+    if fagi_a is None:
+        fagi_a = fact(context, "federal_adjusted_gross_income", type="money", label="Federal adjusted gross income")
+    salt_re = fact(context, "state_and_local_real_estate_taxes", type="money", label="State and local real estate taxes") or dollars(0)
+    salt_inc = fact(context, "state_and_local_income_taxes_paid", type="money", label="State and local income taxes paid") or dollars(0)
+    salt_sales = fact(context, "actual_general_sales_taxes_paid", type="money", label="State and local general sales taxes") or dollars(0)
+    salt_pers = fact(context, "state_and_local_personal_property_taxes", type="money", label="State and local personal property taxes") or dollars(0)
+    salt_raw = max(dollars(0), salt_re) + max(max(dollars(0), salt_inc), max(dollars(0), salt_sales)) + max(dollars(0), salt_pers)
+    if status == "married_filing_separately":
+        salt_base, salt_phase, salt_floor = dollars(20000), dollars(250000), dollars(5000)
+    else:
+        salt_base, salt_phase, salt_floor = dollars(40000), dollars(500000), dollars(10000)
+    if fagi_a is not None and fagi_a > salt_phase:
+        salt_cap = max(salt_floor, salt_base - round_dollars((fagi_a - salt_phase) * 0.30))
+    else:
+        salt_cap = salt_base
+    item_sum = min(salt_raw, salt_cap)
     for item_amt in (
         fact(context, "home_mortgage_interest_and_points_form_1098", type="money", label="Home mortgage interest and points (Form 1098)"),
         fact(context, "charitable_cash_contributions", type="money", label="Gifts by cash or check"),
         fact(context, "charitable_noncash_contributions", type="money", label="Gifts other than by cash or check"),
-        fact(context, "state_and_local_real_estate_taxes", type="money", label="State and local real estate taxes"),
-        fact(context, "state_and_local_income_taxes_paid", type="money", label="State and local income taxes paid"),
-        fact(context, "actual_general_sales_taxes_paid", type="money", label="State and local general sales taxes"),
         fact(context, "casualty_and_theft_losses", type="money", label="Casualty and theft losses"),
-        fact(context, "investment_interest_expense", type="money", label="Investment interest expense"),
+        fact(context, "investment_interest", type="money", label="Investment interest"),
+        fact(context, "other_itemized_deductions_amount", type="money", label="Other itemized deductions"),
     ):
         if item_amt is not None and item_amt > dollars(0):
             item_sum = item_sum + item_amt

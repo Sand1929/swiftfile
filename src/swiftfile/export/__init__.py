@@ -6,6 +6,7 @@ from swiftfile.export.pdf_filler import (
     export_filing_packet,
     fill_form_pdf,
     format_field_value,
+    is_checkbox_selected,
 )
 from swiftfile.export.portal_guide import (
     PortalFilingGuide,
@@ -26,6 +27,7 @@ __all__ = [
     "export_filing_packet",
     "fill_form_pdf",
     "format_field_value",
+    "is_checkbox_selected",
     "render_portal_guide_html",
     "write_portal_guide_html",
 ]

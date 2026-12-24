@@ -526,13 +526,8 @@ def fuel_cell_line_10_capacity_limit(context):
             if v < ten and int_text == one:
                 int_value = v
     has_half = False
-    for a in range(10):
-        if dec_text == digit(a, 1, 1) and a / ten >= 0.5:
-            has_half = True
-        for b in range(10):
-            pair = digit(a, 1, 1) + digit(b, 1, 1)
-            if dec_text == pair and a / ten >= 0.5:
-                has_half = True
+    if dec_text is not None and len(dec_text) >= 1 and dec_text[0] in ("5", "6", "7", "8", "9"):
+        has_half = True
     kw = int_value
     if has_half:
         kw = int_value + 0.5

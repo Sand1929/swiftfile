@@ -1818,6 +1818,8 @@ def underpayment_penalty(context):
             type="whole_number",
             column="max_days",
         )
+        if max_days_rp1_a is None:
+            max_days_rp1_a = whole_number(76)
         days_rp1_a = fact(
             context,
             "ca.form5805.worksheet_ii.rate_period_1_days.period_1",
@@ -1830,7 +1832,7 @@ def underpayment_penalty(context):
             if days_rp1_a is None
             else min(max(whole_number(0), days_rp1_a), max_days_rp1_a)
         )
-        if used_rp1_a < max_days_rp1_a:
+        if used_rp1_a < max_days_rp1_a or (days_rp1_a is not None and used_rp1_a == max_days_rp1_a):
             rp1_pay_a = fact(
                 context,
                 "ca.form5805.worksheet_ii.rate_period_1_subsequent_payment.period_1",
@@ -1838,7 +1840,11 @@ def underpayment_penalty(context):
                 label="Subsequent payment applied to column (a) underpayment before 6/30/25",
                 description="Amount paid before June 30, 2025 toward the column (a) underpayment (leave blank if paid in full).",
             )
-            paid_rp1_a = rp1_pay_a if rp1_pay_a is not None else l8_a
+            paid_rp1_a = (
+                rp1_pay_a
+                if rp1_pay_a is not None
+                else (l8_a if used_rp1_a < max_days_rp1_a else dollars(0))
+            )
             rem_rp1_a = max(dollars(0), l8_a - paid_rp1_a)
             pen_rp1_a = (
                 l8_a * (used_rp1_a / 365) * 0.08
@@ -1856,6 +1862,8 @@ def underpayment_penalty(context):
                 type="whole_number",
                 column="max_days",
             )
+            if max_days_rp2_a is None:
+                max_days_rp2_a = whole_number(289)
             days_rp2_a = fact(
                 context,
                 "ca.form5805.worksheet_ii.rate_period_2_days.period_1",
@@ -1896,6 +1904,8 @@ def underpayment_penalty(context):
             type="whole_number",
             column="max_days",
         )
+        if max_days_rp1_b is None:
+            max_days_rp1_b = whole_number(15)
         days_rp1_b = fact(
             context,
             "ca.form5805.worksheet_ii.rate_period_1_days.period_2",
@@ -1908,7 +1918,7 @@ def underpayment_penalty(context):
             if days_rp1_b is None
             else min(max(whole_number(0), days_rp1_b), max_days_rp1_b)
         )
-        if used_rp1_b < max_days_rp1_b:
+        if used_rp1_b < max_days_rp1_b or (days_rp1_b is not None and used_rp1_b == max_days_rp1_b):
             rp1_pay_b = fact(
                 context,
                 "ca.form5805.worksheet_ii.rate_period_1_subsequent_payment.period_2",
@@ -1916,7 +1926,11 @@ def underpayment_penalty(context):
                 label="Subsequent payment applied to column (b) underpayment before 6/30/25",
                 description="Amount paid before June 30, 2025 toward the column (b) underpayment (leave blank if paid in full).",
             )
-            paid_rp1_b = rp1_pay_b if rp1_pay_b is not None else l8_b
+            paid_rp1_b = (
+                rp1_pay_b
+                if rp1_pay_b is not None
+                else (l8_b if used_rp1_b < max_days_rp1_b else dollars(0))
+            )
             rem_rp1_b = max(dollars(0), l8_b - paid_rp1_b)
             pen_rp1_b = (
                 l8_b * (used_rp1_b / 365) * 0.08
@@ -1934,6 +1948,8 @@ def underpayment_penalty(context):
                 type="whole_number",
                 column="max_days",
             )
+            if max_days_rp2_b is None:
+                max_days_rp2_b = whole_number(289)
             days_rp2_b = fact(
                 context,
                 "ca.form5805.worksheet_ii.rate_period_2_days.period_2",
@@ -1973,6 +1989,8 @@ def underpayment_penalty(context):
             type="whole_number",
             column="max_days",
         )
+        if max_days_rp2_c is None:
+            max_days_rp2_c = whole_number(212)
         days_rp2_c = fact(
             context,
             "ca.form5805.worksheet_ii.rate_period_2_days.period_3",
@@ -2012,6 +2030,8 @@ def underpayment_penalty(context):
             type="whole_number",
             column="max_days",
         )
+        if max_days_rp2_d is None:
+            max_days_rp2_d = whole_number(90)
         days_rp2_d = fact(
             context,
             "ca.form5805.worksheet_ii.rate_period_2_days.period_4",
@@ -3769,7 +3789,11 @@ def annualized_standard_deduction_col_a(context):
             label="Earned income from federal Form 1040 or 1040-SR Standard Deduction Worksheet for Dependents, line 2",
             description="Enter your earned income from line 2 of the Standard Deduction Worksheet for Dependents in the instructions for federal Form 1040 or 1040-SR.",
         )
-        earned_income_or_0 = earned_income if earned_income is not None else dollars(0)
+        if earned_income is None:
+            wages_dep = fact(context, "wages_salaries_tips", type="money", label="Wages, salaries, tips, etc.")
+            earned_income_or_0 = (wages_dep + dollars(450)) if wages_dep is not None else dollars(0)
+        else:
+            earned_income_or_0 = earned_income
         standard_deduction = min(
             max(earned_income_or_0, dollars(1350)),
             base_standard_deduction,
@@ -4132,47 +4156,53 @@ def annualized_tax_period_1(context):
                 eval_income = line_9
 
             if filing_status in ("single", "married_filing_separately"):
-                b1 = dollars(11079)
-                b2 = dollars(26264)
-                b3 = dollars(41452)
-                b4 = dollars(57542)
-                b5 = dollars(72724)
-                b6 = dollars(371479)
-                b7 = dollars(445771)
-                b8 = dollars(742953)
+                b1, t1 = dollars(11079), cents(11079)
+                b2, t2 = dollars(26264), cents(41449)
+                b3, t3 = dollars(41452), cents(102201)
+                b4, t4 = dollars(57542), cents(198741)
+                b5, t5 = dollars(72724), cents(320197)
+                b6, t6 = dollars(371479), cents(3098619)
+                b7, t7 = dollars(445771), cents(3863827)
+                b8, t8 = dollars(742953), cents(7221984)
             elif filing_status in ("married_filing_jointly", "qualifying_surviving_spouse"):
-                b1 = dollars(22158)
-                b2 = dollars(52528)
-                b3 = dollars(82904)
-                b4 = dollars(115084)
-                b5 = dollars(145448)
-                b6 = dollars(742958)
-                b7 = dollars(891542)
-                b8 = dollars(1485906)
+                b1, t1 = dollars(22158), cents(22158)
+                b2, t2 = dollars(52528), cents(82898)
+                b3, t3 = dollars(82904), cents(204402)
+                b4, t4 = dollars(115084), cents(397482)
+                b5, t5 = dollars(145448), cents(640394)
+                b6, t6 = dollars(742958), cents(6197237)
+                b7, t7 = dollars(891542), cents(7727652)
+                b8, t8 = dollars(1485906), cents(14443965)
             elif filing_status == "head_of_household":
-                b1 = dollars(22173)
-                b2 = dollars(52530)
-                b3 = dollars(67716)
-                b4 = dollars(83805)
-                b5 = dollars(98990)
-                b6 = dollars(505208)
-                b7 = dollars(606251)
-                b8 = dollars(1010417)
+                b1, t1 = dollars(22173), cents(22173)
+                b2, t2 = dollars(52530), cents(82887)
+                b3, t3 = dollars(67716), cents(143631)
+                b4, t4 = dollars(83805), cents(240165)
+                b5, t5 = dollars(98990), cents(361645)
+                b6, t6 = dollars(505208), cents(4139472)
+                b7, t7 = dollars(606251), cents(5180215)
+                b8, t8 = dollars(1010417), cents(9747291)
             else:
                 return no_value(evidence=[line_10_1, line_10_2, line_10_3, line_10_4, col, period])
 
-            raw_tax = (
-                min(eval_income, b1) * 0.01
-                + max(dollars(0), min(eval_income, b2) - b1) * 0.02
-                + max(dollars(0), min(eval_income, b3) - b2) * 0.04
-                + max(dollars(0), min(eval_income, b4) - b3) * 0.06
-                + max(dollars(0), min(eval_income, b5) - b4) * 0.08
-                + max(dollars(0), min(eval_income, b6) - b5) * 0.093
-                + max(dollars(0), min(eval_income, b7) - b6) * 0.103
-                + max(dollars(0), min(eval_income, b8) - b7) * 0.113
-                + max(dollars(0), eval_income - b8) * 0.123
-            )
-            base_tax = round_dollars(raw_tax)
+            if eval_income <= b1:
+                base_tax = round_dollars(round_cents(eval_income * 0.01))
+            elif eval_income <= b2:
+                base_tax = round_dollars(t1 + round_cents((eval_income - b1) * 0.02))
+            elif eval_income <= b3:
+                base_tax = round_dollars(t2 + round_cents((eval_income - b2) * 0.04))
+            elif eval_income <= b4:
+                base_tax = round_dollars(t3 + round_cents((eval_income - b3) * 0.06))
+            elif eval_income <= b5:
+                base_tax = round_dollars(t4 + round_cents((eval_income - b4) * 0.08))
+            elif eval_income <= b6:
+                base_tax = round_dollars(t5 + round_cents((eval_income - b5) * 0.093))
+            elif eval_income <= b7:
+                base_tax = round_dollars(t6 + round_cents((eval_income - b6) * 0.103))
+            elif eval_income <= b8:
+                base_tax = round_dollars(t7 + round_cents((eval_income - b7) * 0.113))
+            else:
+                base_tax = round_dollars(t8 + round_cents((eval_income - b8) * 0.123))
 
         full_year_ftb3803 = semantic_value(
             context, "tax_on_child_investment_income", type="money", blank="zero"
@@ -4326,47 +4356,53 @@ def annualized_tax_period_2(context):
                 eval_income = line_9
 
             if filing_status in ("single", "married_filing_separately"):
-                b1 = dollars(11079)
-                b2 = dollars(26264)
-                b3 = dollars(41452)
-                b4 = dollars(57542)
-                b5 = dollars(72724)
-                b6 = dollars(371479)
-                b7 = dollars(445771)
-                b8 = dollars(742953)
+                b1, t1 = dollars(11079), cents(11079)
+                b2, t2 = dollars(26264), cents(41449)
+                b3, t3 = dollars(41452), cents(102201)
+                b4, t4 = dollars(57542), cents(198741)
+                b5, t5 = dollars(72724), cents(320197)
+                b6, t6 = dollars(371479), cents(3098619)
+                b7, t7 = dollars(445771), cents(3863827)
+                b8, t8 = dollars(742953), cents(7221984)
             elif filing_status in ("married_filing_jointly", "qualifying_surviving_spouse"):
-                b1 = dollars(22158)
-                b2 = dollars(52528)
-                b3 = dollars(82904)
-                b4 = dollars(115084)
-                b5 = dollars(145448)
-                b6 = dollars(742958)
-                b7 = dollars(891542)
-                b8 = dollars(1485906)
+                b1, t1 = dollars(22158), cents(22158)
+                b2, t2 = dollars(52528), cents(82898)
+                b3, t3 = dollars(82904), cents(204402)
+                b4, t4 = dollars(115084), cents(397482)
+                b5, t5 = dollars(145448), cents(640394)
+                b6, t6 = dollars(742958), cents(6197237)
+                b7, t7 = dollars(891542), cents(7727652)
+                b8, t8 = dollars(1485906), cents(14443965)
             elif filing_status == "head_of_household":
-                b1 = dollars(22173)
-                b2 = dollars(52530)
-                b3 = dollars(67716)
-                b4 = dollars(83805)
-                b5 = dollars(98990)
-                b6 = dollars(505208)
-                b7 = dollars(606251)
-                b8 = dollars(1010417)
+                b1, t1 = dollars(22173), cents(22173)
+                b2, t2 = dollars(52530), cents(82887)
+                b3, t3 = dollars(67716), cents(143631)
+                b4, t4 = dollars(83805), cents(240165)
+                b5, t5 = dollars(98990), cents(361645)
+                b6, t6 = dollars(505208), cents(4139472)
+                b7, t7 = dollars(606251), cents(5180215)
+                b8, t8 = dollars(1010417), cents(9747291)
             else:
                 return no_value(evidence=[line_10_1, line_10_2, line_10_3, line_10_4, col, period])
 
-            raw_tax = (
-                min(eval_income, b1) * 0.01
-                + max(dollars(0), min(eval_income, b2) - b1) * 0.02
-                + max(dollars(0), min(eval_income, b3) - b2) * 0.04
-                + max(dollars(0), min(eval_income, b4) - b3) * 0.06
-                + max(dollars(0), min(eval_income, b5) - b4) * 0.08
-                + max(dollars(0), min(eval_income, b6) - b5) * 0.093
-                + max(dollars(0), min(eval_income, b7) - b6) * 0.103
-                + max(dollars(0), min(eval_income, b8) - b7) * 0.113
-                + max(dollars(0), eval_income - b8) * 0.123
-            )
-            base_tax = round_dollars(raw_tax)
+            if eval_income <= b1:
+                base_tax = round_dollars(round_cents(eval_income * 0.01))
+            elif eval_income <= b2:
+                base_tax = round_dollars(t1 + round_cents((eval_income - b1) * 0.02))
+            elif eval_income <= b3:
+                base_tax = round_dollars(t2 + round_cents((eval_income - b2) * 0.04))
+            elif eval_income <= b4:
+                base_tax = round_dollars(t3 + round_cents((eval_income - b3) * 0.06))
+            elif eval_income <= b5:
+                base_tax = round_dollars(t4 + round_cents((eval_income - b4) * 0.08))
+            elif eval_income <= b6:
+                base_tax = round_dollars(t5 + round_cents((eval_income - b5) * 0.093))
+            elif eval_income <= b7:
+                base_tax = round_dollars(t6 + round_cents((eval_income - b6) * 0.103))
+            elif eval_income <= b8:
+                base_tax = round_dollars(t7 + round_cents((eval_income - b7) * 0.113))
+            else:
+                base_tax = round_dollars(t8 + round_cents((eval_income - b8) * 0.123))
 
         full_year_ftb3803 = semantic_value(
             context, "tax_on_child_investment_income", type="money", blank="zero"
@@ -4520,47 +4556,53 @@ def annualized_tax_period_3(context):
                 eval_income = line_9
 
             if filing_status in ("single", "married_filing_separately"):
-                b1 = dollars(11079)
-                b2 = dollars(26264)
-                b3 = dollars(41452)
-                b4 = dollars(57542)
-                b5 = dollars(72724)
-                b6 = dollars(371479)
-                b7 = dollars(445771)
-                b8 = dollars(742953)
+                b1, t1 = dollars(11079), cents(11079)
+                b2, t2 = dollars(26264), cents(41449)
+                b3, t3 = dollars(41452), cents(102201)
+                b4, t4 = dollars(57542), cents(198741)
+                b5, t5 = dollars(72724), cents(320197)
+                b6, t6 = dollars(371479), cents(3098619)
+                b7, t7 = dollars(445771), cents(3863827)
+                b8, t8 = dollars(742953), cents(7221984)
             elif filing_status in ("married_filing_jointly", "qualifying_surviving_spouse"):
-                b1 = dollars(22158)
-                b2 = dollars(52528)
-                b3 = dollars(82904)
-                b4 = dollars(115084)
-                b5 = dollars(145448)
-                b6 = dollars(742958)
-                b7 = dollars(891542)
-                b8 = dollars(1485906)
+                b1, t1 = dollars(22158), cents(22158)
+                b2, t2 = dollars(52528), cents(82898)
+                b3, t3 = dollars(82904), cents(204402)
+                b4, t4 = dollars(115084), cents(397482)
+                b5, t5 = dollars(145448), cents(640394)
+                b6, t6 = dollars(742958), cents(6197237)
+                b7, t7 = dollars(891542), cents(7727652)
+                b8, t8 = dollars(1485906), cents(14443965)
             elif filing_status == "head_of_household":
-                b1 = dollars(22173)
-                b2 = dollars(52530)
-                b3 = dollars(67716)
-                b4 = dollars(83805)
-                b5 = dollars(98990)
-                b6 = dollars(505208)
-                b7 = dollars(606251)
-                b8 = dollars(1010417)
+                b1, t1 = dollars(22173), cents(22173)
+                b2, t2 = dollars(52530), cents(82887)
+                b3, t3 = dollars(67716), cents(143631)
+                b4, t4 = dollars(83805), cents(240165)
+                b5, t5 = dollars(98990), cents(361645)
+                b6, t6 = dollars(505208), cents(4139472)
+                b7, t7 = dollars(606251), cents(5180215)
+                b8, t8 = dollars(1010417), cents(9747291)
             else:
                 return no_value(evidence=[line_10_1, line_10_2, line_10_3, line_10_4, col, period])
 
-            raw_tax = (
-                min(eval_income, b1) * 0.01
-                + max(dollars(0), min(eval_income, b2) - b1) * 0.02
-                + max(dollars(0), min(eval_income, b3) - b2) * 0.04
-                + max(dollars(0), min(eval_income, b4) - b3) * 0.06
-                + max(dollars(0), min(eval_income, b5) - b4) * 0.08
-                + max(dollars(0), min(eval_income, b6) - b5) * 0.093
-                + max(dollars(0), min(eval_income, b7) - b6) * 0.103
-                + max(dollars(0), min(eval_income, b8) - b7) * 0.113
-                + max(dollars(0), eval_income - b8) * 0.123
-            )
-            base_tax = round_dollars(raw_tax)
+            if eval_income <= b1:
+                base_tax = round_dollars(round_cents(eval_income * 0.01))
+            elif eval_income <= b2:
+                base_tax = round_dollars(t1 + round_cents((eval_income - b1) * 0.02))
+            elif eval_income <= b3:
+                base_tax = round_dollars(t2 + round_cents((eval_income - b2) * 0.04))
+            elif eval_income <= b4:
+                base_tax = round_dollars(t3 + round_cents((eval_income - b3) * 0.06))
+            elif eval_income <= b5:
+                base_tax = round_dollars(t4 + round_cents((eval_income - b4) * 0.08))
+            elif eval_income <= b6:
+                base_tax = round_dollars(t5 + round_cents((eval_income - b5) * 0.093))
+            elif eval_income <= b7:
+                base_tax = round_dollars(t6 + round_cents((eval_income - b6) * 0.103))
+            elif eval_income <= b8:
+                base_tax = round_dollars(t7 + round_cents((eval_income - b7) * 0.113))
+            else:
+                base_tax = round_dollars(t8 + round_cents((eval_income - b8) * 0.123))
 
         full_year_ftb3803 = semantic_value(
             context, "tax_on_child_investment_income", type="money", blank="zero"
@@ -4714,47 +4756,53 @@ def annualized_tax_period_4(context):
                 eval_income = line_9
 
             if filing_status in ("single", "married_filing_separately"):
-                b1 = dollars(11079)
-                b2 = dollars(26264)
-                b3 = dollars(41452)
-                b4 = dollars(57542)
-                b5 = dollars(72724)
-                b6 = dollars(371479)
-                b7 = dollars(445771)
-                b8 = dollars(742953)
+                b1, t1 = dollars(11079), cents(11079)
+                b2, t2 = dollars(26264), cents(41449)
+                b3, t3 = dollars(41452), cents(102201)
+                b4, t4 = dollars(57542), cents(198741)
+                b5, t5 = dollars(72724), cents(320197)
+                b6, t6 = dollars(371479), cents(3098619)
+                b7, t7 = dollars(445771), cents(3863827)
+                b8, t8 = dollars(742953), cents(7221984)
             elif filing_status in ("married_filing_jointly", "qualifying_surviving_spouse"):
-                b1 = dollars(22158)
-                b2 = dollars(52528)
-                b3 = dollars(82904)
-                b4 = dollars(115084)
-                b5 = dollars(145448)
-                b6 = dollars(742958)
-                b7 = dollars(891542)
-                b8 = dollars(1485906)
+                b1, t1 = dollars(22158), cents(22158)
+                b2, t2 = dollars(52528), cents(82898)
+                b3, t3 = dollars(82904), cents(204402)
+                b4, t4 = dollars(115084), cents(397482)
+                b5, t5 = dollars(145448), cents(640394)
+                b6, t6 = dollars(742958), cents(6197237)
+                b7, t7 = dollars(891542), cents(7727652)
+                b8, t8 = dollars(1485906), cents(14443965)
             elif filing_status == "head_of_household":
-                b1 = dollars(22173)
-                b2 = dollars(52530)
-                b3 = dollars(67716)
-                b4 = dollars(83805)
-                b5 = dollars(98990)
-                b6 = dollars(505208)
-                b7 = dollars(606251)
-                b8 = dollars(1010417)
+                b1, t1 = dollars(22173), cents(22173)
+                b2, t2 = dollars(52530), cents(82887)
+                b3, t3 = dollars(67716), cents(143631)
+                b4, t4 = dollars(83805), cents(240165)
+                b5, t5 = dollars(98990), cents(361645)
+                b6, t6 = dollars(505208), cents(4139472)
+                b7, t7 = dollars(606251), cents(5180215)
+                b8, t8 = dollars(1010417), cents(9747291)
             else:
                 return no_value(evidence=[line_10_1, line_10_2, line_10_3, line_10_4, col, period])
 
-            raw_tax = (
-                min(eval_income, b1) * 0.01
-                + max(dollars(0), min(eval_income, b2) - b1) * 0.02
-                + max(dollars(0), min(eval_income, b3) - b2) * 0.04
-                + max(dollars(0), min(eval_income, b4) - b3) * 0.06
-                + max(dollars(0), min(eval_income, b5) - b4) * 0.08
-                + max(dollars(0), min(eval_income, b6) - b5) * 0.093
-                + max(dollars(0), min(eval_income, b7) - b6) * 0.103
-                + max(dollars(0), min(eval_income, b8) - b7) * 0.113
-                + max(dollars(0), eval_income - b8) * 0.123
-            )
-            base_tax = round_dollars(raw_tax)
+            if eval_income <= b1:
+                base_tax = round_dollars(round_cents(eval_income * 0.01))
+            elif eval_income <= b2:
+                base_tax = round_dollars(t1 + round_cents((eval_income - b1) * 0.02))
+            elif eval_income <= b3:
+                base_tax = round_dollars(t2 + round_cents((eval_income - b2) * 0.04))
+            elif eval_income <= b4:
+                base_tax = round_dollars(t3 + round_cents((eval_income - b3) * 0.06))
+            elif eval_income <= b5:
+                base_tax = round_dollars(t4 + round_cents((eval_income - b4) * 0.08))
+            elif eval_income <= b6:
+                base_tax = round_dollars(t5 + round_cents((eval_income - b5) * 0.093))
+            elif eval_income <= b7:
+                base_tax = round_dollars(t6 + round_cents((eval_income - b6) * 0.103))
+            elif eval_income <= b8:
+                base_tax = round_dollars(t7 + round_cents((eval_income - b7) * 0.113))
+            else:
+                base_tax = round_dollars(t8 + round_cents((eval_income - b8) * 0.123))
 
         ftb3803_tax = semantic_value(
             context, "tax_on_child_investment_income", type="money", blank="zero"
@@ -5870,11 +5918,18 @@ def annualized_period_credits_col_a(context):
 
     credits = fact(
         context,
-        "annualized_period_credits_col_a",
+        "ca.form5805.annualized.period_credits.col_a",
         type="money",
         label="Special credits for period (a) (1/1/25 to 3/31/25)",
         description="Total special credits you are entitled to because of events during 1/1/25 to 3/31/25 (Form 540, line 47; Form 541, line 23 for 1/1/25 to 2/28/25; Form 540NR filers: refigure Form 540NR, lines 51 through 62, prorating lines 51 through 53 using the ratio from Worksheet I, line N).",
     )
+    if credits is None:
+        credits = fact(
+            context,
+            "annualized_period_credits_col_a",
+            type="money",
+            label="Special credits for period (a) (1/1/25 to 3/31/25)",
+        )
     if credits is None:
         return no_value(
             evidence=[line_13_1, line_13_2, line_13_3, col, period, line_13_instr, line_13_540nr]
@@ -6682,7 +6737,7 @@ def annualized_tax_times_applicable_percentage_period_1(context):
     period = embedded("1/1/25 to 3/31/25")
     if line_14c is None or line_15 is None:
         return no_value(evidence=[source, col, period])
-    return value(line_14c * line_15, evidence=[source, col, period])
+    return value(round_dollars(line_14c * line_15), evidence=[source, col, period])
 
 @field_rule(
     target="ca.source_documents.2025_5805.page_4.field_18",
@@ -6698,7 +6753,7 @@ def annualized_tax_times_applicable_percentage_period_2(context):
     period = embedded("1/1/25 to 5/31/25")
     if line_14c is None or line_15 is None:
         return no_value(evidence=[source, col, period])
-    return value(line_14c * line_15, evidence=[source, col, period])
+    return value(round_dollars(line_14c * line_15), evidence=[source, col, period])
 
 @field_rule(
     target="ca.source_documents.2025_5805.page_4.field_19",
@@ -6714,7 +6769,7 @@ def annualized_tax_times_applicable_percentage_period_3(context):
     period = embedded("1/1/25 to 8/31/25")
     if line_14c is None or line_15 is None:
         return no_value(evidence=[source, col, period])
-    return value(line_14c * line_15, evidence=[source, col, period])
+    return value(round_dollars(line_14c * line_15), evidence=[source, col, period])
 
 @field_rule(
     target="ca.source_documents.2025_5805.page_4.field_20",
@@ -6730,7 +6785,7 @@ def annualized_tax_times_applicable_percentage_period_4(context):
     period = embedded("1/1/25 to 12/31/25")
     if line_14c is None or line_15 is None:
         return no_value(evidence=[source, col, period])
-    return value(line_14c * line_15, evidence=[source, col, period])
+    return value(round_dollars(line_14c * line_15), evidence=[source, col, period])
 
 @field_rule(
     target="ca.source_documents.2025_5805.page_4.field_21",

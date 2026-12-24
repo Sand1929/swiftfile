@@ -68,6 +68,15 @@ def form1116_requirement(context):
     if not on_payee_statements:
         return outcome("required", reason="Not all foreign income and taxes were reported on qualified payee statements.", evidence=[who_files, payee_rule])
 
+    other_reqs = fact(
+        context,
+        "foreign_tax_credit_exception_other_requirements_met",
+        type="boolean",
+        label="Do you meet the other Form 1116 exception requirements?",
+    )
+    if other_reqs is False:
+        return outcome("required", reason="Other Form 1116 exception requirements (holding period, no Form 4563/PR exclusion, non-section 901(j) country) are not met.", evidence=[who_files, payee_rule])
+
     status = choice(context, "filing_status", label="Filing Status: Single", options={
         "head_of_household": "Head of household",
         "married_filing_jointly": "Married filing jointly",

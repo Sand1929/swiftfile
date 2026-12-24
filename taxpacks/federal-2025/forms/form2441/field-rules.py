@@ -1448,22 +1448,27 @@ def qualifying_person_expense_limit_part_iii(context):
     exp3 = field(context, "federal.source_documents.f2441.page_1.field_39", type="money", blank="zero")
     fn1 = field(context, "federal.source_documents.f2441.page_1.field_25", type="text")
     ssn1 = field(context, "federal.source_documents.f2441.page_1.field_27", type="text")
+    ln1 = field(context, "federal.source_documents.f2441.page_1.field_26", type="text")
     fn2 = field(context, "federal.source_documents.f2441.page_1.field_30", type="text")
+    ln2 = field(context, "federal.source_documents.f2441.page_1.field_31", type="text")
     ssn2 = field(context, "federal.source_documents.f2441.page_1.field_32", type="text")
     fn3 = field(context, "federal.source_documents.f2441.page_1.field_35", type="text")
+    ln3 = field(context, "federal.source_documents.f2441.page_1.field_36", type="text")
     ssn3 = field(context, "federal.source_documents.f2441.page_1.field_37", type="text")
     more_than_3 = field(context, "federal.source_documents.f2441.page_1.field_24", type="boolean")
 
     count = 0
-    if exp1 > dollars(0) or fn1 is not None or ssn1 is not None:
+    if exp1 > dollars(0) or (fn1 is not None and fn1 != "") or (ln1 is not None and ln1 != "") or (ssn1 is not None and ssn1 != ""):
         count = count + 1
-    if exp2 > dollars(0) or fn2 is not None or ssn2 is not None:
+    if exp2 > dollars(0) or (fn2 is not None and fn2 != "") or (ln2 is not None and ln2 != "") or (ssn2 is not None and ssn2 != ""):
         count = count + 1
-    if exp3 > dollars(0) or fn3 is not None or ssn3 is not None:
+    if exp3 > dollars(0) or (fn3 is not None and fn3 != "") or (ln3 is not None and ln3 != "") or (ssn3 is not None and ssn3 != ""):
         count = count + 1
     if more_than_3 is True:
         count = count + 2
 
+    if count == 0:
+        return value(dollars(0), evidence=[source])
     if count >= 2:
         return value(dollars(6000), evidence=[source])
     return value(dollars(3000), evidence=[source])

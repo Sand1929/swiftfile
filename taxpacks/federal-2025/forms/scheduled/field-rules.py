@@ -80,12 +80,16 @@ def line_1b_box_a_or_g_proceeds(context):
     st_p = semantic_value(context, 'short_term_total_proceeds_sales_price', type='money')
     st_c = semantic_value(context, 'short_term_total_cost_or_other_basis', type='money')
     st_a = semantic_value(context, 'short_term_total_adjustment_amount', type='money')
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_p = fact(context, 'form8949_box_a_or_g_proceeds', type='money', label='Additional Form 8949 Part I (Box A or G) total proceeds')
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
+        if (box in ('A', 'G') or box is None) and st_p is not None:
+            from_8949 = st_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
-    if box in ('A', 'G') and st_p is not None:
-        return value(st_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 @field_rule(target='federal.source_documents.f1040sd.page_1.field_10', type='money', mode='calculated', provides='short_term_totals_box_a_or_g_cost_basis')
 def line_1b_box_a_or_g_cost_basis(context):
@@ -93,12 +97,16 @@ def line_1b_box_a_or_g_cost_basis(context):
     st_p = semantic_value(context, 'short_term_total_proceeds_sales_price', type='money')
     st_c = semantic_value(context, 'short_term_total_cost_or_other_basis', type='money')
     st_a = semantic_value(context, 'short_term_total_adjustment_amount', type='money')
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_c = fact(context, 'form8949_box_a_or_g_cost_basis', type='money', label='Additional Form 8949 Part I (Box A or G) total cost or other basis')
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
+        if (box in ('A', 'G') or box is None) and st_c is not None:
+            from_8949 = st_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
-    if box in ('A', 'G') and st_c is not None:
-        return value(st_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 @field_rule(target='federal.source_documents.f1040sd.page_1.field_11', type='money', mode='calculated', provides='short_term_totals_box_a_or_g_adjustments')
 def line_1b_box_a_or_g_adjustments(context):
@@ -106,20 +114,25 @@ def line_1b_box_a_or_g_adjustments(context):
     st_p = semantic_value(context, 'short_term_total_proceeds_sales_price', type='money')
     st_c = semantic_value(context, 'short_term_total_cost_or_other_basis', type='money')
     st_a = semantic_value(context, 'short_term_total_adjustment_amount', type='money')
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_a = fact(context, 'form8949_box_a_or_g_adjustments', type='money', label='Additional Form 8949 Part I (Box A or G) total adjustments')
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
+        if (box in ('A', 'G') or box is None) and st_a is not None:
+            from_8949 = st_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, 'short_term_applicable_box', label='Box checked on Form 8949, Part I', options={'A': 'Box A', 'B': 'Box B', 'C': 'Box C', 'G': 'Box G', 'H': 'Box H', 'I': 'Box I'})
-    if box in ('A', 'G') and st_a is not None:
-        return value(st_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 @field_rule(target='federal.source_documents.f1040sd.page_1.field_12', type='money', mode='calculated', provides='short_term_totals_box_a_or_g_gain_or_loss')
 def line_1b_box_a_or_g_gain_or_loss(context):
     proceeds = field(context, 'federal.source_documents.f1040sd.page_1.field_9', type='money')
     cost = field(context, 'federal.source_documents.f1040sd.page_1.field_10', type='money')
+    adj_raw = field(context, 'federal.source_documents.f1040sd.page_1.field_11', type='money')
     adjustments = field(context, 'federal.source_documents.f1040sd.page_1.field_11', type='money', blank='zero')
     evidence = [embedded('combine the result'), instruction('federal.source_documents.i1040sd.section_0055', 'First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).')]
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[embedded('combine the result'), instruction('federal.source_documents.i1040sd.section_0055', 'First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).')])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -131,12 +144,16 @@ def line_2_box_b_or_h_proceeds(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_p = fact(context, "form8949_box_b_or_h_proceeds", type="money", label="Additional Form 8949 Part I (Box B or H) total proceeds")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("B", "H") and st_p is not None:
+            from_8949 = st_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("B", "H") and st_p is not None:
-        return value(st_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_14", type="money", mode="calculated", provides="short_term_totals_box_b_or_h_cost_basis")
@@ -145,12 +162,16 @@ def line_2_box_b_or_h_cost_basis(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_c = fact(context, "form8949_box_b_or_h_cost_basis", type="money", label="Additional Form 8949 Part I (Box B or H) total cost or other basis")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("B", "H") and st_c is not None:
+            from_8949 = st_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("B", "H") and st_c is not None:
-        return value(st_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_15", type="money", mode="calculated", provides="short_term_totals_box_b_or_h_adjustments")
@@ -159,22 +180,27 @@ def line_2_box_b_or_h_adjustments(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_a = fact(context, "form8949_box_b_or_h_adjustments", type="money", label="Additional Form 8949 Part I (Box B or H) total adjustments")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("B", "H") and st_a is not None:
+            from_8949 = st_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("B", "H") and st_a is not None:
-        return value(st_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_16", type="money", mode="calculated", provides="short_term_totals_box_b_or_h_gain_or_loss")
 def line_2_box_b_or_h_gain_or_loss(context):
     proceeds = field(context, "federal.source_documents.f1040sd.page_1.field_13", type="money")
     cost = field(context, "federal.source_documents.f1040sd.page_1.field_14", type="money")
+    adj_raw = field(context, "federal.source_documents.f1040sd.page_1.field_15", type="money")
     adjustments = field(context, "federal.source_documents.f1040sd.page_1.field_15", type="money", blank="zero")
     ev1 = embedded("combine the result")
     ev2 = instruction("federal.source_documents.i1040sd.section_0055", "First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).")
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[ev1, ev2])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -186,12 +212,16 @@ def line_3_box_c_or_i_proceeds(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_p = fact(context, "form8949_box_c_or_i_proceeds", type="money", label="Additional Form 8949 Part I (Box C or I) total proceeds")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("C", "I") and st_p is not None:
+            from_8949 = st_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("C", "I") and st_p is not None:
-        return value(st_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_18", type="money", mode="calculated", provides="short_term_totals_box_c_or_i_cost_basis")
@@ -200,12 +230,16 @@ def line_3_box_c_or_i_cost_basis(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_c = fact(context, "form8949_box_c_or_i_cost_basis", type="money", label="Additional Form 8949 Part I (Box C or I) total cost or other basis")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("C", "I") and st_c is not None:
+            from_8949 = st_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("C", "I") and st_c is not None:
-        return value(st_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_19", type="money", mode="calculated", provides="short_term_totals_box_c_or_i_adjustments")
@@ -214,22 +248,27 @@ def line_3_box_c_or_i_adjustments(context):
     st_p = semantic_value(context, "short_term_total_proceeds_sales_price", type="money")
     st_c = semantic_value(context, "short_term_total_cost_or_other_basis", type="money")
     st_a = semantic_value(context, "short_term_total_adjustment_amount", type="money")
-    if (st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)):
+    direct_a = fact(context, "form8949_box_c_or_i_adjustments", type="money", label="Additional Form 8949 Part I (Box C or I) total adjustments")
+    has_8949 = not ((st_p is None or st_p == dollars(0)) and (st_c is None or st_c == dollars(0)) and (st_a is None or st_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
+        if box in ("C", "I") and st_a is not None:
+            from_8949 = st_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, "short_term_applicable_box", label="Box checked on Form 8949, Part I", options={"A": "Box A", "B": "Box B", "C": "Box C", "G": "Box G", "H": "Box H", "I": "Box I"})
-    if box in ("C", "I") and st_a is not None:
-        return value(st_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_20", type="money", mode="calculated", provides="short_term_totals_box_c_or_i_gain_or_loss")
 def line_3_box_c_or_i_gain_or_loss(context):
     proceeds = field(context, "federal.source_documents.f1040sd.page_1.field_17", type="money")
     cost = field(context, "federal.source_documents.f1040sd.page_1.field_18", type="money")
+    adj_raw = field(context, "federal.source_documents.f1040sd.page_1.field_19", type="money")
     adjustments = field(context, "federal.source_documents.f1040sd.page_1.field_19", type="money", blank="zero")
     ev1 = embedded("combine the result")
     ev2 = instruction("federal.source_documents.i1040sd.section_0055", "First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).")
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[ev1, ev2])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -349,12 +388,16 @@ def line_8b_box_d_or_j_proceeds(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_p = fact(context, "form8949_box_d_or_j_proceeds", type="money", label="Additional Form 8949 Part II (Box D or J) total proceeds")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if (box in ("D", "J") or box is None) and lt_p is not None:
+            from_8949 = lt_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("D", "J") and lt_p is not None:
-        return value(lt_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_30", type="money", mode="calculated", provides="long_term_totals_box_d_or_j_cost_basis")
@@ -363,12 +406,16 @@ def line_8b_box_d_or_j_cost_basis(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_c = fact(context, "form8949_box_d_or_j_cost_basis", type="money", label="Additional Form 8949 Part II (Box D or J) total cost or other basis")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if (box in ("D", "J") or box is None) and lt_c is not None:
+            from_8949 = lt_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("D", "J") and lt_c is not None:
-        return value(lt_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_31", type="money", mode="calculated", provides="long_term_totals_box_d_or_j_adjustments")
@@ -377,22 +424,27 @@ def line_8b_box_d_or_j_adjustments(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_a = fact(context, "form8949_box_d_or_j_adjustments", type="money", label="Additional Form 8949 Part II (Box D or J) total adjustments")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if (box in ("D", "J") or box is None) and lt_a is not None:
+            from_8949 = lt_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("D", "J") and lt_a is not None:
-        return value(lt_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_32", type="money", mode="calculated", provides="long_term_totals_box_d_or_j_gain_or_loss")
 def line_8b_box_d_or_j_gain_or_loss(context):
     proceeds = field(context, "federal.source_documents.f1040sd.page_1.field_29", type="money")
     cost = field(context, "federal.source_documents.f1040sd.page_1.field_30", type="money")
+    adj_raw = field(context, "federal.source_documents.f1040sd.page_1.field_31", type="money")
     adjustments = field(context, "federal.source_documents.f1040sd.page_1.field_31", type="money", blank="zero")
     ev1 = embedded("with Box D or Box J checked")
     ev2 = instruction("federal.source_documents.i1040sd.section_0055", "First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).")
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[ev1, ev2])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -404,12 +456,16 @@ def line_9_box_e_or_k_proceeds(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_p = fact(context, "form8949_box_e_or_k_proceeds", type="money", label="Additional Form 8949 Part II (Box E or K) total proceeds")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("E", "K") and lt_p is not None:
+            from_8949 = lt_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("E", "K") and lt_p is not None:
-        return value(lt_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_34", type="money", mode="calculated", provides="long_term_totals_box_e_or_k_cost_basis")
@@ -418,12 +474,16 @@ def line_9_box_e_or_k_cost_basis(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_c = fact(context, "form8949_box_e_or_k_cost_basis", type="money", label="Additional Form 8949 Part II (Box E or K) total cost or other basis")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("E", "K") and lt_c is not None:
+            from_8949 = lt_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("E", "K") and lt_c is not None:
-        return value(lt_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_35", type="money", mode="calculated", provides="long_term_totals_box_e_or_k_adjustments")
@@ -432,22 +492,27 @@ def line_9_box_e_or_k_adjustments(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_a = fact(context, "form8949_box_e_or_k_adjustments", type="money", label="Additional Form 8949 Part II (Box E or K) total adjustments")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("E", "K") and lt_a is not None:
+            from_8949 = lt_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("E", "K") and lt_a is not None:
-        return value(lt_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_36", type="money", mode="calculated", provides="long_term_totals_box_e_or_k_gain_or_loss")
 def line_9_box_e_or_k_gain_or_loss(context):
     proceeds = field(context, "federal.source_documents.f1040sd.page_1.field_33", type="money")
     cost = field(context, "federal.source_documents.f1040sd.page_1.field_34", type="money")
+    adj_raw = field(context, "federal.source_documents.f1040sd.page_1.field_35", type="money")
     adjustments = field(context, "federal.source_documents.f1040sd.page_1.field_35", type="money", blank="zero")
     ev1 = embedded("with Box E or Box K checked")
     ev2 = instruction("federal.source_documents.i1040sd.section_0055", "First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).")
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[ev1, ev2])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -459,12 +524,16 @@ def line_10_box_f_or_l_proceeds(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_p = fact(context, "form8949_box_f_or_l_proceeds", type="money", label="Additional Form 8949 Part II (Box F or L) total proceeds")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("F", "L") and lt_p is not None:
+            from_8949 = lt_p
+    if from_8949 is None and direct_p is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("F", "L") and lt_p is not None:
-        return value(lt_p, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_p if direct_p is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_38", type="money", mode="calculated", provides="long_term_totals_box_f_or_l_cost_basis")
@@ -473,12 +542,16 @@ def line_10_box_f_or_l_cost_basis(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_c = fact(context, "form8949_box_f_or_l_cost_basis", type="money", label="Additional Form 8949 Part II (Box F or L) total cost or other basis")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("F", "L") and lt_c is not None:
+            from_8949 = lt_c
+    if from_8949 is None and direct_c is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("F", "L") and lt_c is not None:
-        return value(lt_c, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_c if direct_c is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_39", type="money", mode="calculated", provides="long_term_totals_box_f_or_l_adjustments")
@@ -487,22 +560,27 @@ def line_10_box_f_or_l_adjustments(context):
     lt_p = semantic_value(context, "long_term_total_proceeds_sales_price", type="money")
     lt_c = semantic_value(context, "long_term_total_cost_or_other_basis", type="money")
     lt_a = semantic_value(context, "long_term_total_adjustment_amount", type="money")
-    if (lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)):
+    direct_a = fact(context, "form8949_box_f_or_l_adjustments", type="money", label="Additional Form 8949 Part II (Box F or L) total adjustments")
+    has_8949 = not ((lt_p is None or lt_p == dollars(0)) and (lt_c is None or lt_c == dollars(0)) and (lt_a is None or lt_a == dollars(0)))
+    from_8949 = None
+    if has_8949:
+        box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
+        if box in ("F", "L") and lt_a is not None:
+            from_8949 = lt_a
+    if from_8949 is None and direct_a is None:
         return no_value(evidence=[ev])
-    box = choice(context, "long_term_applicable_box", label="Box checked on Form 8949, Part II", options={"D": "Box D", "E": "Box E", "F": "Box F", "J": "Box J", "K": "Box K", "L": "Box L"})
-    if box in ("F", "L") and lt_a is not None:
-        return value(lt_a, evidence=[ev])
-    return no_value(evidence=[ev])
+    return value((from_8949 if from_8949 is not None else dollars(0)) + (direct_a if direct_a is not None else dollars(0)), evidence=[ev])
 
 
 @field_rule(target="federal.source_documents.f1040sd.page_1.field_40", type="money", mode="calculated", provides="long_term_totals_box_f_or_l_gain_or_loss")
 def line_10_box_f_or_l_gain_or_loss(context):
     proceeds = field(context, "federal.source_documents.f1040sd.page_1.field_37", type="money")
     cost = field(context, "federal.source_documents.f1040sd.page_1.field_38", type="money")
+    adj_raw = field(context, "federal.source_documents.f1040sd.page_1.field_39", type="money")
     adjustments = field(context, "federal.source_documents.f1040sd.page_1.field_39", type="money", blank="zero")
     ev1 = embedded("with Box F or Box L checked")
     ev2 = instruction("federal.source_documents.i1040sd.section_0055", "First,\nsubtract the cost or other basis in column\n(e) from the proceeds (sales price) in\ncolumn (d). Then combine the result with\nany adjustments in column (g).")
-    if proceeds is None and cost is None:
+    if proceeds is None and cost is None and adj_raw is None:
         return no_value(evidence=[ev1, ev2])
     p = proceeds if proceeds is not None else dollars(0)
     c = cost if cost is not None else dollars(0)
@@ -673,7 +751,7 @@ def line_18_rate_gain_28_percent(context):
     )
     if amount is None:
         return no_value(evidence=[gate, label_text])
-    return value(amount, evidence=[gate, label_text])
+    return value(max(dollars(0), amount), evidence=[gate, label_text])
 
 
 @field_rule(
@@ -699,7 +777,7 @@ def line_19_unrecaptured_section_1250_gain(context):
     )
     if amount is None:
         return no_value(evidence=[gate, label_text])
-    return value(amount, evidence=[gate, label_text])
+    return value(max(dollars(0), amount), evidence=[gate, label_text])
 
 @field_rule(
     target="federal.source_documents.f1040sd.page_2.field_6",
@@ -718,6 +796,8 @@ def line_20_qdcgt_worksheet_yes(context):
     if line_18 != dollars(0) or line_19 != dollars(0):
         return value(boolean(False), evidence=[question, yes_text])
     filing_4952 = fact(context, "filing_form_4952", type="boolean", label="Are you filing Form 4952?")
+    if filing_4952 is None:
+        filing_4952 = fact(context, "form_4952_line_4g_amount_indicator", type="boolean", label="Is there an amount on Form 4952, line 4g?")
     return value(boolean(not filing_4952), evidence=[question, yes_text])
 
 
@@ -738,6 +818,8 @@ def line_20_qdcgt_worksheet_no(context):
     if line_18 != dollars(0) or line_19 != dollars(0):
         return value(boolean(True), evidence=[question, no_text])
     filing_4952 = fact(context, "filing_form_4952", type="boolean", label="Are you filing Form 4952?")
+    if filing_4952 is None:
+        filing_4952 = fact(context, "form_4952_line_4g_amount_indicator", type="boolean", label="Is there an amount on Form 4952, line 4g?")
     return value(boolean(bool(filing_4952)), evidence=[question, no_text])
 
 

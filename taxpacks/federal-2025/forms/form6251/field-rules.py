@@ -95,7 +95,89 @@ def amt_line_2a_taxes(context):
         return value(dollars(0), evidence=[ev1, ev2])
     line_12e = semantic_value(context, "standard_deduction_or_itemized_deductions", type="money")
     itemized = semantic_value(context, "total_itemized_deductions", type="money")
-    if itemized is not None and line_12e is not None and itemized == line_12e:
+    status_2a = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+            "qualifying_surviving_spouse": "Qualifying surviving spouse",
+        },
+    )
+    if status_2a == "married_filing_jointly" or status_2a == "qualifying_surviving_spouse":
+        basic_std = dollars(31500)
+        add_per_box = dollars(1600)
+    elif status_2a == "head_of_household":
+        basic_std = dollars(23625)
+        add_per_box = dollars(2000)
+    else:
+        basic_std = dollars(15750)
+        add_per_box = dollars(1600) if status_2a == "married_filing_separately" else dollars(2000)
+    tp_65_2a = bool(fact(context, "taxpayer_born_before_january_2_1961_indicator", type="boolean", label="You: Were born before January 2, 1961")) or bool(fact(context, "taxpayer_born_before_cutoff", type="boolean", label="You: Were born before January 2, 1961"))
+    tp_bl_2a = bool(fact(context, "taxpayer_is_blind", type="boolean", label="You: Are blind"))
+    sp_65_2a = False
+    sp_bl_2a = False
+    if status_2a == "married_filing_jointly":
+        sp_65_2a = bool(fact(context, "spouse_born_before_january_2_1961_indicator", type="boolean", label="Spouse: Was born before January 2, 1961")) or bool(fact(context, "spouse_born_before_cutoff", type="boolean", label="Spouse: Was born before January 2, 1961"))
+        sp_bl_2a = bool(fact(context, "spouse_is_blind", type="boolean", label="Spouse: Is blind"))
+    elif status_2a == "married_filing_separately":
+        mfs_sp_ok = bool(fact(context, "mfs_spouse_no_income_not_filing_not_dependent", type="boolean", label="MFS: spouse had no gross income, isn't filing a return, and can't be claimed as a dependent"))
+        if mfs_sp_ok:
+            sp_65_2a = bool(fact(context, "spouse_born_before_january_2_1961_indicator", type="boolean", label="Spouse: Was born before January 2, 1961")) or bool(fact(context, "spouse_born_before_cutoff", type="boolean", label="Spouse: Was born before January 2, 1961"))
+            sp_bl_2a = bool(fact(context, "spouse_is_blind", type="boolean", label="Spouse: Is blind"))
+    boxes_2a = (1 if tp_65_2a else 0) + (1 if tp_bl_2a else 0) + (1 if sp_65_2a else 0) + (1 if sp_bl_2a else 0)
+    is_dep_2a = bool(fact(context, "taxpayer_can_be_claimed_as_dependent", type="boolean", label="Someone can claim: You as a dependent")) or (
+        status_2a == "married_filing_jointly" and bool(fact(context, "spouse_can_be_claimed_as_dependent", type="boolean", label="Someone can claim: Your spouse as a dependent"))
+    )
+    if is_dep_2a:
+        wages_2a = semantic_value(context, "total_earned_income", type="money")
+        if wages_2a is None:
+            wages_2a = fact(context, "wages_salaries_tips", type="money", label="Total amount from Form(s) W-2, box 1") or dollars(0)
+        sch1_3_2a = semantic_value(context, "net_profit_or_loss", type="money", blank="zero")
+        sch1_6_2a = semantic_value(context, "net_farm_profit_or_loss", type="money", blank="zero")
+        sch1_15_2a = semantic_value(context, "deductible_part_of_self_employment_tax", type="money", blank="zero")
+        earned_2a = max(dollars(0), wages_2a + sch1_3_2a + sch1_6_2a - sch1_15_2a)
+        actual_std = min(basic_std, max(dollars(1350), earned_2a + dollars(450))) + add_per_box * boxes_2a
+    else:
+        actual_std = basic_std + add_per_box * boxes_2a
+    dis_2a = fact(context, "form_4684_net_qualified_disaster_loss_standard_deduction_addition", type="money", label="Net qualified disaster loss from Form 4684 added to standard deduction (if not itemizing)")
+    if dis_2a is not None and dis_2a > dollars(0):
+        actual_std = actual_std + dis_2a
+    elect_item = fact(
+        context,
+        "elect_to_itemize_less_than_standard_deduction",
+        type="boolean",
+        label="If you elect to itemize deductions even though they are less than your standard deduction, check this box",
+    )
+    dual_status_2a = bool(
+        fact(
+            context,
+            "dual_status_alien_indicator",
+            type="boolean",
+            label="You are a dual-status alien",
+        )
+    )
+    spouse_item_mfs = (
+        status_2a == "married_filing_separately"
+        and bool(
+            fact(
+                context,
+                "spouse_itemizes_on_separate_return",
+                type="boolean",
+                label="Spouse itemizes on a separate return or you were a dual-status alien",
+            )
+        )
+    )
+    is_itemizing = (
+        itemized is not None
+        and line_12e is not None
+        and itemized == line_12e
+        and (itemized > actual_std or bool(elect_item) or spouse_item_mfs or dual_status_2a)
+    )
+    if is_itemizing:
         sched_a_7 = semantic_value(context, "total_taxes_paid", type="money", blank="zero")
         gst_tax = dollars(0)
         if sched_a_7 > dollars(0):
@@ -109,6 +191,8 @@ def amt_line_2a_taxes(context):
                 or dollars(0)
             )
         return value(max(dollars(0), sched_a_7 - gst_tax), evidence=[ev1])
+    if dis_2a is not None and dis_2a > dollars(0):
+        return value(dollars(0), evidence=[ev1, ev2])
     if line_12e is None:
         return no_value(evidence=[ev1, ev2])
     return value(line_12e, evidence=[ev1, ev2])
@@ -496,9 +580,16 @@ def amti_line_2t(context):
 @field_rule(
     target="federal.source_documents.f6251.page_1.field_25",
     type="money",
-    mode="user_entry",
+    mode="calculated",
 )
 def amti_line_3_other_adjustments(context):
+    ev = [
+        embedded("Other adjustments, including income-based related adjustments"),
+        instruction(
+            "federal.source_documents.i6251.section_0035",
+            "Enter on line 3 the total of any other adjustments that apply to\nyou, including the following.",
+        ),
+    ]
     val = fact(
         context,
         "other_amt_adjustments",
@@ -506,16 +597,29 @@ def amti_line_3_other_adjustments(context):
         label="Other adjustments, including income-based related adjustments",
         description="Total of your other AMT adjustments. Examples are pre-1987 depreciation, pollution control facilities, tax shelter farm activities, the business interest limitation, mortgage interest, and the net qualified disaster loss standard deduction. Also include related adjustments. Enter a negative amount if the adjustment reduces AMT income.",
     )
-    return value(
-        val,
-        evidence=[
-            embedded("Other adjustments, including income-based related adjustments"),
-            instruction(
-                "federal.source_documents.i6251.section_0035",
-                "Enter on line 3 the total of any other adjustments that apply to\nyou, including the following.",
-            ),
-        ],
+    dis_3 = fact(
+        context,
+        "form_4684_net_qualified_disaster_loss_standard_deduction_addition",
+        type="money",
+        label="Net qualified disaster loss from Form 4684 added to standard deduction (if not itemizing)",
     )
+    disaster_std_addback = dollars(0)
+    if dis_3 is not None and dis_3 > dollars(0):
+        line_2a = field(context, "federal.source_documents.f6251.page_1.field_5", type="money")
+        line_12e_3 = semantic_value(context, "standard_deduction_or_itemized_deductions", type="money")
+        itemized_3 = semantic_value(context, "total_itemized_deductions", type="money")
+        # Non-itemizer with Form 4684 disaster loss: Line 2a entered $0, so add back the
+        # pre-disaster standard deduction (Form 1040 line 12e minus disaster loss) on Line 3.
+        if (
+            line_2a == dollars(0)
+            and line_12e_3 is not None
+            and (itemized_3 is None or itemized_3 != line_12e_3)
+        ):
+            disaster_std_addback = max(dollars(0), line_12e_3 - dis_3)
+    if disaster_std_addback > dollars(0):
+        total_3 = (val if val is not None else dollars(0)) + disaster_std_addback
+        return value(total_3, evidence=ev)
+    return value(val, evidence=ev)
 
 
 @field_rule(
@@ -642,6 +746,8 @@ def amt_exemption_amount(context):
         type="money",
         column="exemption_amount",
     )
+    if max_line_4 is None or exemption_base is None:
+        return no_value(evidence=[embedded("5 Exemption.")])
 
     line_4 = field(
         context,
@@ -664,7 +770,7 @@ def amt_exemption_amount(context):
     )
 
     line_4_ws = max(dollars(0), line_4 - max_line_4)
-    line_5_ws = round_dollars(line_4_ws * 0.25)
+    line_5_ws = round_cents(line_4_ws * 0.25)
     line_6_ws = max(dollars(0), exemption_base - line_5_ws)
 
     return value(line_6_ws, evidence=[ws_evidence])
@@ -831,7 +937,7 @@ def amt_line_7_tax_before_ftc(context):
         else:
             ws_5 = round_cents(line_2c * 0.28) - subtract_amt
         return value(
-            ws_4 - ws_5,
+            max(dollars(0), ws_4 - ws_5),
             evidence=[form_cite_a, form_cite_b, ws_line2c, line4_cite, ws_line6],
         )
 
@@ -910,7 +1016,7 @@ def amt_line_9_tentative_minimum_tax(context):
     ev = embedded("Tentative minimum tax. Subtract line 8 from line 7")
     line_7 = field(context, "federal.source_documents.f6251.page_1.field_29", type="money", blank="zero")
     line_8 = field(context, "federal.source_documents.f6251.page_1.field_30", type="money", blank="zero")
-    return value(line_7 - line_8, evidence=[ev])
+    return value(max(dollars(0), line_7 - line_8), evidence=[ev])
 
 
 @field_rule(
@@ -1678,8 +1784,9 @@ def amt_line_20_regular_zero_rate_income(context):
             rem = excess - (l9 - l9b)
             l6b = max(dollars(0), l6 - rem)
             l10 = l6b + l9b
+            orig_rate_28 = rate_28
             rate_28 = max(dollars(0), rate_28 - excess)
-            sec_1250 = max(dollars(0), sec_1250 - max(dollars(0), excess - rate_28))
+            sec_1250 = max(dollars(0), sec_1250 - max(dollars(0), excess - orig_rate_28))
             l9 = l9b
         l12 = min(l9, rate_28 + sec_1250)
         l13 = l10 - l12
@@ -1993,7 +2100,7 @@ def amti_line_31(context):
         blank="zero",
     )
     ev = embedded("Multiply line 30 by 15% (0.15)")
-    return value(round_dollars(line_30 * 0.15), evidence=[ev])
+    return value(round_cents(line_30 * 0.15), evidence=[ev])
 
 
 @field_rule(
@@ -2048,7 +2155,7 @@ def amti_line_34(context):
     if line_32 == line_12:
         return no_value(evidence=[ev])
     line_33 = field(context, "federal.source_documents.f6251.page_2.field_22", type="money", blank="zero")
-    return value(round_dollars(line_33 * 0.20), evidence=[ev])
+    return value(round_cents(line_33 * 0.20), evidence=[ev])
 
 
 @field_rule(
@@ -2099,7 +2206,7 @@ def amti_line_37(context):
     if line_32 == line_12 or line_14 is None or line_14 <= dollars(0):
         return no_value(evidence=[ev])
     line_36 = field(context, "federal.source_documents.f6251.page_2.field_25", type="money", blank="zero")
-    return value(round_dollars(line_36 * 0.25), evidence=[ev])
+    return value(round_cents(line_36 * 0.25), evidence=[ev])
 
 
 @field_rule(
@@ -2173,14 +2280,14 @@ def amti_line_39(context):
 
     if status == "married_filing_separately":
         if line_12 <= dollars(119550):
-            res = round_dollars(line_12 * 0.26)
+            res = round_cents(line_12 * 0.26)
         else:
-            res = round_dollars(line_12 * 0.28) - dollars(2391)
+            res = round_cents(line_12 * 0.28) - dollars(2391)
     else:
         if line_12 <= dollars(239100):
-            res = round_dollars(line_12 * 0.26)
+            res = round_cents(line_12 * 0.26)
         else:
-            res = round_dollars(line_12 * 0.28) - dollars(4782)
+            res = round_cents(line_12 * 0.28) - dollars(4782)
 
     return value(res, evidence=[ev1, ev2])
 

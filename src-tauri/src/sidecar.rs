@@ -100,7 +100,7 @@ impl SidecarManager {
         let python = self.resolve_dev_python();
         let src_dir = self.repo_root.join("src");
         let mut cmd = Command::new(python);
-        cmd.args(["-m", "swiftfile.rpc.server"]);
+        cmd.args(["-m", "swiftfile.rpc"]);
         cmd.env("PYTHONPATH", src_dir);
         cmd
     }

@@ -75,7 +75,23 @@ def form_8995a_qbi_deduction_requirement(context):
     reit_ptp_cf = (fact(context, "prior_year_qualified_reit_dividends_and_ptp_loss_carryforward", type="money",
                        label="Qualified REIT dividends and qualified PTP (loss) carryforward from the prior year") or dollars(0))
 
-    has_items = qbi_a != dollars(0) or qbi_b != dollars(0) or qbi_c != dollars(0) or reit_ptp != dollars(0) or reit_ptp_cf > dollars(0)
+    qbi_loss_cf = (
+        fact(
+            context,
+            "prior_year_qualified_business_net_loss_carryforward",
+            type="money",
+            label="Qualified business net (loss) carryforward from the prior year",
+        )
+        or dollars(0)
+    )
+    has_items = (
+        qbi_a != dollars(0)
+        or qbi_b != dollars(0)
+        or qbi_c != dollars(0)
+        or reit_ptp != dollars(0)
+        or reit_ptp_cf != dollars(0)
+        or qbi_loss_cf != dollars(0)
+    )
 
     if has_items:
         return outcome(

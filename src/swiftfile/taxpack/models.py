@@ -286,6 +286,49 @@ class TaxPackLockfile(TaxPackModel):
     packs: dict[str, TaxPackLockEntry]
 
 
+InterviewTier = Literal["core", "common", "rare"]
+InterviewControl = Literal[
+    "yes_no_pills", "radio_pills", "money", "text", "select", "checkbox"
+]
+
+
+class InterviewDependsOn(TaxPackModel):
+    input_id: str = Field(min_length=1)
+    equals: bool | str
+
+
+class InterviewTopic(TaxPackModel):
+    id: str = Field(min_length=1)
+    title: str = Field(min_length=1)
+    description: str = ""
+    tier: InterviewTier = "common"
+    form_ids: tuple[str, ...] = ()
+
+
+class InterviewFieldEntry(TaxPackModel):
+    question: str = Field(min_length=1)
+    help_text: str | None = None
+    where_to_find: str | None = None
+    tier: InterviewTier = "rare"
+    topic_id: str = "rare"
+    control: InterviewControl = "text"
+    option_labels: dict[str, str] = Field(default_factory=dict)
+    depends_on: InterviewDependsOn | None = None
+    requires_refund: bool = False
+    requires_dependents: bool = False
+
+
+class InterviewArtifact(TaxPackModel):
+    schema_version: Literal[1] = 1
+    jurisdiction: str
+    tax_year: int
+    topics: tuple[InterviewTopic, ...] = ()
+    fields: dict[str, InterviewFieldEntry] = Field(default_factory=dict)
+
+    def topics_by_id(self) -> dict[str, InterviewTopic]:
+        return {topic.id: topic for topic in self.topics}
+
+
 @dataclass(frozen=True)
 class LoadedForm:
     manifest: FormPackManifest
@@ -314,6 +357,9 @@ class LoadedTaxPack:
     package: PackageArtifact
     registry: RegistryArtifact
     forms: dict[str, LoadedForm]
+    interview: InterviewArtifact | None = None
+    intake_rules_source: str | None = None
+    intake_rules_path: Path | None = None
 
     @property
     def jurisdiction(self) -> str:

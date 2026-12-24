@@ -112,7 +112,7 @@ def gross_income_limit_f8829(context):
                 description="Losses shown on Form 8949 (included in Schedule D) or Form 4797 that are allocable to the trade or business in which you use your home but not allocable to the use of the home.")
     if loss is None:
         loss = dollars(0)
-    if all_from_home:
+    if all_from_home is not False:
         src = instruction("federal.source_documents.i8829.section_0014",
                           "If all the gross income from your trade or business is from the\nbusiness use of your home, enter on line 8 the amount from\nSchedule(s) C, line 29, plus any gain derived from the business\nuse of your home")
         line_29 = semantic_value(context, "tentative_profit_or_loss", type="money")
@@ -123,7 +123,7 @@ def gross_income_limit_f8829(context):
                     description="Gain derived from the business use of your home shown on Form 8949 (included on Schedule D) or Form 4797.")
         if gain is None:
             gain = dollars(0)
-        return value(line_29 + gain - loss, evidence=[src, embedded("minus any loss from the trade or business not derived from the business use of your home. See instructions.")])
+        return value(line_29 + gain - abs(loss), evidence=[src, embedded("minus any loss from the trade or business not derived from the business use of your home. See instructions.")])
     src = instruction("federal.source_documents.i8829.section_0014",
                       "After\ndetermining the part of your gross income from the business use\nof your home, subtract from that amount the total expenses\nshown on Schedule C, line 28")
     gross_home = fact(context, "gross_income_from_business_use_of_home", type="money",
@@ -132,7 +132,7 @@ def gross_income_limit_f8829(context):
     if gross_home is None:
         return no_value(evidence=[src])
     line_28 = semantic_value(context, "total_expenses_before_home_business_use", type="money", blank="zero")
-    return value(gross_home - line_28 - loss, evidence=[src])
+    return value(gross_home - line_28 - abs(loss), evidence=[src])
 
 @field_rule(target="federal.source_documents.f8829.page_1.field_11", type="money", mode="user_entry")
 def casualty_losses_direct_f8829(context):
@@ -204,7 +204,7 @@ def real_estate_taxes_direct_f8829(context):
     line_7 = field(context, "federal.source_documents.f8829.page_1.field_9", type="rate")
     if line_7 is None:
         return no_value(evidence=ev)
-    ws_6 = home_tax * line_7
+    ws_6 = round_cents(home_tax * line_7)
     ws_7a = ws_5 - ws_6
     if ws_7a >= cap_amt:
         ws_8 = floor_amt
@@ -271,7 +271,7 @@ def indirect_expenses_lines_9_10_11_business_portion_f8829(context):
     ev = embedded("Multiply line 12, column (b), by line 7 .")
     if line_7 is None or line_12b is None:
         return no_value(evidence=[ev])
-    return value(line_12b * line_7, evidence=[ev])
+    return value(round_cents(line_12b * line_7), evidence=[ev])
 
 @field_rule(target="federal.source_documents.f8829.page_1.field_20", type="money", mode="calculated", provides="total_direct_and_indirect_mortgage_taxes_casualty")
 def total_direct_and_indirect_mortgage_taxes_casualty_f8829(context):
@@ -317,7 +317,7 @@ def excess_real_estate_taxes_direct_f8829(context):
     line_7 = field(context, "federal.source_documents.f8829.page_1.field_9", type="rate")
     if line_7 is None:
         return no_value(evidence=ev)
-    ws_6 = home_tax * line_7
+    ws_6 = round_cents(home_tax * line_7)
     return value(max(dollars(0), ws_6 - line_11a), evidence=ev)
 
 @field_rule(target="federal.source_documents.f8829.page_1.field_25", type="money", mode="calculated", provides="excess_real_estate_taxes_indirect")
@@ -415,7 +415,7 @@ def indirect_expenses_lines_16_22_business_portion_f8829(context):
     ev = embedded("Multiply line 23, column (b), by line 7")
     if line_7 is None or line_23b is None:
         return no_value(evidence=[ev])
-    return value(line_23b * line_7, evidence=[ev])
+    return value(round_cents(line_23b * line_7), evidence=[ev])
 
 @field_rule(target="federal.source_documents.f8829.page_1.field_39", type="money", mode="user_entry")
 def prior_year_operating_expenses_carryover_f8829(context):
@@ -500,7 +500,7 @@ def casualty_loss_portion_f8829(context):
     line_31 = field(context, "federal.source_documents.f8829.page_1.field_45", type="money", blank="zero")
     line_33 = field(context, "federal.source_documents.f8829.page_1.field_47", type="money", blank="zero")
     ev = embedded("35 Casualty loss portion, if any, from lines 14 and 33. Carry amount to Form 4684. See instructions")
-    indirect_casualty = line_9b * line_7 if line_7 is not None else dollars(0)
+    indirect_casualty = round_cents(line_9b * line_7) if line_7 is not None else dollars(0)
     casualty_14 = line_9a + indirect_casualty
     prior_casualty = dollars(0)
     if line_31 > dollars(0):
@@ -582,7 +582,7 @@ def business_basis_of_building_f8829(context):
     ev = embedded("Business basis of building. Multiply line 39 by line 7 .")
     if line_39 is None or line_7 is None:
         return no_value(evidence=[ev])
-    return value(line_39 * line_7, evidence=[ev])
+    return value(round_cents(line_39 * line_7), evidence=[ev])
 
 @field_rule(target="federal.source_documents.f8829.page_1.field_55", type="rate", mode="calculated", provides="home_depreciation_percentage")
 def home_depreciation_percentage_f8829(context):

@@ -1,23 +1,85 @@
-"""Deterministic LookupTable evaluator matching TaxPack v1 semantics."""
+"""Deterministic LookupTable evaluator matching TaxPack v1 semantics (with exact-key indexing)."""
 
 from __future__ import annotations
 
 from collections.abc import Sequence
+from dataclasses import dataclass
 from datetime import date as Date
 from decimal import ROUND_HALF_UP, Decimal
 from typing import Any
 
 from swiftfile.engine.money import Money
-from swiftfile.taxpack.models import KeyMatch, KeyRole, LookupTable, TableKeyField, ValueType
+from swiftfile.taxpack.models import (
+    KeyMatch,
+    KeyRole,
+    LookupTable,
+    TableEntry,
+    TableKeyField,
+    ValueType,
+)
 
 
-def _select_value_column(table: LookupTable, column: str | None) -> int:
-    if column is None:
-        return 0
-    for idx, vf in enumerate(table.value_fields):
-        if vf.name == column:
-            return idx
-    raise KeyError(f"Table {table.id!r} has no value column {column!r}")
+@dataclass(frozen=True)
+class _IndexedTable:
+    value_col_index: dict[str, int]
+    dim_specs: tuple[tuple[KeyMatch, ValueType, tuple[tuple[int, TableKeyField], ...]], ...]
+    exact_dim_indices: tuple[int, ...]
+    range_dim_indices: tuple[int, ...]
+    buckets: dict[tuple[Any, ...], tuple[TableEntry, ...]]
+
+
+_TABLE_INDEX_CACHE: dict[int, tuple[LookupTable, _IndexedTable]] = {}
+
+
+def _build_table_index(table: LookupTable) -> _IndexedTable:
+    value_col_index = {vf.name: idx for idx, vf in enumerate(table.value_fields)}
+    dim_specs: list[tuple[KeyMatch, ValueType, tuple[tuple[int, TableKeyField], ...]]] = []
+    exact_dims: list[int] = []
+    range_dims: list[int] = []
+
+    for dim_idx, dim in enumerate(table.key_dimensions):
+        fields = tuple(
+            (i, kf) for i, kf in enumerate(table.key_fields) if kf.dimension_id == dim.id
+        )
+        dim_specs.append((dim.match, dim.type, fields))
+        if dim.match == KeyMatch.EXACT:
+            exact_dims.append(dim_idx)
+        else:
+            range_dims.append(dim_idx)
+
+    buckets_mut: dict[tuple[Any, ...], list[TableEntry]] = {}
+    for entry in table.entries:
+        exact_key_parts: list[Any] = []
+        valid = True
+        for dim_idx in exact_dims:
+            _, dim_type, fields = dim_specs[dim_idx]
+            if not fields or fields[0][0] >= len(entry.key):
+                valid = False
+                break
+            ev: Any = entry.key[fields[0][0]]
+            if dim_type == ValueType.DATE and isinstance(ev, str):
+                ev = Date.fromisoformat(ev).toordinal()
+            exact_key_parts.append(ev)
+        if valid:
+            buckets_mut.setdefault(tuple(exact_key_parts), []).append(entry)
+
+    return _IndexedTable(
+        value_col_index=value_col_index,
+        dim_specs=tuple(dim_specs),
+        exact_dim_indices=tuple(exact_dims),
+        range_dim_indices=tuple(range_dims),
+        buckets={k: tuple(v) for k, v in buckets_mut.items()},
+    )
+
+
+def _get_table_index(table: LookupTable) -> _IndexedTable:
+    tid = id(table)
+    cached = _TABLE_INDEX_CACHE.get(tid)
+    if cached is not None and cached[0] is table:
+        return cached[1]
+    idx = _build_table_index(table)
+    _TABLE_INDEX_CACHE[tid] = (table, idx)
+    return idx
 
 
 def _convert_key(key: object, dim_type: ValueType) -> Any:
@@ -47,7 +109,7 @@ def _convert_key(key: object, dim_type: ValueType) -> Any:
 def _matches_range(
     val: Any,
     entry_key: Sequence[Any],
-    fields: list[tuple[int, TableKeyField]],
+    fields: Sequence[tuple[int, TableKeyField]],
     dim_type: ValueType,
 ) -> bool:
     lo_field: tuple[int, TableKeyField] | None = None
@@ -91,13 +153,19 @@ def evaluate_lookup_table(
     ret_type: str,
     column: str | None = None,
 ) -> Any:
-    """Look up a printed cell in a verified LookupTable using exact and range dimensions."""
+    """Look up a printed cell in a verified LookupTable using exact-key buckets + range checks."""
     if any(k is None for k in keys):
         return None
     if len(keys) != len(table.key_dimensions):
         return None
 
-    col_index = _select_value_column(table, column)
+    indexed = _get_table_index(table)
+    if column is None:
+        col_index = 0
+    else:
+        col_index = indexed.value_col_index.get(column, -1)
+        if col_index < 0:
+            raise KeyError(f"Table {table.id!r} has no value column {column!r}")
 
     converted: list[Any] = []
     for key, dim in zip(keys, table.key_dimensions, strict=True):
@@ -106,30 +174,18 @@ def evaluate_lookup_table(
             return None
         converted.append(val)
 
-    dim_fields: list[tuple[KeyMatch, ValueType, list[tuple[int, TableKeyField]]]] = []
-    for dim in table.key_dimensions:
-        fields = [
-            (i, kf) for i, kf in enumerate(table.key_fields) if kf.dimension_id == dim.id
-        ]
-        dim_fields.append((dim.match, dim.type, fields))
+    exact_lookup = tuple(converted[i] for i in indexed.exact_dim_indices)
+    candidates = indexed.buckets.get(exact_lookup)
+    if not candidates:
+        return None
 
-    for entry in table.entries:
+    for entry in candidates:
         matched = True
-        for val, (match_kind, dim_type, fields) in zip(converted, dim_fields, strict=True):
-            if match_kind == KeyMatch.EXACT:
-                if not fields or fields[0][0] >= len(entry.key):
-                    matched = False
-                    break
-                entry_val: Any = entry.key[fields[0][0]]
-                if dim_type == ValueType.DATE and isinstance(entry_val, str):
-                    entry_val = Date.fromisoformat(entry_val).toordinal()
-                if entry_val != val:
-                    matched = False
-                    break
-            else:
-                if not _matches_range(val, entry.key, fields, dim_type):
-                    matched = False
-                    break
+        for dim_idx in indexed.range_dim_indices:
+            _, dim_type, fields = indexed.dim_specs[dim_idx]
+            if not _matches_range(converted[dim_idx], entry.key, fields, dim_type):
+                matched = False
+                break
         if matched:
             raw = entry.values[col_index]
             if raw is None:

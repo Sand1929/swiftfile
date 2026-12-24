@@ -7,8 +7,12 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from swiftfile.engine.runner import JurisdictionEvaluationResult
-from swiftfile.export.pdf_filler import _assembly_sort_key, format_field_value
-from swiftfile.taxpack.models import LoadedTaxPack, ValueType
+from swiftfile.export.pdf_filler import (
+    _assembly_sort_key,
+    format_field_value,
+    is_checkbox_selected,
+)
+from swiftfile.taxpack.models import FieldBinding, LoadedTaxPack, ValueType
 
 
 @dataclass(frozen=True)
@@ -81,14 +85,22 @@ def build_portal_filing_guide(
             raw_val = form_res.field_values.get(entry.field_id)
             if raw_val is None:
                 continue
-            if entry.value_type == ValueType.BOOLEAN and not bool(raw_val):
-                continue
-            formatted = format_field_value(
-                raw_val,
-                value_type=entry.value_type,
-                component=entry.component,
-                whole_dollars=whole_dollars,
-            )
+            formatted: str | None
+            if entry.binding == FieldBinding.CHOICE_OPTION:
+                if not is_checkbox_selected(raw_val, entry):
+                    continue
+                formatted = "Checked"
+            elif entry.value_type == ValueType.BOOLEAN:
+                if not bool(raw_val):
+                    continue
+                formatted = "Checked"
+            else:
+                formatted = format_field_value(
+                    raw_val,
+                    value_type=entry.value_type,
+                    component=entry.component,
+                    whole_dollars=whole_dollars,
+                )
             if formatted is None or formatted == "":
                 continue
             items.append(

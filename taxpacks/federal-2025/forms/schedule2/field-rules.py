@@ -425,6 +425,10 @@ def schedule2_additional_tax_iras_other_tax_favored_accounts(context):
 @field_rule(target="federal.source_documents.f1040s2.page_1.field_32", type="money", mode="copied")
 def schedule2_line_9_household_employment_taxes(context):
     amount = semantic_value(context, "total_household_employment_taxes", type="money")
+    if amount is None:
+        amount = semantic_value(
+            context, "total_social_security_medicare_and_federal_income_taxes", type="money"
+        )
     src = instruction("federal.source_documents.i1040gi.section_0008", "Enter the household employment taxes\nyou owe for having a household em-\nployee.")
     if amount is None or amount == dollars(0):
         return no_value(evidence=[embedded("Household employment taxes. Attach Schedule H"), src])

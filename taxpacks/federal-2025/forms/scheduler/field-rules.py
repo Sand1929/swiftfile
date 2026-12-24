@@ -549,7 +549,7 @@ def tentative_credit_for_elderly_or_disabled_line_20(context):
     )
     if line_19 is None:
         return no_value(evidence=[cit_1, cit_2])
-    return value(line_19 * 0.15, evidence=[cit_1, cit_2])
+    return value(round_cents(line_19 * 0.15), evidence=[cit_1, cit_2])
 
 @field_rule(
     target="federal.source_documents.f1040sr.page_2.field_14",

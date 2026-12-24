@@ -344,7 +344,7 @@ def trade_a_qualified_business_income_20_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 2 by 20% (0.20).")
-    return value(line_2 * 0.20, evidence=[src])
+    return value(round_cents(line_2 * 0.20), evidence=[src])
 
 
 @field_rule(
@@ -361,7 +361,7 @@ def trade_b_qualified_business_income_20_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 2 by 20% (0.20).")
-    return value(line_2 * 0.20, evidence=[src])
+    return value(round_cents(line_2 * 0.20), evidence=[src])
 
 
 @field_rule(
@@ -378,7 +378,7 @@ def trade_c_qualified_business_income_20_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 2 by 20% (0.20).")
-    return value(line_2 * 0.20, evidence=[src])
+    return value(round_cents(line_2 * 0.20), evidence=[src])
 
 @field_rule(
     target="federal.source_documents.f8995a.page_1.field_24",
@@ -488,7 +488,7 @@ def trade_a_w2_wages_50_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 50% (0.50)")
-    return value(line_4 * 0.50, evidence=[src])
+    return value(round_cents(line_4 * 0.50), evidence=[src])
 
 
 @field_rule(
@@ -510,7 +510,7 @@ def trade_b_w2_wages_50_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 50% (0.50)")
-    return value(line_4 * 0.50, evidence=[src])
+    return value(round_cents(line_4 * 0.50), evidence=[src])
 
 
 @field_rule(
@@ -532,7 +532,7 @@ def trade_c_w2_wages_50_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 50% (0.50)")
-    return value(line_4 * 0.50, evidence=[src])
+    return value(round_cents(line_4 * 0.50), evidence=[src])
 
 @field_rule(
     target="federal.source_documents.f8995a.page_1.field_30",
@@ -553,7 +553,7 @@ def trade_a_w2_wages_25_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 25% (0.25)")
-    return value(line_4 * 0.25, evidence=[src])
+    return value(round_cents(line_4 * 0.25), evidence=[src])
 
 
 @field_rule(
@@ -575,7 +575,7 @@ def trade_b_w2_wages_25_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 25% (0.25)")
-    return value(line_4 * 0.25, evidence=[src])
+    return value(round_cents(line_4 * 0.25), evidence=[src])
 
 
 @field_rule(
@@ -597,7 +597,7 @@ def trade_c_w2_wages_25_percent(context):
         blank="zero",
     )
     src = embedded("Multiply line 4 by 25% (0.25)")
-    return value(line_4 * 0.25, evidence=[src])
+    return value(round_cents(line_4 * 0.25), evidence=[src])
 
 @field_rule(
     target="federal.source_documents.f8995a.page_1.field_33",
@@ -1215,7 +1215,7 @@ def trade_a_qualified_business_income_component(context):
         "federal.source_documents.i8995a.section_0015",
         "If zero or less, enter zero.",
     )
-    result = max(0, line_13 - line_14)
+    result = max(dollars(0), line_13 - line_14)
     return value(result, evidence=[source, instr])
 
 
@@ -1243,7 +1243,7 @@ def trade_b_qualified_business_income_component(context):
         "federal.source_documents.i8995a.section_0015",
         "If zero or less, enter zero.",
     )
-    result = max(0, line_13 - line_14)
+    result = max(dollars(0), line_13 - line_14)
     return value(result, evidence=[source, instr])
 
 
@@ -1271,7 +1271,7 @@ def trade_c_qualified_business_income_component(context):
         "federal.source_documents.i8995a.section_0015",
         "If zero or less, enter zero.",
     )
-    result = max(0, line_13 - line_14)
+    result = max(dollars(0), line_13 - line_14)
     return value(result, evidence=[source, instr])
 
 @field_rule(
@@ -1517,7 +1517,7 @@ def trade_a_phased_in_reduction_excess_qbi(context):
         blank="zero",
     )
     src = embedded("19 Subtract line 18 from line 17 19")
-    return value(max(0, line_17 - line_18), evidence=[src])
+    return value(max(dollars(0), line_17 - line_18), evidence=[src])
 
 
 @field_rule(
@@ -1542,7 +1542,7 @@ def trade_b_phased_in_reduction_excess_qbi(context):
         blank="zero",
     )
     src = embedded("19 Subtract line 18 from line 17 19")
-    return value(max(0, line_17 - line_18), evidence=[src])
+    return value(max(dollars(0), line_17 - line_18), evidence=[src])
 
 
 @field_rule(
@@ -1567,7 +1567,7 @@ def trade_c_phased_in_reduction_excess_qbi(context):
         blank="zero",
     )
     src = embedded("19 Subtract line 18 from line 17 19")
-    return value(max(0, line_17 - line_18), evidence=[src])
+    return value(max(dollars(0), line_17 - line_18), evidence=[src])
 
 @field_rule(
     target="federal.source_documents.f8995a.page_2.field_10",
@@ -1603,7 +1603,7 @@ def line_20_taxable_income_before_qbi_deduction(context):
         "Line 20. See Taxable income before QBI deduction, earlier.",
     )
     return value(
-        agi - deduction - schedule_1a,
+        max(dollars(0), agi - deduction - schedule_1a),
         evidence=[embedded("Taxable income before qualified business income deduction"), src, line_src],
     )
 
@@ -1727,7 +1727,7 @@ def phased_in_reduction_taxable_income_excess_over_threshold(context):
         blank="zero",
     )
     src = embedded("Subtract line 21 from line 20")
-    return value(max(0, line_20 - line_21), evidence=[src])
+    return value(max(dollars(0), line_20 - line_21), evidence=[src])
 
 
 @field_rule(
@@ -1901,7 +1901,7 @@ def trade_a_phased_in_reduction_total(context):
     )
     src = embedded("Total phase-in reduction. Multiply line 19 by line 24")
     rate_val = 0 if line_24 is None else line_24
-    return value(line_19 * rate_val, evidence=[src])
+    return value(round_cents(line_19 * rate_val), evidence=[src])
 
 
 @field_rule(
@@ -1926,7 +1926,7 @@ def trade_b_phased_in_reduction_total(context):
     )
     src = embedded("Total phase-in reduction. Multiply line 19 by line 24")
     rate_val = 0 if line_24 is None else line_24
-    return value(line_19 * rate_val, evidence=[src])
+    return value(round_cents(line_19 * rate_val), evidence=[src])
 
 
 @field_rule(
@@ -1951,7 +1951,7 @@ def trade_c_phased_in_reduction_total(context):
     )
     src = embedded("Total phase-in reduction. Multiply line 19 by line 24")
     rate_val = 0 if line_24 is None else line_24
-    return value(line_19 * rate_val, evidence=[src])
+    return value(round_cents(line_19 * rate_val), evidence=[src])
 
 @field_rule(
     target="federal.source_documents.f8995a.page_2.field_33",
@@ -2087,8 +2087,16 @@ def prior_year_reit_ptp_loss_carryforward(context):
         label="Qualified REIT dividends and PTP loss carryforward from prior years",
         description="Enter as a positive amount; the form subtracts it.",
     )
+    if val is None:
+        return no_value(
+            evidence=[
+                embedded(
+                    "Qualified REIT dividends and PTP (loss) carryforward from prior years ."
+                )
+            ]
+        )
     return value(
-        val,
+        abs(val),
         evidence=[
             embedded(
                 "Qualified REIT dividends and PTP (loss) carryforward from prior years ."
@@ -2120,7 +2128,7 @@ def total_qualified_reit_dividends_and_ptp_income_line_30(context):
         "Total qualified REIT dividends and PTP income. Combine lines 28 and 29. If"
     )
     src2 = embedded("less than zero, enter -0- .")
-    return value(max(0, line_28 - line_29), evidence=[src1, src2])
+    return value(max(dollars(0), line_28 - line_29), evidence=[src1, src2])
 
 
 @field_rule(
@@ -2137,7 +2145,7 @@ def reit_and_ptp_component_line_31(context):
         blank="zero",
     )
     src = embedded("REIT and PTP component. Multiply line 30 by 20% (0.20) .")
-    return value(line_30 * 0.20, evidence=[src])
+    return value(round_cents(line_30 * 0.20), evidence=[src])
 
 
 @field_rule(
@@ -2184,7 +2192,7 @@ def line_33_taxable_income_before_qbi_deduction(context):
         "Form 1040 or 1040-SR filers: Form 1040 or 1040-SR, line 11a,\nminus lines 12e and 13b.",
     )
     return value(
-        agi - deduction - schedule_1a,
+        max(dollars(0), agi - deduction - schedule_1a),
         evidence=[
             embedded("Taxable income before qualified business income deduction"),
             src,
@@ -2307,7 +2315,7 @@ def line_38_dpad_from_cooperative(context):
     line_37 = field(
         context, "federal.source_documents.f8995a.page_2.field_46", type="money", blank="zero"
     )
-    cap = max(0, line_33 - line_37)
+    cap = max(dollars(0), line_33 - line_37)
     return value(min(entered, cap), evidence=[src1, src2])
 
 @field_rule(
@@ -2360,6 +2368,6 @@ def total_qualified_reit_dividends_and_ptp_loss_carryforward(context):
         "If the sum of lines 28 and 29 result in a loss (negative number), the loss must be carried forward to next year.",
     )
     net = line_28 - line_29
-    if net < 0:
+    if net < dollars(0):
         return value(abs(net), evidence=[source, instr])
-    return value(0, evidence=[source, instr])
+    return value(dollars(0), evidence=[source, instr])

@@ -175,6 +175,7 @@ export interface TaxReturnInput {
   form1099_gs: Form1099G[];
   form1098s: unknown[];
   elections: Record<string, string | boolean | number>;
+  enabled_schedules: string[];
   manual_facts: Record<string, unknown>;
   manual_choices: Record<string, string>;
   manual_rows: Record<string, Record<string, unknown>[]>;
@@ -190,8 +191,16 @@ export interface UnansweredPrompt {
   kind: "fact" | "choice" | "election";
   value_type: string;
   label: string;
+  question: string;
   description: string | null;
+  help_text: string | null;
+  where_to_find: string | null;
+  tier: "core" | "common" | "rare";
+  topic_id: string;
+  topic_title: string;
+  control: "yes_no_pills" | "radio_pills" | "money" | "text" | "select" | "checkbox";
   options: string[];
+  option_labels: Record<string, string>;
   form_ids: string[];
   line_id: string | null;
 }
@@ -203,14 +212,24 @@ export interface FormMetaSummary {
   populated_count: number;
 }
 
+export interface ScheduleMetaSummary {
+  form_id: string;
+  title: string;
+  outcome: string;
+  active: boolean;
+  reason: string;
+}
+
 export interface JurisdictionSummary {
   jurisdiction: string;
   tax_year: number;
   pack_version: string;
   active_return_form_id: string;
+  has_refund: boolean;
   filing_decision: { outcome: string; reason: string } | null;
   active_form_ids: string[];
   forms_meta: FormMetaSummary[];
+  schedules_meta: ScheduleMetaSummary[];
   semantic_values: Record<string, unknown>;
   unanswered_prompts: UnansweredPrompt[];
   required_statements: string[];

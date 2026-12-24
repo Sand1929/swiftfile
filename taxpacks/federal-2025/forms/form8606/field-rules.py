@@ -111,15 +111,6 @@ def f8606_line_2_total_basis_in_traditional_iras(context):
                     description="From the last Form 8606 you filed, enter the amount the Total Basis Chart for line 2 directs for that year: line 14 for 1989 through 1992 and 2001 through 2024; line 12 for 1993 through 2000; lines 4 and 13 combined for 1987; lines 7 and 16 combined for 1988.",
                 ) or dollars(0)
                 base_total = base_total + chart_amount
-                if last_year == 2025 - 1:
-                    line_6 = fact(
-                        context,
-                        "prior_line_15c_worksheet_line_6",
-                        type="money",
-                        label="Line 6 of your prior Line 15c Worksheet",
-                        description="Line 6 of the Line 15c Worksheet, if any, completed the last time you filed a Form 8606 (prior-year form) with Part I completed.",
-                    ) or dollars(0)
-                    base_total = base_total + line_6
 
     excess_returned = fact(
         context,
@@ -368,7 +359,7 @@ def f8606_nontaxable_portion_converted_to_roth_iras(context):
         if thousandths > 1000:
             thousandths = 1000
 
-    nontaxable = (line_8 * thousandths) // 1000
+    nontaxable = min(line_5, round_cents(line_8 * thousandths / 1000))
     return value(nontaxable, evidence=[src_11_a, src_11_b, src_a, src_b, src_two])
 
 @field_rule(
@@ -397,11 +388,13 @@ def f8606_nontaxable_portion_of_distributions_not_converted_to_roth(context):
         else:
             thousandths = 1000
     else:
-        thousandths = (1000 * line_5 + line_9 // (1 + 1)) // line_9
+        thousandths = (2 * 1000 * line_5 + line_9) // (2 * line_9)
         if thousandths > 1000:
             thousandths = 1000
 
-    nontaxable = (line_7 * thousandths) // 1000
+    line_11 = field(context, "federal.source_documents.f8606.page_1.field_20", type="money", blank="zero")
+    remaining_basis = max(dollars(0), line_5 - line_11)
+    nontaxable = min(remaining_basis, round_cents(line_7 * thousandths / 1000))
     return value(nontaxable, evidence=[src_12_a, src_12_b, src_a, src_b])
 
 
@@ -418,7 +411,7 @@ def f8606_nontaxable_portion_of_all_distributions(context):
         return no_value(evidence=[src])
     line_11 = field(context, "federal.source_documents.f8606.page_1.field_20", type="money", blank="zero")
     line_12 = field(context, "federal.source_documents.f8606.page_1.field_21", type="money", blank="zero")
-    return value(line_11 + line_12, evidence=[src])
+    return value(min(line_5, line_11 + line_12), evidence=[src])
 
 
 @field_rule(
@@ -434,7 +427,14 @@ def f8606_total_basis_in_traditional_iras_remaining(context):
     if line_3 is None:
         return no_value(evidence=[src_emb, src_inst])
     line_13 = field(context, "federal.source_documents.f8606.page_1.field_22", type="money", blank="zero")
-    return value(line_3 - line_13, evidence=[src_emb, src_inst])
+    prior_15c_l6 = fact(
+        context,
+        "prior_line_15c_worksheet_line_6",
+        type="money",
+        label="Line 6 of your prior Line 15c Worksheet",
+        description="Line 6 of the Line 15c Worksheet, if any, completed the last time you filed a Form 8606 (prior-year form) with Part I completed.",
+    ) or dollars(0)
+    return value(max(dollars(0), line_3 - line_13) + prior_15c_l6, evidence=[src_emb, src_inst])
 
 @field_rule(
     target="federal.source_documents.f8606.page_2.field_1",
@@ -562,7 +562,7 @@ def f8606_taxable_amount_traditional_ira_distributions(context):
     line_3d = dollars(0) if spec_repay is None else spec_repay
 
     if line_7 > dollars(0):
-        line_3c = round_dollars(line_15a * (line_3a / line_7))
+        line_3c = round_cents(line_15a * (line_3a / line_7))
     else:
         line_3c = dollars(0)
 
@@ -632,9 +632,8 @@ def f8606_nontaxable_basis_in_roth_conversions(context):
         if last_year is not None:
             chart_amount = fact(context, "prior_form_8606_total_basis_chart_amount", type="money", label="Amount from your last Form 8606 named by the Total Basis Chart") or dollars(0)
             base_basis = base_basis + chart_amount
-            if last_year == 2024:
-                line_6 = fact(context, "prior_line_15c_worksheet_line_6", type="money", label="Line 6 of your prior Line 15c Worksheet") or dollars(0)
-                base_basis = base_basis + line_6
+            line_6 = fact(context, "prior_line_15c_worksheet_line_6", type="money", label="Line 6 of your prior Line 15c Worksheet") or dollars(0)
+            base_basis = base_basis + line_6
     excess_ret = fact(context, "traditional_ira_withdrawn_excess_contributions_basis_reduction", type="money", label="Withdrawn excess traditional IRA contributions reducing basis") or dollars(0)
     divorce_adj = fact(context, "traditional_ira_divorce_basis_adjustment", type="money", label="Net traditional IRA basis received (+) or transferred (-) incident to divorce or separation") or dollars(0)
     l2_equiv = max(dollars(0), base_basis - abs(excess_ret) + divorce_adj)
@@ -656,7 +655,7 @@ def f8606_taxable_amount_roth_conversions(context):
     if line_16 is None or line_16 <= dollars(0):
         return no_value(evidence=[src_emb_1, src_emb_2, src_inst])
     line_17 = field(context, "federal.source_documents.f8606.page_2.field_5", type="money", blank="zero")
-    return value(max(dollars(0), line_16 - line_17), evidence=[src_emb_1, src_emb_2, src_inst])
+    return value(line_16 - line_17, evidence=[src_emb_1, src_emb_2, src_inst])
 
 
 @field_rule(

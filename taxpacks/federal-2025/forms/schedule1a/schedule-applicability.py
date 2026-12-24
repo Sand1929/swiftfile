@@ -198,6 +198,19 @@ def schedule_1a_filing_requirement(context):
         has_senior_deduction = taxpayer_is_senior
 
     if has_senior_deduction:
+        magi_1a = semantic_value(context, "adjusted_gross_income", type="money")
+        if magi_1a is None:
+            magi_1a = fact(context, "federal_adjusted_gross_income", type="money", label="Federal adjusted gross income")
+        sen_cutoff = dollars(250000) if status == "married_filing_jointly" else dollars(175000)
+        if magi_1a is not None and magi_1a >= sen_cutoff:
+            has_senior_deduction = False
+        else:
+            tp_ssn = fact(context, "federal.schedule1a.taxpayer_valid_ssn", type="boolean", label="Taxpayer has a valid SSN for Schedule 1-A")
+            sp_ssn = fact(context, "federal.schedule1a.spouse_valid_ssn", type="boolean", label="Spouse has a valid SSN for Schedule 1-A") if status == "married_filing_jointly" else None
+            if tp_ssn is False and (status != "married_filing_jointly" or sp_ssn is False):
+                has_senior_deduction = False
+
+    if has_senior_deduction:
         return outcome(
             "required",
             reason="Schedule 1-A is required to report the enhanced deduction for seniors.",

@@ -3,6 +3,7 @@ mod sidecar;
 
 use sidecar::SidecarManager;
 use std::path::PathBuf;
+use std::sync::Arc;
 use tauri::Manager;
 
 fn resolve_repo_root() -> PathBuf {
@@ -38,7 +39,11 @@ pub fn run() {
                 .ok()
                 .and_then(|exe| exe.parent().map(|dir| dir.join("swiftfile-engine")));
 
-            app.manage(SidecarManager::new(taxpack_dir, sidecar_bin, repo_root));
+            app.manage(Arc::new(SidecarManager::new(
+                taxpack_dir,
+                sidecar_bin,
+                repo_root,
+            )));
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

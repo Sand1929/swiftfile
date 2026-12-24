@@ -83,10 +83,7 @@ swiftfile/
 │   ├── model/                     # Persisted Pydantic models (ReturnDocument, W2, 1099s, Money)
 │   ├── storage/                   # Encrypted .swiftfile container (Argon2id + AES-256-GCM)
 │   ├── taxpack/                   # TaxPack archive loader, SHA-256 verifier, schema models
-│   ├── compiler/                  # Source documents -> canonical facts + cross-jurisdiction bridges
-│   │   ├── documents/             # Per-document aggregators (w2, 1099_int, 1099_div, 1099_b, ...)
-│   │   └── bridges/               # Federal -> State bridges (ca.py, future ny.py, ma.py, ...)
-│   ├── engine/                    # Sandboxed DSL executor, Money type, decision/schedule resolver
+│   ├── engine/                    # Sandboxed DSL executor (intake-rules.py + field-rules.py), Money, alias & schedule resolver
 │   ├── trace/                     # Calculation provenance DAG & citation formatting
 │   ├── ingest/                    # Deterministic digital PDF & CSV/TXF parsers (no OCR in v1)
 │   ├── validation/                # Pre-filing diagnostics, math invariants, smart tax warnings
@@ -270,7 +267,7 @@ Because individual taxpayers submit returns via official government portals (**I
 ## 10. Tauri Shell, Sidecar IPC & Local Security
 
 ### 10.1 Sidecar IPC Protocol (`src/swiftfile/rpc/`, `src-tauri/src/sidecar.rs`)
-- In release builds, the Python engine is bundled via PyInstaller (`scripts/build_sidecar.py`) into a single platform binary declared in Tauri `bundle.externalBin` (`swiftfile-engine-<target-triple>`). In development (`cargo tauri dev`), `src-tauri/src/sidecar.rs` automatically detects `SWIFTFILE_PYTHON`, `VIRTUAL_ENV`, or `.venv` and spawns `python3 -m swiftfile.rpc.server` directly against `src/` and `taxpacks/`.
+- In release builds, the Python engine is bundled via PyInstaller (`scripts/build_sidecar.py`) into a single platform binary declared in Tauri `bundle.externalBin` (`swiftfile-engine-<target-triple>`). In development (`cargo tauri dev`), `src-tauri/src/sidecar.rs` automatically detects `SWIFTFILE_PYTHON`, `VIRTUAL_ENV`, or `.venv` and spawns `python3 -m swiftfile.rpc` directly against `src/` and `taxpacks/`.
 - Communication uses **newline-delimited JSON-RPC 2.0** over `stdin`/`stdout` (UTF-8) with zero local HTTP servers or open TCP ports. `stderr` is reserved for sanitized, non-PII diagnostic logs.
 - All file and folder paths are selected via Tauri native OS dialogs (`@tauri-apps/plugin-dialog`) so the frontend never holds arbitrary filesystem access.
 

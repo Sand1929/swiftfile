@@ -77,16 +77,23 @@ def form8829_schedule_requirement(context):
         label="Have you elected to use the simplified method for your home for 2025?",
     )
     if uses_simplified:
-        return outcome(
-            "not_applicable",
-            reason="Taxpayer elected to use the simplified method for business use of home for 2025.",
-            evidence=[
-                instruction(
-                    "federal.source_documents.i8829.section_0004",
-                    "You have elected to use the simplified method for your home for 2025.",
-                )
-            ],
+        other_home_actual = fact(
+            context,
+            "has_other_home_using_actual_expenses_form_8829",
+            type="boolean",
+            label="Did you also use another home for business during 2025 for which you are claiming actual expenses on Form 8829?",
         )
+        if not other_home_actual:
+            return outcome(
+                "not_applicable",
+                reason="Taxpayer elected to use the simplified method for business use of home for 2025.",
+                evidence=[
+                    instruction(
+                        "federal.source_documents.i8829.section_0004",
+                        "You have elected to use the simplified method for your home for 2025.",
+                    )
+                ],
+            )
 
     return outcome(
         "required",

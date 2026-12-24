@@ -1,5 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { dialogs, swiftfileApi } from "../ipc/client";
+import { GuardedInput } from "./GuardedInput";
+
+const isValidEin = (raw: string) => /^\d{2}-?\d{7}$/.test(raw.trim());
 import type {
   Form1099B,
   Form1099DIV,
@@ -23,6 +26,46 @@ function dollarStrToCents(raw: string): number {
   const num = Number.parseFloat(raw.replace(/,/g, ""));
   if (Number.isNaN(num)) return 0;
   return Math.round(num * 100);
+}
+
+function DollarInput({
+  cents,
+  onCentsChange,
+}: {
+  cents: number;
+  onCentsChange: (nextCents: number) => void;
+}) {
+  const [focused, setFocused] = useState(false);
+  const [draft, setDraft] = useState(() => centsToDollarStr(cents));
+
+  useEffect(() => {
+    if (!focused) {
+      setDraft(centsToDollarStr(cents));
+    }
+  }, [cents, focused]);
+
+  return (
+    <input
+      type="text"
+      inputMode="decimal"
+      value={focused ? draft : centsToDollarStr(cents)}
+      onFocus={() => {
+        setFocused(true);
+        setDraft(cents === 0 ? "" : centsToDollarStr(cents));
+      }}
+      onBlur={() => {
+        setFocused(false);
+        const parsed = dollarStrToCents(draft);
+        onCentsChange(parsed);
+        setDraft(centsToDollarStr(parsed));
+      }}
+      onChange={(e) => {
+        const nextText = e.target.value;
+        setDraft(nextText);
+        onCentsChange(dollarStrToCents(nextText));
+      }}
+    />
+  );
 }
 
 export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
@@ -224,69 +267,49 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
                 </label>
                 <label className="field">
                   Box b — Employer EIN
-                  <input
-                    type="text"
+                  <GuardedInput
                     value={w2.employer_ein}
-                    onChange={(e) => updateW2({ employer_ein: e.target.value })}
+                    isValid={isValidEin}
+                    hint="Format: XX-XXXXXXX (9 digits)"
+                    placeholder="12-3456789"
+                    onValidChange={(val) => updateW2({ employer_ein: val })}
                   />
                 </label>
               </div>
               <div className="grid-3" style={{ marginTop: "0.75rem" }}>
                 <label className="field">
                   Box 1 — Wages, tips, other comp ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(w2.box1_wages)}
-                    onChange={(e) => updateW2({ box1_wages: dollarStrToCents(e.target.value) })}
+                  <DollarInput
+                    cents={w2.box1_wages}
+                    onCentsChange={(v) => updateW2({ box1_wages: v })}
                   />
                 </label>
                 <label className="field">
                   Box 2 — Federal tax withheld ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(w2.box2_federal_income_tax_withheld)}
-                    onChange={(e) =>
-                      updateW2({
-                        box2_federal_income_tax_withheld: dollarStrToCents(e.target.value),
-                      })
-                    }
+                  <DollarInput
+                    cents={w2.box2_federal_income_tax_withheld}
+                    onCentsChange={(v) => updateW2({ box2_federal_income_tax_withheld: v })}
                   />
                 </label>
                 <label className="field">
                   Box 10 — Dependent care ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(w2.box10_dependent_care_benefits)}
-                    onChange={(e) =>
-                      updateW2({
-                        box10_dependent_care_benefits: dollarStrToCents(e.target.value),
-                      })
-                    }
+                  <DollarInput
+                    cents={w2.box10_dependent_care_benefits}
+                    onCentsChange={(v) => updateW2({ box10_dependent_care_benefits: v })}
                   />
                 </label>
                 <label className="field">
                   Box 16 — CA State Wages ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(caRow.box16_state_wages)}
-                    onChange={(e) =>
-                      updateCaRow({ box16_state_wages: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={caRow.box16_state_wages}
+                    onCentsChange={(v) => updateCaRow({ box16_state_wages: v })}
                   />
                 </label>
                 <label className="field">
                   Box 17 — CA State Tax Withheld ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(caRow.box17_state_income_tax)}
-                    onChange={(e) =>
-                      updateCaRow({ box17_state_income_tax: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={caRow.box17_state_income_tax}
+                    onCentsChange={(v) => updateCaRow({ box17_state_income_tax: v })}
                   />
                 </label>
               </div>
@@ -336,37 +359,23 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
                 </label>
                 <label className="field">
                   Box 1 — Interest Income ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(doc.box1_interest_income)}
-                    onChange={(e) =>
-                      updateDoc({ box1_interest_income: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={doc.box1_interest_income}
+                    onCentsChange={(v) => updateDoc({ box1_interest_income: v })}
                   />
                 </label>
                 <label className="field">
                   Box 3 — U.S. Savings Bonds / Treasury ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(doc.box3_us_savings_bonds_interest)}
-                    onChange={(e) =>
-                      updateDoc({
-                        box3_us_savings_bonds_interest: dollarStrToCents(e.target.value),
-                      })
-                    }
+                  <DollarInput
+                    cents={doc.box3_us_savings_bonds_interest}
+                    onCentsChange={(v) => updateDoc({ box3_us_savings_bonds_interest: v })}
                   />
                 </label>
                 <label className="field">
                   Box 8 — Tax-Exempt Interest ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(doc.box8_tax_exempt_interest)}
-                    onChange={(e) =>
-                      updateDoc({ box8_tax_exempt_interest: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={doc.box8_tax_exempt_interest}
+                    onCentsChange={(v) => updateDoc({ box8_tax_exempt_interest: v })}
                   />
                 </label>
               </div>
@@ -421,24 +430,16 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
                 </label>
                 <label className="field">
                   Box 1a — Ordinary Dividends ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(doc.box1a_ordinary_dividends)}
-                    onChange={(e) =>
-                      updateDoc({ box1a_ordinary_dividends: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={doc.box1a_ordinary_dividends}
+                    onCentsChange={(v) => updateDoc({ box1a_ordinary_dividends: v })}
                   />
                 </label>
                 <label className="field">
                   Box 1b — Qualified Dividends ($)
-                  <input
-                    type="number"
-                    step="0.01"
-                    value={centsToDollarStr(doc.box1b_qualified_dividends)}
-                    onChange={(e) =>
-                      updateDoc({ box1b_qualified_dividends: dollarStrToCents(e.target.value) })
-                    }
+                  <DollarInput
+                    cents={doc.box1b_qualified_dividends}
+                    onCentsChange={(v) => updateDoc({ box1b_qualified_dividends: v })}
                   />
                 </label>
               </div>

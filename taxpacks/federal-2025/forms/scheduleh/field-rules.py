@@ -54,12 +54,12 @@ def paid_household_employee_cash_wages_threshold_yes(context):
             "yes": "Yes. Skip lines B and C and go to line 1.",
         },
     )
-    if selected is None:
-        return no_value(
-            evidence=[embedded("Yes. Skip lines B and C and go to line 1.")]
+    if selected == "yes":
+        return value(
+            "yes", evidence=[embedded("Yes. Skip lines B and C and go to line 1.")]
         )
-    return value(
-        selected, evidence=[embedded("Yes. Skip lines B and C and go to line 1.")]
+    return no_value(
+        evidence=[embedded("Yes. Skip lines B and C and go to line 1.")]
     )
 
 
@@ -78,9 +78,9 @@ def paid_household_employee_cash_wages_threshold_no(context):
             "yes": "Yes. Skip lines B and C and go to line 1.",
         },
     )
-    if selected is None:
-        return no_value(evidence=[embedded("No. Go to line B.")])
-    return value(selected, evidence=[embedded("No. Go to line B.")])
+    if selected == "no":
+        return value("no", evidence=[embedded("No. Go to line B.")])
+    return no_value(evidence=[embedded("No. Go to line B.")])
 
 @field_rule(
     target="federal.source_documents.f1040sh.page_1.field_6",
@@ -143,9 +143,9 @@ def paid_household_employee_quarterly_wages_1000_or_more_no(context):
     line_c = embedded("Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?")
     box = embedded("No. Stop. Don’t file this schedule.")
     go_c = embedded("No. Go to line C.")
-    line_a = field(context, "federal.source_documents.f1040sh.page_1.field_4", type="choice")
+    line_a_no = field(context, "federal.source_documents.f1040sh.page_1.field_5", type="choice")
     line_b_no = field(context, "federal.source_documents.f1040sh.page_1.field_7", type="choice")
-    if line_a != "no" or line_b_no != "no":
+    if line_a_no != "no" or line_b_no != "no":
         return no_value(evidence=[go_c, line_c])
     selected = choice(
         context,
@@ -170,9 +170,9 @@ def paid_household_employee_quarterly_wages_1000_or_more_yes(context):
     line_c = embedded("Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?")
     box = embedded("Yes. Skip lines 1–9 and go to line 10.")
     go_c = embedded("No. Go to line C.")
-    line_a = field(context, "federal.source_documents.f1040sh.page_1.field_4", type="choice")
+    line_a_no = field(context, "federal.source_documents.f1040sh.page_1.field_5", type="choice")
     line_b_no = field(context, "federal.source_documents.f1040sh.page_1.field_7", type="choice")
-    if line_a != "no" or line_b_no != "no":
+    if line_a_no != "no" or line_b_no != "no":
         return no_value(evidence=[go_c, line_c])
     selected = choice(
         context,
@@ -229,7 +229,7 @@ def social_security_tax_line_2(context):
     line_1 = field(context, "federal.source_documents.f1040sh.page_1.field_10", type="money")
     if line_1 is None:
         return no_value(evidence=[label, source])
-    return value(line_1 * 0.124, evidence=[label, source])
+    return value(round_cents(line_1 * 0.124), evidence=[label, source])
 
 
 @field_rule(
@@ -274,7 +274,7 @@ def medicare_tax_line_4(context):
     line_3 = field(context, "federal.source_documents.f1040sh.page_1.field_12", type="money")
     if line_3 is None:
         return no_value(evidence=[label, source])
-    return value(line_3 * 0.029, evidence=[label, source])
+    return value(round_cents(line_3 * 0.029), evidence=[label, source])
 
 
 @field_rule(
@@ -319,7 +319,7 @@ def additional_medicare_tax_withholding_line_6(context):
     line_5 = field(context, "federal.source_documents.f1040sh.page_1.field_14", type="money")
     if line_5 is None:
         return no_value(evidence=[label, source])
-    return value(line_5 * 0.009, evidence=[label, source])
+    return value(round_cents(line_5 * 0.009), evidence=[label, source])
 
 @field_rule(
     target="federal.source_documents.f1040sh.page_1.field_16",
@@ -718,7 +718,7 @@ def futa_tax_section_a(context):
     )
     if line_15 is None:
         return no_value(evidence=[gate, source, label])
-    return value(line_15 * 0.006, evidence=[gate, source, label])
+    return value(round_cents(line_15 * 0.006), evidence=[gate, source, label])
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_11", type="text", mode="user_entry")
 def state_name_row_1(context):
@@ -811,7 +811,7 @@ def taxable_wages_times_054_row_1(context):
     rate = field(context, "federal.source_documents.f1040sh.page_2.field_15", type="rate")
     if wages is None or rate is None or rate >= 0.054:
         return no_value(evidence=[label, source])
-    return value(wages * 0.054, evidence=[label, source])
+    return value(round_cents(wages * 0.054), evidence=[label, source])
 
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_17", type="money", mode="calculated", provides="taxable_wages_multiplied_by_state_experience_rate_row_1")
@@ -822,7 +822,7 @@ def taxable_wages_times_experience_rate_row_1(context):
     rate = field(context, "federal.source_documents.f1040sh.page_2.field_15", type="rate")
     if wages is None or rate is None or rate >= 0.054:
         return no_value(evidence=[label, source])
-    return value(wages * rate, evidence=[label, source])
+    return value(round_cents(wages * rate), evidence=[label, source])
 
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_18", type="money", mode="calculated", provides="futa_additional_credit_row_1")
@@ -944,7 +944,7 @@ def taxable_wages_times_054_row_2(context):
     rate = field(context, "federal.source_documents.f1040sh.page_2.field_24", type="rate")
     if wages is None or rate is None or rate >= 0.054:
         return no_value(evidence=[label, source])
-    return value(wages * 0.054, evidence=[label, source])
+    return value(round_cents(wages * 0.054), evidence=[label, source])
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_26", type="money", mode="calculated", provides="taxable_wages_multiplied_by_state_experience_rate_row_2")
 def taxable_wages_times_experience_rate_row_2(context):
@@ -955,7 +955,7 @@ def taxable_wages_times_experience_rate_row_2(context):
     rate = field(context, "federal.source_documents.f1040sh.page_2.field_24", type="rate")
     if wages is None or rate is None or rate >= 0.054:
         return no_value(evidence=[label, label2, source])
-    return value(wages * rate, evidence=[label, label2, source])
+    return value(round_cents(wages * rate), evidence=[label, label2, source])
 
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_27", type="money", mode="calculated", provides="futa_additional_credit_row_2")
@@ -1060,7 +1060,7 @@ def futa_tax_before_credit_line_21(context):
     line_20 = field(context, "federal.source_documents.f1040sh.page_2.field_32", type="money")
     if line_20 is None:
         return no_value(evidence=[label, source])
-    return value(line_20 * 0.06, evidence=[label, source])
+    return value(round_cents(line_20 * 0.06), evidence=[label, source])
 
 
 @field_rule(target="federal.source_documents.f1040sh.page_2.field_34", type="money", mode="calculated", provides="maximum_futa_credit")
@@ -1070,7 +1070,7 @@ def maximum_futa_credit_line_22(context):
     line_20 = field(context, "federal.source_documents.f1040sh.page_2.field_32", type="money")
     if line_20 is None:
         return no_value(evidence=[label, source])
-    return value(line_20 * 0.054, evidence=[label, source])
+    return value(round_cents(line_20 * 0.054), evidence=[label, source])
 
 @field_rule(
     target="federal.source_documents.f1040sh.page_2.field_35",
@@ -1179,7 +1179,7 @@ def line_23_allowable_futa_credit(context):
     if late > dollars(0):
         ws1_line3 = max(line_22 - line_19, dollars(0))
         ws1_line5 = min(ws1_line3, late)
-        ws1_line6 = ws1_line5 * 0.90
+        ws1_line6 = round_cents(ws1_line5 * 0.90)
         ws1_line7 = line_19 + ws1_line6
         ws2_line1 = min(line_22, ws1_line7)
     else:
@@ -1230,7 +1230,7 @@ def line_23_allowable_futa_credit(context):
                 )
                 if w1 is None:
                     w1 = dollars(0)
-            total_reduction = total_reduction + w1 * r1
+            total_reduction = total_reduction + round_cents(w1 * r1)
     if abbr2 is not None:
         r2 = lookup(context, "federal.scheduleh.worksheet_2", keys=[abbr2], type="rate", column="reduction_rate")
         if r2 is not None and r2 > 0:
@@ -1246,7 +1246,7 @@ def line_23_allowable_futa_credit(context):
                 )
                 if w2 is None:
                     w2 = dollars(0)
-            total_reduction = total_reduction + w2 * r2
+            total_reduction = total_reduction + round_cents(w2 * r2)
     if abbr3 is not None:
         r3 = lookup(context, "federal.scheduleh.worksheet_2", keys=[abbr3], type="rate", column="reduction_rate")
         if r3 is not None and r3 > 0:
@@ -1262,7 +1262,7 @@ def line_23_allowable_futa_credit(context):
                 )
                 if w3 is None:
                     w3 = dollars(0)
-            total_reduction = total_reduction + w3 * r3
+            total_reduction = total_reduction + round_cents(w3 * r3)
 
     result = max(ws2_line1 - total_reduction, dollars(0))
     return value(result, evidence=[label, base, ws1, ws1_out, ws2_rate, ws2_out])
@@ -1307,10 +1307,13 @@ def line_25_amount_from_line_8(context):
         "federal.source_documents.i1040sh.section_0018",
         "Line 25. Enter the amount from line 8. Enter the\namount from line 8. If there is no entry on line 8, enter -0-.",
     )
-    line_a = field(context, "federal.source_documents.f1040sh.page_1.field_4", type="choice")
+    line_a_no = field(context, "federal.source_documents.f1040sh.page_1.field_5", type="choice")
     line_b_no = field(context, "federal.source_documents.f1040sh.page_1.field_7", type="choice")
     line_c = field(context, "federal.source_documents.f1040sh.page_1.field_9", type="choice")
-    if line_a == "no" and line_b_no == "no" and line_c == "yes":
+    line_9_yes = field(context, "federal.source_documents.f1040sh.page_1.field_18", type="choice")
+    if line_c != "yes" and line_9_yes != "yes":
+        return no_value(evidence=[label, source])
+    if line_a_no == "no" and line_b_no == "no" and line_c == "yes":
         return value(dollars(0), evidence=[label])
     line_8 = field(context, "federal.source_documents.f1040sh.page_1.field_17", type="money", blank="zero")
     return value(line_8, evidence=[label, source])
@@ -1332,11 +1335,11 @@ def total_household_employment_taxes_line_26(context):
         "federal.source_documents.i1040sh.section_0018",
         "If you were required to\ncomplete Section B of Part II, add the amounts on lines 24\nand 25 and enter the total on line 26.",
     )
-    line_25 = field(context, "federal.source_documents.f1040sh.page_2.field_38", type="money", blank="zero")
     line_c = field(context, "federal.source_documents.f1040sh.page_1.field_9", type="choice")
     line_9 = field(context, "federal.source_documents.f1040sh.page_1.field_18", type="choice")
     if line_c != "yes" and line_9 != "yes":
-        return value(line_25, evidence=[label, source])
+        return no_value(evidence=[label, source])
+    line_25 = field(context, "federal.source_documents.f1040sh.page_2.field_38", type="money", blank="zero")
     l10 = field(context, "federal.source_documents.f1040sh.page_2.field_1", type="choice")
     l11 = field(context, "federal.source_documents.f1040sh.page_2.field_3", type="choice")
     l12 = field(context, "federal.source_documents.f1040sh.page_2.field_5", type="choice")

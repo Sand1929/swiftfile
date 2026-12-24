@@ -33,6 +33,9 @@ def elected_farm_income_line_2a(context):
     src = instruction("federal.source_documents.i1040sj.section_0009", "Your elected farm income is the amount\nof your taxable income from farming or\nfishing that you elect to include on line 2a.")
     if amount is None:
         return no_value(evidence=[cite, src])
+    line_1 = field(context, "federal.source_documents.f1040sj.page_1.field_3", type="money")
+    if line_1 is not None:
+        amount = min(max(dollars(0), amount), max(dollars(0), line_1))
     return value(amount, evidence=[cite, src])
 
 
@@ -171,10 +174,10 @@ def tax_on_line_3_line_4(context):
     q_15 = q_5 + q_9
     q_16 = max(dollars(0), q_14 - q_15)
     q_17 = min(q_12, q_16)
-    q_18 = q_17 * 0.15
+    q_18 = round_cents(q_17 * 0.15)
     q_19 = q_9 + q_17
     q_20 = q_10 - q_19
-    q_21 = q_20 * 0.20
+    q_21 = round_cents(q_20 * 0.20)
 
     amount_a = q_5 if uses_qd else q_1
     amount_b = q_1
@@ -196,7 +199,7 @@ def tax_on_line_3_line_4(context):
         else:
             mult = lookup(context, "federal.form1040.tax_computation_worksheet", keys=[table_status, amt], type="rate", column="multiplication_amount")
             sub = lookup(context, "federal.form1040.tax_computation_worksheet", keys=[table_status, amt], type="money", column="subtraction_amount")
-            t = (amt * mult - sub) if (mult is not None and sub is not None) else dollars(0)
+            t = round_cents(amt * mult - sub) if (mult is not None and sub is not None) else dollars(0)
         if t is None:
             t = dollars(0)
         if slot == "a":
@@ -386,10 +389,10 @@ def tax_on_line_7_line_8(context):
         q17 = q7 + q11
         q18 = max(q16 - q17, dollars(0))
         q19 = min(q14, q18)
-        q20 = q19 * 0.15
+        q20 = round_cents(q19 * 0.15)
         q21 = q11 + q19
         q22 = q12 - q21
-        q23 = q22 * 0.20
+        q23 = round_cents(q22 * 0.20)
         q24 = dollars(0)
         if q7 > dollars(0):
             b24 = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, q7], type="money", column="base_amount")
@@ -397,7 +400,7 @@ def tax_on_line_7_line_8(context):
             o24 = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, q7], type="money", column="amount_over")
             if b24 is None or r24 is None or o24 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q24 = b24 + r24 * (q7 - o24)
+            q24 = round_cents(b24 + r24 * (q7 - o24))
         q25 = q20 + q23 + q24
         q26 = dollars(0)
         if q1 > dollars(0):
@@ -406,7 +409,7 @@ def tax_on_line_7_line_8(context):
             o26 = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, q1], type="money", column="amount_over")
             if b26 is None or r26 is None or o26 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q26 = b26 + r26 * (q1 - o26)
+            q26 = round_cents(b26 + r26 * (q1 - o26))
         tax = min(q25, q26)
     else:
         b = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, base_amount], type="money", column="base_amount")
@@ -414,7 +417,7 @@ def tax_on_line_7_line_8(context):
         o = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, base_amount], type="money", column="amount_over")
         if b is None or r is None or o is None:
             return no_value(evidence=[cite, sched])
-        tax = b + r * (base_amount - o)
+        tax = round_cents(b + r * (base_amount - o))
 
     if filed_2555:
         tax5 = dollars(0)
@@ -424,7 +427,7 @@ def tax_on_line_7_line_8(context):
             o5 = lookup(context, "federal.schedulej.tax_rate_schedules_2022", keys=[fs, line_2c], type="money", column="amount_over")
             if b5 is None or r5 is None or o5 is None:
                 return no_value(evidence=[cite, sched, fei, fei6])
-            tax5 = b5 + r5 * (line_2c - o5)
+            tax5 = round_cents(b5 + r5 * (line_2c - o5))
         result = max(tax - tax5, dollars(0))
         if has_qdcg:
             return value(result, evidence=[cite, sched, fei, fei6, qw, q_r15, q_r20, c8, c15])
@@ -597,10 +600,10 @@ def tax_on_line_11_line_12(context):
         q17 = q7 + q11
         q18 = max(q16 - q17, dollars(0))
         q19 = min(q14, q18)
-        q20 = q19 * 0.15
+        q20 = round_cents(q19 * 0.15)
         q21 = q11 + q19
         q22 = q12 - q21
-        q23 = q22 * 0.20
+        q23 = round_cents(q22 * 0.20)
         q24 = dollars(0)
         if q7 > dollars(0):
             b24 = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, q7], type="money", column="base_tax")
@@ -608,7 +611,7 @@ def tax_on_line_11_line_12(context):
             o24 = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, q7], type="money", column="amount_over")
             if b24 is None or r24 is None or o24 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q24 = b24 + r24 * (q7 - o24)
+            q24 = round_cents(b24 + r24 * (q7 - o24))
         q25 = q20 + q23 + q24
         q26 = dollars(0)
         if q1 > dollars(0):
@@ -617,7 +620,7 @@ def tax_on_line_11_line_12(context):
             o26 = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, q1], type="money", column="amount_over")
             if b26 is None or r26 is None or o26 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q26 = b26 + r26 * (q1 - o26)
+            q26 = round_cents(b26 + r26 * (q1 - o26))
         tax = min(q25, q26)
     else:
         b = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, base_amount], type="money", column="base_tax")
@@ -625,7 +628,7 @@ def tax_on_line_11_line_12(context):
         o = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, base_amount], type="money", column="amount_over")
         if b is None or r is None or o is None:
             return no_value(evidence=[cite, sched])
-        tax = b + r * (base_amount - o)
+        tax = round_cents(b + r * (base_amount - o))
 
     if filed_2555:
         tax5 = dollars(0)
@@ -635,7 +638,7 @@ def tax_on_line_11_line_12(context):
             o5 = lookup(context, "federal.schedulej.tax_rate_schedules_2023", keys=[fs, line_2c], type="money", column="amount_over")
             if b5 is None or r5 is None or o5 is None:
                 return no_value(evidence=[cite, sched, fei, fei6])
-            tax5 = b5 + r5 * (line_2c - o5)
+            tax5 = round_cents(b5 + r5 * (line_2c - o5))
         result = max(tax - tax5, dollars(0))
         if has_qdcg:
             return value(result, evidence=[cite, sched, fei, fei6, qw, q_r15, q_r20, c8, c15])
@@ -812,10 +815,10 @@ def tax_on_line_15_line_16(context):
         q17 = q7 + q11
         q18 = max(q16 - q17, dollars(0))
         q19 = min(q14, q18)
-        q20 = q19 * 0.15
+        q20 = round_cents(q19 * 0.15)
         q21 = q11 + q19
         q22 = q12 - q21
-        q23 = q22 * 0.20
+        q23 = round_cents(q22 * 0.20)
         q24 = dollars(0)
         if q7 > dollars(0):
             b24 = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, q7], type="money", column="base_amount")
@@ -823,7 +826,7 @@ def tax_on_line_15_line_16(context):
             o24 = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, q7], type="money", column="amount_over")
             if b24 is None or r24 is None or o24 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q24 = b24 + r24 * (q7 - o24)
+            q24 = round_cents(b24 + r24 * (q7 - o24))
         q25 = q20 + q23 + q24
         q26 = dollars(0)
         if q1 > dollars(0):
@@ -832,7 +835,7 @@ def tax_on_line_15_line_16(context):
             o26 = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, q1], type="money", column="amount_over")
             if b26 is None or r26 is None or o26 is None:
                 return no_value(evidence=[cite, sched, qw])
-            q26 = b26 + r26 * (q1 - o26)
+            q26 = round_cents(b26 + r26 * (q1 - o26))
         tax = min(q25, q26)
     else:
         b = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, base_amount], type="money", column="base_amount")
@@ -840,7 +843,7 @@ def tax_on_line_15_line_16(context):
         o = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, base_amount], type="money", column="amount_over")
         if b is None or r is None or o is None:
             return no_value(evidence=[cite, sched])
-        tax = b + r * (base_amount - o)
+        tax = round_cents(b + r * (base_amount - o))
 
     if filed_2555:
         tax5 = dollars(0)
@@ -850,7 +853,7 @@ def tax_on_line_15_line_16(context):
             o5 = lookup(context, "federal.schedulej.tax_rate_schedules_2024", keys=[tk, line_2c], type="money", column="amount_over")
             if b5 is None or r5 is None or o5 is None:
                 return no_value(evidence=[cite, sched, fei, fei6])
-            tax5 = b5 + r5 * (line_2c - o5)
+            tax5 = round_cents(b5 + r5 * (line_2c - o5))
         result = max(tax - tax5, dollars(0))
         if has_qdcg:
             return value(result, evidence=[cite, sched, fei, fei6, qw, q_r15, q_r20, c8, c15])
@@ -952,4 +955,4 @@ def tax_line_23(context):
     cite = embedded("Tax. Subtract line 22 from line 18. Also include this amount on Form 1040, 1040-SR, or 1040-NR,\nline 16 .")
     if line_18 is None:
         return no_value(evidence=[cite])
-    return value(line_18 - line_22, evidence=[cite])
+    return value(max(dollars(0), line_18 - line_22), evidence=[cite])

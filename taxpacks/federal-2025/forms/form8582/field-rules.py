@@ -348,9 +348,9 @@ def special_allowance_maximum_allowable(context):
     calculated_amount = line_7 * 0.50
     if status == "married_filing_separately":
         limit = dollars(12500)
-        return value(min(calculated_amount, limit), evidence=[emb, mfs_inst])
+        return value(round_cents(min(calculated_amount, limit)), evidence=[emb, mfs_inst])
     limit = dollars(25000)
-    return value(min(calculated_amount, limit), evidence=[emb])
+    return value(round_cents(min(calculated_amount, limit)), evidence=[emb])
 
 @field_rule(
     target="federal.source_documents.f8582.page_1.field_17",
@@ -2304,7 +2304,38 @@ def unallowed_loss_allocation_activity_1_ratio(context):
         "federal.source_documents.i8582.section_0039",
         "Column (b). Divide each of the individual losses shown in column (a) by the total of all the losses in column (a) and enter this ratio for each activity in column (b)."
     )
-    total = own_loss + loss_2 + loss_3 + loss_4 + loss_5
+    line_9_ref = field(context, "federal.source_documents.f8582.page_1.field_17", type="money", blank="zero")
+    if line_9_ref > dollars(0):
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_2.field_41", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_47", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_53", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_59", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_65", type="money", blank="zero")
+        )
+    else:
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_1.field_25", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_31", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_37", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_43", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_49", type="money", blank="zero")
+        )
+    all_v = (
+        field(context, "federal.source_documents.f8582.page_2.field_6", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_12", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_18", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_24", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_30", type="money", blank="zero")
+    )
+    crd_raw = fact(
+        context,
+        "prior_year_unallowed_crd_rental_real_estate",
+        type="money",
+        label="Prior-year unallowed commercial revitalization deduction from rental real estate activities",
+    )
+    crd_pos = abs(crd_raw) if crd_raw is not None and line_9_ref <= dollars(0) else dollars(0)
+    total = max(own_loss + loss_2 + loss_3 + loss_4 + loss_5, all_r + all_v + crd_pos)
     if own_loss <= dollars(0) or total <= dollars(0):
         return no_value(evidence=[inst])
     return value(own_loss / total, evidence=[inst])
@@ -2523,7 +2554,38 @@ def unallowed_loss_allocation_activity_2_ratio(context):
         "federal.source_documents.i8582.section_0039",
         "Divide each of the individual losses shown in column (a) by the total of all the losses in column (a) and enter this ratio for each activity in column (b)."
     )
-    total = loss_1 + own_loss + loss_3 + loss_4 + loss_5
+    line_9_ref = field(context, "federal.source_documents.f8582.page_1.field_17", type="money", blank="zero")
+    if line_9_ref > dollars(0):
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_2.field_41", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_47", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_53", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_59", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_65", type="money", blank="zero")
+        )
+    else:
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_1.field_25", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_31", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_37", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_43", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_49", type="money", blank="zero")
+        )
+    all_v = (
+        field(context, "federal.source_documents.f8582.page_2.field_6", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_12", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_18", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_24", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_30", type="money", blank="zero")
+    )
+    crd_raw = fact(
+        context,
+        "prior_year_unallowed_crd_rental_real_estate",
+        type="money",
+        label="Prior-year unallowed commercial revitalization deduction from rental real estate activities",
+    )
+    crd_pos = abs(crd_raw) if crd_raw is not None and line_9_ref <= dollars(0) else dollars(0)
+    total = max(loss_1 + own_loss + loss_3 + loss_4 + loss_5, all_r + all_v + crd_pos)
     if own_loss <= dollars(0) or total <= dollars(0):
         return no_value(evidence=[inst])
     return value(own_loss / total, evidence=[inst])
@@ -2742,7 +2804,38 @@ def unallowed_loss_allocation_activity_3_ratio(context):
         "federal.source_documents.i8582.section_0039",
         "Divide each of the individual losses shown in column (a) by the total of all the losses in column (a) and enter this ratio for each activity in column (b)."
     )
-    total = loss_1 + loss_2 + own_loss + loss_4 + loss_5
+    line_9_ref = field(context, "federal.source_documents.f8582.page_1.field_17", type="money", blank="zero")
+    if line_9_ref > dollars(0):
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_2.field_41", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_47", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_53", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_59", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_65", type="money", blank="zero")
+        )
+    else:
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_1.field_25", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_31", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_37", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_43", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_49", type="money", blank="zero")
+        )
+    all_v = (
+        field(context, "federal.source_documents.f8582.page_2.field_6", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_12", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_18", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_24", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_30", type="money", blank="zero")
+    )
+    crd_raw = fact(
+        context,
+        "prior_year_unallowed_crd_rental_real_estate",
+        type="money",
+        label="Prior-year unallowed commercial revitalization deduction from rental real estate activities",
+    )
+    crd_pos = abs(crd_raw) if crd_raw is not None and line_9_ref <= dollars(0) else dollars(0)
+    total = max(loss_1 + loss_2 + own_loss + loss_4 + loss_5, all_r + all_v + crd_pos)
     if own_loss <= dollars(0) or total <= dollars(0):
         return no_value(evidence=[inst])
     return value(own_loss / total, evidence=[inst])
@@ -2961,7 +3054,38 @@ def unallowed_loss_allocation_activity_4_ratio(context):
         "federal.source_documents.i8582.section_0039",
         "Divide each of the individual losses shown in column (a) by the total of all the losses in column (a) and enter this ratio for each activity in column (b)."
     )
-    total = loss_1 + loss_2 + loss_3 + own_loss + loss_5
+    line_9_ref = field(context, "federal.source_documents.f8582.page_1.field_17", type="money", blank="zero")
+    if line_9_ref > dollars(0):
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_2.field_41", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_47", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_53", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_59", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_65", type="money", blank="zero")
+        )
+    else:
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_1.field_25", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_31", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_37", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_43", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_49", type="money", blank="zero")
+        )
+    all_v = (
+        field(context, "federal.source_documents.f8582.page_2.field_6", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_12", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_18", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_24", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_30", type="money", blank="zero")
+    )
+    crd_raw = fact(
+        context,
+        "prior_year_unallowed_crd_rental_real_estate",
+        type="money",
+        label="Prior-year unallowed commercial revitalization deduction from rental real estate activities",
+    )
+    crd_pos = abs(crd_raw) if crd_raw is not None and line_9_ref <= dollars(0) else dollars(0)
+    total = max(loss_1 + loss_2 + loss_3 + own_loss + loss_5, all_r + all_v + crd_pos)
     if own_loss <= dollars(0) or total <= dollars(0):
         return no_value(evidence=[inst])
     return value(own_loss / total, evidence=[inst])
@@ -3172,7 +3296,38 @@ def unallowed_loss_allocation_activity_5_ratio(context):
     l3 = field(context, "federal.source_documents.f8582.page_2.field_82", type="money", blank="zero")
     l4 = field(context, "federal.source_documents.f8582.page_2.field_87", type="money", blank="zero")
     own = field(context, "federal.source_documents.f8582.page_2.field_92", type="money", blank="zero")
-    total = l1 + l2 + l3 + l4 + own
+    line_9_ref = field(context, "federal.source_documents.f8582.page_1.field_17", type="money", blank="zero")
+    if line_9_ref > dollars(0):
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_2.field_41", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_47", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_53", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_59", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_2.field_65", type="money", blank="zero")
+        )
+    else:
+        all_r = (
+            field(context, "federal.source_documents.f8582.page_1.field_25", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_31", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_37", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_43", type="money", blank="zero")
+            + field(context, "federal.source_documents.f8582.page_1.field_49", type="money", blank="zero")
+        )
+    all_v = (
+        field(context, "federal.source_documents.f8582.page_2.field_6", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_12", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_18", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_24", type="money", blank="zero")
+        + field(context, "federal.source_documents.f8582.page_2.field_30", type="money", blank="zero")
+    )
+    crd_raw = fact(
+        context,
+        "prior_year_unallowed_crd_rental_real_estate",
+        type="money",
+        label="Prior-year unallowed commercial revitalization deduction from rental real estate activities",
+    )
+    crd_pos = abs(crd_raw) if crd_raw is not None and line_9_ref <= dollars(0) else dollars(0)
+    total = max(l1 + l2 + l3 + l4 + own, all_r + all_v + crd_pos)
     if own <= dollars(0) or total <= dollars(0):
         return no_value(evidence=[inst])
     return value(own / total, evidence=[inst])

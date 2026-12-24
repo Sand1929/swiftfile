@@ -31,7 +31,7 @@ def form_8960_net_investment_income_tax(context):
     feie = fact(context, "form_2555_line_42_foreign_earned_income_exclusion", type="money", label="Foreign earned income exclusion (Form 2555, line 42)") or dollars(0)
     feie_ded = fact(context, "form_2555_line_44_deductions_allocable_to_exclusion", type="money", label="Deductions on Form 2555, line 44, allocable to your foreign earned income exclusion") or dollars(0)
     cfc_pfic = fact(context, "niit_magi_cfc_pfic_adjustments_amount", type="money", label="MAGI adjustments for certain CFCs and PFICs") or dollars(0)
-    magi = agi + (feie - feie_ded) + cfc_pfic
+    magi = agi + max(dollars(0), feie - feie_ded) + cfc_pfic
 
     if status == "married_filing_jointly":
         nra_spouse = fact(

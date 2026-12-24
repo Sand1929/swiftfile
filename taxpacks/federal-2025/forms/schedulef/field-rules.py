@@ -318,7 +318,14 @@ def schedule_f_chemicals_expense_line_11(context):
 @field_rule(target="federal.source_documents.f1040sf.page_1.field_34", type="money", mode="user_entry")
 def schedule_f_conservation_expenses_line_12(context):
     amount = fact(context, "conservation_expenses", type="money", label="Deductible soil and water conservation expenses", description="Expenses consistent with an approved conservation or recovery plan; the deduction is limited to a percentage of your gross income from farming (excess carries forward).")
-    return value(amount, evidence=[embedded("12 Conservation expenses (see instructions) 12"), instruction("federal.source_documents.i1040sf.section_0015", "Deductible conservation expenses are generally those that are\npaid to conserve soil and water for land used in farming, to\nprevent erosion of land used for farming, or for endangered\nspecies recovery.")])
+    ev = [embedded("12 Conservation expenses (see instructions) 12"), instruction("federal.source_documents.i1040sf.section_0015", "Deductible conservation expenses are generally those that are\npaid to conserve soil and water for land used in farming, to\nprevent erosion of land used for farming, or for endangered\nspecies recovery.")]
+    if amount is None:
+        return no_value(evidence=ev)
+    gross_farm_income = field(context, "federal.source_documents.f1040sf.page_1.field_31", type="money")
+    if gross_farm_income is not None:
+        cap = round_cents(max(dollars(0), gross_farm_income) * 0.25)
+        amount = min(max(dollars(0), amount), cap)
+    return value(amount, evidence=ev)
 
 @field_rule(target='federal.source_documents.f1040sf.page_1.field_35', type='money', mode='user_entry')
 def schedule_f_custom_hire_machine_work_expense(context):

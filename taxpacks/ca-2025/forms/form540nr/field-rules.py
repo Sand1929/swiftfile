@@ -4817,7 +4817,7 @@ def nonrefundable_renters_credit_line_61(context):
         )
 
     if status_key == "married_filing_jointly" and one_spouse_exempt:
-        half_credit = credit / 2
+        half_credit = round_dollars(credit / 2)
         return value(
             half_credit,
             evidence=[ev_form, ev_line_61, ev_q1, ev_q2, ev_enter],

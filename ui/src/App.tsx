@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { DocumentsScreen } from "./components/DocumentsScreen";
 import { FormsInspectorScreen } from "./components/FormsInspectorScreen";
 import { ProfileScreen } from "./components/ProfileScreen";
@@ -65,6 +65,7 @@ const INITIAL_RETURN: TaxReturnInput = {
   form1099_gs: [],
   form1098s: [],
   elections: {},
+  enabled_schedules: [],
   manual_facts: { "ca.had_full_year_health_care_coverage": true },
   manual_choices: {},
   manual_rows: {},
@@ -81,28 +82,34 @@ export function App() {
   const [filePath, setFilePath] = useState("");
   const [passphrase, setPassphrase] = useState("");
   const [fileStatus, setFileStatus] = useState<string | null>(null);
+  const evalSeqRef = useRef(0);
+  const hasMountedEvalRef = useRef(false);
 
   useEffect(() => {
-    let cancelled = false;
+    const seq = ++evalSeqRef.current;
+    const delayMs = hasMountedEvalRef.current ? 450 : 0;
+    hasMountedEvalRef.current = true;
+
     const timer = window.setTimeout(async () => {
       setEvaluating(true);
       try {
         const res = await swiftfileApi.evaluateReturn(model);
-        if (!cancelled) {
+        if (evalSeqRef.current === seq) {
           setEvaluation(res);
           setEngineError(null);
         }
       } catch (err) {
-        if (!cancelled) {
+        if (evalSeqRef.current === seq) {
           setEngineError(err instanceof Error ? err.message : String(err));
         }
       } finally {
-        if (!cancelled) setEvaluating(false);
+        if (evalSeqRef.current === seq) {
+          setEvaluating(false);
+        }
       }
-    }, 250);
+    }, delayMs);
 
     return () => {
-      cancelled = true;
       window.clearTimeout(timer);
     };
   }, [model]);

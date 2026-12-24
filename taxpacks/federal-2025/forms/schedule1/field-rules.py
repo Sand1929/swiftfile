@@ -774,7 +774,7 @@ def schedule1_total_other_income(context):
     for amt in (line_8a, line_8d, line_8s):
         if amt is not None:
             any_entry = True
-            negatives = negatives + amt
+            negatives = negatives + abs(amt)
     if not any_entry:
         return no_value(evidence=[form_text])
     return value(positives - negatives, evidence=[form_text, subtract_note])
@@ -823,7 +823,39 @@ def schedule1_educator_expenses(context):
     )
     if amount is None:
         return no_value(evidence=[form_text, source])
-    return value(amount, evidence=[form_text, source])
+    fs_ed = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+            "qualifying_surviving_spouse": "Qualifying surviving spouse",
+        },
+    )
+    if fs_ed == "married_filing_jointly":
+        spouse_ed = fact(
+            context,
+            "spouse_educator_expenses",
+            type="money",
+            label="Spouse's qualified educator expenses (up to $300)",
+        )
+        if spouse_ed is not None:
+            tp_part = min(max(dollars(0), amount), dollars(300))
+            sp_part = min(max(dollars(0), spouse_ed), dollars(300))
+            return value(tp_part + sp_part, evidence=[form_text, source])
+        both_ed = fact(
+            context,
+            "both_spouses_eligible_educators",
+            type="boolean",
+            label="Were both you and your spouse eligible educators in 2025?",
+        )
+        ed_cap = dollars(600) if both_ed else dollars(300)
+    else:
+        ed_cap = dollars(300)
+    return value(min(max(dollars(0), amount), ed_cap), evidence=[form_text, source])
 
 
 @field_rule(target="federal.source_documents.f1040s1.page_2.field_2", type="money", mode="user_entry")
@@ -1145,7 +1177,7 @@ def schedule1_ira_deduction_worksheet(context):
             )
             if pub_amount is None:
                 return no_value(evidence=[form_text, cite_roth])
-            return value(pub_amount, evidence=[form_text, cite_roth])
+            return value(round_cents(pub_amount), evidence=[form_text, cite_roth])
 
     covered_tp = fact(
         context,
@@ -1184,7 +1216,7 @@ def schedule1_ira_deduction_worksheet(context):
             )
             if pub_amount is None:
                 return no_value(evidence=[form_text, cite_excl])
-            return value(pub_amount, evidence=[form_text, cite_excl])
+            return value(round_cents(pub_amount), evidence=[form_text, cite_excl])
 
     age50_tp = fact(
         context,
@@ -1355,7 +1387,7 @@ def schedule1_ira_deduction_worksheet(context):
             )
             if pub_amount is None:
                 return no_value(evidence=[form_text, cite_caution, cite_caution2, cite_pub_ws])
-            return value(pub_amount, evidence=[form_text, cite_caution, cite_caution2, cite_pub_ws])
+            return value(round_cents(pub_amount), evidence=[form_text, cite_caution, cite_caution2, cite_pub_ws])
 
     line_12a = min(limit_tp, line_10, contrib_tp)
     line_12b = dollars(0)
@@ -1365,7 +1397,7 @@ def schedule1_ira_deduction_worksheet(context):
 
     if total <= dollars(0):
         return no_value(evidence=[form_text, cite_none, cite_line3, cite_line4])
-    return value(total, evidence=[
+    return value(round_cents(total), evidence=[
         form_text, total_line, joint_total, cite_7000, cite_8000, cite_89000, cite_146000,
         cite_246000, cite_10000_mfs, cite_line3, cite_line4, cite_full_single, cite_full_joint,
         cite_rate_70, cite_rate_35, cite_round10, cite_min200, cite_mfs_covered,
@@ -1436,10 +1468,10 @@ def schedule1_student_loan_interest_deduction(context):
         line7 = line6 / divisor
         if line7 >= 1:
             line7 = 1
-        line8 = line1 * line7
+        line8 = round_cents(line1 * line7)
     else:
         line8 = dollars(0)
-    line9 = line1 - line8
+    line9 = round_cents(line1 - line8)
     if line9 <= dollars(0):
         return no_value(evidence=[form_text, eligibility, line1_cite, line2_cite, line3_cite, line4_cite, line5a_cite, line5b_cite, line6_cite, line7_cite, line8_cite, line9_cite])
     return value(line9, evidence=[form_text, eligibility, line1_cite, line2_cite, line3_cite, line4_cite, line5a_cite, line5b_cite, line6_cite, line7_cite, line8_cite, line9_cite])

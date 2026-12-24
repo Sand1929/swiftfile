@@ -28,7 +28,7 @@ cargo tauri dev
 
 In development mode:
 - Tauri starts Vite (`ui/`) with instant hot reload inside the native desktop window.
-- `src-tauri/src/sidecar.rs` automatically detects your active Python virtual environment (`SWIFTFILE_PYTHON`, `VIRTUAL_ENV`, or `.venv`) and spawns `python3 -m swiftfile.rpc.server` over `stdin`/`stdout` (zero open TCP sockets) against `src/` and `taxpacks/`.
+- `src-tauri/src/sidecar.rs` automatically detects your active Python virtual environment (`SWIFTFILE_PYTHON`, `VIRTUAL_ENV`, or `.venv`) and spawns `python3 -m swiftfile.rpc` over `stdin`/`stdout` (zero open TCP sockets) against `src/` and `taxpacks/`.
 - Native OS file/folder dialogs are used for opening/saving encrypted `.swiftfile` returns, importing digital W-2/1099 PDF/CSV/TXF files, and exporting Filing Packets.
 
 ### 3. Build a Standalone Release Installer

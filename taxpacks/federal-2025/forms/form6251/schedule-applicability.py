@@ -44,7 +44,22 @@ def form_6251_alternative_minimum_tax(context):
     else:
         line_12e = semantic_value(context, "standard_deduction_or_itemized_deductions", type="money")
         itemized = semantic_value(context, "total_itemized_deductions", type="money")
-        if itemized is not None and line_12e is not None and itemized == line_12e:
+        elect_it_app = bool(fact(context, "elect_to_itemize_less_than_standard_deduction", type="boolean", label="If you elect to itemize deductions even though they are less than your standard deduction, check this box"))
+        dual_st_app = bool(fact(context, "dual_status_alien_indicator", type="boolean", label="You are a dual-status alien"))
+        if status == "married_filing_jointly" or status == "qualifying_surviving_spouse":
+            base_std_app = dollars(31500)
+        elif status == "head_of_household":
+            base_std_app = dollars(23625)
+        else:
+            base_std_app = dollars(15750)
+        dep_app = bool(fact(context, "taxpayer_can_be_claimed_as_dependent", type="boolean", label="Someone can claim: You as a dependent"))
+        itemizing_app = (
+            itemized is not None
+            and line_12e is not None
+            and itemized == line_12e
+            and (itemized > base_std_app or dep_app or elect_it_app or dual_st_app)
+        )
+        if itemizing_app:
             t_paid = semantic_value(context, "total_taxes_paid", type="money", blank="zero")
             gst_t = dollars(0)
             if t_paid > dollars(0):

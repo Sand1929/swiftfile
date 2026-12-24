@@ -136,6 +136,7 @@ class TaxReturnInput(SwiftFileModel):
     form1099_gs: tuple[Form1099G, ...] = ()
     form1098s: tuple[Form1098, ...] = ()
     elections: dict[str, str | bool | int] = Field(default_factory=dict)
+    enabled_schedules: tuple[str, ...] = ()
     manual_facts: dict[str, Any] = Field(default_factory=dict)
     manual_choices: dict[str, str] = Field(default_factory=dict)
     manual_rows: dict[str, tuple[dict[str, Any], ...]] = Field(default_factory=dict)

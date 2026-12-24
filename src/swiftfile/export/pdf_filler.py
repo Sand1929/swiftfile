@@ -14,6 +14,7 @@ from swiftfile.engine.money import Money
 from swiftfile.engine.runner import FormEvaluationResult, JurisdictionEvaluationResult
 from swiftfile.taxpack.loader import TaxPackVerificationError, sha256_file
 from swiftfile.taxpack.models import (
+    FieldBinding,
     FieldMapEntry,
     FormKind,
     LoadedForm,
@@ -21,6 +22,22 @@ from swiftfile.taxpack.models import (
     ValueType,
     WidgetBinding,
 )
+
+
+def is_checkbox_selected(raw_val: Any, meta: FieldMapEntry | None) -> bool:
+    """Determine whether a PDF checkbox/radio widget should be checked.
+
+    For `choice_option` widgets (e.g. Form 1040 Filing Status or Digital Assets Yes/No),
+    rules return the selected option string (`"single"`, `"no"`), so only the widget whose
+    `meta.option` matches `raw_val` is checked (preventing all sibling checkboxes from firing).
+    """
+    if raw_val is None:
+        return False
+    if meta is not None and meta.binding == FieldBinding.CHOICE_OPTION and meta.option is not None:
+        if isinstance(raw_val, bool):
+            return raw_val
+        return str(raw_val) == meta.option
+    return bool(raw_val)
 
 
 @dataclass(frozen=True)
@@ -151,7 +168,7 @@ def fill_form_pdf(
                 is_button = binding.pdf_field_type in {"CheckBox", "RadioButton"}
 
                 if is_button:
-                    truthy = bool(raw_val)
+                    truthy = is_checkbox_selected(raw_val, meta)
                     if truthy:
                         widget.field_value = binding.on_state or True
                     else:

@@ -472,6 +472,13 @@ def main_home_in_us_more_than_half_of_year(context):
         type="boolean",
         label="Check here if your main home, and your spouse’s if filing a joint return, was in the U.S. for more than half of 2025."
     )
+    if val is None:
+        val = fact(
+            context,
+            "main_home_in_us_more_than_half_year_indicator",
+            type="boolean",
+            label="Check here if your main home, and your spouse’s if filing a joint return, was in the U.S. for more than half of 2025.",
+        )
     return value(
         val,
         evidence=[
@@ -2177,7 +2184,7 @@ def line_4b_ira_distributions_taxable_amount(context):
         if other is None:
             other = dollars(0)
         t = traditional if traditional is not None else dollars(0)
-        c = conversions if conversions is not None else dollars(0)
+        c = max(dollars(0), conversions) if conversions is not None else dollars(0)
         r = roth if roth is not None else dollars(0)
         return value(t + c + r + other, evidence=[embedded("Taxable amount"), form_8606_cite, more_than_one])
     taxable = record(
@@ -2404,6 +2411,8 @@ def pensions_and_annuities_taxable_amount_line_5b(context):
             type="whole_number",
             label="Number of months for which payments were made in 2025"
         )
+        if months_paid is None:
+            return no_value(evidence=[src_53])
         monthly_exclusion = truncate_cents(plan_cost / num_payments)
         annual_exclusion = monthly_exclusion * months_paid
 
@@ -2589,7 +2598,7 @@ def line_6b_taxable_social_security_benefits(context):
             label="Taxable social security benefits figured using Pub. 915 Lump-Sum Election worksheets",
         )
         if lump_sum_taxable is not None:
-            return value(max(dollars(0), lump_sum_taxable), evidence=[embedded("b Taxable amount"), ws18])
+            return value(round_cents(max(dollars(0), lump_sum_taxable)), evidence=[embedded("b Taxable amount"), ws18])
     line2 = line1 * 0.50
 
     l1z = field(context, "federal.source_documents.f1040s.page_1.field_98", type="money", blank="zero")
@@ -2603,8 +2612,31 @@ def line_6b_taxable_social_security_benefits(context):
     line4 = field(context, "federal.source_documents.f1040s.page_2.field_1", type="money", blank="zero")
     line5 = line2 + line3 + line4
 
-    s11 = fact(context, "educator_expenses", type="money", label="Educator expenses",
-               description="Schedule 1 (Form 1040), line 11.")
+    s11_raw = fact(context, "educator_expenses", type="money", label="Educator expenses",
+                   description="Schedule 1 (Form 1040), line 11.")
+    fs_ed_ss = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+            "qualifying_surviving_spouse": "Qualifying surviving spouse",
+        },
+    )
+    if fs_ed_ss == "married_filing_jointly":
+        both_ed_ss = fact(
+            context,
+            "both_spouses_eligible_educators",
+            type="boolean",
+            label="Were both you and your spouse eligible educators in 2025?",
+        )
+        ed_cap_ss = dollars(600) if both_ed_ss else dollars(300)
+    else:
+        ed_cap_ss = dollars(300)
+    s11 = min(max(dollars(0), s11_raw), ed_cap_ss) if s11_raw is not None else None
     s12 = fact(context, "certain_business_expenses_reservists_performing_artists_fee_basis_gov_officials",
                type="money", label="Certain business expenses of reservists, performing artists, and fee-basis government officials",
                description="Schedule 1 (Form 1040), line 12 (from Form 2106).")
@@ -2653,7 +2685,7 @@ def line_6b_taxable_social_security_benefits(context):
 
     if status == "married_filing_separately" and lived_apart is not True:
         line16 = line7 * 0.85
-        return value(min(line16, line17), evidence=[ws1, ws3, ws6, ws7, mfs_q, ws17, ws18])
+        return value(round_cents(min(line16, line17)), evidence=[ws1, ws3, ws6, ws7, mfs_q, ws17, ws18])
 
     if status == "married_filing_jointly":
         line8 = dollars(32000)
@@ -2670,7 +2702,7 @@ def line_6b_taxable_social_security_benefits(context):
     line14 = min(line2, line13)
     line15 = line11 * 0.85
     line16 = line14 + line15
-    return value(min(line16, line17),
+    return value(round_cents(min(line16, line17)),
                  evidence=[ws1, ws3, ws6, ws7, ws8a, ws8b, ws9, ws10, ws15, ws17, ws18])
 
 
@@ -3234,10 +3266,23 @@ def standard_deduction_or_itemized_deductions(context):
         boxes = boxes + 1
     if tp_blind:
         boxes = boxes + 1
-    if sp_old:
-        boxes = boxes + 1
-    if sp_blind:
-        boxes = boxes + 1
+    if status == "married_filing_jointly":
+        if sp_old:
+            boxes = boxes + 1
+        if sp_blind:
+            boxes = boxes + 1
+    elif status == "married_filing_separately":
+        mfs_sp_ok = fact(
+            context,
+            "mfs_spouse_no_income_not_filing_not_dependent",
+            type="boolean",
+            label="MFS: spouse had no gross income, isn't filing a return, and can't be claimed as a dependent",
+        )
+        if mfs_sp_ok:
+            if sp_old:
+                boxes = boxes + 1
+            if sp_blind:
+                boxes = boxes + 1
 
     is_dependent = False
     if tp_dep:
@@ -3308,6 +3353,15 @@ def standard_deduction_or_itemized_deductions(context):
             return no_value(evidence=[src_line, src_chart])
         standard = chart
         std_evidence = src_chart
+
+    disaster_loss_add = fact(
+        context,
+        "form_4684_net_qualified_disaster_loss_standard_deduction_addition",
+        type="money",
+        label="Net qualified disaster loss from Form 4684 added to standard deduction (if not itemizing)",
+    )
+    if disaster_loss_add is not None and disaster_loss_add > dollars(0):
+        standard = standard + disaster_loss_add
 
     itemized = semantic_value(context, "total_itemized_deductions", type="money")
     if itemized is not None:
@@ -3622,6 +3676,8 @@ def tax_amount(context):
                 )
 
                 use_sched_d_ws = False
+                l18_sr = dollars(0)
+                l19_sr = dollars(0)
                 if both_gains:
                     rate_28_gain = fact(
                         context,
@@ -3635,17 +3691,26 @@ def tax_amount(context):
                         type="money",
                         label="If you are required to complete the Unrecaptured Section 1250 Gain Worksheet (see instructions), enter the amount, if any, from line 18 of that worksheet"
                     )
-                    if (rate_28_gain is not None and rate_28_gain > dollars(0)) or \
-                       (unrecap_1250 is not None and unrecap_1250 > dollars(0)):
+                    if rate_28_gain is not None and rate_28_gain > dollars(0):
+                        l18_sr = rate_28_gain
+                        use_sched_d_ws = True
+                    if unrecap_1250 is not None and unrecap_1250 > dollars(0):
+                        l19_sr = unrecap_1250
                         use_sched_d_ws = True
 
+                f4952_ind_sr = fact(
+                    context,
+                    "form_4952_line_4g_amount_indicator",
+                    type="boolean",
+                    label="Do you file Form 4952 with an amount on line 4g?",
+                )
                 f4952_4g = fact(
                     context,
                     "form_4952_line_4g_amount",
                     type="money",
                     label="Form 4952 line 4g amount"
                 )
-                if f4952_4g is not None and f4952_4g > dollars(0):
+                if (f4952_4g is not None and f4952_4g > dollars(0)) or f4952_ind_sr:
                     use_sched_d_ws = True
 
                 if use_sched_d_ws:
@@ -3655,7 +3720,114 @@ def tax_amount(context):
                         type="money",
                         label="Tax from Schedule D Tax Worksheet in Schedule D instructions"
                     )
-                    tax_line_4 = dollars(0) if sched_d_tax is None else sched_d_tax
+                    if sched_d_tax is not None:
+                        tax_line_4 = sched_d_tax
+                    else:
+                        # 2025 IRS Schedule D Tax Worksheet (47 lines)
+                        sd_1 = line_15 + amt_2c if uses_feitw else line_15
+                        sd_2 = field(context, "federal.source_documents.f1040s.page_2.field_3", type="money", blank="zero")
+                        sd_3 = f4952_4g if (f4952_4g is not None and f4952_4g > dollars(0)) else dollars(0)
+                        sd_4 = dollars(0)
+                        if sd_3 > dollars(0):
+                            sd_4 = fact(
+                                context,
+                                "form_4952_line_4e_amount",
+                                type="money",
+                                label="Form 4952 line 4e amount",
+                            ) or dollars(0)
+                        sd_5 = max(dollars(0), sd_3 - sd_4)
+                        sd_6 = max(dollars(0), sd_2 - sd_5)
+                        if sched_d_not_req:
+                            sd_7 = max(dollars(0), field(context, "federal.source_documents.f1040s.page_2.field_23", type="money", blank="zero"))
+                        elif both_gains:
+                            sd_7 = min(net_lt, net_cap)
+                        else:
+                            sd_7 = dollars(0)
+                        sd_8 = min(sd_3, sd_4)
+                        sd_9 = max(dollars(0), sd_7 - sd_8)
+                        if uses_feitw:
+                            sd_excess = sd_6 + sd_9 - line_15
+                            if sd_excess > dollars(0):
+                                sd_red9 = min(sd_9, sd_excess)
+                                sd_9 = sd_9 - sd_red9
+                                sd_6 = max(dollars(0), sd_6 - (sd_excess - sd_red9))
+                        sd_10 = sd_6 + sd_9
+                        sd_11 = l18_sr + l19_sr
+                        sd_12 = min(sd_9, sd_11)
+                        sd_13 = sd_10 - sd_12
+                        sd_14 = max(dollars(0), sd_1 - sd_13)
+                        if status in ("married_filing_jointly", "qualifying_surviving_spouse"):
+                            sd_15 = dollars(96700)
+                            sd_19_cap = dollars(394600)
+                            sd_26 = dollars(600050)
+                        elif status == "head_of_household":
+                            sd_15 = dollars(64750)
+                            sd_19_cap = dollars(197300)
+                            sd_26 = dollars(566700)
+                        elif status == "married_filing_separately":
+                            sd_15 = dollars(48350)
+                            sd_19_cap = dollars(197300)
+                            sd_26 = dollars(300000)
+                        else:
+                            sd_15 = dollars(48350)
+                            sd_19_cap = dollars(197300)
+                            sd_26 = dollars(533400)
+                        sd_16 = min(sd_1, sd_15)
+                        sd_17 = min(sd_14, sd_16)
+                        sd_18 = max(dollars(0), sd_1 - sd_10)
+                        sd_19 = min(sd_1, sd_19_cap)
+                        sd_20 = min(sd_14, sd_19)
+                        sd_21 = max(sd_18, sd_20)
+                        sd_22 = sd_16 - sd_17
+                        sd_31 = dollars(0)
+                        sd_34 = dollars(0)
+                        sd_40 = dollars(0)
+                        sd_43 = dollars(0)
+                        if sd_1 != sd_16:
+                            sd_23 = min(sd_1, sd_13)
+                            sd_24 = sd_22
+                            sd_25 = max(dollars(0), sd_23 - sd_24)
+                            sd_27 = min(sd_1, sd_26)
+                            sd_28 = sd_21 + sd_22
+                            sd_29 = max(dollars(0), sd_27 - sd_28)
+                            sd_30 = min(sd_25, sd_29)
+                            sd_31 = round_cents(sd_30 * 0.15)
+                            sd_32 = sd_24 + sd_30
+                            if sd_1 != sd_32:
+                                sd_33 = max(dollars(0), sd_23 - sd_32)
+                                sd_34 = round_cents(sd_33 * 0.20)
+                                sd_39 = dollars(0)
+                                if l19_sr > dollars(0):
+                                    sd_35 = min(sd_9, l19_sr)
+                                    sd_36 = sd_10 + sd_21
+                                    sd_37 = sd_1
+                                    sd_38 = max(dollars(0), sd_36 - sd_37)
+                                    sd_39 = max(dollars(0), sd_35 - sd_38)
+                                    sd_40 = round_cents(sd_39 * 0.25)
+                                if l18_sr > dollars(0):
+                                    sd_41 = sd_21 + sd_22 + sd_30 + sd_33 + sd_39
+                                    sd_42 = max(dollars(0), sd_1 - sd_41)
+                                    sd_43 = round_cents(sd_42 * 0.28)
+                        sd_44 = dollars(0)
+                        sd_46 = dollars(0)
+                        for sd_slot in ["44", "46"]:
+                            sd_amt = sd_21 if sd_slot == "44" else sd_1
+                            if sd_amt <= dollars(0):
+                                sd_t = dollars(0)
+                            elif sd_amt < dollars(100000):
+                                sd_t = lookup(context, "federal.form1040sr.tax_table", keys=[sd_amt, status], type="money", column="tax")
+                            else:
+                                sd_m = lookup(context, "federal.form1040sr.tax_computation_worksheet", keys=[status, sd_amt], type="rate", column="multiplication_amount")
+                                sd_s = lookup(context, "federal.form1040sr.tax_computation_worksheet", keys=[status, sd_amt], type="money", column="subtraction_amount")
+                                sd_t = round_cents(sd_amt * sd_m - sd_s) if (sd_m is not None and sd_s is not None) else dollars(0)
+                            if sd_t is None:
+                                sd_t = dollars(0)
+                            if sd_slot == "44":
+                                sd_44 = sd_t
+                            else:
+                                sd_46 = sd_t
+                        sd_45 = sd_31 + sd_34 + sd_40 + sd_43 + sd_44
+                        tax_line_4 = min(sd_45, sd_46)
                 else:
                     qdiv = field(context, "federal.source_documents.f1040s.page_2.field_3", type="money", blank="zero")
                     if sched_d_not_req:
@@ -3705,10 +3877,10 @@ def tax_amount(context):
                         q15 = q5 + q9
                         q16 = max(dollars(0), q14 - q15)
                         q17 = min(q12, q16)
-                        q18 = truncate_cents(q17 * 0.15)
+                        q18 = round_cents(q17 * 0.15)
                         q19 = q9 + q17
                         q20 = q10 - q19
-                        q21 = truncate_cents(q20 * 0.20)
+                        q21 = round_cents(q20 * 0.20)
 
                         if q5 < dollars(100000):
                             q22 = lookup(
@@ -3718,6 +3890,8 @@ def tax_amount(context):
                                 type="money",
                                 column="tax"
                             )
+                            if q22 is None:
+                                q22 = dollars(0)
                         else:
                             rate5 = lookup(
                                 context,
@@ -3733,7 +3907,11 @@ def tax_amount(context):
                                 type="money",
                                 column="subtraction_amount"
                             )
-                            q22 = truncate_cents(q5 * rate5) - sub5
+                            q22 = (
+                                round_cents(q5 * rate5 - sub5)
+                                if rate5 is not None and sub5 is not None
+                                else dollars(0)
+                            )
 
                         q23 = q18 + q21 + q22
 
@@ -3745,6 +3923,8 @@ def tax_amount(context):
                                 type="money",
                                 column="tax"
                             )
+                            if q24 is None:
+                                q24 = dollars(0)
                         else:
                             rate1 = lookup(
                                 context,
@@ -3760,7 +3940,11 @@ def tax_amount(context):
                                 type="money",
                                 column="subtraction_amount"
                             )
-                            q24 = truncate_cents(q1 * rate1) - sub1
+                            q24 = (
+                                round_cents(q1 * rate1 - sub1)
+                                if rate1 is not None and sub1 is not None
+                                else dollars(0)
+                            )
 
                         tax_line_4 = min(q23, q24)
                     else:
@@ -3772,6 +3956,8 @@ def tax_amount(context):
                                 type="money",
                                 column="tax"
                             )
+                            if tax_line_4 is None:
+                                tax_line_4 = dollars(0)
                         else:
                             rate_val = lookup(
                                 context,
@@ -3787,7 +3973,11 @@ def tax_amount(context):
                                 type="money",
                                 column="subtraction_amount"
                             )
-                            tax_line_4 = truncate_cents(q1 * rate_val) - sub_val
+                            tax_line_4 = (
+                                round_cents(q1 * rate_val - sub_val)
+                                if rate_val is not None and sub_val is not None
+                                else dollars(0)
+                            )
 
                 if uses_feitw:
                     if amt_2c < dollars(100000):
@@ -3798,6 +3988,8 @@ def tax_amount(context):
                             type="money",
                             column="tax"
                         )
+                        if tax_2c is None:
+                            tax_2c = dollars(0)
                     else:
                         mult_2c = lookup(
                             context,
@@ -3813,7 +4005,11 @@ def tax_amount(context):
                             type="money",
                             column="subtraction_amount"
                         )
-                        tax_2c = truncate_cents(amt_2c * mult_2c) - sub_2c
+                        tax_2c = (
+                            round_cents(amt_2c * mult_2c - sub_2c)
+                            if mult_2c is not None and sub_2c is not None
+                            else dollars(0)
+                        )
                     base_tax = max(dollars(0), tax_line_4 - tax_2c)
                 else:
                     base_tax = tax_line_4
@@ -4245,18 +4441,28 @@ def earned_income_credit_line_27a(context):
             return no_value(evidence=[src_line, src_stop])
         age_ok = fact(context, "eic_age_25_to_64_taxpayer_or_spouse_indicator", type="boolean",
                       label="Were you (or your spouse if filing jointly) at least age 25 but under 65 at the end of 2025?")
+        if age_ok is None:
+            age_ok = fact(context, "eic_taxpayer_or_spouse_age_25_to_64", type="boolean",
+                          label="Were you (or your spouse if filing jointly) at least age 25 but under 65 at the end of 2025?")
         if not age_ok:
             return no_value(evidence=[src_line, src_stop])
         home_us = field(context, "federal.source_documents.f1040s.page_1.field_32", type="boolean")
         if not home_us:
             return no_value(evidence=[src_line, src_stop])
-        if not mfj:
-            qc_other = fact(context, "taxpayer_could_be_qualifying_child_of_another_indicator", type="boolean",
-                            label="Could you be a qualifying child of another person for 2025?")
-            if qc_other:
+        qc_other = fact(context, "taxpayer_could_be_qualifying_child_of_another_indicator", type="boolean",
+                        label="Could you be a qualifying child of another person for 2025?")
+        if qc_other:
+            return no_value(evidence=[src_line, src_stop])
+        claimed = field(context, "federal.source_documents.f1040s.page_2.field_32", type="boolean")
+        if claimed:
+            return no_value(evidence=[src_line, src_stop])
+        if mfj:
+            spouse_claimed = field(context, "federal.source_documents.f1040s.page_2.field_33", type="boolean")
+            if spouse_claimed:
                 return no_value(evidence=[src_line, src_stop])
-            claimed = field(context, "federal.source_documents.f1040s.page_2.field_32", type="boolean")
-            if claimed:
+            spouse_qc_other = fact(context, "eic_spouse_could_be_qualifying_child_of_another", type="boolean",
+                                   label="Could your spouse be a qualifying child of another person for 2025?")
+            if spouse_qc_other:
                 return no_value(evidence=[src_line, src_stop])
 
     # Step 5 earned income

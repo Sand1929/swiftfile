@@ -1,5 +1,30 @@
 @decision_rule(target="ca.scheduled540", kind="schedule")
 def scheduled540(context):
+    # Exclude Form 540NR / nonresident / part-year resident returns (use Schedule D (540NR) instead)
+    return_form_d = choice(context, "california_return_form_type", label="Which California individual income tax return are you filing?", options={"form_540": "Form 540", "form_540_2ez": "Form 540 2EZ", "form_540nr": "Form 540NR"})
+    if return_form_d == "form_540nr" or return_form_d == "form_540_2ez":
+        return outcome(
+            "not_applicable",
+            reason="Schedule D (540) applies only to Form 540 full-year resident returns, not Form 540NR or Form 540 2EZ.",
+            evidence=[
+                instruction(
+                    "ca.source_documents.2025_540_d_instructions.section_0004",
+                    "Use California Schedule D (540), California Capital Gain or Loss Adjustment, only if there is a diﬀerence between your California and federal capital gains and losses.",
+                )
+            ],
+        )
+    tp_res_d = choice(context, "taxpayer_ca_residency_status", label="1 My California (CA) Residency (Check one) a Myself", options={"nonresident": "Nonresident", "part_year_resident": "Part-year resident", "resident": "Resident"})
+    if tp_res_d == "nonresident" or tp_res_d == "part_year_resident":
+        return outcome(
+            "not_applicable",
+            reason="Nonresidents and part-year residents must use Schedule D (540NR), not Schedule D (540).",
+            evidence=[
+                instruction(
+                    "ca.source_documents.2025_540_d_instructions.section_0004",
+                    "Use California Schedule D (540), California Capital Gain or Loss Adjustment, only if there is a diﬀerence between your California and federal capital gains and losses.",
+                )
+            ],
+        )
     has_ca_capital_gain_loss_difference = fact(
         context,
         "has_ca_capital_gain_loss_difference",

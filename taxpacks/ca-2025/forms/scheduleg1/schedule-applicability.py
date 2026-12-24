@@ -61,7 +61,7 @@ def schedule_g1_lump_sum_distribution(context):
         label="Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form - Yes",
         options={"no": "No", "yes": "Yes"},
     )
-    if entire_balance == "no":
+    if entire_balance != "yes":
         return outcome(
             "not_applicable",
             reason="Distribution was not of the participant's entire balance, so it is not a qualified lump-sum distribution (Part I, line 1).",

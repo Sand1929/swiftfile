@@ -4,6 +4,18 @@ def form3885l_llc_depreciation_amortization(context):
     form568_line_cite = instruction("ca.source_documents.2025_3885l.section_0006", "Schedule B, line 17a.")
     schedule_k_cite = instruction("ca.source_documents.2025_3885l.section_0008", "Schedule K (568), line 12 and on form FTB 3885L, line 7")
 
+    # Exclude individual Form 540 / 540NR returns (individuals use Form FTB 3885A, not 3885L)
+    if (
+        semantic_value(context, "ca_adjusted_gross_income", type="money") is not None
+        or semantic_value(context, "ca.form540nr.adjusted_gross_income_all_sources", type="money") is not None
+        or choice(context, "california_return_form_type", label="Which California individual income tax return are you filing?", options={"form_540": "Form 540", "form_540_2ez": "Form 540 2EZ", "form_540nr": "Form 540NR"}) in ("form_540", "form_540_2ez", "form_540nr")
+    ):
+        return outcome(
+            "not_applicable",
+            reason="Form FTB 3885L applies only to Form 568 LLC returns; individual Form 540/540NR filers use Form FTB 3885A.",
+            evidence=[form568_cite, form568_line_cite],
+        )
+
     is_disregarded = choice(
         context,
         "llc_is_disregarded_entity",

@@ -62,15 +62,18 @@ def schedule_se_requirement(context):
             return outcome("required", reason="Line 1b has CRP payments and lines 1a and 2 total $434 or more; file Schedule SE completed through line 4c.", evidence=[crp_low_4c, crp_file])
 
     # Check optional methods eligibility inline (never read Schedule SE's own outputs)
-    farm_gross = semantic_value(context, "gross_farm_income", type="money", blank="zero") + (fact(context, "farm_partnership_gross_income_k1_box_14_code_b", type="money", label="Farm partnership gross farm income, Schedule K-1 (Form 1065), box 14, code B") or dollars(0))
+    farm_gross = semantic_value(context, "gross_farm_income", type="money", blank="zero") + (fact(context, "farm_partnership_gross_farm_income_k1_box_14_code_b", type="money", label="Farm partnership gross farm income, Schedule K-1 (Form 1065), box 14, code B") or dollars(0))
     nonfarm_gross_sc = dollars(0) if statutory else semantic_value(context, "gross_income", type="money", blank="zero")
     nonfarm_gross = nonfarm_gross_sc + (fact(context, "nonfarm_partnership_gross_income_k1_box_14_code_c", type="money", label="Nonfarm partnership gross nonfarm income, Schedule K-1 (Form 1065), box 14, code C") or dollars(0))
 
     opt_net_total = dollars(0)
+    farm_opt_applies = False
+    nonfarm_opt_applies = False
     farm_opt = election(context, "elect_farm_optional_method", label="Use the farm optional method (Schedule SE, Part II)?")
-    if farm_opt and (farm_gross <= dollars(10860) or line_1a < dollars(7840)):
+    if farm_opt and (farm_gross <= dollars(10860) or (line_1a - line_1b) < dollars(7840)):
         opt_farm = min(dollars(7240), max(dollars(0), farm_gross * 2 / 3))
         opt_net_total = opt_net_total + opt_farm
+        farm_opt_applies = True
     nonfarm_opt = election(context, "elect_nonfarm_optional_method", label="Use the nonfarm optional method (Schedule SE, Part II, line 17)?")
     if nonfarm_opt:
         nf_net = sched_c_se + k1_nonfarm
@@ -81,9 +84,16 @@ def schedule_se_requirement(context):
                 cap_16 = max(dollars(0), dollars(7240) - opt_net_total)
                 opt_nf = min(cap_16, max(dollars(0), nonfarm_gross * 2 / 3))
                 opt_net_total = opt_net_total + opt_nf
+                nonfarm_opt_applies = True
 
-    if opt_net_total > dollars(0) and (max(dollars(0), line_4a) + opt_net_total) >= dollars(400):
-        return outcome("required", reason="Optional method produces net self-employment earnings of $400 or more.", evidence=[crp_no_file, tip])
+    if opt_net_total > dollars(0):
+        eff_1a = dollars(0) if farm_opt_applies else line_1a
+        eff_1b = dollars(0) if farm_opt_applies else line_1b
+        eff_2 = dollars(0) if nonfarm_opt_applies else line_2
+        eff_3 = eff_1a - eff_1b + eff_2 + ch11 + community_spouse - notary - exempt_community
+        eff_4a = (eff_3 * 0.9235) if eff_3 > dollars(0) else eff_3
+        if (max(dollars(0), eff_4a) + opt_net_total) >= dollars(400):
+            return outcome("required", reason="Optional method produces net self-employment earnings of $400 or more.", evidence=[crp_no_file, tip])
 
     non_exempt_se = line_3 != dollars(0)
     has_non_exempt_gross = (farm_gross > dollars(0)) or (nonfarm_gross > dollars(0) and (notary == dollars(0) and exempt_community == dollars(0) or non_exempt_se))

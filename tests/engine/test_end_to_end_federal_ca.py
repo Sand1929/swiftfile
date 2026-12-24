@@ -185,30 +185,53 @@ def test_real_ty2025_federal_and_ca_end_to_end_with_pdf_export(tmp_path: Path) -
     fed_total_tax = ev.federal.get_semantic("total_tax")
     assert isinstance(fed_total_tax, Money) and fed_total_tax.to_int_cents() > 10000_00
 
-    # California: bridged Federal AGI ($85,500) -> CA Form 540
+    # California: bridged Federal AGI ($85,500) minus $500 US Treasury interest on Schedule CA -> $85,000 CA AGI
     assert "ca" in ev.states
     ca = ev.states["ca"]
     assert ca.active_return_form_id == "ca.form540"
+    assert "ca.scheduleca540" in ca.active_form_ids
     assert ca.filing_decision is not None
     assert ca.filing_decision.outcome == "must_file"
-    assert ca.get_semantic("ca_adjusted_gross_income") == Money(85500_00)
+    assert ca.get_semantic("ca_adjusted_gross_income") == Money(85000_00)
     ca_total_tax = ca.get_semantic("total_tax")
     assert isinstance(ca_total_tax, Money) and ca_total_tax.to_int_cents() > 3500_00
 
-    # Smart warnings fire for W-2 Box 12 W and 1099-INT Box 3 US Treasury interest
+    # W-2 Box 12 Code W automatically activates Form 8889 (HSA)!
+    assert "federal.form8889" in ev.federal.active_form_ids
+    assert any(
+        s.form_id == "federal.form8889" and s.outcome == "required" and s.active
+        for s in ev.federal.available_schedules
+    )
+
+    # Smart warning fires for 1099-INT Box 3 US Treasury interest (CA subtraction)
     diag_codes = {d.code for d in ev.diagnostics}
-    assert "hsa_w2_box12_w_missing_8889" in diag_codes
     assert "ca_us_treasury_interest_subtraction" in diag_codes
 
-    # Export real IRS Form 1040 + CA Form 540 PDFs and verify populated widgets
+    # Export real IRS Form 1040 + Form 8889 + CA Form 540 PDFs and verify populated widgets
     fed_packet = export_filing_packet(ev.packs["federal"], ev.federal, tmp_path / "fed_out")
     ca_packet = export_filing_packet(ev.packs["ca"], ca, tmp_path / "ca_out")
     assert fed_packet.combined_pdf_path.is_file()
     assert ca_packet.combined_pdf_path.is_file()
+    assert len(fed_packet.individual_forms) == 2  # Form 1040 + auto-activated Form 8889
     assert fed_packet.individual_forms[0].populated_widgets >= 15
     assert ca_packet.individual_forms[0].populated_widgets >= 15
     assert not fed_packet.individual_forms[0].skipped_widgets
     assert not ca_packet.individual_forms[0].skipped_widgets
+
+    # Opting into an optional schedule via enabled_schedules activates it on demand
+    with_sched_a = model.model_copy(update={"enabled_schedules": ("federal.schedulea",)})
+    ev_a = evaluate_return(with_sched_a, repo)
+    assert "federal.schedulea" in ev_a.federal.active_form_ids
+    assert any(
+        "federal.schedulea" in p.form_ids for p in ev_a.federal.unanswered_prompts
+    )
+    # Without opting in, inactive schedules must not leak prompts
+    assert not any(
+        "federal.schedulea" in p.form_ids for p in ev.federal.unanswered_prompts
+    )
+    assert not any(
+        "ca.schedulep540" in p.form_ids for p in ca.unanswered_prompts
+    )
 
     # Verify actual text written into IRS f1040.pdf widgets (Page 1 & Page 2)
     f1040_pdf = fed_packet.individual_forms[0].pdf_path
@@ -223,6 +246,28 @@ def test_real_ty2025_federal_and_ca_end_to_end_with_pdf_export(tmp_path: Path) -
     assert "85,500" in all_vals
     assert "69,750" in all_vals
 
+    # Verify actual text written into CA Form 540 mailing address widgets
+    ca540_pdf = ca_packet.individual_forms[0].pdf_path
+    with pymupdf.open(ca540_pdf) as doc:  # type: ignore[no-untyped-call]
+        ca_p1_vals = [str(w.field_value) for w in doc[0].widgets() if w.field_value]
+    assert "123 Market St" in ca_p1_vals
+    assert "Apt 4B" in ca_p1_vals
+    assert "San Francisco" in ca_p1_vals
+
+    # Verify curated optional fields (e.g. apartment number) do not leak into Additional Questions
+    # even when intentionally left blank (line2=None).
+    no_apt_model = model.model_copy(
+        update={"address": model.address.model_copy(update={"line2": None})}
+        if model.address
+        else {}
+    )
+    ev_no_apt = evaluate_return(no_apt_model, repo)
+    fed_prompt_ids = {p.id for p in ev_no_apt.federal.unanswered_prompts}
+    ca_prompt_ids = {p.id for p in ev_no_apt.states["ca"].unanswered_prompts}
+    assert "taxpayer_home_address_apartment_number" not in fed_prompt_ids
+    assert "address.apartment_number" not in ca_prompt_ids
+    assert "principal_residence.apartment_number" not in ca_prompt_ids
+
     # Verify Portal Filing Guides for both IRS FFFF and CA CalFile
     fed_guide_html = render_portal_guide_html(
         build_portal_filing_guide(ev.packs["federal"], ev.federal)
@@ -231,4 +276,4 @@ def test_real_ty2025_federal_and_ca_end_to_end_with_pdf_export(tmp_path: Path) -
     assert "IRS Free File Fillable Forms" in fed_guide_html
     assert "California FTB CalFile" in ca_guide_html
     assert "69,750" in fed_guide_html
-    assert "85,500" in ca_guide_html
+    assert "85,000" in ca_guide_html

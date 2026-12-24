@@ -1009,6 +1009,8 @@ def applicable_passenger_vehicle_b_interest_schedule_1a(context):
     provides="federal.schedule1a.line_23",
 )
 def add_lines_22a_and_22b_column_iii(context):
+    vin_a = field(context, "federal.source_documents.f1040s1a.page_2.field_1", type="text")
+    vin_b = field(context, "federal.source_documents.f1040s1a.page_2.field_4", type="text")
     raw_22a = field(
         context,
         "federal.source_documents.f1040s1a.page_2.field_3",
@@ -1021,18 +1023,10 @@ def add_lines_22a_and_22b_column_iii(context):
     )
     if raw_22a is None and raw_22b is None:
         return no_value(evidence=[embedded("Add lines 22a and 22b, column (iii)")])
-    val_22a = field(
-        context,
-        "federal.source_documents.f1040s1a.page_2.field_3",
-        type="money",
-        blank="zero",
-    )
-    val_22b = field(
-        context,
-        "federal.source_documents.f1040s1a.page_2.field_6",
-        type="money",
-        blank="zero",
-    )
+    has_vin_a = vin_a is not None and vin_a != ""
+    has_vin_b = vin_b is not None and vin_b != ""
+    val_22a = raw_22a if (raw_22a is not None and has_vin_a) else dollars(0)
+    val_22b = raw_22b if (raw_22b is not None and has_vin_b) else dollars(0)
     total = val_22a + val_22b
     return value(total, evidence=[embedded("Add lines 22a and 22b, column (iii)")])
 
@@ -1393,6 +1387,14 @@ def senior_deduction_taxpayer(context):
         senior = born_sr == True
     if not senior:
         return no_value(evidence=[elig])
+    died_before_65 = fact(
+        context,
+        "federal.schedule1a.taxpayer_died_before_age_65",
+        type="boolean",
+        label="Did you die in 2025 before reaching age 65?",
+    )
+    if died_before_65:
+        return no_value(evidence=[elig])
     valid_ssn = fact(
         context,
         "federal.schedule1a.taxpayer_valid_ssn",
@@ -1451,6 +1453,14 @@ def senior_deduction_spouse(context):
         )
         senior = born_sr == True
     if not senior:
+        return no_value(evidence=[elig])
+    spouse_died_before_65 = fact(
+        context,
+        "federal.schedule1a.spouse_died_before_age_65",
+        type="boolean",
+        label="Did your spouse die in 2025 before reaching age 65?",
+    )
+    if spouse_died_before_65:
         return no_value(evidence=[elig])
     valid_ssn = fact(
         context,

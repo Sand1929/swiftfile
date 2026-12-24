@@ -527,7 +527,7 @@ def tentative_credit(context):
     quote = embedded("Multiply line 7 by line 9")
     if line_9 is None:
         return no_value(evidence=[quote])
-    return value(line_7 * line_9, evidence=[quote])
+    return value(round_cents(line_7 * line_9), evidence=[quote])
 
 @field_rule(
     target="federal.source_documents.f8880.page_1.field_19",

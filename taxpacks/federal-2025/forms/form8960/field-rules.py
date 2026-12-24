@@ -363,6 +363,20 @@ def investment_interest_expenses(context):
     mode="user_entry",
 )
 def state_local_and_foreign_income_tax(context):
+    entity = choice(
+        context,
+        "niit_entity_type",
+        label="Filer entity type",
+        options={"individual": "Individual", "estate_or_trust": "Estate or trust"},
+    )
+    if entity != "estate_or_trust":
+        line_12e = semantic_value(context, "standard_deduction_or_itemized_deductions", type="money")
+        itemized = semantic_value(context, "total_itemized_deductions", type="money")
+        if line_12e is not None and (itemized is None or itemized != line_12e):
+            return value(
+                dollars(0),
+                evidence=[embedded("b State, local, and foreign income tax (see instructions)")],
+            )
     val = fact(
         context,
         "state_local_foreign_income_tax_amount",
@@ -506,7 +520,7 @@ def niit_line_13_modified_adjusted_gross_income(context):
         feie_deductions = dollars(0)
 
     # Worksheet line 2(c)
-    line_2c = feie - feie_deductions
+    line_2c = max(dollars(0), feie - feie_deductions)
 
     # Worksheet line 3: CFC/PFIC adjustments (including Schedule K-1 box 14 code H)
     cfc_pfic = fact(
@@ -647,7 +661,16 @@ def niit_line_17_tax_for_individuals(context):
 )
 def niit_line_18a_net_investment_income_copy(context):
     src = embedded("Net investment income (line 12 above)")
-    if semantic_value(context, "adjusted_gross_income", type="money") is not None:
+    entity = choice(
+        context,
+        "niit_entity_type",
+        label="Entity type for Net Investment Income Tax",
+        options={"individual": "Individual", "estate_or_trust": "Estate or trust"},
+    )
+    if entity != "estate_or_trust" and (
+        entity == "individual"
+        or semantic_value(context, "adjusted_gross_income", type="money") is not None
+    ):
         return no_value(evidence=[src])
     amount = field(context, "federal.source_documents.f8960.page_1.field_25", type="money")
     if amount is None:
@@ -668,7 +691,16 @@ def niit_line_18b_distribution_and_charitable_deductions(context):
             "Report the amount of NII\ndistributed to beneficiaries of the estate or trust and the\namount of NII allocated to distributions to charity under\nsection 642(c).",
         ),
     ]
-    if semantic_value(context, "adjusted_gross_income", type="money") is not None:
+    entity = choice(
+        context,
+        "niit_entity_type",
+        label="Entity type for Net Investment Income Tax",
+        options={"individual": "Individual", "estate_or_trust": "Estate or trust"},
+    )
+    if entity != "estate_or_trust" and (
+        entity == "individual"
+        or semantic_value(context, "adjusted_gross_income", type="money") is not None
+    ):
         return no_value(evidence=ev)
     amount = fact(
         context,
@@ -715,7 +747,16 @@ def niit_line_19a_estates_trusts_agi(context):
             "If the estate or trust doesn’t own an interest in a CFC or\nPFIC, enter its AGI for regular income tax purposes.",
         ),
     ]
-    if semantic_value(context, "adjusted_gross_income", type="money") is not None:
+    entity = choice(
+        context,
+        "niit_entity_type",
+        label="Entity type for Net Investment Income Tax",
+        options={"individual": "Individual", "estate_or_trust": "Estate or trust"},
+    )
+    if entity != "estate_or_trust" and (
+        entity == "individual"
+        or semantic_value(context, "adjusted_gross_income", type="money") is not None
+    ):
         return no_value(evidence=ev)
     amount = fact(
         context,

@@ -345,8 +345,16 @@ def american_opportunity_credit_tentative_amount(context):
             "single": "Single",
         },
     )
-    # 26 U.S.C. § 25A(g)(6): MFS filers are statutorily disqualified from claiming AOTC.
+    # 26 U.S.C. § 25A(g)(6) & § 25A(g)(3): MFS filers and dependents claimed on another return are disqualified from AOTC.
     if status == "married_filing_separately":
+        return value(dollars(0), evidence=[src])
+    claimed_as_dep = fact(
+        context,
+        "taxpayer_can_be_claimed_as_dependent",
+        type="boolean",
+        label="Can someone claim you as a dependent?",
+    )
+    if claimed_as_dep:
         return value(dollars(0), evidence=[src])
     line_1 = field(
         context,
@@ -372,7 +380,7 @@ def american_opportunity_credit_tentative_amount(context):
         multiplier_thousandths = min(
             1000, (line_4 * 2000 + line_5) // (line_5 * 2)
         )
-    result = (line_1 * multiplier_thousandths) // 1000
+    result = round_cents(line_1 * multiplier_thousandths / 1000)
     return value(result, evidence=[src])
 
 
@@ -400,7 +408,7 @@ def refundable_american_opportunity_credit(context):
         return no_value(evidence=[src])
     if box_checked:
         return no_value(evidence=[src])
-    result = (line_7 * 40) // 100
+    result = round_cents(line_7 * 40 / 100)
     return value(result, evidence=[src])
 
 @field_rule(
@@ -490,8 +498,16 @@ def lifetime_learning_credit_tentative_amount(context):
             "single": "Single",
         },
     )
-    # 26 U.S.C. § 25A(g)(6): MFS filers are statutorily disqualified from claiming LLC.
+    # 26 U.S.C. § 25A(g)(6) & § 25A(g)(3): MFS filers and dependents claimed on another return are disqualified from LLC.
     if status == "married_filing_separately":
+        return value(dollars(0), evidence=[src])
+    claimed_as_dep = fact(
+        context,
+        "taxpayer_can_be_claimed_as_dependent",
+        type="boolean",
+        label="Can someone claim you as a dependent?",
+    )
+    if claimed_as_dep:
         return value(dollars(0), evidence=[src])
     line_11 = field(
         context,
@@ -499,7 +515,7 @@ def lifetime_learning_credit_tentative_amount(context):
         type="money",
         blank="zero",
     )
-    return value((line_11 * 20) // 100, evidence=[src])
+    return value(round_cents(line_11 * 20 / 100), evidence=[src])
 
 
 @field_rule(
@@ -730,7 +746,7 @@ def llc_tentative_amount_after_phaseout_line_18(context):
         thousandths = 1000
     else:
         thousandths = min(1000, (line_15 * 2000 + line_16) // (line_16 * 2))
-    result = (line_12 * thousandths) // 1000
+    result = round_cents(line_12 * thousandths / 1000)
     return value(result, evidence=[src, full, part])
 
 
@@ -1823,7 +1839,7 @@ def aoc_percentage_of_excess_line_29(context):
     line_28 = field(context, "federal.source_documents.f8863.page_2.field_48", type="money")
     if line_28 is None:
         return no_value(evidence=[src])
-    return value(line_28 * 0.25, evidence=[src])
+    return value(round_cents(line_28 * 0.25), evidence=[src])
 
 
 @field_rule(

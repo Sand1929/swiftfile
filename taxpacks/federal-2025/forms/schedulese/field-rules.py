@@ -474,4 +474,4 @@ def schedule_se_line_17_nonfarm_optional_method(context):
     if line_16 is None:
         return no_value(evidence=[line_note, method])
     two_thirds = max(gross * 2 / 3, dollars(0))
-    return value(max(min(two_thirds, line_16), dollars(0)), evidence=[line_note, embedded("line 16. Also, include this amount on line 4b above"), eligibility, regular, five_years, method])
+    return value(round_cents(max(min(two_thirds, line_16), dollars(0))), evidence=[line_note, embedded("line 16. Also, include this amount on line 4b above"), eligibility, regular, five_years, method])

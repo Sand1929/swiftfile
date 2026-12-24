@@ -12,6 +12,7 @@ from swiftfile.taxpack.models import (
     FieldBinding,
     FieldMapArtifact,
     FormPackManifest,
+    InterviewArtifact,
     LoadedForm,
     LoadedTaxPack,
     LookupTable,
@@ -174,12 +175,29 @@ def load_taxpack(pack_dir: Path, *, verify_hashes: bool = True) -> LoadedTaxPack
             template_pdf_path=template_pdf_path,
         )
 
+    interview: InterviewArtifact | None = None
+    interview_path = root / "interview.json"
+    if interview_path.is_file():
+        interview = InterviewArtifact.model_validate_json(
+            interview_path.read_text(encoding="utf-8")
+        )
+
+    intake_rules_source: str | None = None
+    intake_rules_path: Path | None = None
+    candidate_intake = root / "intake-rules.py"
+    if candidate_intake.is_file():
+        intake_rules_path = candidate_intake
+        intake_rules_source = candidate_intake.read_text(encoding="utf-8")
+
     return LoadedTaxPack(
         manifest=manifest,
         root_dir=root,
         package=package,
         registry=registry,
         forms=loaded_forms,
+        interview=interview,
+        intake_rules_source=intake_rules_source,
+        intake_rules_path=intake_rules_path,
     )
 
 

@@ -86,6 +86,21 @@ def qualifying_children_under_17_count(context):
         type="whole_number",
         label="Number of qualifying children under age 17 with the required social security number",
     )
+    # OBBBA TY2025 (P.L. 119-21 §70104): taxpayer (or at least one spouse on MFJ)
+    # must have a work-eligible SSN issued by the return due date to claim CTC/ACTC.
+    filer_has_ssn = fact(
+        context,
+        "taxpayer_or_spouse_has_valid_ssn_for_ctc",
+        type="boolean",
+        label="Do you (or your spouse if filing jointly) have a social security number valid for employment issued before the return due date?",
+    )
+    if filer_has_ssn is False:
+        return value(
+            0,
+            evidence=[
+                embedded("Number of qualifying children under age 17 with the required social security number")
+            ],
+        )
     return value(
         count,
         evidence=[
@@ -244,7 +259,7 @@ def child_tax_credit_phaseout_reduction_amount(context):
             evidence=[embedded("Multiply line 10 by 5% (0.05)")]
         )
     return value(
-        line_10 * 0.05,
+        round_cents(line_10 * 0.05),
         evidence=[embedded("Multiply line 10 by 5% (0.05)")],
     )
 
@@ -434,12 +449,16 @@ def credit_limit_worksheet_a_amount(context):
     se_nf = semantic_value(context, "net_nonfarm_profit_loss", type="money")
     if se_nf is not None:
         ei_2b = se_nf
-    elif stat_emp is True:
-        ei_2b = dollars(0)
     else:
-        ei_2b = semantic_value(context, "net_profit_or_loss", type="money", blank="zero")
+        k1_nf_wb = fact(context, "nonfarm_partnership_se_earnings_k1_box_14_code_a", type="money", label="Nonfarm partnership net earnings from self-employment, Schedule K-1 (Form 1065), box 14, code A") or dollars(0)
+        sc_wb = dollars(0) if stat_emp is True else semantic_value(context, "net_profit_or_loss", type="money", blank="zero")
+        ei_2b = sc_wb + k1_nf_wb
     se_fm = semantic_value(context, "net_farm_profit_loss", type="money")
-    ei_2c = se_fm if se_fm is not None else semantic_value(context, "net_farm_profit_or_loss", type="money", blank="zero")
+    if se_fm is not None:
+        ei_2c = se_fm
+    else:
+        k1_fm_wb = fact(context, "farm_partnership_se_earnings_k1_box_14_code_a", type="money", label="Farm partnership net earnings from self-employment, Schedule K-1 (Form 1065), box 14, code A") or dollars(0)
+        ei_2c = semantic_value(context, "net_farm_profit_or_loss", type="money", blank="zero") + k1_fm_wb
     ei_2d = semantic_value(context, "farm_optional_method_net_earnings", type="money")
     if ei_2d is not None and ei_2d > dollars(0) and ei_2c > dollars(0):
         ei_2e = min(ei_2c, ei_2d)
@@ -600,11 +619,10 @@ def qualifying_children_under_17_count_line_16b(context):
     line_16a = field(context, "federal.source_documents.f1040s8.page_2.field_2", type="money")
     if line_16a is None or line_16a <= dollars(0):
         return no_value(evidence=[cite])
-    count = fact(
+    count = field(
         context,
-        "qualifying_children_under_17_count",
+        "federal.source_documents.f1040s8.page_1.field_9",
         type="whole_number",
-        label="Number of qualifying children under age 17 with the required social security number",
     )
     if count is None:
         return no_value(evidence=[cite])
@@ -706,9 +724,8 @@ def earned_income_for_actc(context):
         se_tax = semantic_value(context, 'self_employment_tax', type='money')
         if se_tax is not None and se_tax > dollars(0):
             se_pre = semantic_value(context, 'net_earnings_from_self_employment_before_adjustments', type='money', blank='zero')
-            se_church = semantic_value(context, 'church_employee_income_net_earnings', type='money', blank='zero')
             se_ded = semantic_value(context, 'deductible_part_of_self_employment_tax', type='money', blank='zero')
-            se_net = se_pre + (se_church if church_filer else dollars(0)) - se_ded
+            se_net = se_pre + (church if church_filer else dollars(0)) - se_ded
         else:
             sc_net = dollars(0) if statutory is True else semantic_value(context, 'net_profit_or_loss', type='money', blank='zero')
             sf_net = semantic_value(context, 'net_farm_profit_or_loss', type='money', blank='zero')
@@ -731,15 +748,16 @@ def earned_income_for_actc(context):
     se_nonfarm = semantic_value(context, 'net_nonfarm_profit_loss', type='money')
     if se_nonfarm is not None:
         line_2b = se_nonfarm
-    elif statutory is True:
-        line_2b = dollars(0)
     else:
-        line_2b = semantic_value(context, 'net_profit_or_loss', type='money', blank='zero')
+        k1_nonfarm = fact(context, 'nonfarm_partnership_se_earnings_k1_box_14_code_a', type='money', label='Nonfarm partnership net earnings from self-employment, Schedule K-1 (Form 1065), box 14, code A') or dollars(0)
+        sc_18a = dollars(0) if statutory is True else semantic_value(context, 'net_profit_or_loss', type='money', blank='zero')
+        line_2b = sc_18a + k1_nonfarm
     se_farm = semantic_value(context, 'net_farm_profit_loss', type='money')
     if se_farm is not None:
         line_2c = se_farm
     else:
-        line_2c = semantic_value(context, 'net_farm_profit_or_loss', type='money', blank='zero')
+        k1_farm = fact(context, 'farm_partnership_se_earnings_k1_box_14_code_a', type='money', label='Farm partnership net earnings from self-employment, Schedule K-1 (Form 1065), box 14, code A') or dollars(0)
+        line_2c = semantic_value(context, 'net_farm_profit_or_loss', type='money', blank='zero') + k1_farm
     line_2d = semantic_value(context, 'farm_optional_method_net_earnings', type='money')
     if line_2d is not None and line_2d > dollars(0):
         if line_2c > dollars(0):
@@ -759,7 +777,7 @@ def earned_income_for_actc(context):
             line_4 = waiver
     line_5 = semantic_value(context, 'deductible_part_of_self_employment_tax', type='money', blank='zero')
     line_6 = line_4 + line_5
-    line_7 = line_3 - line_6
+    line_7 = max(dollars(0), line_3 - line_6)
     return value(line_7, evidence=[form_cite, branch_cite, instruction('federal.source_documents.i1040s8.section_0018', 'a. Enter the amount from line 1z of Form 1040, 1040-SR, or 1040-NR'), instruction('federal.source_documents.i1040s8.section_0018', 'a. Enter any statutory employee income reported on line 1 of'), instruction('federal.source_documents.i1040s8.section_0018', 'b. Enter any net profit or (loss) from Schedule C, line 31, and Schedule K-1'), instruction('federal.source_documents.i1040s8.section_0018', 'c. Enter any net farm profit or (loss) from Schedule F, line 34, and from farm'), instruction('federal.source_documents.i1040s8.section_0018', 'e. If line 2c is a profit, enter the smaller of line 2c or line 2d. If line 2c is a'), instruction('federal.source_documents.i1040s8.section_0018', '3. Combine lines 1a, 1b, 2a, 2b, and 2e. If zero or less, stop. Do not complete the'), instruction('federal.source_documents.i1040s8.section_0018', '4. Enter the Medicaid waiver payment amounts excluded from income on'), instruction('federal.source_documents.i1040s8.section_0018', '5. Enter the amount from Schedule 1 (Form 1040), line 15'), instruction('federal.source_documents.i1040s8.section_0018', '6. Add lines 4 and 5'), instruction('federal.source_documents.i1040s8.section_0018', '7. Subtract line 6 from line 3')])
 
 @field_rule(target='federal.source_documents.f1040s8.page_2.field_7', type='money', mode='user_entry')

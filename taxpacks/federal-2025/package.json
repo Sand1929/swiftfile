@@ -411,7 +411,8 @@
             "standard_deduction_or_itemized_deductions",
             "tax_amount",
             "taxable_income",
-            "total_deductions"
+            "total_deductions",
+            "total_earned_income"
           ]
         },
         {
@@ -447,6 +448,12 @@
           ]
         },
         {
+          "provider_form_id": "federal.schedulec",
+          "semantic_value_ids": [
+            "net_profit_or_loss"
+          ]
+        },
+        {
           "provider_form_id": "federal.scheduled",
           "semantic_value_ids": [
             "lines_15_and_16_both_gains_yes",
@@ -456,9 +463,21 @@
           ]
         },
         {
+          "provider_form_id": "federal.schedulef",
+          "semantic_value_ids": [
+            "net_farm_profit_or_loss"
+          ]
+        },
+        {
           "provider_form_id": "federal.schedulej",
           "semantic_value_ids": [
             "schedulej.tax"
+          ]
+        },
+        {
+          "provider_form_id": "federal.schedulese",
+          "semantic_value_ids": [
+            "deductible_part_of_self_employment_tax"
           ]
         }
       ]
@@ -760,7 +779,8 @@
         {
           "provider_form_id": "federal.scheduleh",
           "semantic_value_ids": [
-            "total_household_employment_taxes"
+            "total_household_employment_taxes",
+            "total_social_security_medicare_and_federal_income_taxes"
           ]
         },
         {
@@ -909,7 +929,6 @@
         {
           "provider_form_id": "federal.schedulese",
           "semantic_value_ids": [
-            "church_employee_income_net_earnings",
             "deductible_part_of_self_employment_tax",
             "farm_optional_method_net_earnings",
             "net_earnings_from_self_employment_before_adjustments",
@@ -1304,7 +1323,6 @@
     "federal.source_documents.f1040.page_2.field_48",
     "federal.source_documents.f1040.page_2.field_49",
     "federal.source_documents.f1040.page_2.field_50",
-    "federal.source_documents.f1040.page_2.field_51",
     "federal.source_documents.f1040.page_2.field_53",
     "federal.source_documents.f1040.page_2.field_54",
     "federal.source_documents.f1040.page_2.field_55",
@@ -1821,7 +1839,6 @@
     "federal.source_documents.f6251.page_1.field_22",
     "federal.source_documents.f6251.page_1.field_23",
     "federal.source_documents.f6251.page_1.field_24",
-    "federal.source_documents.f6251.page_1.field_25",
     "federal.source_documents.f6251.page_2.field_3",
     "federal.source_documents.f6251.page_2.field_8",
     "federal.source_documents.f6251.page_2.field_14",
@@ -2467,7 +2484,6 @@
     "federal.source_documents.f8960.page_1.field_14",
     "federal.source_documents.f8960.page_1.field_16",
     "federal.source_documents.f8960.page_1.field_17",
-    "federal.source_documents.f8960.page_1.field_20",
     "federal.source_documents.f8960.page_1.field_21",
     "federal.source_documents.f8960.page_1.field_23",
     "federal.source_documents.f8960.page_1.field_27",
@@ -3353,7 +3369,6 @@
     "federal.source_documents.f1040sf.page_1.field_30",
     "federal.source_documents.f1040sf.page_1.field_32",
     "federal.source_documents.f1040sf.page_1.field_33",
-    "federal.source_documents.f1040sf.page_1.field_34",
     "federal.source_documents.f1040sf.page_1.field_35",
     "federal.source_documents.f1040sf.page_1.field_36",
     "federal.source_documents.f1040sf.page_1.field_37",
@@ -3387,7 +3402,6 @@
     "federal.source_documents.f1040sf.page_1.field_65",
     "federal.source_documents.f1040sf.page_1.field_66",
     "federal.source_documents.f1040sf.page_1.field_67",
-    "federal.source_documents.f1040sf.page_1.field_68",
     "federal.source_documents.f1040sf.page_2.field_1",
     "federal.source_documents.f1040sf.page_2.field_2",
     "federal.source_documents.f1040sf.page_2.field_3",
@@ -3407,6 +3421,8 @@
     "federal.source_documents.f1040sf.page_2.field_17",
     "federal.source_documents.f1040sf.page_2.field_18",
     "federal.source_documents.f1040sf.page_1.field_31",
+    "federal.source_documents.f1040sf.page_1.field_34",
+    "federal.source_documents.f1040sf.page_1.field_68",
     "federal.source_documents.f1040sf.page_1.field_70",
     "federal.source_documents.f1040sf.page_1.field_71",
     "federal.source_documents.f1040sf.page_1.field_69",
@@ -3492,21 +3508,11 @@
     "federal.source_documents.f1040sh.page_2.field_53",
     "federal.source_documents.f1040sj.page_1.field_1",
     "federal.source_documents.f1040sj.page_1.field_2",
-    "federal.source_documents.f1040sj.page_1.field_4",
     "federal.source_documents.f1040sj.page_1.field_5",
     "federal.source_documents.f1040sj.page_1.field_6",
     "federal.source_documents.f1040sj.page_1.field_9",
-    "federal.source_documents.f1040sj.page_1.field_10",
-    "federal.source_documents.f1040sj.page_1.field_11",
-    "federal.source_documents.f1040sj.page_1.field_12",
     "federal.source_documents.f1040sj.page_1.field_13",
-    "federal.source_documents.f1040sj.page_1.field_14",
-    "federal.source_documents.f1040sj.page_1.field_15",
-    "federal.source_documents.f1040sj.page_1.field_16",
     "federal.source_documents.f1040sj.page_1.field_17",
-    "federal.source_documents.f1040sj.page_1.field_18",
-    "federal.source_documents.f1040sj.page_1.field_19",
-    "federal.source_documents.f1040sj.page_1.field_20",
     "federal.source_documents.f1040sj.page_2.field_2",
     "federal.source_documents.f1040sj.page_2.field_3",
     "federal.source_documents.f1040sj.page_2.field_4",
@@ -3730,7 +3736,9 @@
     "federal.source_documents.f1116.page_2.field_8",
     "federal.source_documents.f1116.page_2.field_10",
     "federal.source_documents.f6251.page_1.field_5",
+    "federal.source_documents.f6251.page_1.field_25",
     "federal.source_documents.f8960.page_1.field_19",
+    "federal.source_documents.f8960.page_1.field_20",
     "federal.source_documents.f8960.page_1.field_22",
     "federal.source_documents.f8960.page_1.field_24",
     "federal.source_documents.f8960.page_1.field_25",
@@ -3854,8 +3862,18 @@
     "federal.source_documents.f6251.page_1.field_29",
     "federal.source_documents.f1040s2.page_1.field_35",
     "federal.source_documents.f1040sj.page_1.field_3",
+    "federal.source_documents.f1040sj.page_1.field_4",
     "federal.source_documents.f1040sj.page_1.field_7",
     "federal.source_documents.f1040sj.page_1.field_8",
+    "federal.source_documents.f1040sj.page_1.field_10",
+    "federal.source_documents.f1040sj.page_1.field_11",
+    "federal.source_documents.f1040sj.page_1.field_12",
+    "federal.source_documents.f1040sj.page_1.field_14",
+    "federal.source_documents.f1040sj.page_1.field_15",
+    "federal.source_documents.f1040sj.page_1.field_16",
+    "federal.source_documents.f1040sj.page_1.field_18",
+    "federal.source_documents.f1040sj.page_1.field_19",
+    "federal.source_documents.f1040sj.page_1.field_20",
     "federal.source_documents.f1040sj.page_1.field_21",
     "federal.source_documents.f1040sj.page_2.field_1",
     "federal.source_documents.f1040sj.page_2.field_6",
@@ -3953,6 +3971,7 @@
     "federal.source_documents.f1040.page_2.field_42",
     "federal.source_documents.f1040.page_2.field_43",
     "federal.source_documents.f1040.page_2.field_44",
+    "federal.source_documents.f1040.page_2.field_51",
     "federal.source_documents.f1040.page_2.field_46",
     "federal.source_documents.f1040.page_2.field_52",
     "federal.source_documents.f1040s.page_3.field_11",

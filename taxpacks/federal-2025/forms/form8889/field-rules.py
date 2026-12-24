@@ -100,7 +100,7 @@ def hsa_contribution_limit(context):
     m_fam = 0 if months_family is None else months_family
 
     total_all_months = (m_self * self_rate) + (m_fam * family_rate)
-    worksheet_limitation = truncate_cents(total_all_months / 12)
+    worksheet_limitation = round_cents(total_all_months / 12)
 
     eligible_all_year = fact(context, "hsa_eligible_all_year", type="boolean", label="Were you, or considered to be, an eligible individual for the entire year of 2025?")
     if eligible_all_year:
@@ -169,8 +169,8 @@ def hsa_limitation_amount(context):
     if family_each_month:
         inst_equal = instruction("federal.source_documents.i8889.section_0021", "If you are treated as having family coverage for each\nmonth, divide the amount on line 5 equally between you and\nyour spouse, unless you both agree on a different allocation\n(such as allocating nothing to one spouse). Enter your\nallocable share on line 6.")
         if use_agreed and taxpayer_pct is not None:
-            return value(truncate_cents(line_5 * taxpayer_pct), evidence=[inst_rules, inst_equal])
-        return value(truncate_cents(line_5 / 2), evidence=[inst_rules, inst_equal, inst_step2])
+            return value(round_cents(line_5 * taxpayer_pct), evidence=[inst_rules, inst_equal])
+        return value(round_cents(line_5 / 2), evidence=[inst_rules, inst_equal, inst_step2])
 
     inst_step1 = instruction("federal.source_documents.i8889.section_0021", "Step 1. Refigure the contribution limit that would have\nbeen entered on line 5 if you had entered on line 3 the total of\nthe worksheet amounts only for the months you were treated\nas having family coverage. When refiguring line 5, use the\nsame amount you previously entered on line 4.")
     inst_step3 = instruction("federal.source_documents.i8889.section_0021", "Step 3. Subtract the part of the contribution limit allocated\nto your spouse in Step 2 from the amount determined in Step\n1.")
@@ -187,13 +187,13 @@ def hsa_limitation_amount(context):
     m_self = 0 if months_self_only is None else months_self_only
     age_55_or_older = fact(context, "taxpayer.age_55_or_older", type="boolean", label="Were you age 55 or older at the end of 2025?")
 
-    family_line_3 = truncate_cents((m_fam * dollars(8550)) / 12)
+    family_line_3 = round_cents((m_fam * dollars(8550)) / 12)
     step1 = max(family_line_3 - line_4, dollars(0))
 
     if use_agreed and taxpayer_pct is not None:
-        spouse_share = step1 - truncate_cents(step1 * taxpayer_pct)
+        spouse_share = step1 - round_cents(step1 * taxpayer_pct)
     else:
-        spouse_share = truncate_cents(step1 / 2)
+        spouse_share = round_cents(step1 / 2)
     step3 = step1 - spouse_share
 
     if age_55_or_older:
@@ -202,7 +202,7 @@ def hsa_limitation_amount(context):
     else:
         self_rate = dollars(4300)
         rate_cite = inst_4300
-    other_limit = truncate_cents((m_self * self_rate) / 12)
+    other_limit = round_cents((m_self * self_rate) / 12)
 
     return value(step3 + other_limit, evidence=[inst_rules, inst_step1, inst_step2, inst_step3, inst_step4, inst_8550, rate_cite, inst_div12])
 
@@ -275,7 +275,7 @@ def hsa_additional_contribution_amount(context):
         return value(dollars(0), evidence=[quote_line7])
 
     line_1 = months * dollars(1000)
-    line_2 = truncate_cents(line_1 / 12)
+    line_2 = round_cents(line_1 / 12)
     return value(line_2, evidence=[quote_ws1, quote_ws2])
 
 @field_rule(target='federal.source_documents.f8889.page_1.field_11', type='money', mode='calculated', provides='hsa_limitation_plus_additional_contributions')
@@ -390,7 +390,7 @@ def hsa_distributions_additional_tax_amount(context):
             subject_amount = dollars(0)
     else:
         subject_amount = line_16
-    tax = truncate_cents(subject_amount * 0.20)
+    tax = round_cents(subject_amount * 0.20)
     return value(tax, evidence=[source])
 
 @field_rule(target="federal.source_documents.f8889.page_1.field_24", type="money", mode="user_entry")
@@ -424,4 +424,4 @@ def failure_to_maintain_hdhp_total_income(context):
 def failure_to_maintain_hdhp_additional_tax_amount(context):
     line_20 = field(context, "federal.source_documents.f8889.page_1.field_26", type="money", blank="zero")
     source = embedded("Additional tax. Multiply line 20 by 10% (0.10). Include this amount in the total on Schedule 2 (Form")
-    return value(truncate_cents(line_20 * 0.10), evidence=[source])
+    return value(round_cents(line_20 * 0.10), evidence=[source])

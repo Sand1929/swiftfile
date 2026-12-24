@@ -967,6 +967,19 @@ def january_monthly_ptc_allowed_line_12e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_29", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_january_taxpayer_enrollment_premium", type="money", label="Part V January taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_january_taxpayer_slcsp", type="money", label="Part V January taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_january_spouse_enrollment_premium", type="money", label="Part V January spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_january_spouse_slcsp", type="money", label="Part V January spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -1165,6 +1178,19 @@ def february_monthly_ptc_allowed_line_13e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_35", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_february_taxpayer_enrollment_premium", type="money", label="Part V February taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_february_taxpayer_slcsp", type="money", label="Part V February taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_february_spouse_enrollment_premium", type="money", label="Part V February spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_february_spouse_slcsp", type="money", label="Part V February spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -1365,6 +1391,19 @@ def march_monthly_ptc_allowed_line_14e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_41", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_march_taxpayer_enrollment_premium", type="money", label="Part V March taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_march_taxpayer_slcsp", type="money", label="Part V March taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_march_spouse_enrollment_premium", type="money", label="Part V March spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_march_spouse_slcsp", type="money", label="Part V March spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -1567,6 +1606,19 @@ def april_monthly_ptc_allowed_line_15e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_47", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_april_taxpayer_enrollment_premium", type="money", label="Part V April taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_april_taxpayer_slcsp", type="money", label="Part V April taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_april_spouse_enrollment_premium", type="money", label="Part V April spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_april_spouse_slcsp", type="money", label="Part V April spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -1771,6 +1823,19 @@ def may_monthly_ptc_allowed_line_16e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_53", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_may_taxpayer_enrollment_premium", type="money", label="Part V May taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_may_taxpayer_slcsp", type="money", label="Part V May taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_may_spouse_enrollment_premium", type="money", label="Part V May spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_may_spouse_slcsp", type="money", label="Part V May spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -1981,6 +2046,19 @@ def june_monthly_ptc_allowed_line_17e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_59", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_june_taxpayer_enrollment_premium", type="money", label="Part V June taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_june_taxpayer_slcsp", type="money", label="Part V June taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_june_spouse_enrollment_premium", type="money", label="Part V June spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_june_spouse_slcsp", type="money", label="Part V June spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -2189,6 +2267,19 @@ def july_monthly_ptc_allowed_line_18e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_65", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_july_taxpayer_enrollment_premium", type="money", label="Part V July taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_july_taxpayer_slcsp", type="money", label="Part V July taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_july_spouse_enrollment_premium", type="money", label="Part V July spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_july_spouse_slcsp", type="money", label="Part V July spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -2397,6 +2488,19 @@ def august_monthly_ptc_allowed_line_19e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_71", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_august_taxpayer_enrollment_premium", type="money", label="Part V August taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_august_taxpayer_slcsp", type="money", label="Part V August taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_august_spouse_enrollment_premium", type="money", label="Part V August spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_august_spouse_slcsp", type="money", label="Part V August spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -2605,6 +2709,19 @@ def september_monthly_ptc_allowed_line_20e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_77", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_september_taxpayer_enrollment_premium", type="money", label="Part V September taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_september_taxpayer_slcsp", type="money", label="Part V September taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_september_spouse_enrollment_premium", type="money", label="Part V September spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_september_spouse_slcsp", type="money", label="Part V September spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -2813,6 +2930,19 @@ def october_monthly_ptc_allowed_line_21e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_83", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_october_taxpayer_enrollment_premium", type="money", label="Part V October taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_october_taxpayer_slcsp", type="money", label="Part V October taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_october_spouse_enrollment_premium", type="money", label="Part V October spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_october_spouse_slcsp", type="money", label="Part V October spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -3021,6 +3151,19 @@ def november_monthly_ptc_allowed_line_22e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_89", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_november_taxpayer_enrollment_premium", type="money", label="Part V November taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_november_taxpayer_slcsp", type="money", label="Part V November taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_november_spouse_enrollment_premium", type="money", label="Part V November spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_november_spouse_slcsp", type="money", label="Part V November spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 
@@ -3229,6 +3372,19 @@ def december_monthly_ptc_allowed_line_23e(context):
     col_d = field(context, "federal.source_documents.f8962.page_1.field_95", type="money")
     if col_a is None or col_d is None:
         return no_value(evidence=[src, form_text, row_text])
+    # Pub. 974 Part V: when both spouses have separate pre-marriage coverage in the same month,
+    # compute each spouse's PTC independently (min(prem, max(0, slcsp - alt_contrib))) before summing.
+    tp_alt = field(context, "federal.source_documents.f8962.page_2.field_32", type="money")
+    sp_alt = field(context, "federal.source_documents.f8962.page_2.field_36", type="money")
+    if tp_alt is not None and sp_alt is not None:
+        tp_prem = fact(context, "part_v_december_taxpayer_enrollment_premium", type="money", label="Part V December taxpayer pre-marriage enrollment premium")
+        tp_slcsp = fact(context, "part_v_december_taxpayer_slcsp", type="money", label="Part V December taxpayer pre-marriage SLCSP")
+        sp_prem = fact(context, "part_v_december_spouse_enrollment_premium", type="money", label="Part V December spouse pre-marriage enrollment premium")
+        sp_slcsp = fact(context, "part_v_december_spouse_slcsp", type="money", label="Part V December spouse pre-marriage SLCSP")
+        if tp_prem is not None and tp_slcsp is not None and sp_prem is not None and sp_slcsp is not None:
+            tp_ptc = min(tp_prem, max(dollars(0), tp_slcsp - tp_alt))
+            sp_ptc = min(sp_prem, max(dollars(0), sp_slcsp - sp_alt))
+            return value(tp_ptc + sp_ptc, evidence=[src, form_text, row_text])
     return value(min(col_a, col_d), evidence=[src, form_text, row_text])
 
 

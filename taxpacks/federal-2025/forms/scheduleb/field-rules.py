@@ -704,7 +704,7 @@ def schedule_b_line_2_total_interest(context):
     if abp is not None:
         adjustments = adjustments + abp
     return value(
-        subtotal - adjustments,
+        max(dollars(0), subtotal - adjustments),
         evidence=[add_doc, nominee_doc, accrued_doc, oid_doc, abp_doc],
     )
 
@@ -744,7 +744,7 @@ def schedule_b_line_4_taxable_interest(context):
     )
     if line_2 is None:
         return no_value(evidence=[doc])
-    return value(line_2 - line_3, evidence=[doc])
+    return value(max(dollars(0), line_2 - line_3), evidence=[doc])
 
 @field_rule(
     target="federal.source_documents.f1040sb.page_1.field_34",
@@ -1420,7 +1420,7 @@ def schedule_b_line_6_total_ordinary_dividends(context):
         if item is not None:
             subtotal = subtotal + item
     nominee_amt = nominee if nominee is not None else dollars(0)
-    return value(subtotal - nominee_amt, evidence=[add_doc, nominee_doc])
+    return value(max(dollars(0), subtotal - nominee_amt), evidence=[add_doc, nominee_doc])
 
 @field_rule(
     target="federal.source_documents.f1040sb.page_1.field_65",
@@ -1439,9 +1439,9 @@ def schedule_b_line_7a_foreign_account_yes(context):
         description="At any time during 2025, did you have a financial interest in or signature authority over a financial account located in a foreign country?",
         options={"yes": "Yes", "no": "No"},
     )
-    if answer is None:
-        return no_value(evidence=[doc])
-    return value(answer, evidence=[doc, embedded("country? See instructions")])
+    if answer == "yes":
+        return value("yes", evidence=[doc, embedded("country? See instructions")])
+    return no_value(evidence=[doc])
 
 
 @field_rule(
@@ -1461,9 +1461,9 @@ def schedule_b_line_7a_foreign_account_no(context):
         description="At any time during 2025, did you have a financial interest in or signature authority over a financial account located in a foreign country?",
         options={"yes": "Yes", "no": "No"},
     )
-    if answer is None:
-        return no_value(evidence=[doc])
-    return value(answer, evidence=[doc, embedded("country? See instructions")])
+    if answer == "no":
+        return value("no", evidence=[doc, embedded("country? See instructions")])
+    return no_value(evidence=[doc])
 
 
 @field_rule(

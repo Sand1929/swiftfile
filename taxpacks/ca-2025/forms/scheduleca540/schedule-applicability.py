@@ -10,6 +10,14 @@ def scheduleca540_requirement(context):
     federal_cite = instruction("ca.source_documents.2025_instructions_for_schedule_ca_540_ftb_ca_gov.section_0038", "Enter on line 1 through line 16 the same amounts you entered on your federal")
     line29_cite = instruction("ca.source_documents.2025_instructions_for_schedule_ca_540_ftb_ca_gov.section_0052", "Transfer the amount from line 28 to line 29.")
 
+    # Exclude Form 540NR / nonresident / part-year resident returns (use Schedule CA (540NR) instead)
+    return_form_ca = choice(context, "california_return_form_type", label="Which California individual income tax return are you filing?", options={"form_540": "Form 540", "form_540_2ez": "Form 540 2EZ", "form_540nr": "Form 540NR"})
+    if return_form_ca == "form_540nr" or return_form_ca == "form_540_2ez":
+        return outcome("not_applicable", reason="Schedule CA (540) applies only to Form 540 full-year resident returns, not Form 540NR or Form 540 2EZ.", evidence=[purpose])
+    tp_res_ca = choice(context, "taxpayer_ca_residency_status", label="1 My California (CA) Residency (Check one) a Myself", options={"nonresident": "Nonresident", "part_year_resident": "Part-year resident", "resident": "Resident"})
+    if tp_res_ca == "nonresident" or tp_res_ca == "part_year_resident":
+        return outcome("not_applicable", reason="Nonresidents and part-year residents must use Schedule CA (540NR), not Schedule CA (540).", evidence=[purpose])
+
     # Upstream other-schedule adjustments that flow into Schedule CA (540)
     cap_gain_sub = semantic_value(context, "capital_gain_loss.schedule_ca_subtraction", type="money", blank="zero")
     cap_gain_add = semantic_value(context, "capital_gain_loss.schedule_ca_addition", type="money", blank="zero")

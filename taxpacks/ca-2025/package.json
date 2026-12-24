@@ -9,7 +9,6 @@
     "ca.form3804",
     "ca.form3805p",
     "ca.form3832",
-    "ca.form3885l",
     "ca.form3893",
     "ca.form540es",
     "ca.form5870a",
@@ -26,6 +25,7 @@
     "ca.form3805v",
     "ca.form3853",
     "ca.form3885a",
+    "ca.form3885l",
     "ca.form3913",
     "ca.form540",
     "ca.form5402ez",
@@ -78,11 +78,6 @@
     {
       "form_id": "ca.form3832",
       "directory": "form3832",
-      "dependencies": []
-    },
-    {
-      "form_id": "ca.form3885l",
-      "directory": "form3885l",
       "dependencies": []
     },
     {
@@ -546,6 +541,24 @@
           "provider_form_id": "ca.form540nr",
           "semantic_value_ids": [
             "ca.form540nr.taxpayer.name"
+          ]
+        }
+      ]
+    },
+    {
+      "form_id": "ca.form3885l",
+      "directory": "form3885l",
+      "dependencies": [
+        {
+          "provider_form_id": "ca.form540",
+          "semantic_value_ids": [
+            "ca_adjusted_gross_income"
+          ]
+        },
+        {
+          "provider_form_id": "ca.form540nr",
+          "semantic_value_ids": [
+            "ca.form540nr.adjusted_gross_income_all_sources"
           ]
         }
       ]
@@ -1683,6 +1696,7 @@
       "ca.form3805v",
       "ca.form3853",
       "ca.form3885a",
+      "ca.form3885l",
       "ca.form3913",
       "ca.form540",
       "ca.form5402ez",

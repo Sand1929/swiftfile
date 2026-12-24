@@ -2067,7 +2067,7 @@ def taxable_income_before_exemption_line_18(context):
         )
         if lump_all is None:
             return no_value(evidence=[form_src, base_src])
-        return value(lump_all, evidence=[form_src, base_src])
+        return value(round_cents(lump_all), evidence=[form_src, base_src])
     line_17 = field(context, 'federal.source_documents.f1116.page_2.field_10', type='money', blank='zero')
     if line_17 <= dollars(0):
         return no_value(evidence=[form_src, base_src])
@@ -2088,11 +2088,11 @@ def taxable_income_before_exemption_line_18(context):
         else:
             if line_1 <= 0:
                 return value(dollars(0), evidence=[form_src, base_src, floor_src, exception_src])
-            return value(line_1, evidence=[form_src, base_src, exception_src])
+            return value(round_cents(line_1), evidence=[form_src, base_src, exception_src])
     if not use_worksheet:
         if line_1 <= 0:
             return value(dollars(0), evidence=[form_src, base_src, floor_src])
-        return value(line_1, evidence=[form_src, base_src])
+        return value(round_cents(line_1), evidence=[form_src, base_src])
     g28 = fact(context, 'f1116_worldwide_28_percent_gains', type='money', label='Worldwide 28% gains', description='Amount from line 42 of the Schedule D Tax Worksheet (Schedule D (Form 1040) instructions); enter 0 if you used the Qualified Dividends and Capital Gain Tax Worksheet.')
     g25 = fact(context, 'f1116_worldwide_25_percent_gains', type='money', label='Worldwide 25% gains', description='Amount from line 39 of the Schedule D Tax Worksheet (Schedule D (Form 1040) instructions); enter 0 if you used the Qualified Dividends and Capital Gain Tax Worksheet.')
     g20 = fact(context, 'f1116_worldwide_20_percent_gains_and_dividends', type='money', label='Worldwide 20% gains and qualified dividends', description='Line 20 of the Qualified Dividends and Capital Gain Tax Worksheet (Form 1040 instructions), or line 33 of the Schedule D Tax Worksheet.')
@@ -2117,7 +2117,7 @@ def taxable_income_before_exemption_line_18(context):
     ws_evidence = [form_src, base_src, required_src, instruction('federal.source_documents.i1116.section_0073', 'Multiply line 2 by 0.2432'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 4 by 0.3243'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 6 by 0.4595'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 8 by 0.5946'), instruction('federal.source_documents.i1116.section_0073', 'Add lines 3, 5, 7, 9, and 10'), instruction('federal.source_documents.i1116.section_0073', 'Subtract line 11 from line 1.')]
     if line_12 <= 0:
         return value(dollars(0), evidence=[form_src, base_src, required_src, instruction('federal.source_documents.i1116.section_0073', 'Multiply line 2 by 0.2432'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 4 by 0.3243'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 6 by 0.4595'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 8 by 0.5946'), instruction('federal.source_documents.i1116.section_0073', 'Add lines 3, 5, 7, 9, and 10'), instruction('federal.source_documents.i1116.section_0073', 'Subtract line 11 from line 1.'), floor_src])
-    return value(line_12, evidence=[form_src, base_src, required_src, instruction('federal.source_documents.i1116.section_0073', 'Multiply line 2 by 0.2432'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 4 by 0.3243'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 6 by 0.4595'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 8 by 0.5946'), instruction('federal.source_documents.i1116.section_0073', 'Add lines 3, 5, 7, 9, and 10'), instruction('federal.source_documents.i1116.section_0073', 'Subtract line 11 from line 1.')])
+    return value(round_cents(line_12), evidence=[form_src, base_src, required_src, instruction('federal.source_documents.i1116.section_0073', 'Multiply line 2 by 0.2432'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 4 by 0.3243'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 6 by 0.4595'), instruction('federal.source_documents.i1116.section_0073', 'Multiply line 8 by 0.5946'), instruction('federal.source_documents.i1116.section_0073', 'Add lines 3, 5, 7, 9, and 10'), instruction('federal.source_documents.i1116.section_0073', 'Subtract line 11 from line 1.')])
 
 @field_rule(
     target="federal.source_documents.f1116.page_2.field_12",
@@ -2432,7 +2432,7 @@ def foreign_tax_credit_line_35(context):
         blank="zero",
     )
     return value(
-        line_33 - line_34,
+        max(dollars(0), line_33 - line_34),
         evidence=[
             embedded(
                 "Subtract line 34 from line 33. This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040),"

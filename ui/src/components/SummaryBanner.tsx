@@ -44,6 +44,9 @@ export function SummaryBanner({
   return (
     <header className="summary-banner">
       <div className="brand">
+        <span className="brand-logo">
+          <img src="/logo.svg" alt="SwiftFile logo" />
+        </span>
         <h1>SwiftFile</h1>
         <span className="badge">TY {taxYear}</span>
         <span className="badge">100% Local &amp; Offline</span>

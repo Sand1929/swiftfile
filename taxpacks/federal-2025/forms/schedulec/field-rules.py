@@ -1242,7 +1242,7 @@ def expenses_for_business_use_of_home(context):
             label="Part of gross income derived from the qualified business use of your home",
         ) or dollars(0)
         line_28 = field(context, "federal.source_documents.f1040sc.page_1.field_52", type="money", blank="zero")
-        worksheet_line_1 = home_gross - line_28 - line_d
+        worksheet_line_1 = home_gross - line_28 - abs(line_d)
     else:
         line_b = fact(
             context,
@@ -1250,7 +1250,7 @@ def expenses_for_business_use_of_home(context):
             type="money",
             label="Gain derived from business use of your home",
         ) or dollars(0)
-        worksheet_line_1 = line_a + line_b - line_d
+        worksheet_line_1 = line_a + line_b - abs(line_d)
 
     # Worksheet line 2: allowable square footage
     full_year = fact(
@@ -1321,7 +1321,7 @@ def expenses_for_business_use_of_home(context):
     else:
         worksheet_line_3c = truncated_3c
 
-    worksheet_line_4 = worksheet_line_3c * worksheet_line_2
+    worksheet_line_4 = round_cents(worksheet_line_3c * worksheet_line_2)
     worksheet_line_5 = min(worksheet_line_1, worksheet_line_4)
     if worksheet_line_5 < dollars(0):
         worksheet_line_5 = dollars(0)

@@ -4,6 +4,11 @@ import type {
   ResidencyStatus,
   TaxReturnInput,
 } from "../types/swiftfile";
+import { DateOfBirthInput } from "./DateOfBirthInput";
+import { GuardedInput } from "./GuardedInput";
+
+const isValidTin = (raw: string) => raw.replace(/\D/g, "").length === 9;
+const isValidState = (raw: string) => /^[A-Z]{2}$/.test(raw.trim());
 
 interface ProfileScreenProps {
   model: TaxReturnInput;
@@ -132,20 +137,30 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
           </label>
           <label className="field">
             SSN / ITIN
-            <input
-              type="text"
+            <GuardedInput
               value={model.primary_filer.tin.value}
-              onChange={(e) =>
-                updatePrimary({ tin: { ...model.primary_filer.tin, value: e.target.value } })
+              isValid={isValidTin}
+              hint="Enter 9 digits (e.g., 123-45-6789)"
+              placeholder="123-45-6789"
+              onValidChange={(val) =>
+                updatePrimary({ tin: { ...model.primary_filer.tin, value: val } })
               }
             />
           </label>
           <label className="field">
             Date of Birth
-            <input
-              type="date"
+            <DateOfBirthInput
               value={model.primary_filer.date_of_birth}
-              onChange={(e) => updatePrimary({ date_of_birth: e.target.value })}
+              onChange={(iso) => updatePrimary({ date_of_birth: iso })}
+            />
+          </label>
+          <label className="field">
+            Occupation
+            <input
+              type="text"
+              placeholder="e.g., Software Engineer"
+              value={model.primary_filer.occupation ?? ""}
+              onChange={(e) => updatePrimary({ occupation: e.target.value || null })}
             />
           </label>
         </div>
@@ -202,15 +217,17 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
             </label>
             <label className="field">
               Spouse SSN / ITIN
-              <input
-                type="text"
+              <GuardedInput
                 value={model.spouse.tin.value}
-                onChange={(e) =>
+                isValid={isValidTin}
+                hint="Enter 9 digits (e.g., 987-65-4321)"
+                placeholder="987-65-4321"
+                onValidChange={(val) =>
                   onChange({
                     ...model,
                     spouse: {
                       ...model.spouse!,
-                      tin: { ...model.spouse!.tin, value: e.target.value },
+                      tin: { ...model.spouse!.tin, value: val },
                     },
                   })
                 }
@@ -218,13 +235,26 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
             </label>
             <label className="field">
               Spouse Date of Birth
-              <input
-                type="date"
+              <DateOfBirthInput
                 value={model.spouse.date_of_birth}
+                onChange={(iso) =>
+                  onChange({
+                    ...model,
+                    spouse: { ...model.spouse!, date_of_birth: iso },
+                  })
+                }
+              />
+            </label>
+            <label className="field">
+              Spouse Occupation
+              <input
+                type="text"
+                placeholder="e.g., Teacher"
+                value={model.spouse.occupation ?? ""}
                 onChange={(e) =>
                   onChange({
                     ...model,
-                    spouse: { ...model.spouse!, date_of_birth: e.target.value },
+                    spouse: { ...model.spouse!, occupation: e.target.value || null },
                   })
                 }
               />
@@ -264,11 +294,13 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
           </label>
           <label className="field">
             State (2-letter)
-            <input
-              type="text"
-              maxLength={2}
+            <GuardedInput
               value={model.address?.state ?? ""}
-              onChange={(e) => updateAddress({ state: e.target.value.toUpperCase() })}
+              maxLength={2}
+              transform={(s) => s.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 2)}
+              isValid={isValidState}
+              hint="Enter 2-letter state (e.g., CA)"
+              onValidChange={(val) => updateAddress({ state: val })}
             />
           </label>
           <label className="field">
@@ -361,14 +393,16 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
               </label>
               <label className="field">
                 SSN
-                <input
-                  type="text"
+                <GuardedInput
                   value={dep.tin?.value ?? ""}
-                  onChange={(e) => {
+                  isValid={(s) => s.trim() === "" || isValidTin(s)}
+                  hint="Leave blank or enter 9 digits"
+                  placeholder="000-00-0000"
+                  onValidChange={(val) => {
                     const next = [...model.dependents];
                     next[idx] = {
                       ...dep,
-                      tin: e.target.value ? { value: e.target.value, type: "ssn" } : null,
+                      tin: val.trim() ? { value: val, type: "ssn" } : null,
                     };
                     onChange({ ...model, dependents: next });
                   }}
@@ -376,12 +410,11 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
               </label>
               <label className="field">
                 Date of Birth
-                <input
-                  type="date"
+                <DateOfBirthInput
                   value={dep.date_of_birth}
-                  onChange={(e) => {
+                  onChange={(iso) => {
                     const next = [...model.dependents];
-                    next[idx] = { ...dep, date_of_birth: e.target.value };
+                    next[idx] = { ...dep, date_of_birth: iso };
                     onChange({ ...model, dependents: next });
                   }}
                 />

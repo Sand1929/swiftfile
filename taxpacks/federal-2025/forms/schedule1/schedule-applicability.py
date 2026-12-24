@@ -355,7 +355,7 @@ def schedule1_requirement(context):
             if not claimed_you and not claimed_sp:
                 sl_excluded = fact(
                     context,
-                    "student_loan_files_form_2555_4563_or_excludes_puerto_rico_income",
+                    "student_loan_interest_requires_pub_970",
                     type="boolean",
                     label="Do you file Form 2555 or 4563, or exclude income from sources within Puerto Rico?",
                 )

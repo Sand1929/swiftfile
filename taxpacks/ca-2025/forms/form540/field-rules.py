@@ -1712,17 +1712,21 @@ def california_itemized_or_standard_deduction(context):
         std_deduction = chart_std_deduction
         std_evidence = std_rule
 
-    if is_mfs:
-        return value(
-            std_deduction,
-            evidence=[form_quote, mfs_rule, std_evidence, chart_note],
-        )
-
     itemized_29 = semantic_value(
         context,
         "itemized_deductions_after_agi_limitation",
         type="money",
     )
+    if is_mfs:
+        if itemized_29 is not None and itemized_29 > std_deduction:
+            return value(
+                itemized_29,
+                evidence=[form_quote, mfs_rule, itemized_rule],
+            )
+        return value(
+            std_deduction,
+            evidence=[form_quote, mfs_rule, std_evidence, chart_note],
+        )
     sched_ca_30 = semantic_value(
         context,
         "deduction_larger_of_itemized_or_standard",
@@ -1957,7 +1961,7 @@ def line_31_tax(context):
     if ftb_3803_tax is not None:
         extra = ftb_3803_tax
 
-    if line_19 <= dollars(0):
+    if line_19 < dollars(1):
         return value(dollars(0) + extra, evidence=[form_text, src_correct, src_3803])
 
     if line_19 <= dollars(100000):
@@ -2003,7 +2007,7 @@ def line_31_tax(context):
     )
     if base_tax is None or rate is None or amount_over is None:
         return no_value(evidence=[form_text, src_schedule])
-    schedule_tax = round_dollars(base_tax + (line_19 - amount_over) * rate)
+    schedule_tax = round_dollars(base_tax + round_cents((line_19 - amount_over) * rate))
     return value(
         schedule_tax + extra,
         evidence=[form_text, src_correct, src_schedule, src_steps, src_steps_3, src_steps_4, src_3803],

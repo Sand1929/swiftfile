@@ -170,7 +170,7 @@ def f8995_line_11_taxable_income_before_qbi(context):
     agi = semantic_value(context, "adjusted_gross_income", type="money", blank="zero")
     deductions = semantic_value(context, "standard_deduction_or_itemized_deductions", type="money", blank="zero")
     sched_1a = semantic_value(context, "federal.schedule1a.line_38", type="money", blank="zero")
-    return value(agi - deductions - sched_1a, evidence=[embedded("Taxable income before qualified business income deduction (see instructions)"), instruction("federal.source_documents.i8995.section_0016", "Form 1040 or 1040-SR filers: Form 1040 or 1040-SR,\nline 11a, minus lines 12e and 13b.")])
+    return value(max(dollars(0), agi - deductions - sched_1a), evidence=[embedded("Taxable income before qualified business income deduction (see instructions)"), instruction("federal.source_documents.i8995.section_0016", "Form 1040 or 1040-SR filers: Form 1040 or 1040-SR,\nline 11a, minus lines 12e and 13b.")])
 
 @field_rule(target="federal.source_documents.f8995.page_1.field_28", type="money", mode="calculated", provides="net_capital_gain_plus_qualified_dividends")
 def net_capital_gain_plus_qualified_dividends(context):
