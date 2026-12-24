@@ -49,16 +49,40 @@ def hsa_contribution_limit(context):
         return no_value(evidence=[form_quote_1, form_quote_2, form_quote_3])
 
     age_55_or_older = fact(context, "taxpayer.age_55_or_older", type="boolean", label="Were you age 55 or older at the end of 2025?")
+    if age_55_or_older is None:
+        if fact(context, "taxpayer_born_before_january_2_1961_indicator", type="boolean", label="You: Were born before January 2, 1961"):
+            age_55_or_older = True
     is_unmarried = fact(context, "taxpayer.is_unmarried", type="boolean", label="Were you unmarried at the end of 2025?")
+    if is_unmarried is None:
+        fs_8889 = choice(
+            context,
+            "filing_status",
+            label="Filing status",
+            options={
+                "single": "Single",
+                "married_filing_jointly": "Married filing jointly",
+                "married_filing_separately": "Married filing separately",
+                "head_of_household": "Head of household",
+                "qualifying_surviving_spouse": "Qualifying surviving spouse",
+            },
+        )
+        if fs_8889 in ("single", "head_of_household"):
+            is_unmarried = True
+        elif fs_8889 in ("married_filing_jointly", "married_filing_separately"):
+            is_unmarried = False
     same_coverage_all_year = fact(context, "hsa_eligible_same_coverage_all_year", type="boolean", label="Were you an eligible individual with the same HDHP coverage for all 12 months of 2025?")
     no_medicare_all_year = fact(context, "hsa_no_medicare_all_year", type="boolean", label="Were you free of Medicare enrollment for all 12 months of 2025?")
+    eligible_all_year_flag = fact(context, "hsa_eligible_all_year", type="boolean", label="Were you, or considered to be, an eligible individual for the entire year of 2025?")
 
-    if not age_55_or_older and same_coverage_all_year and no_medicare_all_year:
+    full_year_same = (same_coverage_all_year and no_medicare_all_year) or (
+        eligible_all_year_flag is True and no_medicare_all_year is not False
+    )
+    if not age_55_or_older and full_year_same:
         if is_family:
             return value(dollars(8550), evidence=[form_quote_1, form_quote_2, form_quote_3])
         return value(dollars(4300), evidence=[form_quote_1, form_quote_2, form_quote_3])
 
-    if age_55_or_older and same_coverage_all_year and no_medicare_all_year:
+    if age_55_or_older and full_year_same:
         if is_family:
             if is_unmarried:
                 return value(dollars(9550), evidence=[inst_9550])
@@ -230,7 +254,27 @@ def hsa_additional_contribution_amount(context):
         return value(dollars(0), evidence=[quote_line7])
 
     age_55_or_older = fact(context, "taxpayer.age_55_or_older", type="boolean", label="Were you age 55 or older at the end of 2025?")
+    if age_55_or_older is None:
+        if fact(context, "taxpayer_born_before_january_2_1961_indicator", type="boolean", label="You: Were born before January 2, 1961"):
+            age_55_or_older = True
     is_unmarried = fact(context, "taxpayer.is_unmarried", type="boolean", label="Were you unmarried at the end of 2025?")
+    if is_unmarried is None:
+        fs_8889_l7 = choice(
+            context,
+            "filing_status",
+            label="Filing status",
+            options={
+                "single": "Single",
+                "married_filing_jointly": "Married filing jointly",
+                "married_filing_separately": "Married filing separately",
+                "head_of_household": "Head of household",
+                "qualifying_surviving_spouse": "Qualifying surviving spouse",
+            },
+        )
+        if fs_8889_l7 in ("single", "head_of_household"):
+            is_unmarried = True
+        elif fs_8889_l7 in ("married_filing_jointly", "married_filing_separately"):
+            is_unmarried = False
 
     if not age_55_or_older or is_unmarried:
         return value(dollars(0), evidence=[quote_line7])

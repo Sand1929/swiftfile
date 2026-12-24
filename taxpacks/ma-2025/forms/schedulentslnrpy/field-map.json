@@ -1,0 +1,418 @@
+{
+  "form_id": "ma.schedulentslnrpy",
+  "document_id": "ma.source_documents.2025_schedule_nts_l_nrpy",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_5",
+          "line_id": "1",
+          "label": "5.0% income from this return (from Form 1-NR/PY, line 12)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_nts_l_nrpy_five_percent_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1",
+            "5.0% income from this return (from Form 1-NR/PY, line 12)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_6",
+          "line_id": "2",
+          "label": "Adjustments to income (enter the total of Schedule Y, lines 2 through 9b and line 10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments_to_income_sched_y",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2",
+            "Adjustments to income (enter the total of Schedule Y, lines 2 through 9b and line 10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_7",
+          "line_id": "3",
+          "label": "Adjusted 5.0% income from this return. Subtract line 2 from line 1. Not less than 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_five_pct_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "Adjusted 5.0% income from this return. Subtract line 2 from line 1. Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_8",
+          "line_id": "5",
+          "label": "Adjusted gross interest, dividends and certain capital gains (from Schedule B, line 35). If there is no entry in Schedule B, line 35, or if not filing Schedule B, enter the amount from Form 1-NR/PY, line 24. Not less than 0.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_interest_dividends_and_certain_capital_gains",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5",
+            "Adjusted gross interest, dividends and certain capital gains (from Schedule B, line 35). If there is no",
+            "entry in Schedule B, line 35, or if not filing Schedule B, enter the amount from Form 1-NR/PY, line 24.",
+            "Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_9",
+          "line_id": "6",
+          "label": "Long-term capital gain income. From Schedule D, line 19. Not less than 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_nts_l_nrpy_long_term_capital_gain_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Long-term capital gain income. From Schedule D, line 19. Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_10",
+          "line_id": "7",
+          "label": "Income/loss not included above in lines 1-6 while nonresident/part-year resident (fill in if loss)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "income_not_included_lines_1_to_6_is_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7",
+            "Income/loss not included above in lines 1-6 while nonresident/part-year resident. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_11",
+          "line_id": "7",
+          "label": "Income/loss not included above in lines 1-6 while nonresident/part-year resident. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income_not_included_lines_1_to_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7",
+            "Income/loss not included above in lines 1-6 while nonresident/part-year resident. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_12",
+          "line_id": "8",
+          "label": "Total income. Combine lines 3 through 7. Not less than 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8",
+            "Total income. Combine lines 3 through 7. Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_13",
+          "line_id": "9",
+          "label": "Additional adjustments to income while a nonresident/part-year resident. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "additional_adjustments_to_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9",
+            "Additional adjustments to income while a nonresident/part-year resident. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_14",
+          "line_id": "10",
+          "label": "Massachusetts Adjusted Gross Income (AGI). Subtract line 9 from line 8. Not less than 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_nts_l_nrpy_massachusetts_adjusted_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10",
+            "Massachusetts Adjusted Gross Income (AGI). Subtract line 9 from line 8. Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_15",
+          "line_id": "11",
+          "label": "If married and filing a joint return, multiply the number of dependents (from Form 1-NR/PY, line 4b) by $1,000 and add $16,400 to that amount. If head of household, multiply the number of dependents (from Form 1-NR/PY, line 4b) by $1,000 and add $14,400 to that amount. If line 10 is less than or equal to line 11, you qualify for No Tax Status. See the instructions for Form 1-NR/PY, line 31.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "no_tax_status_threshold_mfj_hoh",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 If married and filing a joint return, multiply the number of dependents (from Form 1-NR/PY, line 4b)",
+            "by $1,000 and add $16,400 to that amount. If head of household, multiply the number of dependents",
+            "(from Form 1-NR/PY, line 4b) by $1,000 and add $14,400 to that amount. If line 10 is less than or",
+            "equal to line 11, you qualify for No Tax Status. See the instructions for Form 1-NR/PY, line 31."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_16",
+          "line_id": "12",
+          "label": "If you do not qualify for No Tax Status and you are married and filing a joint return, multiply the number of dependents (from Form 1-NR/PY, line 4b) by $1,750 and add $28,700 to that amount. If head of household, multiply the number of dependents (from Form 1-NR/PY, line 4b) by $1,750 and add $25,200 to that amount. Enter the result here. If line 10 is less than or equal to line 12, you may qualify for the Limited Income Credit. Go to line 13.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "limited_income_credit_threshold_mfj_hoh",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 If you do not qualify for No Tax Status and you are married and filing a joint return, multiply the",
+            "number of dependents (from Form 1-NR/PY, line 4b) by $1,750 and add $28,700 to that amount.",
+            "If head of household, multiply the number of dependents (from Form 1-NR/PY, line 4b) by $1,750",
+            "and add $25,200 to that amount. Enter the result here. If line 10 is less than or equal to line 12,",
+            "you may qualify for the Limited Income Credit. Go to line 13."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_17",
+          "line_id": "13",
+          "label": "No Tax Status threshold. Enter $8,000 if single. If married filing a joint return or head of household, enter the amount from line 11.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "no_tax_status_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13",
+            "No Tax Status threshold. Enter $8,000 if single. If married filing a joint return or head of household,",
+            "enter the amount from line 11."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_18",
+          "line_id": "14",
+          "label": "Income for Limited Income Credit. Subtract line 13 from line 10.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_for_limited_income_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14",
+            "Income for Limited Income Credit. Subtract line 13 from line 10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_19",
+          "line_id": "15",
+          "label": "Tax before adjustments (from Form 1-NR/PY, line 32 less any Credit Recapture Amount entered in line 29 and/or Additional Tax on Installment Sales entered on line 30).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_before_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15",
+            "Tax before adjustments (from Form 1-NR/PY, line 32 less any Credit Recapture Amount entered",
+            "in line 29 and/or Additional Tax on Installment Sales entered on line 30)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_20",
+          "line_id": "16",
+          "label": "Tax for Limited Income Credit. Multiply line 14 by 10% (.10).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_for_limited_income_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16",
+            "Tax for Limited Income Credit. Multiply line 14 by 10% (.10)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_21",
+          "line_id": "17",
+          "label": "Limited Income Credit. Subtract line 16 from line 15 and enter the result here and in line 33 of Form 1-NR/PY. If line 15 is smaller than line 16, you are not eligible for this credit.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "limited_income_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17",
+            "Limited Income Credit. Subtract line 16 from line 15 and enter the result here and in line 33 of",
+            "Form 1-NR/PY. If line 15 is smaller than line 16, you are not eligible for this credit.."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_14",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_14\",\"line_id\":\"10\",\"label\":\"Massachusetts Adjusted Gross Income (AGI). Subtract line 9 from line 8. Not less than 0.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"massachusetts_adjusted_gross_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10\",\"Massachusetts Adjusted Gross Income (AGI). Subtract line 9 from line 8. Not less than 0.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'massachusetts_adjusted_gross_income'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_5\",\"line_id\":\"1\",\"label\":\"5.0% income from this return (from Form 1-NR/PY, line 12)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"total_5_percent_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"5.0% income from this return (from Form 1-NR/PY, line 12).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 1-NR/PY line 12 publishes its magnitude in 'total_5_percent_income' (always non-negative) and a separate loss indicator in 'total_5_percent_income_is_loss'. Schedule NTS-L-NR/PY line 1 copies 'total_5_percent_income' directly without checking 'total_5_percent_income_is_loss'. Because line 1 has no loss box and the Schedule NTS-L-NR/PY instructions require all losses to be entered as 0 for No Tax Status, a net 5.0% loss on Form 1-NR/PY line 12 is erroneously entered as positive income, overstating Massachusetts AGI and potentially disqualifying eligible taxpayers from No Tax Status or the Limited Income Credit."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_nts_l_nrpy.page_1.field_9\",\"line_id\":\"6\",\"label\":\"Long-term capital gain income. From Schedule D, line 19. Not less than 0.\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"capital_gains_subtotal_line_19_amount\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6\",\"Long-term capital gain income. From Schedule D, line 19. Not less than 0.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 6 is mapped as a copy of Schedule D line 19 ('capital_gains_subtotal_line_19_amount') only. However, the 2025 Form 1-NR/PY instructions for line 6 direct taxpayers filing Schedule D-IS (who do not file Schedule D) to follow the Schedule D-IS instructions, which require entering the total of Schedule D-IS, Part 1, line 22 and Part 2, line 7, columns A through F (not less than 0). For Schedule D-IS filers, line 6 currently returns no_value ($0), understating Massachusetts AGI."
+    }
+  ]
+}

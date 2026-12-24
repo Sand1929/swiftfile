@@ -353,7 +353,9 @@
         {
           "provider_form_id": "federal.form1040",
           "semantic_value_ids": [
-            "tax_before_credits"
+            "earned_income_credit",
+            "tax_before_credits",
+            "total_earned_income"
           ]
         },
         {
@@ -388,13 +390,20 @@
             "child_tax_credit_and_credit_for_other_dependents",
             "child_tax_credit_tentative_amount",
             "excess_social_security_and_medicare_taxes",
-            "qualifying_children_additional_credit_maximum"
+            "qualifying_children_additional_credit_maximum",
+            "qualifying_children_credit_initial_amount"
           ]
         },
         {
           "provider_form_id": "federal.scheduler",
           "semantic_value_ids": [
             "credit_for_elderly_or_disabled"
+          ]
+        },
+        {
+          "provider_form_id": "federal.schedulese",
+          "semantic_value_ids": [
+            "deductible_part_of_self_employment_tax"
           ]
         }
       ]
@@ -1032,7 +1041,8 @@
         {
           "provider_form_id": "federal.form8889",
           "semantic_value_ids": [
-            "hsa_deduction_amount"
+            "hsa_deduction_amount",
+            "hsa_net_distributions"
           ]
         },
         {
@@ -1135,7 +1145,8 @@
             "deductible_part_of_self_employment_tax",
             "net_earnings_from_self_employment_before_adjustments",
             "self_employment_income_optional_methods_total",
-            "self_employment_tax"
+            "self_employment_tax",
+            "total_net_earnings_from_self_employment"
           ]
         }
       ]
@@ -1484,7 +1495,6 @@
     "federal.source_documents.f1040s.page_3.field_21",
     "federal.source_documents.f1040s.page_3.field_22",
     "federal.source_documents.f1040s.page_3.field_23",
-    "federal.source_documents.f1040s.page_3.field_24",
     "federal.source_documents.f1040s.page_3.field_26",
     "federal.source_documents.f1040s.page_3.field_27",
     "federal.source_documents.f1040s.page_3.field_28",
@@ -3978,6 +3988,7 @@
     "federal.source_documents.f1040s.page_3.field_15",
     "federal.source_documents.f1040s.page_3.field_16",
     "federal.source_documents.f1040s.page_3.field_17",
+    "federal.source_documents.f1040s.page_3.field_24",
     "federal.source_documents.f1040s.page_3.field_19",
     "federal.source_documents.f1040s.page_3.field_25"
   ]

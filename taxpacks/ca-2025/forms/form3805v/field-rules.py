@@ -6846,7 +6846,7 @@ def part_iii_mti_available_balance(context):
             )
         fed_nol = fact(
             context,
-            "federal_net_operating_loss_federal_amount",
+            "federal_net_operating_loss_federal",
             type="money",
             label="Federal net operating loss (Schedule CA (540NR), Section B, line 8a, column A)",
             description="Federal net operating loss deduction from Schedule CA (540NR), Part II, Section B, line 8a, column A.",
@@ -6966,7 +6966,7 @@ def part_iii_mti_available_balance(context):
         if line_3_ca is None:
             bus_fed = fact(
                 context,
-                "business_income_or_loss_federal_amount",
+                "business_income_or_loss_federal",
                 type="money",
                 label="Business income or (loss) (Schedule CA (540NR), Section B, line 3, column A)",
                 description="Federal business income or (loss) from Schedule CA (540NR), Part II, Section B, line 3, column A.",
@@ -6997,7 +6997,7 @@ def part_iii_mti_available_balance(context):
         if line_4_ca is None:
             other_gains_fed = fact(
                 context,
-                "other_gains_or_losses_federal_amount",
+                "other_gains_or_losses_federal",
                 type="money",
                 label="Other gains or (losses) (Schedule CA (540NR), Section B, line 4, column A)",
                 description="Federal other gains or (losses) from Schedule CA (540NR), Part II, Section B, line 4, column A.",
@@ -7026,7 +7026,7 @@ def part_iii_mti_available_balance(context):
         if line_6_ca is None:
             farm_fed = fact(
                 context,
-                "farm_income_or_loss_federal_amount",
+                "farm_income_or_loss_federal",
                 type="money",
                 label="Farm income or (loss) (Schedule CA (540NR), Section B, line 6, column A)",
                 description="Federal farm income or (loss) from Schedule CA (540NR), Part II, Section B, line 6, column A.",
@@ -7354,7 +7354,7 @@ def prior_year_nol_amount_used_row_1(context):
             )
         fed_nol = fact(
             context,
-            "federal_net_operating_loss_federal_amount",
+            "federal_net_operating_loss_federal",
             type="money",
             label="Federal net operating loss (Schedule CA (540NR), Section B, line 8a, column A)",
             description="Federal net operating loss deduction from Schedule CA (540NR), Part II, Section B, line 8a, column A.",
@@ -7474,7 +7474,7 @@ def prior_year_nol_amount_used_row_1(context):
         if line_3_ca is None:
             bus_fed = fact(
                 context,
-                "business_income_or_loss_federal_amount",
+                "business_income_or_loss_federal",
                 type="money",
                 label="Business income or (loss) (Schedule CA (540NR), Section B, line 3, column A)",
                 description="Federal business income or (loss) from Schedule CA (540NR), Part II, Section B, line 3, column A.",
@@ -7505,7 +7505,7 @@ def prior_year_nol_amount_used_row_1(context):
         if line_4_ca is None:
             other_gains_fed = fact(
                 context,
-                "other_gains_or_losses_federal_amount",
+                "other_gains_or_losses_federal",
                 type="money",
                 label="Other gains or (losses) (Schedule CA (540NR), Section B, line 4, column A)",
                 description="Federal other gains or (losses) from Schedule CA (540NR), Part II, Section B, line 4, column A.",
@@ -7534,7 +7534,7 @@ def prior_year_nol_amount_used_row_1(context):
         if line_6_ca is None:
             farm_fed = fact(
                 context,
-                "farm_income_or_loss_federal_amount",
+                "farm_income_or_loss_federal",
                 type="money",
                 label="Farm income or (loss) (Schedule CA (540NR), Section B, line 6, column A)",
                 description="Federal farm income or (loss) from Schedule CA (540NR), Part II, Section B, line 6, column A.",
@@ -7868,7 +7868,7 @@ def prior_year_nol_amount_used_row_2(context):
             )
         fed_nol = fact(
             context,
-            "federal_net_operating_loss_federal_amount",
+            "federal_net_operating_loss_federal",
             type="money",
             label="Federal net operating loss (Schedule CA (540NR), Section B, line 8a, column A)",
             description="Federal net operating loss deduction from Schedule CA (540NR), Part II, Section B, line 8a, column A.",
@@ -7988,7 +7988,7 @@ def prior_year_nol_amount_used_row_2(context):
         if line_3_ca is None:
             bus_fed = fact(
                 context,
-                "business_income_or_loss_federal_amount",
+                "business_income_or_loss_federal",
                 type="money",
                 label="Business income or (loss) (Schedule CA (540NR), Section B, line 3, column A)",
                 description="Federal business income or (loss) from Schedule CA (540NR), Part II, Section B, line 3, column A.",
@@ -8019,7 +8019,7 @@ def prior_year_nol_amount_used_row_2(context):
         if line_4_ca is None:
             other_gains_fed = fact(
                 context,
-                "other_gains_or_losses_federal_amount",
+                "other_gains_or_losses_federal",
                 type="money",
                 label="Other gains or (losses) (Schedule CA (540NR), Section B, line 4, column A)",
                 description="Federal other gains or (losses) from Schedule CA (540NR), Part II, Section B, line 4, column A.",
@@ -8048,7 +8048,7 @@ def prior_year_nol_amount_used_row_2(context):
         if line_6_ca is None:
             farm_fed = fact(
                 context,
-                "farm_income_or_loss_federal_amount",
+                "farm_income_or_loss_federal",
                 type="money",
                 label="Farm income or (loss) (Schedule CA (540NR), Section B, line 6, column A)",
                 description="Federal farm income or (loss) from Schedule CA (540NR), Part II, Section B, line 6, column A.",
@@ -8389,7 +8389,7 @@ def prior_year_nol_amount_used_row_3(context):
             )
         fed_nol = fact(
             context,
-            "federal_net_operating_loss_federal_amount",
+            "federal_net_operating_loss_federal",
             type="money",
             label="Federal net operating loss (Schedule CA (540NR), Section B, line 8a, column A)",
             description="Federal net operating loss deduction from Schedule CA (540NR), Part II, Section B, line 8a, column A.",
@@ -8509,7 +8509,7 @@ def prior_year_nol_amount_used_row_3(context):
         if line_3_ca is None:
             bus_fed = fact(
                 context,
-                "business_income_or_loss_federal_amount",
+                "business_income_or_loss_federal",
                 type="money",
                 label="Business income or (loss) (Schedule CA (540NR), Section B, line 3, column A)",
                 description="Federal business income or (loss) from Schedule CA (540NR), Part II, Section B, line 3, column A.",
@@ -8540,7 +8540,7 @@ def prior_year_nol_amount_used_row_3(context):
         if line_4_ca is None:
             other_gains_fed = fact(
                 context,
-                "other_gains_or_losses_federal_amount",
+                "other_gains_or_losses_federal",
                 type="money",
                 label="Other gains or (losses) (Schedule CA (540NR), Section B, line 4, column A)",
                 description="Federal other gains or (losses) from Schedule CA (540NR), Part II, Section B, line 4, column A.",
@@ -8569,7 +8569,7 @@ def prior_year_nol_amount_used_row_3(context):
         if line_6_ca is None:
             farm_fed = fact(
                 context,
-                "farm_income_or_loss_federal_amount",
+                "farm_income_or_loss_federal",
                 type="money",
                 label="Farm income or (loss) (Schedule CA (540NR), Section B, line 6, column A)",
                 description="Federal farm income or (loss) from Schedule CA (540NR), Part II, Section B, line 6, column A.",
@@ -8919,7 +8919,7 @@ def prior_year_nol_amount_used_row_4(context):
             )
         fed_nol = fact(
             context,
-            "federal_net_operating_loss_federal_amount",
+            "federal_net_operating_loss_federal",
             type="money",
             label="Federal net operating loss (Schedule CA (540NR), Section B, line 8a, column A)",
             description="Federal net operating loss deduction from Schedule CA (540NR), Part II, Section B, line 8a, column A.",
@@ -9039,7 +9039,7 @@ def prior_year_nol_amount_used_row_4(context):
         if line_3_ca is None:
             bus_fed = fact(
                 context,
-                "business_income_or_loss_federal_amount",
+                "business_income_or_loss_federal",
                 type="money",
                 label="Business income or (loss) (Schedule CA (540NR), Section B, line 3, column A)",
                 description="Federal business income or (loss) from Schedule CA (540NR), Part II, Section B, line 3, column A.",
@@ -9070,7 +9070,7 @@ def prior_year_nol_amount_used_row_4(context):
         if line_4_ca is None:
             other_gains_fed = fact(
                 context,
-                "other_gains_or_losses_federal_amount",
+                "other_gains_or_losses_federal",
                 type="money",
                 label="Other gains or (losses) (Schedule CA (540NR), Section B, line 4, column A)",
                 description="Federal other gains or (losses) from Schedule CA (540NR), Part II, Section B, line 4, column A.",
@@ -9099,7 +9099,7 @@ def prior_year_nol_amount_used_row_4(context):
         if line_6_ca is None:
             farm_fed = fact(
                 context,
-                "farm_income_or_loss_federal_amount",
+                "farm_income_or_loss_federal",
                 type="money",
                 label="Farm income or (loss) (Schedule CA (540NR), Section B, line 6, column A)",
                 description="Federal farm income or (loss) from Schedule CA (540NR), Part II, Section B, line 6, column A.",

@@ -1,0 +1,4071 @@
+{
+  "schema_version": 1,
+  "jurisdiction": "va",
+  "tax_year": 2025,
+  "bindings": {
+    "account_number.program_1": {
+      "op": "user_question"
+    },
+    "account_number.program_2": {
+      "op": "user_question"
+    },
+    "account_number.program_3": {
+      "op": "user_question"
+    },
+    "account_number.program_4": {
+      "op": "user_question"
+    },
+    "account_number.program_5": {
+      "op": "user_question"
+    },
+    "addition_code.addition_1": {
+      "op": "user_question"
+    },
+    "addition_code.addition_2": {
+      "op": "user_question"
+    },
+    "addition_code.addition_3": {
+      "op": "user_question"
+    },
+    "addition_code.addition_4": {
+      "op": "user_question"
+    },
+    "addition_code.addition_5": {
+      "op": "user_question"
+    },
+    "addition_to_tax_penalty_interest.interest": {
+      "op": "user_question"
+    },
+    "addition_to_tax_penalty_interest.penalty": {
+      "op": "user_question"
+    },
+    "addition_to_tax_penalty_interest.penalty_type": {
+      "op": "user_question"
+    },
+    "additions.conformity_addition": {
+      "op": "user_question"
+    },
+    "additions.interest_on_obligations_of_other_states": {
+      "op": "user_question"
+    },
+    "additions.other_addition_amount.addition_1": {
+      "op": "user_question"
+    },
+    "additions.other_addition_amount.addition_2": {
+      "op": "user_question"
+    },
+    "additions.other_addition_code.addition_1": {
+      "op": "user_question"
+    },
+    "additions.other_addition_code.addition_2": {
+      "op": "user_question"
+    },
+    "adjustments.moving_expenses.federal.spouse": {
+      "op": "user_question"
+    },
+    "adjustments.moving_expenses.federal.taxpayer": {
+      "op": "user_question"
+    },
+    "adjustments.moving_expenses.va_resident.spouse": {
+      "op": "user_question"
+    },
+    "adjustments.moving_expenses.va_resident.taxpayer": {
+      "op": "user_question"
+    },
+    "adjustments.other.federal.spouse": {
+      "op": "user_question"
+    },
+    "adjustments.other.federal.taxpayer": {
+      "op": "user_question"
+    },
+    "adjustments.other.va_resident.spouse": {
+      "op": "user_question"
+    },
+    "adjustments.other.va_resident.taxpayer": {
+      "op": "user_question"
+    },
+    "agree_to_obtain_form_1099_g_electronically": {
+      "op": "user_question"
+    },
+    "agree_to_obtain_form_1099g_online": {
+      "op": "user_question"
+    },
+    "agricultural_best_management_practices_credit_allowable": {
+      "op": "user_question"
+    },
+    "all_income_from_virginia_sources_or_while_va_resident": {
+      "op": "user_question"
+    },
+    "amended_return_reason_code": {
+      "op": "user_question"
+    },
+    "authorize_preparer_discussion": {
+      "op": "user_question"
+    },
+    "authorize_sharing_info_dmas_vdss_vhbe": {
+      "op": "user_question"
+    },
+    "authorize_tax_dept_discuss_with_preparer": {
+      "op": "user_question"
+    },
+    "authorize_tax_dept_to_discuss_return_with_preparer": {
+      "op": "user_question"
+    },
+    "balance_due_paid_with_return": {
+      "op": "user_question"
+    },
+    "barge_and_rail_usage_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "beneficiary_last_name.program_1": {
+      "op": "user_question"
+    },
+    "beneficiary_last_name.program_2": {
+      "op": "user_question"
+    },
+    "beneficiary_last_name.program_3": {
+      "op": "user_question"
+    },
+    "beneficiary_last_name.program_4": {
+      "op": "user_question"
+    },
+    "beneficiary_last_name.program_5": {
+      "op": "user_question"
+    },
+    "biodiesel_and_green_diesel_fuels_credit_authorized_or_transferred_amount": {
+      "op": "user_question"
+    },
+    "biodiesel_and_green_diesel_fuels_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "biodiesel_and_green_diesel_fuels_credit_transferred_to_others": {
+      "op": "user_question"
+    },
+    "cannot_file_return_by_due_date": {
+      "op": "user_question"
+    },
+    "casualty_and_theft_losses_federally_declared_disaster": {
+      "op": "user_question"
+    },
+    "charitable_contributions_carryover_from_prior_year": {
+      "op": "user_question"
+    },
+    "city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer address city"
+    },
+    "claim_credit_taxes_paid_to_another_state": {
+      "op": "user_question"
+    },
+    "claim_general_sales_tax_deduction": {
+      "op": "user_question"
+    },
+    "claiming_border_state.credit_computation_2": {
+      "op": "user_question"
+    },
+    "claiming_border_state_dollar_amount": {
+      "op": "user_question"
+    },
+    "combined_federal_eic_qualifying_earned_income": {
+      "op": "user_question"
+    },
+    "commonwealth_savers.contributing_to_more_than_five_accounts": {
+      "op": "user_question"
+    },
+    "communities_of_opportunity_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "communities_of_opportunity_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "commuter_state_exemption.state": {
+      "op": "user_question"
+    },
+    "commutes_daily_from_ky_or_dc": {
+      "op": "user_question"
+    },
+    "conformity_addition": {
+      "op": "user_question"
+    },
+    "conformity_subtraction": {
+      "op": "user_question"
+    },
+    "conservation_tillage_and_precision_agriculture_equipment_credit_allowable": {
+      "op": "user_question"
+    },
+    "conservation_tillage_equipment_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "consumer_use_tax_food_purchases": {
+      "op": "user_question"
+    },
+    "consumer_use_tax_general_purchases": {
+      "op": "user_question"
+    },
+    "consumer_use_tax_general_rate": {
+      "op": "user_question"
+    },
+    "consumer_use_tax_months_late": {
+      "op": "user_question"
+    },
+    "consumer_use_tax_reported_on_income_tax_return": {
+      "op": "user_question"
+    },
+    "contribute_to_commonwealth_savers": {
+      "op": "user_question"
+    },
+    "contribute_to_voluntary_organizations": {
+      "op": "user_question"
+    },
+    "contribution_amount.program_1": {
+      "op": "user_question"
+    },
+    "contribution_amount.program_2": {
+      "op": "user_question"
+    },
+    "contribution_amount.program_3": {
+      "op": "user_question"
+    },
+    "contribution_amount.program_4": {
+      "op": "user_question"
+    },
+    "contribution_amount.program_5": {
+      "op": "user_question"
+    },
+    "date_income_received": {
+      "op": "user_question"
+    },
+    "daytime_phone_number": {
+      "op": "user_question"
+    },
+    "decline_age_deduction_for_low_income_or_eic": {
+      "op": "user_question"
+    },
+    "deduction_amount.deduction_1": {
+      "op": "user_question"
+    },
+    "deduction_amount.deduction_2": {
+      "op": "user_question"
+    },
+    "deduction_amount.deduction_3": {
+      "op": "user_question"
+    },
+    "deduction_code.deduction_1": {
+      "op": "user_question"
+    },
+    "deduction_code.deduction_2": {
+      "op": "user_question"
+    },
+    "deduction_code.deduction_3": {
+      "op": "user_question"
+    },
+    "deduction_code.deduction_4": {
+      "op": "user_question"
+    },
+    "deduction_code.deduction_5": {
+      "op": "user_question"
+    },
+    "deduction_code_8a": {
+      "op": "user_question"
+    },
+    "deduction_code_8b": {
+      "op": "user_question"
+    },
+    "deduction_code_8c": {
+      "op": "user_question"
+    },
+    "deduction_is_loss.deduction_1": {
+      "op": "user_question"
+    },
+    "deduction_is_loss.deduction_2": {
+      "op": "user_question"
+    },
+    "deduction_is_loss.deduction_3": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_amount.deduction_1": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_amount.deduction_2": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_amount.deduction_3": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_code.deduction_1": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_code.deduction_2": {
+      "op": "user_question"
+    },
+    "deductions.other_deduction_code.deduction_3": {
+      "op": "user_question"
+    },
+    "dependent_1_family_vagi_guideline_income": {
+      "op": "user_question"
+    },
+    "dependent_2_family_vagi_guideline_income": {
+      "op": "user_question"
+    },
+    "dependents_count": {
+      "op": "count",
+      "doc": "dependents",
+      "filter": "all",
+      "gt": null,
+      "as_yes_no": false
+    },
+    "direct_deposit.routing_transit_number": {
+      "op": "user_question"
+    },
+    "direct_deposit_account_number": {
+      "op": "user_question"
+    },
+    "direct_deposit_account_type": {
+      "op": "user_question"
+    },
+    "direct_deposit_routing_number": {
+      "op": "user_question"
+    },
+    "domiciliary_state_exemption.state": {
+      "op": "user_question"
+    },
+    "education_improvement_scholarships_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "education_improvement_scholarships_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "elect_file_for_refund": {
+      "op": "user_question"
+    },
+    "elects_non_virginia_state_under_scra": {
+      "op": "user_question"
+    },
+    "enclosed_schedule_additional_family_exemptions": {
+      "op": "user_question"
+    },
+    "enclosed_schedule_additional_family_guideline_income": {
+      "op": "user_question"
+    },
+    "enterprise_zone_act_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "estimated_tax_payments": {
+      "op": "user_question"
+    },
+    "estimated_tax_requirements_first_met_date": {
+      "op": "user_question"
+    },
+    "estimated_va_withholding_cents": {
+      "op": "user_question"
+    },
+    "estimated_va_withholding_dollars": {
+      "op": "user_question"
+    },
+    "exception_4_child_and_dependent_care_expenses_and_other_deductions.col_a": {
+      "op": "user_question"
+    },
+    "exception_4_child_and_dependent_care_expenses_and_other_deductions.col_b": {
+      "op": "user_question"
+    },
+    "exception_4_child_and_dependent_care_expenses_and_other_deductions.col_c": {
+      "op": "user_question"
+    },
+    "exception_4_virginia_adjusted_gross_income.col_a": {
+      "op": "user_question"
+    },
+    "exception_4_virginia_adjusted_gross_income.col_b": {
+      "op": "user_question"
+    },
+    "exception_4_virginia_adjusted_gross_income.col_c": {
+      "op": "user_question"
+    },
+    "exemption.category_number": {
+      "op": "user_question"
+    },
+    "expected_total_2025_income_tax_payments": {
+      "op": "user_question"
+    },
+    "expected_total_2025_income_tax_payments_exceed_6000": {
+      "op": "user_question"
+    },
+    "extension_payments_paid": {
+      "op": "user_question"
+    },
+    "family_member_vagi.dependent_1": {
+      "op": "user_question"
+    },
+    "family_member_vagi.dependent_2": {
+      "op": "user_question"
+    },
+    "family_member_vagi.spouse": {
+      "op": "user_question"
+    },
+    "family_vagi.additional_members.total_vagi": {
+      "op": "user_question"
+    },
+    "family_vagi.additional_members_count": {
+      "op": "user_question"
+    },
+    "farm_wineries_and_vineyards_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "farm_wineries_and_vineyards_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "federal_adjusted_gross_income": {
+      "op": "field",
+      "path": "federal.semantic_values.adjusted_gross_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Adjusted Gross Income"
+    },
+    "federal_agi_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.adjusted_gross_income",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Adjusted Gross Income"
+    },
+    "federal_earned_income_credit_amount": {
+      "op": "field",
+      "path": "federal.semantic_values.earned_income_credit",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Earned income credit"
+    },
+    "federal_filing_status": {
+      "op": "map_choice",
+      "path": "filing_status",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "head_of_household",
+        "qualifying_surviving_spouse": "qualifying_surviving_spouse"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
+    },
+    "federal_head_of_household": {
+      "op": "field",
+      "path": "filing_status",
+      "transform": "equals_head_of_household",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "federal_itemized_deductions_claimed": {
+      "op": "user_question"
+    },
+    "federal_salt_cap_amount": {
+      "op": "user_question"
+    },
+    "federal_schedule_c_filed": {
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_nec",
+          "fields": [
+            "box1_nonemployee_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1099-NEC"
+        }
+      ],
+      "gt_amount": 0,
+      "lt_sum": null,
+      "default": false
+    },
+    "federal_taxable_social_security_combined": {
+      "op": "field",
+      "path": "federal.semantic_values.social_security_benefits_taxable_amount",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Taxable Social Security Benefits"
+    },
+    "fiduciary_name_and_title": {
+      "op": "user_question"
+    },
+    "file_joint_form_760es_declaration": {
+      "op": "user_question"
+    },
+    "filed_and_paid_entire_tax_by_march_1_2026": {
+      "op": "user_question"
+    },
+    "filing_election_code": {
+      "op": "user_question"
+    },
+    "filing_status": {
+      "op": "map_choice",
+      "path": "filing_status",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "single",
+        "qualifying_surviving_spouse": "single"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
+    },
+    "firearm_safety_device_credit_authorized_amount_spouse": {
+      "op": "user_question"
+    },
+    "firearm_safety_device_credit_authorized_amount_taxpayer": {
+      "op": "user_question"
+    },
+    "firearm_safety_device_credit_carryover_prior_years_spouse": {
+      "op": "user_question"
+    },
+    "firearm_safety_device_credit_carryover_prior_years_taxpayer": {
+      "op": "user_question"
+    },
+    "fiscal_year_beginning_month_day": {
+      "op": "user_question"
+    },
+    "fiscal_year_beginning_year": {
+      "op": "user_question"
+    },
+    "fiscal_year_daily_interest_rate": {
+      "op": "user_question"
+    },
+    "fiscal_year_ending_month_day": {
+      "op": "user_question"
+    },
+    "fiscal_year_ending_year": {
+      "op": "user_question"
+    },
+    "fiscal_year_filer": {
+      "op": "user_question"
+    },
+    "fiscal_year_payments_required": {
+      "op": "user_question"
+    },
+    "food_donation_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "food_donation_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "food_donation_credit_joint_both_spouses_hold_credits": {
+      "op": "user_question"
+    },
+    "food_donation_credit_spouse_portion_line_28c": {
+      "op": "user_question"
+    },
+    "food_purchases_total_cost.cents": {
+      "op": "user_question"
+    },
+    "food_purchases_total_cost.dollars": {
+      "op": "user_question"
+    },
+    "foreign_income_taxes_claimed": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_attributable_virginia_income_tax": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_attributable_virginia_taxable_income": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_filed_separately_foreign_joint_va": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_foreign_country_name": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_foreign_qualifying_taxable_income": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_foreign_tax_paid": {
+      "op": "user_question"
+    },
+    "foreign_source_retirement_income_credit_taxed_filer": {
+      "op": "user_question"
+    },
+    "form_760c_or_760f_enclosed": {
+      "op": "user_question"
+    },
+    "form_760f_virginia_adjusted_gross_income": {
+      "op": "user_question"
+    },
+    "form_765_total_tax": {
+      "op": "user_question"
+    },
+    "form_770_line_4_tax": {
+      "op": "user_question"
+    },
+    "form_770_line_5_credits": {
+      "op": "user_question"
+    },
+    "full_year_federal_filing_status_conformity_fagi": {
+      "op": "field",
+      "path": "federal.semantic_values.adjusted_gross_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Adjusted Gross Income"
+    },
+    "full_year_federal_filing_status_itemized_deductions": {
+      "op": "field",
+      "path": "federal.semantic_values.total_itemized_deductions",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Total Itemized Deductions"
+    },
+    "full_year_federal_filing_status_non_limited_deductions": {
+      "op": "user_question"
+    },
+    "gambling_losses": {
+      "op": "user_question"
+    },
+    "gifts_to_charity_by_cash_or_check": {
+      "op": "user_question"
+    },
+    "gifts_to_charity_other_than_cash_or_check": {
+      "op": "user_question"
+    },
+    "green_and_alternative_energy_job_creation_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "had_virginia_abode_during_year": {
+      "op": "user_question"
+    },
+    "hardwood_initiative_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "has_non_exempt_virginia_source_income": {
+      "op": "user_question"
+    },
+    "has_non_scra_virginia_source_income": {
+      "op": "user_question"
+    },
+    "hci_contact_address.city": {
+      "op": "user_question"
+    },
+    "hci_contact_address.state": {
+      "op": "user_question"
+    },
+    "hci_contact_address.street": {
+      "op": "user_question"
+    },
+    "hci_contact_address.zip_code": {
+      "op": "user_question"
+    },
+    "hci_contact_address_differs_from_return": {
+      "op": "user_question"
+    },
+    "historic_rehabilitation_credit_both_spouses_hold_credits": {
+      "op": "user_question"
+    },
+    "historic_rehabilitation_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "historic_rehabilitation_credit_eligible_expenses": {
+      "op": "user_question"
+    },
+    "historic_rehabilitation_credit_spouse_portion_of_total_available": {
+      "op": "user_question"
+    },
+    "home_mortgage_interest_and_points_form_1098": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1098",
+          "fields": [
+            "box1_mortgage_interest_received",
+            "box6_points_paid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1098 mortgage interest and points"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "home_mortgage_interest_not_form_1098": {
+      "op": "user_question"
+    },
+    "home_mortgage_seller_identifying_information": {
+      "op": "user_question"
+    },
+    "id_theft_pin": {
+      "op": "user_question"
+    },
+    "identity_theft_pin": {
+      "op": "user_question"
+    },
+    "income.interest_dividends.federal.spouse": {
+      "op": "user_question"
+    },
+    "income.interest_dividends.federal.taxpayer": {
+      "op": "user_question"
+    },
+    "income.interest_dividends.va_resident.spouse": {
+      "op": "user_question"
+    },
+    "income.interest_dividends.va_resident.taxpayer": {
+      "op": "user_question"
+    },
+    "income.pension_and_other.federal.spouse": {
+      "op": "user_question"
+    },
+    "income.pension_and_other.federal.taxpayer": {
+      "op": "user_question"
+    },
+    "income.pension_and_other.va_resident.spouse": {
+      "op": "user_question"
+    },
+    "income.pension_and_other.va_resident.taxpayer": {
+      "op": "user_question"
+    },
+    "income.wages_salaries_tips.federal.spouse": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "spouse"
+          },
+          "label": "Box 1 Wages (spouse)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "income.wages_salaries_tips.federal.taxpayer": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "primary"
+          },
+          "label": "Box 1 Wages (taxpayer)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "income.wages_salaries_tips.va_resident.spouse": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "Box 16 VA Wages (spouse)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "income.wages_salaries_tips.va_resident.taxpayer": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "Box 16 VA Wages (taxpayer)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "income_tax_withheld.col_a": {
+      "op": "user_question"
+    },
+    "income_tax_withheld.col_b": {
+      "op": "user_question"
+    },
+    "income_tax_withheld.col_c": {
+      "op": "user_question"
+    },
+    "income_tax_withheld.col_d": {
+      "op": "user_question"
+    },
+    "income_us_obligations_exempt_state_tax": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box3_us_savings_bonds_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3 U.S. Treasury interest (VA subtraction)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "interest_accrued": {
+      "op": "user_question"
+    },
+    "interest_accrued_on_tax_owed": {
+      "op": "user_question"
+    },
+    "interest_amount.cents": {
+      "op": "user_question"
+    },
+    "interest_amount.dollars": {
+      "op": "user_question"
+    },
+    "interest_obligations_other_states": {
+      "op": "user_question"
+    },
+    "international_trade_facility_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "investment_interest_expense": {
+      "op": "user_question"
+    },
+    "is_actual_virginia_resident": {
+      "op": "user_question"
+    },
+    "is_amended_return": {
+      "op": "const",
+      "value": false,
+      "when_present": null
+    },
+    "is_dependent_on_another_return": {
+      "op": "field",
+      "path": "primary_filer.can_be_claimed_as_dependent",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "is_estate_or_trust_filing_form_770": {
+      "op": "user_question"
+    },
+    "is_first_payment_for_taxable_year.voucher_1": {
+      "op": "user_question"
+    },
+    "is_first_payment_for_taxable_year.voucher_2": {
+      "op": "user_question"
+    },
+    "is_first_payment_for_taxable_year.voucher_3": {
+      "op": "user_question"
+    },
+    "is_first_payment_for_taxable_year.voucher_4": {
+      "op": "user_question"
+    },
+    "is_md_pa_wv_resident": {
+      "op": "user_question"
+    },
+    "is_new_address.voucher_1": {
+      "op": "user_question"
+    },
+    "is_new_address.voucher_2": {
+      "op": "user_question"
+    },
+    "is_new_address.voucher_3": {
+      "op": "user_question"
+    },
+    "is_new_address.voucher_4": {
+      "op": "user_question"
+    },
+    "is_new_filer_or_address_changed": {
+      "op": "user_question"
+    },
+    "is_part_year_resident": {
+      "op": "field",
+      "path": "state_residency.VA",
+      "transform": "is_part_year_resident",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency"
+    },
+    "is_virginia_nonresident": {
+      "op": "field",
+      "path": "state_residency.VA",
+      "transform": "is_nonresident",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency"
+    },
+    "is_virginia_resident": {
+      "op": "field",
+      "path": "state_residency.VA",
+      "transform": "is_full_year_resident",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency"
+    },
+    "land_preservation_credit_authorized_or_transferred_amount_spouse": {
+      "op": "user_question"
+    },
+    "land_preservation_credit_authorized_or_transferred_amount_taxpayer": {
+      "op": "user_question"
+    },
+    "land_preservation_credit_carryover_prior_years_spouse": {
+      "op": "user_question"
+    },
+    "land_preservation_credit_carryover_prior_years_taxpayer": {
+      "op": "user_question"
+    },
+    "land_preservation_credit_transferred_to_others_spouse": {
+      "op": "user_question"
+    },
+    "land_preservation_credit_transferred_to_others_taxpayer": {
+      "op": "user_question"
+    },
+    "late_payment_amount.payment_1": {
+      "op": "user_question"
+    },
+    "late_payment_amount.payment_2": {
+      "op": "user_question"
+    },
+    "late_payment_amount.payment_3": {
+      "op": "user_question"
+    },
+    "late_payment_amount.payment_4": {
+      "op": "user_question"
+    },
+    "late_payment_date.payment_1": {
+      "op": "user_question"
+    },
+    "late_payment_date.payment_2": {
+      "op": "user_question"
+    },
+    "late_payment_date.payment_3": {
+      "op": "user_question"
+    },
+    "late_payment_date.payment_4": {
+      "op": "user_question"
+    },
+    "livable_home_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "livable_home_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "locality_code": {
+      "op": "user_question"
+    },
+    "low_income_credit.additional_family_members.count": {
+      "op": "user_question"
+    },
+    "low_income_credit.additional_family_members.guideline_income": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.guideline_income.dependent_1": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.guideline_income.dependent_2": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.guideline_income.spouse": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.guideline_income.taxpayer": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.name.spouse": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's full name"
+    },
+    "low_income_credit.family_member.name.taxpayer": {
+      "op": "field",
+      "path": "primary_filer",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary filer's full name"
+    },
+    "low_income_credit.family_member.ssn_part_1.dependent_1": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_1.dependent_2": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_1.spouse": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_1.taxpayer": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_2.dependent_1": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_2.dependent_2": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_2.spouse": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_2.taxpayer": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_3.dependent_1": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_3.dependent_2": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_3.spouse": {
+      "op": "user_question"
+    },
+    "low_income_credit.family_member.ssn_part_3.taxpayer": {
+      "op": "user_question"
+    },
+    "low_income_credit_disqualifying_item_claimed": {
+      "op": "user_question"
+    },
+    "maintained_virginia_abode_more_than_183_days": {
+      "op": "user_question"
+    },
+    "major_business_facility_job_tax_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "major_business_facility_job_tax_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "major_research_and_development_expenses_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "marriage.date": {
+      "op": "user_question"
+    },
+    "marriage.state": {
+      "op": "user_question"
+    },
+    "married_to_servicemember_during_2025": {
+      "op": "user_question"
+    },
+    "medical_and_dental_expenses": {
+      "op": "field",
+      "path": "federal.semantic_values.medical_and_dental_expenses",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule A medical and dental expenses"
+    },
+    "military_spouse_qualification.dd_form_2058_enclosed_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.drivers_license_enclosed_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.elected_state": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.elected_state_return_filed_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.leave_and_earning_statement_enclosed_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.other_documents_description": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.other_documents_enclosed_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.residence_state_no_income_tax_indicator": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.virginia_business_or_income_property_description": {
+      "op": "user_question"
+    },
+    "military_spouse_qualification.virginia_business_or_income_property_indicator": {
+      "op": "user_question"
+    },
+    "modifications.net_conformity.va_resident.spouse": {
+      "op": "user_question"
+    },
+    "modifications.net_conformity.va_resident.taxpayer": {
+      "op": "user_question"
+    },
+    "mortgage_loan_not_used_for_home": {
+      "op": "user_question"
+    },
+    "motion_picture_production_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "moving_info.prior_state_of_residence.spouse": {
+      "op": "user_question"
+    },
+    "moving_info.prior_state_of_residence.taxpayer": {
+      "op": "user_question"
+    },
+    "moving_info.state_moved_to.spouse": {
+      "op": "user_question"
+    },
+    "moving_info.state_moved_to.taxpayer": {
+      "op": "user_question"
+    },
+    "name_or_filing_status_changed": {
+      "op": "user_question"
+    },
+    "neighborhood_assistance_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "neighborhood_assistance_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "nonfood_purchases_total_cost.cents": {
+      "op": "user_question"
+    },
+    "nonfood_purchases_total_cost.dollars": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_alimony_received_all_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_alimony_received_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_business_income_or_loss_all_sources": {
+      "op": "field",
+      "path": "federal.semantic_values.net_profit_or_loss",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Schedule C Net Profit or Loss"
+    },
+    "nonresident_allocation_business_income_or_loss_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_capital_gain_or_loss_all_sources": {
+      "op": "field",
+      "path": "federal.semantic_values.capital_gain_or_loss",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Capital Gain or Loss"
+    },
+    "nonresident_allocation_capital_gain_or_loss_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_dividends_all_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box1a_ordinary_dividends"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1099-DIV Box 1a Total Ordinary Dividends"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "nonresident_allocation_dividends_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_farm_income_or_loss_all_sources": {
+      "op": "field",
+      "path": "federal.semantic_values.net_farm_profit_or_loss",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule F Net Farm Profit or Loss"
+    },
+    "nonresident_allocation_farm_income_or_loss_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_interest_income_all_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box1_interest_income",
+            "box3_us_savings_bonds_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1099-INT Total Taxable Interest"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "nonresident_allocation_interest_income_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_lump_sum_distributions_all_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_lump_sum_distributions_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_other_gains_or_losses_all_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_other_gains_or_losses_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_other_income_all_sources": {
+      "op": "field",
+      "path": "federal.semantic_values.total_other_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Schedule 1 Line 9 Total Other Income"
+    },
+    "nonresident_allocation_other_income_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_rents_royalties_partnerships_all_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_rents_royalties_partnerships_virginia_sources": {
+      "op": "user_question"
+    },
+    "nonresident_allocation_taxable_pensions_annuities_ira_all_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_r",
+          "fields": [
+            "box2a_taxable_amount"
+          ],
+          "expr": "fields",
+          "fallback_field": "box1_gross_distribution",
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1099-R Taxable Amount"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "nonresident_allocation_wages_salaries_tips_all_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Wages (all sources)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "nonresident_allocation_wages_salaries_tips_virginia_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Box 16 VA Wages"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "only_va_income_is_salaries_and_wages": {
+      "op": "user_question"
+    },
+    "osc_attributable_virginia_taxable_income.credit_computation_1": {
+      "op": "user_question"
+    },
+    "osc_attributable_virginia_taxable_income.credit_computation_2": {
+      "op": "user_question"
+    },
+    "other_2025_income_tax_payment_exceeded_1500": {
+      "op": "user_question"
+    },
+    "other_addition_amount.addition_1": {
+      "op": "user_question"
+    },
+    "other_addition_amount.addition_2": {
+      "op": "user_question"
+    },
+    "other_addition_code.addition_1": {
+      "op": "user_question"
+    },
+    "other_addition_code.addition_2": {
+      "op": "user_question"
+    },
+    "other_addition_code_2b": {
+      "op": "user_question"
+    },
+    "other_addition_code_2c": {
+      "op": "user_question"
+    },
+    "other_deductible_taxes": {
+      "op": "user_question"
+    },
+    "other_deductible_taxes_description.row_1": {
+      "op": "user_question"
+    },
+    "other_deductible_taxes_description.row_2": {
+      "op": "user_question"
+    },
+    "other_itemized_deductions": {
+      "op": "user_question"
+    },
+    "other_itemized_deductions_description.row_1": {
+      "op": "user_question"
+    },
+    "other_itemized_deductions_description.row_2": {
+      "op": "user_question"
+    },
+    "other_state_code.credit_computation_1": {
+      "op": "user_question"
+    },
+    "other_state_code.credit_computation_2": {
+      "op": "user_question"
+    },
+    "other_state_filing_status.credit_computation_1": {
+      "op": "user_question"
+    },
+    "other_state_filing_status.credit_computation_2": {
+      "op": "user_question"
+    },
+    "other_subtraction_amount.subtraction_1": {
+      "op": "user_question"
+    },
+    "other_subtraction_amount.subtraction_2": {
+      "op": "user_question"
+    },
+    "other_subtraction_amount.subtraction_3": {
+      "op": "user_question"
+    },
+    "other_subtraction_code.subtraction_1": {
+      "op": "user_question"
+    },
+    "other_subtraction_code.subtraction_2": {
+      "op": "user_question"
+    },
+    "other_subtraction_code.subtraction_3": {
+      "op": "user_question"
+    },
+    "other_subtraction_code_6b": {
+      "op": "user_question"
+    },
+    "other_subtraction_code_6c": {
+      "op": "user_question"
+    },
+    "other_subtraction_code_6d": {
+      "op": "user_question"
+    },
+    "overpayment_credited_to_estimated_tax": {
+      "op": "user_question"
+    },
+    "overpayment_credited_to_next_year_estimated_tax": {
+      "op": "user_question"
+    },
+    "overseas_on_due_date": {
+      "op": "user_question"
+    },
+    "paid_preparer.code": {
+      "op": "user_question"
+    },
+    "paid_preparer.firm_name_and_address": {
+      "op": "user_question"
+    },
+    "paid_preparer.name": {
+      "op": "user_question"
+    },
+    "paid_preparer.phone_number": {
+      "op": "user_question"
+    },
+    "paid_preparer.signature_date": {
+      "op": "user_question"
+    },
+    "paid_preparer.tin": {
+      "op": "user_question"
+    },
+    "pass_through_entity_elective_tax_payment_credit_allowable": {
+      "op": "user_question"
+    },
+    "paying_by_check_or_mail": {
+      "op": "user_question"
+    },
+    "paying_by_credit_or_debit_card": {
+      "op": "user_question"
+    },
+    "paying_extension_by_paper_check_or_money_order": {
+      "op": "user_question"
+    },
+    "payment_amount": {
+      "op": "user_question"
+    },
+    "penalty_amount": {
+      "op": "user_question"
+    },
+    "penalty_type": {
+      "op": "user_question"
+    },
+    "performed_services_in_virginia": {
+      "op": "user_question"
+    },
+    "period_itemized_deductions.col_a": {
+      "op": "user_question"
+    },
+    "period_itemized_deductions.col_b": {
+      "op": "user_question"
+    },
+    "period_itemized_deductions.col_c": {
+      "op": "user_question"
+    },
+    "person_claiming_credit.credit_computation_1": {
+      "op": "user_question"
+    },
+    "person_claiming_credit.credit_computation_2": {
+      "op": "user_question"
+    },
+    "points_not_reported_on_form_1098": {
+      "op": "user_question"
+    },
+    "port_volume_increase_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "precision_fertilizer_and_pesticide_application_equipment_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "preferred_contact_method": {
+      "op": "user_question"
+    },
+    "preparer_address": {
+      "op": "user_question"
+    },
+    "preparer_date": {
+      "op": "user_question"
+    },
+    "preparer_fein_or_ptin": {
+      "op": "user_question"
+    },
+    "preparer_filing_election": {
+      "op": "user_question"
+    },
+    "preparer_firm_name": {
+      "op": "user_question"
+    },
+    "preparer_name": {
+      "op": "user_question"
+    },
+    "preparer_phone_number": {
+      "op": "user_question"
+    },
+    "preparer_ptin": {
+      "op": "user_question"
+    },
+    "preparer_signature_date": {
+      "op": "user_question"
+    },
+    "primary_conformity_addition": {
+      "op": "user_question"
+    },
+    "primary_conformity_subtraction": {
+      "op": "user_question"
+    },
+    "primary_deduction_amount_8a": {
+      "op": "user_question"
+    },
+    "primary_deduction_amount_8b": {
+      "op": "user_question"
+    },
+    "primary_deduction_amount_8c": {
+      "op": "user_question"
+    },
+    "primary_disability_income_wages": {
+      "op": "user_question"
+    },
+    "primary_family_vagi_guideline_income": {
+      "op": "user_question"
+    },
+    "primary_family_vagi_name": {
+      "op": "field",
+      "path": "primary_filer",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer full name"
+    },
+    "primary_family_vagi_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer SSN"
+    },
+    "primary_federal_eic_qualifying_earned_income": {
+      "op": "user_question"
+    },
+    "primary_interest_obligations_other_states": {
+      "op": "user_question"
+    },
+    "primary_other_addition_amount_2b": {
+      "op": "user_question"
+    },
+    "primary_other_addition_amount_2c": {
+      "op": "user_question"
+    },
+    "primary_other_subtraction_amount_6b": {
+      "op": "user_question"
+    },
+    "primary_other_subtraction_amount_6c": {
+      "op": "user_question"
+    },
+    "primary_other_subtraction_amount_6d": {
+      "op": "user_question"
+    },
+    "primary_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary Filer SSN"
+    },
+    "primary_taxpayer_drivers_license_issue_date": {
+      "op": "user_question"
+    },
+    "primary_taxpayer_drivers_license_number": {
+      "op": "user_question"
+    },
+    "primary_taxpayer_suffix": {
+      "op": "field",
+      "path": "primary_filer.suffix",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "primary_taxpayer_va_residence_end_date": {
+      "op": "field",
+      "path": "state_residency_end.VA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency end date"
+    },
+    "primary_taxpayer_va_residence_start_date": {
+      "op": "field",
+      "path": "state_residency_start.VA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency start date"
+    },
+    "primary_us_obligations_income": {
+      "op": "user_question"
+    },
+    "principal_va_locality_code": {
+      "op": "user_question"
+    },
+    "principal_va_locality_name": {
+      "op": "user_question"
+    },
+    "principal_va_locality_type": {
+      "op": "user_question"
+    },
+    "prior_year_deductions": {
+      "op": "user_question"
+    },
+    "prior_year_income_tax_liability_after_spouse_tax_adjustment_and_tax_credits": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_applied_to_estimated_tax": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit.col_a": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit.col_b": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit.col_c": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit.col_d": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit_applied.voucher_2": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit_applied.voucher_3": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit_applied.voucher_4": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credit_applied_to_installment": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credited": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_credited_to_estimated_tax": {
+      "op": "user_question"
+    },
+    "prior_year_return_covered_full_12_month_year": {
+      "op": "user_question"
+    },
+    "prior_year_return_showed_tax_liability": {
+      "op": "user_question"
+    },
+    "prior_year_spouse_tax_adjustment_and_credits": {
+      "op": "user_question"
+    },
+    "prior_year_tax_liability_after_credits.cents": {
+      "op": "user_question"
+    },
+    "prior_year_tax_liability_after_credits.dollars": {
+      "op": "user_question"
+    },
+    "prior_year_tax_recomputed_using_current_year_rates_and_exemptions": {
+      "op": "user_question"
+    },
+    "prior_year_virginia_adjusted_gross_income": {
+      "op": "user_question"
+    },
+    "program_type_code.program_1": {
+      "op": "user_question"
+    },
+    "program_type_code.program_2": {
+      "op": "user_question"
+    },
+    "program_type_code.program_3": {
+      "op": "user_question"
+    },
+    "program_type_code.program_4": {
+      "op": "user_question"
+    },
+    "program_type_code.program_5": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.age_65_or_over_count.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.age_65_or_over_count.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.all_income_virginia.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.all_income_virginia.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.blind_count.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.blind_count.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.dependents_count.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.dependents_count.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.multiple_va_residence_periods.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.multiple_va_residence_periods.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.personal_count.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.personal_count.taxpayer": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.va_resident_days.spouse": {
+      "op": "user_question"
+    },
+    "prorated_exemptions.va_resident_days.taxpayer": {
+      "op": "user_question"
+    },
+    "qualified_equity_subordinated_debt_investments_credit_authorized_amount_spouse": {
+      "op": "user_question"
+    },
+    "qualified_equity_subordinated_debt_investments_credit_authorized_amount_taxpayer": {
+      "op": "user_question"
+    },
+    "qualified_equity_subordinated_debt_investments_credit_carryover_prior_years_spouse": {
+      "op": "user_question"
+    },
+    "qualified_equity_subordinated_debt_investments_credit_carryover_prior_years_taxpayer": {
+      "op": "user_question"
+    },
+    "qualifying_farmer_fisherman_or_merchant_seaman": {
+      "op": "user_question"
+    },
+    "qualifying_tax_liability.credit_computation_1": {
+      "op": "user_question"
+    },
+    "qualifying_tax_liability.credit_computation_2": {
+      "op": "user_question"
+    },
+    "qualifying_taxable_income.credit_computation_1": {
+      "op": "user_question"
+    },
+    "qualifying_taxable_income.credit_computation_2": {
+      "op": "user_question"
+    },
+    "recyclable_materials_processing_equipment_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "recyclable_materials_processing_equipment_credit_tentative": {
+      "op": "user_question"
+    },
+    "refund.requested_amount": {
+      "op": "user_question"
+    },
+    "required_to_file_virginia_return": {
+      "op": "user_question"
+    },
+    "return.amended_claim_indicator": {
+      "op": "user_question"
+    },
+    "return.state_of_residence_return_enclosed_indicator": {
+      "op": "user_question"
+    },
+    "riparian_waterway_buffer_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "riparian_waterway_buffer_credit_both_spouses_hold_credits": {
+      "op": "user_question"
+    },
+    "riparian_waterway_buffer_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "riparian_waterway_buffer_credit_spouse_portion_of_total_available": {
+      "op": "user_question"
+    },
+    "routing_number.program_1": {
+      "op": "user_question"
+    },
+    "routing_number.program_2": {
+      "op": "user_question"
+    },
+    "routing_number.program_3": {
+      "op": "user_question"
+    },
+    "routing_number.program_4": {
+      "op": "user_question"
+    },
+    "routing_number.program_5": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.account_number.contribution_1": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.account_number.contribution_2": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.account_number.contribution_3": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.account_number.contribution_4": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.account_number.contribution_5": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.amount.contribution_1": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.amount.contribution_2": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.amount.contribution_3": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.amount.contribution_4": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.amount.contribution_5": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.beneficiary_last_name.contribution_1": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.beneficiary_last_name.contribution_2": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.beneficiary_last_name.contribution_3": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.beneficiary_last_name.contribution_4": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.beneficiary_last_name.contribution_5": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.program_type.contribution_1": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.program_type.contribution_2": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.program_type.contribution_3": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.program_type.contribution_4": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.program_type.contribution_5": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.routing_number.contribution_1": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.routing_number.contribution_2": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.routing_number.contribution_3": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.routing_number.contribution_4": {
+      "op": "user_question"
+    },
+    "savings_program_contribution.routing_number.contribution_5": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_1.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_1.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_10.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_10.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_2.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_2.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_3.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_3.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_4.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_4.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_5.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_5.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_6.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_6.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_7.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_7.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_8.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_8.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_9.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.additions.addition_9.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_1.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_1.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_1.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_10.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_10.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_10.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_2.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_2.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_2.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_3.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_3.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_3.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_4.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_4.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_4.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_5.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_5.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_5.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_6.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_6.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_6.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_7.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_7.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_7.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_8.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_8.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_8.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_9.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_9.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.deductions.deduction_9.is_loss": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_1.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_1.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_10.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_10.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_2.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_2.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_3.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_3.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_4.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_4.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_5.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_5.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_6.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_6.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_7.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_7.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_8.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_8.code": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_9.amount": {
+      "op": "user_question"
+    },
+    "schedule_adjs.subtractions.subtraction_9.code": {
+      "op": "user_question"
+    },
+    "scra_other_state_election_exempt": {
+      "op": "user_question"
+    },
+    "secondary_taxpayer_first_name": {
+      "op": "field",
+      "path": "spouse.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse First Name"
+    },
+    "secondary_taxpayer_last_name": {
+      "op": "field",
+      "path": "spouse.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse Last Name"
+    },
+    "secondary_taxpayer_middle_initial": {
+      "op": "field",
+      "path": "spouse.middle_initial",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse Middle Initial"
+    },
+    "secondary_taxpayer_ssn": {
+      "op": "field",
+      "path": "spouse.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse SSN"
+    },
+    "share_info_dmas_vdss": {
+      "op": "user_question"
+    },
+    "share_info_vhbe": {
+      "op": "user_question"
+    },
+    "social_security_and_tier_1_railroad_retirement_benefits": {
+      "op": "field",
+      "path": "federal.semantic_values.social_security_benefits_taxable_amount",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Taxable Social Security and Equivalent Tier 1 RRB"
+    },
+    "social_security_and_tier_1_railroad_retirement_taxable_va_resident.primary_taxpayer": {
+      "op": "user_question"
+    },
+    "social_security_and_tier_1_railroad_retirement_taxable_va_resident.spouse": {
+      "op": "user_question"
+    },
+    "spouse.email": {
+      "op": "user_question"
+    },
+    "spouse_addition_amount.addition_1": {
+      "op": "user_question"
+    },
+    "spouse_addition_amount.addition_2": {
+      "op": "user_question"
+    },
+    "spouse_addition_amount.addition_3": {
+      "op": "user_question"
+    },
+    "spouse_addition_amount.addition_4": {
+      "op": "user_question"
+    },
+    "spouse_addition_amount.addition_5": {
+      "op": "user_question"
+    },
+    "spouse_birth_date_day": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_day_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_birth_date_month": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_month_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_birth_date_year": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_year_4digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_birth_day": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_day_2digit",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's Date of Birth Day"
+    },
+    "spouse_birth_month": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_month_2digit",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's Date of Birth Month"
+    },
+    "spouse_birth_year": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "date_year_4digit",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's Date of Birth Year"
+    },
+    "spouse_claimed_low_income_or_eic_separate": {
+      "op": "user_question"
+    },
+    "spouse_claiming_low_income_credit_separate_return": {
+      "op": "user_question"
+    },
+    "spouse_conformity_addition": {
+      "op": "user_question"
+    },
+    "spouse_conformity_subtraction": {
+      "op": "user_question"
+    },
+    "spouse_date_of_birth": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_deduction_amount.deduction_1": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount.deduction_2": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount.deduction_3": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount.deduction_4": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount.deduction_5": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount_8a": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount_8b": {
+      "op": "user_question"
+    },
+    "spouse_deduction_amount_8c": {
+      "op": "user_question"
+    },
+    "spouse_disability_income_wages": {
+      "op": "user_question"
+    },
+    "spouse_disability_subtraction": {
+      "op": "user_question"
+    },
+    "spouse_drivers_license_issue_date": {
+      "op": "user_question"
+    },
+    "spouse_drivers_license_number": {
+      "op": "user_question"
+    },
+    "spouse_expected_child_and_dependent_care_expenses_cents": {
+      "op": "user_question"
+    },
+    "spouse_expected_child_and_dependent_care_expenses_dollars": {
+      "op": "user_question"
+    },
+    "spouse_expected_va_adjusted_gross_income_cents": {
+      "op": "user_question"
+    },
+    "spouse_expected_va_adjusted_gross_income_dollars": {
+      "op": "user_question"
+    },
+    "spouse_family_vagi_guideline_income": {
+      "op": "user_question"
+    },
+    "spouse_family_vagi_name": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse full name"
+    },
+    "spouse_family_vagi_ssn": {
+      "op": "field",
+      "path": "spouse.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse SSN"
+    },
+    "spouse_files_virginia_return": {
+      "op": "user_question"
+    },
+    "spouse_first_name": {
+      "op": "field",
+      "path": "spouse.first_name",
+      "transform": "identity",
+      "when_filing_status": "married_filing_jointly",
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_interest_obligations_other_states": {
+      "op": "user_question"
+    },
+    "spouse_is_blind": {
+      "op": "field",
+      "path": "spouse.is_blind",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_is_deceased": {
+      "op": "user_question"
+    },
+    "spouse_is_part_year_resident": {
+      "op": "field",
+      "path": "state_residency.VA",
+      "transform": "is_part_year_resident",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Virginia residency"
+    },
+    "spouse_itemized_deductions_allocation": {
+      "op": "user_question"
+    },
+    "spouse_itemized_or_standard_deduction_cents": {
+      "op": "user_question"
+    },
+    "spouse_itemized_or_standard_deduction_dollars": {
+      "op": "user_question"
+    },
+    "spouse_last_name": {
+      "op": "field",
+      "path": "spouse.last_name",
+      "transform": "identity",
+      "when_filing_status": "married_filing_jointly",
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_last_name_4_letters": {
+      "op": "field",
+      "path": "spouse.last_name",
+      "transform": "first_4_letters",
+      "when_filing_status": "married_filing_jointly",
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_middle_initial": {
+      "op": "field",
+      "path": "spouse.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": "married_filing_jointly",
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_military_service.active_service_indicator": {
+      "op": "user_question"
+    },
+    "spouse_military_service.discharge_date": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.end_date.duty_station_1": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.end_date.duty_station_2": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.end_date.duty_station_3": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.location.duty_station_1": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.location.duty_station_2": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.location.duty_station_3": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.start_date.duty_station_1": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.start_date.duty_station_2": {
+      "op": "user_question"
+    },
+    "spouse_military_service.duty_station.start_date.duty_station_3": {
+      "op": "user_question"
+    },
+    "spouse_military_service.military_id_card_not_issued_indicator": {
+      "op": "user_question"
+    },
+    "spouse_name": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": "married_filing_separately",
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's full name"
+    },
+    "spouse_name_filing_separately": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": "married_filing_separately",
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's full name"
+    },
+    "spouse_name_filing_status_3_or_4": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": "married_filing_separately",
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's Full Name"
+    },
+    "spouse_name_suffix": {
+      "op": "field",
+      "path": "spouse.suffix",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_other_addition_amount_2b": {
+      "op": "user_question"
+    },
+    "spouse_other_addition_amount_2c": {
+      "op": "user_question"
+    },
+    "spouse_other_subtraction_amount_6b": {
+      "op": "user_question"
+    },
+    "spouse_other_subtraction_amount_6c": {
+      "op": "user_question"
+    },
+    "spouse_other_subtraction_amount_6d": {
+      "op": "user_question"
+    },
+    "spouse_personal_exemptions_cents": {
+      "op": "user_question"
+    },
+    "spouse_personal_exemptions_dollars": {
+      "op": "user_question"
+    },
+    "spouse_phone_number": {
+      "op": "user_question"
+    },
+    "spouse_separate_conformity_addition": {
+      "op": "user_question"
+    },
+    "spouse_separate_conformity_subtraction": {
+      "op": "user_question"
+    },
+    "spouse_separate_disability_subtraction": {
+      "op": "user_question"
+    },
+    "spouse_separate_federal_adjusted_gross_income": {
+      "op": "user_question"
+    },
+    "spouse_separate_taxable_social_security_and_tier_1_railroad_benefits": {
+      "op": "user_question"
+    },
+    "spouse_signature_date": {
+      "op": "user_question"
+    },
+    "spouse_ssn": {
+      "op": "field",
+      "path": "spouse.tin_formatted",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_standard_deduction_allocation": {
+      "op": "user_question"
+    },
+    "spouse_subtraction_amount.subtraction_1": {
+      "op": "user_question"
+    },
+    "spouse_subtraction_amount.subtraction_2": {
+      "op": "user_question"
+    },
+    "spouse_subtraction_amount.subtraction_3": {
+      "op": "user_question"
+    },
+    "spouse_subtraction_amount.subtraction_4": {
+      "op": "user_question"
+    },
+    "spouse_subtraction_amount.subtraction_5": {
+      "op": "user_question"
+    },
+    "spouse_suffix": {
+      "op": "field",
+      "path": "spouse.suffix",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_tax_adjustments_cents": {
+      "op": "user_question"
+    },
+    "spouse_tax_adjustments_dollars": {
+      "op": "user_question"
+    },
+    "spouse_us_obligations_income": {
+      "op": "user_question"
+    },
+    "spouse_va_residence_end_date": {
+      "op": "field",
+      "path": "state_residency_end.VA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse Virginia residency end date"
+    },
+    "spouse_va_residence_start_date": {
+      "op": "field",
+      "path": "state_residency_start.VA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse Virginia residency start date"
+    },
+    "spouse_vagi": {
+      "op": "user_question"
+    },
+    "spouse_vagi_is_loss": {
+      "op": "user_question"
+    },
+    "spouse_virginia_withholding": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "Box 17 VA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer address state"
+    },
+    "state_and_local_income_or_sales_taxes": {
+      "op": "field",
+      "path": "federal.semantic_values.state_and_local_income_or_sales_taxes",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule A state and local income or sales taxes"
+    },
+    "state_and_local_personal_property_taxes": {
+      "op": "user_question"
+    },
+    "state_and_local_real_estate_taxes": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1098",
+          "fields": [
+            "box10_property_taxes"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1098 property taxes paid"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "state_income_tax_refund_reported_federal": {
+      "op": "field",
+      "path": "federal.semantic_values.taxable_refunds_credits_offsets_state_local_income_taxes",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Schedule 1 Taxable Refunds of State/Local Income Taxes"
+    },
+    "state_tax_refund_received_while_va_resident.primary_taxpayer": {
+      "op": "user_question"
+    },
+    "state_tax_refund_received_while_va_resident.spouse": {
+      "op": "user_question"
+    },
+    "state_tax_refund_reported_federal_income": {
+      "op": "field",
+      "path": "federal.semantic_values.taxable_refunds_credits_offsets_state_local_income_taxes",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Schedule 1 Line 1 state/local income tax refunds"
+    },
+    "street_address": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer address line 1"
+    },
+    "subtraction_code.subtraction_1": {
+      "op": "user_question"
+    },
+    "subtraction_code.subtraction_2": {
+      "op": "user_question"
+    },
+    "subtraction_code.subtraction_3": {
+      "op": "user_question"
+    },
+    "subtraction_code.subtraction_4": {
+      "op": "user_question"
+    },
+    "subtraction_code.subtraction_5": {
+      "op": "user_question"
+    },
+    "subtractions.conformity_subtraction": {
+      "op": "user_question"
+    },
+    "subtractions.federal_disability_income_wages_spouse": {
+      "op": "user_question"
+    },
+    "subtractions.federal_disability_income_wages_taxpayer": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_amount.subtraction_1": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_amount.subtraction_2": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_amount.subtraction_3": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_code.subtraction_1": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_code.subtraction_2": {
+      "op": "user_question"
+    },
+    "subtractions.other_subtraction_code.subtraction_3": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_1.income_amount": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_1.issuing_organization": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_1.present": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_2.income_amount": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_2.issuing_organization": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_2.present": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_3.income_amount": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_3.issuing_organization": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_3.present": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_4.income_amount": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_4.issuing_organization": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_4.present": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_5.income_amount": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_5.issuing_organization": {
+      "op": "user_question"
+    },
+    "subtractions.us_obligations.holding_5.present": {
+      "op": "user_question"
+    },
+    "tax_paid_in_full_date": {
+      "op": "user_question"
+    },
+    "tax_payment.amount": {
+      "op": "user_question"
+    },
+    "tax_withheld_and_estimated_payments.cents": {
+      "op": "user_question"
+    },
+    "tax_withheld_and_estimated_payments.dollars": {
+      "op": "user_question"
+    },
+    "taxable_social_security_and_tier_1_railroad_benefits": {
+      "op": "field",
+      "path": "federal.semantic_values.social_security_benefits_taxable_amount",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Taxable Social Security"
+    },
+    "taxable_year_begin_date": {
+      "op": "user_question"
+    },
+    "taxable_year_beginning_date": {
+      "op": "user_question"
+    },
+    "taxable_year_end_date.month_day": {
+      "op": "user_question"
+    },
+    "taxable_year_end_date.year": {
+      "op": "user_question"
+    },
+    "taxable_year_ending_date": {
+      "op": "user_question"
+    },
+    "taxpayer.address.city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer.address.state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer.address.street": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer.address.zip": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer.birth_date.day": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_day_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.birth_date.month": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_month_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.birth_date.year": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_year_4digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.daytime_phone": {
+      "op": "user_question"
+    },
+    "taxpayer.deceased_indicator": {
+      "op": "user_question"
+    },
+    "taxpayer.domiciliary_or_legal_state_of_residency": {
+      "op": "user_question"
+    },
+    "taxpayer.email": {
+      "op": "user_question"
+    },
+    "taxpayer.name.first": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer first name"
+    },
+    "taxpayer.name.last": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer last name"
+    },
+    "taxpayer.name.middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.name_as_shown_on_return": {
+      "op": "field",
+      "path": "primary_filer",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer Full Name"
+    },
+    "taxpayer.preparer_discussion_authorized_indicator": {
+      "op": "user_question"
+    },
+    "taxpayer_addition_amount.addition_1": {
+      "op": "user_question"
+    },
+    "taxpayer_addition_amount.addition_2": {
+      "op": "user_question"
+    },
+    "taxpayer_addition_amount.addition_3": {
+      "op": "user_question"
+    },
+    "taxpayer_addition_amount.addition_4": {
+      "op": "user_question"
+    },
+    "taxpayer_addition_amount.addition_5": {
+      "op": "user_question"
+    },
+    "taxpayer_address_changed": {
+      "op": "user_question"
+    },
+    "taxpayer_birth_day": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_day_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer's Date of Birth Day"
+    },
+    "taxpayer_birth_month": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_month_2digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer's Date of Birth Month"
+    },
+    "taxpayer_birth_year": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "date_year_4digit",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer's Date of Birth Year"
+    },
+    "taxpayer_can_be_claimed_as_dependent": {
+      "op": "field",
+      "path": "primary_filer.can_be_claimed_as_dependent",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_city_state_zip": {
+      "op": "user_question"
+    },
+    "taxpayer_date_of_birth": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_deduction_amount.deduction_1": {
+      "op": "user_question"
+    },
+    "taxpayer_deduction_amount.deduction_2": {
+      "op": "user_question"
+    },
+    "taxpayer_deduction_amount.deduction_3": {
+      "op": "user_question"
+    },
+    "taxpayer_deduction_amount.deduction_4": {
+      "op": "user_question"
+    },
+    "taxpayer_deduction_amount.deduction_5": {
+      "op": "user_question"
+    },
+    "taxpayer_disability_subtraction": {
+      "op": "user_question"
+    },
+    "taxpayer_earned_income": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "primary"
+          },
+          "label": "Box 1 Wages (earned income)"
+        },
+        {
+          "doc": "1099_nec",
+          "fields": [
+            "box1_nonemployee_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "primary"
+          },
+          "label": "Box 1 NEC (earned income)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer_expected_child_and_dependent_care_expenses_cents": {
+      "op": "user_question"
+    },
+    "taxpayer_expected_child_and_dependent_care_expenses_dollars": {
+      "op": "user_question"
+    },
+    "taxpayer_expected_va_adjusted_gross_income_cents": {
+      "op": "user_question"
+    },
+    "taxpayer_expected_va_adjusted_gross_income_dollars": {
+      "op": "user_question"
+    },
+    "taxpayer_first_name": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_is_blind": {
+      "op": "field",
+      "path": "primary_filer.is_blind",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_is_deceased": {
+      "op": "user_question"
+    },
+    "taxpayer_itemized_or_standard_deduction_cents": {
+      "op": "user_question"
+    },
+    "taxpayer_itemized_or_standard_deduction_dollars": {
+      "op": "user_question"
+    },
+    "taxpayer_last_name": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_last_name_4_letters": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "first_4_letters",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_name": {
+      "op": "field",
+      "path": "primary_filer",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_name_or_address_changed_from_prior_year": {
+      "op": "user_question"
+    },
+    "taxpayer_name_suffix": {
+      "op": "field",
+      "path": "primary_filer.suffix",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_overseas_on_due_date": {
+      "op": "user_question"
+    },
+    "taxpayer_personal_exemptions_cents": {
+      "op": "user_question"
+    },
+    "taxpayer_personal_exemptions_dollars": {
+      "op": "user_question"
+    },
+    "taxpayer_phone_number": {
+      "op": "user_question"
+    },
+    "taxpayer_residence_locality_name": {
+      "op": "user_question"
+    },
+    "taxpayer_residence_locality_type": {
+      "op": "user_question"
+    },
+    "taxpayer_signature_date": {
+      "op": "user_question"
+    },
+    "taxpayer_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_ssn_or_fein": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer SSN or FEIN"
+    },
+    "taxpayer_state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_state_of_residence": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer State of Residence"
+    },
+    "taxpayer_street_address": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer street address"
+    },
+    "taxpayer_subtraction_amount.subtraction_1": {
+      "op": "user_question"
+    },
+    "taxpayer_subtraction_amount.subtraction_2": {
+      "op": "user_question"
+    },
+    "taxpayer_subtraction_amount.subtraction_3": {
+      "op": "user_question"
+    },
+    "taxpayer_subtraction_amount.subtraction_4": {
+      "op": "user_question"
+    },
+    "taxpayer_subtraction_amount.subtraction_5": {
+      "op": "user_question"
+    },
+    "taxpayer_tax_adjustments_cents": {
+      "op": "user_question"
+    },
+    "taxpayer_tax_adjustments_dollars": {
+      "op": "user_question"
+    },
+    "taxpayer_virginia_tax_withheld": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "Box 17 VA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer_virginia_withholding": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "Box 17 VA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer_zip_code": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "tentative_tax_estimated_payments": {
+      "op": "user_question"
+    },
+    "tentative_tax_expected_total_tax": {
+      "op": "user_question"
+    },
+    "tentative_tax_prior_year_overpayment_credit": {
+      "op": "user_question"
+    },
+    "tentative_tax_virginia_withheld": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state income tax withheld from Form W-2"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state tax withheld from Form 1099-R"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state tax withheld from Form 1099-G"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state tax withheld from Form 1099-DIV"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state tax withheld from Form 1099-INT"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA"
+          },
+          "label": "Virginia state tax withheld from Form 1099-NEC"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "timely_installment_payment.col_a": {
+      "op": "user_question"
+    },
+    "timely_installment_payment.col_b": {
+      "op": "user_question"
+    },
+    "timely_installment_payment.col_c": {
+      "op": "user_question"
+    },
+    "timely_installment_payment.col_d": {
+      "op": "user_question"
+    },
+    "trust_beneficiary_accumulation_distribution_credit_amount": {
+      "op": "user_question"
+    },
+    "underpayment_days_subject_to_interest": {
+      "op": "user_question"
+    },
+    "va.form763.amended_return_reason_code": {
+      "op": "user_question"
+    },
+    "va_wages_subject_to_residence_state_tax": {
+      "op": "user_question"
+    },
+    "vehicle_emissions_testing_equipment_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "vehicle_emissions_testing_equipment_credit_tentative": {
+      "op": "user_question"
+    },
+    "vendor_code": {
+      "op": "user_question"
+    },
+    "virginia_and_federal_filing_status_differ": {
+      "op": "filing_status_differs",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "single",
+        "qualifying_surviving_spouse": "single"
+      }
+    },
+    "virginia_housing_opportunity_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "virginia_housing_opportunity_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "virginia_return_not_filed_last_year": {
+      "op": "user_question"
+    },
+    "virginia_tax_erroneously_withheld_by_employer": {
+      "op": "user_question"
+    },
+    "virginia_tax_withheld.primary_taxpayer": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "Box 17 VA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "primary"
+          },
+          "label": "VA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "virginia_tax_withheld.spouse": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "Box 17 VA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "VA",
+            "owner": "spouse"
+          },
+          "label": "VA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "voluntary_contribution_amount.contribution_10": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_11": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_12": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_13": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_2": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_3": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_4": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_5": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_6": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_7": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_8": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_amount.contribution_9": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_10": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_11": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_12": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_13": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_2": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_3": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_4": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_5": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_6": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_7": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_8": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_code.contribution_9": {
+      "op": "user_question"
+    },
+    "waste_motor_oil_burning_equipment_credit_tentative": {
+      "op": "user_question"
+    },
+    "will_file_and_pay_full_tax_by_march_1_2026": {
+      "op": "user_question"
+    },
+    "worker_training_credit_authorized_amount": {
+      "op": "user_question"
+    },
+    "worker_training_credit_carryover_prior_years": {
+      "op": "user_question"
+    },
+    "zip_code": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer postal code"
+    }
+  },
+  "indexed_bindings": [
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "family_member_name.dependent_1",
+        "family_member_name.dependent_2"
+      ],
+      "field": "first_name",
+      "transform": "full_name"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "family_member_ssn.dependent_1",
+        "family_member_ssn.dependent_2"
+      ],
+      "field": "tin_formatted",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_1_family_vagi_name",
+        "dependent_2_family_vagi_name"
+      ],
+      "field": "first_name",
+      "transform": "full_name"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_1_family_vagi_ssn",
+        "dependent_2_family_vagi_ssn"
+      ],
+      "field": "tin_formatted",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "low_income_credit.family_member.name.dependent_1",
+        "low_income_credit.family_member.name.dependent_2"
+      ],
+      "field": "first_name",
+      "transform": "full_name"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_1.date_of_birth",
+        "dependent_2.date_of_birth",
+        "dependent_3.date_of_birth",
+        "dependent_4.date_of_birth",
+        "dependent_5.date_of_birth",
+        "dependent_6.date_of_birth",
+        "dependent_7.date_of_birth",
+        "dependent_8.date_of_birth",
+        "dependent_9.date_of_birth",
+        "dependent_10.date_of_birth"
+      ],
+      "field": "date_of_birth",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_1.first_name",
+        "dependent_2.first_name",
+        "dependent_3.first_name",
+        "dependent_4.first_name",
+        "dependent_5.first_name",
+        "dependent_6.first_name",
+        "dependent_7.first_name",
+        "dependent_8.first_name",
+        "dependent_9.first_name",
+        "dependent_10.first_name"
+      ],
+      "field": "first_name",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_1.last_name",
+        "dependent_2.last_name",
+        "dependent_3.last_name",
+        "dependent_4.last_name",
+        "dependent_5.last_name",
+        "dependent_6.last_name",
+        "dependent_7.last_name",
+        "dependent_8.last_name",
+        "dependent_9.last_name",
+        "dependent_10.last_name"
+      ],
+      "field": "last_name",
+      "transform": "identity"
+    }
+  ]
+}

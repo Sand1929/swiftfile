@@ -64,7 +64,7 @@ def scheduled540nr_requirement(context):
 
     federal_gain_loss = fact(
         context,
-        "capital_gain_or_loss_federal_amount",
+        "capital_gain_or_loss_federal",
         type="money",
         label="Enter the gain or (loss) from federal Form 1040 or 1040-SR, line 7a",
     )

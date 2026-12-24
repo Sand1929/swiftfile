@@ -1,0 +1,1390 @@
+{
+  "form_id": "ny.formit215",
+  "document_id": "ny.source_documents.it215_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_3",
+          "line_id": "1",
+          "label": "Did you claim the federal earned income credit? If No, stop; you do not qualify for these credits.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_federal_eic",
+          "binding": "choice_option",
+          "group_id": "claimed_federal_eic",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Did you claim the federal earned income credit? If No, stop; you do not qualify for these credits.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_4",
+          "line_id": "1",
+          "label": "Did you claim the federal earned income credit? If No, stop; you do not qualify for these credits.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_federal_eic",
+          "binding": "choice_option",
+          "group_id": "claimed_federal_eic",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Did you claim the federal earned income credit? If No, stop; you do not qualify for these credits.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_5",
+          "line_id": "2",
+          "label": "Is your investment income (see instructions) greater than $11,950? If Yes, stop; you do not qualify for these credits.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "investment_income_greater_than_limit",
+          "binding": "choice_option",
+          "group_id": "investment_income_greater_than_limit",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2",
+            "Is your investment income (see instructions) greater than $11,950? If Yes, stop; you do not qualify for these credits.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_6",
+          "line_id": "2",
+          "label": "Is your investment income (see instructions) greater than $11,950? If Yes, stop; you do not qualify for these credits.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "investment_income_greater_than_limit",
+          "binding": "choice_option",
+          "group_id": "investment_income_greater_than_limit",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2",
+            "Is your investment income (see instructions) greater than $11,950? If Yes, stop; you do not qualify for these credits.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_7",
+          "line_id": "3",
+          "label": "Is your federal filing status Married filing separate and do you meet the requirements to be considered unmarried for the purposes of the earned income credit?",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "mfs_considered_unmarried_for_eic",
+          "binding": "choice_option",
+          "group_id": "mfs_considered_unmarried_for_eic",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3",
+            "Is your federal filing status Married filing separate and do you meet the requirements to be considered unmarried",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_8",
+          "line_id": "3",
+          "label": "Is your federal filing status Married filing separate and do you meet the requirements to be considered unmarried for the purposes of the earned income credit?",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "mfs_considered_unmarried_for_eic",
+          "binding": "choice_option",
+          "group_id": "mfs_considered_unmarried_for_eic",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3",
+            "Is your federal filing status Married filing separate and do you meet the requirements to be considered unmarried",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_9",
+          "line_id": "4",
+          "label": "Did you claim qualifying children on your federal Schedule EIC?",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_qualifying_children_schedule_eic",
+          "binding": "choice_option",
+          "group_id": "claimed_qualifying_children_schedule_eic",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4",
+            "Did you claim qualifying children on your federal Schedule EIC? If No, continue with line 5.",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_10",
+          "line_id": "4",
+          "label": "Did you claim qualifying children on your federal Schedule EIC?",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_qualifying_children_schedule_eic",
+          "binding": "choice_option",
+          "group_id": "claimed_qualifying_children_schedule_eic",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4",
+            "Did you claim qualifying children on your federal Schedule EIC? If No, continue with line 5.",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_11",
+          "line_id": "4",
+          "label": "1st Child First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_first_name.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_12",
+          "line_id": "4",
+          "label": "1st Child MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_middle_initial.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_13",
+          "line_id": "4",
+          "label": "1st Child Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_last_name.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_14",
+          "line_id": "4",
+          "label": "1st Child Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_suffix.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_15",
+          "line_id": "4",
+          "label": "1st Child Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_16",
+          "line_id": "4",
+          "label": "1st Child No. of months lived with you",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "No. of months",
+            "lived with you"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_17",
+          "line_id": "4",
+          "label": "1st Child Full-time student*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_full_time_student.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "Full-time",
+            "student*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_18",
+          "line_id": "4",
+          "label": "1st Child Person with disability*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_disabled.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "default",
+          "evidence": [
+            "1st",
+            "Child",
+            "Person with",
+            "disability*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_19",
+          "line_id": "4",
+          "label": "1st Child Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "digits_only",
+          "evidence": [
+            "1st",
+            "Child",
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_20",
+          "line_id": "4",
+          "label": "1st Child Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_date_of_birth.child_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "1st",
+            "Child",
+            "Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_21",
+          "line_id": "4",
+          "label": "2nd Child First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_first_name.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_22",
+          "line_id": "4",
+          "label": "2nd Child MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_middle_initial.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_23",
+          "line_id": "4",
+          "label": "2nd Child Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_last_name.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_24",
+          "line_id": "4",
+          "label": "2nd Child Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_suffix.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_25",
+          "line_id": "4",
+          "label": "2nd Child Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_26",
+          "line_id": "4",
+          "label": "2nd Child No. of months lived with you",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "No. of months",
+            "lived with you"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_27",
+          "line_id": "4",
+          "label": "2nd Child Full-time student*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_full_time_student.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Full-time",
+            "student*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_28",
+          "line_id": "4",
+          "label": "2nd Child Person with disability*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_disabled.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "default",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Person with",
+            "disability*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_29",
+          "line_id": "4",
+          "label": "2nd Child Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "digits_only",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_30",
+          "line_id": "4",
+          "label": "2nd Child Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_date_of_birth.child_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "2nd",
+            "Child",
+            "Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_31",
+          "line_id": "4",
+          "label": "3rd Child First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_first_name.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_32",
+          "line_id": "4",
+          "label": "3rd Child MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_middle_initial.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_33",
+          "line_id": "4",
+          "label": "3rd Child Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_last_name.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_34",
+          "line_id": "4",
+          "label": "3rd Child Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_suffix.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_35",
+          "line_id": "4",
+          "label": "3rd Child Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_relationship.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_36",
+          "line_id": "4",
+          "label": "3rd Child No. of months lived with you",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_months_lived_with_taxpayer.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "No. of months",
+            "lived with you"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_37",
+          "line_id": "4",
+          "label": "3rd Child Full-time student*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_full_time_student.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Full-time",
+            "student*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_38",
+          "line_id": "4",
+          "label": "3rd Child Person with disability*",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_is_disabled.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "default",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Person with",
+            "disability*"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_39",
+          "line_id": "4",
+          "label": "3rd Child Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_ssn.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "digits_only",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_40",
+          "line_id": "4",
+          "label": "3rd Child Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_child_date_of_birth.child_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "child_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3rd",
+            "Child",
+            "Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_41",
+          "line_id": "5",
+          "label": "Is the IRS figuring your federal earned income credit (EIC) for you? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "irs_figuring_eic",
+          "binding": "choice_option",
+          "group_id": "irs_figuring_eic",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5",
+            "Is the IRS figuring your federal earned income credit (EIC) for you?",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_42",
+          "line_id": "5",
+          "label": "Is the IRS figuring your federal earned income credit (EIC) for you? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "irs_figuring_eic",
+          "binding": "choice_option",
+          "group_id": "irs_figuring_eic",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5",
+            "Is the IRS figuring your federal earned income credit (EIC) for you?",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_43",
+          "line_id": "6",
+          "label": "Wages, salaries, tips, etc., from Worksheet A line 3, in the instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_salaries_tips",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Wages, salaries, tips, etc., from Worksheet A line 3, in the instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_44",
+          "line_id": "7",
+          "label": "Earned income adjustments (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "earned_income_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7",
+            "Earned income adjustments (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_45",
+          "line_id": "8",
+          "label": "Business income or loss (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8",
+            "Business income or loss (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_46",
+          "line_id": "8",
+          "label": "Employer identification number (see instructions)...",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number (see instructions)..."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_47",
+          "line_id": "9",
+          "label": "Enter your federal adjusted gross income (from Form IT-201, line 19, or Form IT-203, line 19, Federal amount column)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_agi",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9",
+            "Enter your federal adjusted gross income (from Form IT-201, line 19, or Form IT-203, line 19, Federal amount column)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_48",
+          "line_id": "10",
+          "label": "Amount of federal EIC claimed (from federal Form 1040, line 27a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_eic_claimed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10",
+            "Amount of federal EIC claimed (from federal Form 1040, line 27a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_49",
+          "line_id": "12",
+          "label": "Tentative NYS EIC (multiply line 10 by line 11; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "it215_tentative_nys_eic",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12",
+            "Tentative NYS EIC (multiply line 10 by line 11; see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_50",
+          "line_id": "13",
+          "label": "Enter the amount from Worksheet B, line 5, on the back of this form...................",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "worksheet_b_line_5",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13",
+            "Enter the amount from Worksheet B, line 5, on the back of this form..................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_51",
+          "line_id": "14",
+          "label": "New York State household credit (from Form IT-201, line 40, or Form IT-203, line 39)...",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nys_household_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14",
+            "New York State household credit (from Form IT-201, line 40, or Form IT-203, line 39)..."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_52",
+          "line_id": "15",
+          "label": "Enter the smaller of line 13 or line 14",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smaller_of_line_13_or_line_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15",
+            "Enter the smaller of line 13 or line 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_53",
+          "line_id": "16",
+          "label": "Allowable New York State earned income credit (subtract line 15 from line 12; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "it215_allowable_nys_eic",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16",
+            "Allowable New York State earned income credit (subtract line 15 from line 12; see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_54",
+          "line_id": "17",
+          "label": "Complete only if you filed your federal return as Married filing joint, but are required to file your New York State return as Married filing separate return (see instructions).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "mfs_allowable_nys_eic",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17",
+            "Complete only if you filed your federal return as Married filing joint, but are required to file your New York State",
+            "return as Married filing separate return (see instructions)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_55",
+          "line_id": "17",
+          "label": "Joint federal adjusted gross income",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "joint_federal_agi",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Joint federal adjusted gross income"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_1",
+          "line_id": "18",
+          "label": "Enter your New York State earned income credit (from line 16 or line 17)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nys_eic_part_year_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18",
+            "Enter your New York State earned income credit (from line 16 or line 17)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_2",
+          "line_id": "19",
+          "label": "Enter the amount from Form IT-203, line 42",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_less_child_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19",
+            "Enter the amount from Form IT-203, line 42"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_3",
+          "line_id": "20",
+          "label": "Subtract line 19 from line 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_eic_less_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20",
+            "Subtract line 19 from line 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_4",
+          "line_id": "21",
+          "label": "Enter the amount from Form IT-203-ATT, line 31 (If you do not have to file Form IT-203-ATT, leave blank and continue on line 22 below.)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_after_excess_child_and_dependent_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21",
+            "Enter the amount from Form IT-203-ATT, line 31 (If you do not have to file Form IT-203-ATT, leave blank and continue on line 22 below.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_5",
+          "line_id": "22",
+          "label": "Subtract line 21 from line 20",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_eic_after_nonrefundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22",
+            "Subtract line 21 from line 20..........................................................................................................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_6",
+          "line_id": "23",
+          "label": "Amount from line 19, Column D, of Part-year resident income allocation worksheet, in Form IT-203-I (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_year_nys_source_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23",
+            "Amount from line 19, Column D, of Part-year resident income allocation worksheet,",
+            "in Form IT-203-I (see instructions)................................................................................"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_7",
+          "line_id": "24",
+          "label": "Enter the amount from Form IT-203, line 19, Federal amount column",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_adjusted_gross_income.federal",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24",
+            "Enter the amount from Form IT-203, line 19, Federal amount column.........................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_8",
+          "line_id": "25",
+          "label": "Divide line 23 by line 24 (round the result to the fourth decimal place). This amount cannot exceed 100% (1.0000) (see instr.)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "part_year_income_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "25",
+            "Divide line 23 by line 24 (round the result to the fourth decimal place). This amount cannot exceed 100% (1.0000) (see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_9",
+          "line_id": "26",
+          "label": "Multiply line 22 by line 25. Enter the result here and on Form IT-203-ATT, line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_resident_allowable_eic",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "26",
+            "Multiply line 22 by line 25. Enter the result here and on Form IT-203-ATT, line 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_10",
+          "line_id": "27",
+          "label": "Enter the amount from Worksheet C, here and on Form IT-201, line 70, or Form IT-203-ATT, line 11.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "it215_nyc_eic",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "27",
+            "Enter the amount from Worksheet C, here and on Form IT-201, line 70,",
+            "or Form IT-203-ATT, line 11."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_11",
+          "line_id": "28a",
+          "label": "Enter the amounts from Worksheet C, lines 6 and 7 28A",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_nyc_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "28 Part-year New York City adjusted gross income",
+            "Enter the amounts from Worksheet C, lines 6 and 7",
+            "28A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_12",
+          "line_id": "28b",
+          "label": "28B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_nyc_federal_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "28 Part-year New York City adjusted gross income",
+            "Enter the amounts from Worksheet C, lines 6 and 7",
+            "28B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_13",
+          "line_id": "1",
+          "label": "1 New York State tax (from Form IT-201, line 39, or Form IT-203, line 38) 1",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "worksheet_b_line_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Worksheet B",
+            "1",
+            "New York State tax (from Form IT-201, line 39, or Form IT-203, line 38)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_14",
+          "line_id": "2",
+          "label": "2 Resident credit (see instructions) 2",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "worksheet_b_line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Worksheet B",
+            "2",
+            "Resident credit (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_15",
+          "line_id": "3",
+          "label": "3 Accumulation distribution credit (see instructions) 3",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "worksheet_b_line_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Worksheet B",
+            "3",
+            "Accumulation distribution credit (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_16",
+          "line_id": "4",
+          "label": "4 Add lines 2 and 3 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_line_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Worksheet B",
+            "4",
+            "Add lines 2 and 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_17",
+          "line_id": "5",
+          "label": "5 Subtract line 4 from line 1 (if line 4 is more than line 1, enter 0). Enter here and on line 13 on the front of this form 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_line_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Worksheet B",
+            "5",
+            "Subtract line 4 from line 1 (if line 4 is more than line 1, enter 0). Enter here and on line 13 on the front of this form"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_49",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it215_2025_fill_in.page_1.field_49\",\"line_id\":\"12\",\"label\":\"Tentative NYS EIC (multiply line 10 by line 11; see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tentative_nys_eic\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12\",\"Tentative NYS EIC (multiply line 10 by line 11; see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'tentative_nys_eic'"
+    },
+    {
+      "field_id": "ny.source_documents.it215_2025_fill_in.page_1.field_53",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it215_2025_fill_in.page_1.field_53\",\"line_id\":\"16\",\"label\":\"Allowable New York State earned income credit (subtract line 15 from line 12; see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowable_nys_eic\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16\",\"Allowable New York State earned income credit (subtract line 15 from line 12; see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'allowable_nys_eic'"
+    },
+    {
+      "field_id": "ny.source_documents.it215_2025_fill_in.page_2.field_10",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it215_2025_fill_in.page_2.field_10\",\"line_id\":\"27\",\"label\":\"Enter the amount from Worksheet C, here and on Form IT-201, line 70, or Form IT-203-ATT, line 11.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"nyc_eic\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"27\",\"Enter the amount from Worksheet C, here and on Form IT-201, line 70,\",\"or Form IT-203-ATT, line 11.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'nyc_eic'"
+    }
+  ]
+}

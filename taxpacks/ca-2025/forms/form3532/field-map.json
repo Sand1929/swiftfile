@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on tax return"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "SSN or ITIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": "period_1",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "From:"
           ],
@@ -64,6 +67,7 @@
           "group_id": null,
           "option": null,
           "component": "period_1",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "To:"
           ],
@@ -80,6 +84,7 @@
           "group_id": null,
           "option": null,
           "component": "period_2",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "From:"
           ],
@@ -96,6 +101,7 @@
           "group_id": null,
           "option": null,
           "component": "period_2",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "To:"
           ],
@@ -112,6 +118,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "First Name."
           ],
@@ -128,6 +135,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Last Name."
           ],
@@ -144,6 +152,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "SSN."
           ],
@@ -160,6 +169,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "DOB (mm/dd/yyyy) If your qualifying person is age 19 or older in 2025, go to line 3a. If not, go to line 4.."
           ],
@@ -176,6 +186,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3a",
             "Yes"
@@ -193,6 +204,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3a",
             "No"
@@ -210,6 +222,7 @@
           "group_id": "hoh_qualifying_person_permanently_disabled",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "3b",
             "Yes"
@@ -227,6 +240,7 @@
           "group_id": "hoh_qualifying_person_permanently_disabled",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "3b",
             "No"
@@ -244,6 +258,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Enter qualifying person’s gross income in 2025. See instructions."
           ],
@@ -260,6 +275,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Number of days your qualifying person lived with you during 2025. See instructions."
           ],
@@ -276,6 +292,7 @@
           "group_id": "hoh_marital_status",
           "option": "not_legally_married",
           "component": null,
+          "format": "default",
           "evidence": [
             "Not legally married/RDP during 2025",
             "1a"
@@ -293,6 +310,7 @@
           "group_id": "hoh_marital_status",
           "option": "surviving_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "Surviving spouse/RDP (my spouse/RDP died before 01/01/2025).",
             "1b"
@@ -310,6 +328,7 @@
           "group_id": "hoh_marital_status",
           "option": "annulled",
           "component": null,
+          "format": "default",
           "evidence": [
             "Marriage/RDP was annulled.",
             "1c"
@@ -327,6 +346,7 @@
           "group_id": "hoh_marital_status",
           "option": "divorced_or_legally_separated",
           "component": null,
+          "format": "default",
           "evidence": [
             "Received final decree of divorce, legal separation, dissolution, or termination of marriage/RDP by 12/31/2025.",
             "1d"
@@ -344,6 +364,7 @@
           "group_id": "hoh_marital_status",
           "option": "married_did_not_live_with_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "Legally married/RDP and did not live with spouse/RDP during 2025.",
             "1e"
@@ -361,6 +382,7 @@
           "group_id": "hoh_marital_status",
           "option": "married_lived_with_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "Legally married/RDP and lived with spouse/RDP during 2025. List the beginning and ending dates for each period when you",
             "lived together.",
@@ -379,6 +401,7 @@
           "group_id": "hoh_qualifying_person_relationship",
           "option": "son_daughter_stepson_stepdaughter",
           "component": null,
+          "format": "default",
           "evidence": [
             "a Son, daughter, stepson, or stepdaughter.",
             "2a"
@@ -396,6 +419,7 @@
           "group_id": "hoh_qualifying_person_relationship",
           "option": "grandchild_sibling_nephew_niece",
           "component": null,
+          "format": "default",
           "evidence": [
             "b Grandchild, brother, sister, half brother, half sister, stepbrother, stepsister, nephew, or niece.",
             "2b"
@@ -413,6 +437,7 @@
           "group_id": "hoh_qualifying_person_relationship",
           "option": "eligible_foster_child",
           "component": null,
+          "format": "default",
           "evidence": [
             "c Eligible foster child.",
             "2c"
@@ -430,6 +455,7 @@
           "group_id": "hoh_qualifying_person_relationship",
           "option": "father_mother_stepfather_stepmother",
           "component": null,
+          "format": "default",
           "evidence": [
             "d Father, mother, stepfather, or stepmother",
             "2d"
@@ -447,6 +473,7 @@
           "group_id": "hoh_qualifying_person_relationship",
           "option": "other_extended_relative",
           "component": null,
+          "format": "default",
           "evidence": [
             "e Grandfather, grandmother, son-in-law, daughter-in-law, father-in-law, mother-in-law, brother-in-law,",
             "sister-in-law, uncle, or aunt.",

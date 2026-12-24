@@ -618,7 +618,10 @@ def residential_clean_energy_line_14_tax_liability_limit(context):
         or (adoption is not None and adoption > dollars(0))
         or (dc_homebuyer is not None and dc_homebuyer > dollars(0))
     )
-    wb_2 = semantic_value(context, 'qualifying_children_additional_credit_maximum', type='money', blank='zero')
+    wb_2 = semantic_value(context, 'qualifying_children_additional_credit_maximum', type='money')
+    if wb_2 is None:
+        qc_init = semantic_value(context, 'qualifying_children_credit_initial_amount', type='money', blank='zero')
+        wb_2 = round_cents((qc_init // dollars(2200)) * dollars(1700)) if qc_init > dollars(0) else dollars(0)
     use_wb = False
     if has_wb_listed and wb_2 > dollars(0):
         filing_2555 = fact(context, 'filing_form_2555_indicator', type='boolean', label='Are you filing Form 2555 (Foreign Earned Income)?')
@@ -626,12 +629,30 @@ def residential_clean_energy_line_14_tax_liability_limit(context):
             use_wb = True
     if use_wb:
         wb_1 = semantic_value(context, 'child_tax_credit_tentative_amount', type='money', blank='zero')
-        wb_5 = semantic_value(context, 'additional_child_tax_credit_earned_income_percentage', type='money', blank='zero')
+        wb_5_raw = semantic_value(context, 'additional_child_tax_credit_earned_income_percentage', type='money')
+        if wb_5_raw is not None:
+            wb_5 = wb_5_raw
+        else:
+            ei_1040 = semantic_value(context, 'total_earned_income', type='money', blank='zero')
+            wb_5 = round_cents(max(dollars(0), ei_1040 - dollars(2500)) * 0.15)
+        wb_11_raw = semantic_value(context, 'excess_social_security_and_medicare_taxes', type='money')
+        if wb_11_raw is None and wb_5 < wb_1:
+            ei_1040 = semantic_value(context, 'total_earned_income', type='money', blank='zero')
+            ss_wh = fact(context, 'social_security_tax_withheld', type='money', label='Social security tax withheld (Form W-2, box 4)')
+            med_wh = fact(context, 'medicare_tax_withheld', type='money', label='Medicare tax withheld (Form W-2, box 6)')
+            half_se = semantic_value(context, 'deductible_part_of_self_employment_tax', type='money', blank='zero')
+            ss_med = (ss_wh or dollars(0)) + (med_wh or dollars(0)) + half_se
+            if ss_med <= dollars(0) and ei_1040 > dollars(0):
+                ss_med = round_cents(min(ei_1040, dollars(176100)) * 0.062 + ei_1040 * 0.0145)
+            eic_amt = semantic_value(context, 'earned_income_credit', type='money', blank='zero')
+            wb_11_inline = max(dollars(0), ss_med - eic_amt)
+        else:
+            wb_11_inline = wb_11_raw if wb_11_raw is not None else dollars(0)
         if wb_2 < dollars(5100):
             pr_res = fact(context, 'bona_fide_resident_of_puerto_rico', type='boolean', label='Are you a bona fide resident of Puerto Rico?')
-            wb_11 = semantic_value(context, 'excess_social_security_and_medicare_taxes', type='money', blank='zero') if (pr_res and wb_5 < wb_1) else dollars(0)
+            wb_11 = wb_11_inline if (pr_res and wb_5 < wb_1) else dollars(0)
         else:
-            wb_11 = dollars(0) if wb_5 >= wb_1 else semantic_value(context, 'excess_social_security_and_medicare_taxes', type='money', blank='zero')
+            wb_11 = dollars(0) if wb_5 >= wb_1 else wb_11_inline
         wb_12 = max(wb_5, wb_11)
         wb_13 = min(wb_2, wb_12)
         ctc = dollars(0) if wb_13 > wb_1 else wb_1 - wb_13

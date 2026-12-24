@@ -15,7 +15,7 @@ def schedule3_primary_ssn(context):
 def schedule3_line1_foreign_tax_credit_rule(context):
     label_cite = embedded("Foreign tax credit. Attach Form 1116 if required")
     form_1116_credit = semantic_value(context, "foreign_tax_credit", type="money")
-    if form_1116_credit is not None:
+    if form_1116_credit is not None and form_1116_credit > dollars(0):
         return value(form_1116_credit, evidence=[label_cite, instruction(
             "federal.source_documents.i1040gi.section_0002",
             "Do you meet all five requirements")])

@@ -1,0 +1,302 @@
+{
+  "form_id": "ny.formit195",
+  "document_id": "ny.source_documents.it195_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_3",
+          "line_id": "1a",
+          "label": "Amount to be deposited in first account (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_deposit_amount.account_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Amount to be deposited in first account (see instructions)",
+            "1a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_4",
+          "line_id": "1b",
+          "label": "Routing number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_routing_number.account_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_1",
+          "format": "digits_only",
+          "evidence": [
+            "Routing number",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_5",
+          "line_id": "1c",
+          "label": "Plan code",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "nys_529_plan_code_account_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "account_1",
+          "format": "default",
+          "evidence": [
+            "Plan code",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_6",
+          "line_id": "1d",
+          "label": "Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_account_number.account_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_1",
+          "format": "default",
+          "evidence": [
+            "Account number",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_7",
+          "line_id": "2a",
+          "label": "Amount to be deposited in second account",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_deposit_amount.account_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a Amount to be deposited in second account",
+            "2a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_8",
+          "line_id": "2b",
+          "label": "Routing number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_routing_number.account_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_2",
+          "format": "digits_only",
+          "evidence": [
+            "Routing number",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_9",
+          "line_id": "2c",
+          "label": "Plan code",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "nys_529_plan_code_account_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "account_2",
+          "format": "default",
+          "evidence": [
+            "Plan code",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_10",
+          "line_id": "2d",
+          "label": "Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_account_number.account_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_2",
+          "format": "default",
+          "evidence": [
+            "Account number",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_11",
+          "line_id": "3a",
+          "label": "Amount to be deposited in third account",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_deposit_amount.account_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3a Amount to be deposited in third account",
+            "3a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_12",
+          "line_id": "3b",
+          "label": "Routing number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_routing_number.account_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_3",
+          "format": "digits_only",
+          "evidence": [
+            "Routing number",
+            "b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_13",
+          "line_id": "3c",
+          "label": "Plan code",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "nys_529_plan_code_account_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "account_3",
+          "format": "default",
+          "evidence": [
+            "Plan code",
+            "c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_14",
+          "line_id": "3d",
+          "label": "Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nys_529_account_number.account_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "account_3",
+          "format": "default",
+          "evidence": [
+            "Account number",
+            "d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_15",
+          "line_id": "4",
+          "label": "Add lines 1a, 2a, and 3a; enter here and on Form IT-201, line 78a, or Form IT-203, line 68a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_nys_529_contribution_allocation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Add lines 1a, 2a, and 3a; enter here and on Form IT-201, line 78a, or Form IT-203, line 68a",
+            "4"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_5",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it195_2025_fill_in.page_1.field_5\",\"line_id\":\"1c\",\"label\":\"Plan code\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"nys_529_plan_code\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"account_1\",\"evidence\":[\"Plan code\",\"c\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'nys_529_plan_code'"
+    },
+    {
+      "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_9",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it195_2025_fill_in.page_1.field_9\",\"line_id\":\"2c\",\"label\":\"Plan code\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"nys_529_plan_code\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"account_2\",\"evidence\":[\"Plan code\",\"c\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'nys_529_plan_code'"
+    },
+    {
+      "field_id": "ny.source_documents.it195_2025_fill_in.page_1.field_13",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it195_2025_fill_in.page_1.field_13\",\"line_id\":\"3c\",\"label\":\"Plan code\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"nys_529_plan_code\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"account_3\",\"evidence\":[\"Plan code\",\"c\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'nys_529_plan_code'"
+    }
+  ]
+}

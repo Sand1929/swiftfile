@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on tax return"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "SSN, ITIN, or FEIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": "distribution_of_entire_balance",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans",
             "of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form",
@@ -66,6 +69,7 @@
           "group_id": "distribution_of_entire_balance",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 Was this a distribution of a plan participant’s entire balance from all of an employer’s qualified plans",
             "of one kind (pension, profit-sharing, or stock bonus)? If “No,” do not use this form",
@@ -84,6 +88,7 @@
           "group_id": "rolled_over_any_distribution",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "2 Did you roll over any part of the distribution? If “Yes,” do not use this form",
             "Yes"
@@ -101,6 +106,7 @@
           "group_id": "rolled_over_any_distribution",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "2 Did you roll over any part of the distribution? If “Yes,” do not use this form",
             "No"
@@ -118,6 +124,7 @@
           "group_id": "beneficiary_of_participant_born_before_1936",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
             "Yes"
@@ -135,6 +142,7 @@
           "group_id": "beneficiary_of_participant_born_before_1936",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
             "No"
@@ -152,6 +160,7 @@
           "group_id": "participant_qualifying_conditions_met",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant",
             "in the plan for at least 5 years before the year of distribution?",
@@ -170,6 +179,7 @@
           "group_id": "participant_qualifying_conditions_met",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant",
             "in the plan for at least 5 years before the year of distribution?",
@@ -188,6 +198,7 @@
           "group_id": "prior_use_schedule_g1",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan",
             "participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form",
@@ -206,6 +217,7 @@
           "group_id": "prior_use_schedule_g1",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan",
             "participant, including yourself, for whom the 2025 distribution was made? If “Yes,” do not use this form",
@@ -224,6 +236,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions"
           ],
@@ -240,6 +253,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7 Multiply line 6 by 5.5% (.055) and enter here. If you elect to use Part III, go to line 8. Otherwise, enter the",
             "amount from line 7 on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b . . . . . . . . . . . . . . . . . . . . . ."
@@ -257,6 +271,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8 If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3.",
             "If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions . . . . . . . . . . . ."
@@ -274,6 +289,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9 Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions"
           ],
@@ -290,6 +306,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Total taxable amount. Subtract line 9 from line 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
           ],
@@ -306,6 +323,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "11 Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions . . . . . . . . . . . . . . . . 11"
           ],
@@ -322,6 +340,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12 Adjusted total taxable amount. Add line 10 and line 11. If this amount is $70,000 or more, skip line 13",
             "through line 16, and enter this amount on line 17 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12"
@@ -339,6 +358,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13 Multiply line 12 by 50% (.50), but do not enter more than $10,000 . . . . . . . . . . . . . . . . . 13"
           ],
@@ -355,6 +375,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Subtract $20,000 from line 12 and enter the difference.",
             "If the result is zero or less, enter 0",
@@ -373,6 +394,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Multiply line 14 by 20% (.20)",
             "15"
@@ -390,6 +412,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Minimum distribution allowance. Subtract line 15 from line 13",
             "16"
@@ -407,6 +430,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Subtract line 16 from line 12",
             "17"
@@ -424,6 +448,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Multiply line 17 by 10% (.10)",
             "18"
@@ -441,6 +466,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Tax on amount on line 18. Use the Tax Rate Schedule in the instructions",
             "19"
@@ -458,6 +484,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Multiply line 19 by ten (10). If line 11 is blank, skip line 21 through line 26 and enter this amount",
             "on line 27. Otherwise, continue to line 21",
@@ -476,6 +503,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "Divide line 11 by line 12 (rounded to at least three places). See instructions",
             "21"
@@ -493,6 +521,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Multiply line 16 by the decimal amount on line 21",
             "22"
@@ -510,6 +539,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Subtract line 22 from line 11",
             "23"
@@ -527,6 +557,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "24 Multiply line 23 by 10% (.10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24"
           ],
@@ -543,6 +574,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "25 Tax on amount on line 24. Use the Tax Rate Schedule in the instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25"
           ],
@@ -559,6 +591,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "26 Multiply line 25 by ten (10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26"
           ],
@@ -575,6 +608,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "27 Subtract line 26 from line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27"
           ],
@@ -591,6 +625,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "28 Tax on lump-sum distribution. Add Part II, line 7 and Part III, line 27. Enter here and on Form 540,",
             "line 34; Form 540NR, line 41; or Form 541, line 21b. Multiple recipients, see instructions . . . . . . . . . . . . . . . . . . . . . . . .",

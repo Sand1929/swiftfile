@@ -1,0 +1,727 @@
+{
+  "form_id": "ma.schedulee1",
+  "document_id": "ma.source_documents.2025_schedule_e_1",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_1",
+          "line_id": null,
+          "label": "Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_3",
+          "line_id": null,
+          "label": "Type of real estate",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "type_of_real_estate",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of real estate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_4",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_5",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_6",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_7",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "zip_5",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_8",
+          "line_id": null,
+          "label": "Rental real estate",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "property_activity_type",
+          "binding": "choice_option",
+          "group_id": "property_activity_type",
+          "option": "rental_real_estate",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only",
+            "Rental real estate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_9",
+          "line_id": null,
+          "label": "Royalty",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "property_activity_type",
+          "binding": "choice_option",
+          "group_id": "property_activity_type",
+          "option": "royalty",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only",
+            "Royalty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_10",
+          "line_id": null,
+          "label": "Fill in if rental property used for short-term rentals (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_short_term_rental",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in if rental property used for short-term rentals (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_11",
+          "line_id": "1",
+          "label": "Rents received",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rents_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Rents received. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_12",
+          "line_id": "2",
+          "label": "Royalties received",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "royalties_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Royalties received. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_13",
+          "line_id": "3",
+          "label": "Advertising",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "advertising_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Advertising. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_14",
+          "line_id": "4",
+          "label": "Auto and travel",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "auto_and_travel_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Auto and travel. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_15",
+          "line_id": "5",
+          "label": "Cleaning and maintenance",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "cleaning_and_maintenance_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Cleaning and maintenance. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_16",
+          "line_id": "6",
+          "label": "Commissions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "commissions_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Commissions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_17",
+          "line_id": "7",
+          "label": "Insurance",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "insurance_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Insurance. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_18",
+          "line_id": "8",
+          "label": "Legal and other professional fees",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "legal_and_professional_fees_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Legal and other professional fees. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_19",
+          "line_id": "9",
+          "label": "Management fees",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "management_fees_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Management fees. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_20",
+          "line_id": "10",
+          "label": "Mortgage interest paid to banks, etc.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Mortgage interest paid to banks, etc. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_21",
+          "line_id": "11",
+          "label": "Other interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Other interest . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_22",
+          "line_id": "12",
+          "label": "Repairs",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repairs_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Repairs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_23",
+          "line_id": "13",
+          "label": "Supplies",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "supplies_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Supplies. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_24",
+          "line_id": "14",
+          "label": "Taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxes_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Taxes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_25",
+          "line_id": "15",
+          "label": "Utilities",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "utilities_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Utilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_26",
+          "line_id": "16",
+          "label": "Other expenses (enclose statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Other expenses (enclose statement). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_27",
+          "line_id": "17",
+          "label": "Add lines 3 through 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_and_royalty_expenses_lines_3_through_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Add lines 3 through 16 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_28",
+          "line_id": "18",
+          "label": "Depreciation expense or depletion",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_or_depletion_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Depreciation expense or depletion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_29",
+          "line_id": "19",
+          "label": "Total expenses. Add lines 17 and 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_rental_and_royalty_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Total expenses. Add lines 17 and 18. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_30",
+          "line_id": "20",
+          "label": "Income or (loss) from rental real estate or royalty properties (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_or_royalty_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "20 Income or (loss) from rental real estate or royalty properties. Subtract line 19 from line 1 (rents) and/or line 2",
+            "(royalties). See U. S. Schedule E, line 21",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_31",
+          "line_id": "20",
+          "label": "Income or (loss) from rental real estate or royalty properties. Subtract line 19 from line 1 (rents) and/or line 2 (royalties). See U. S. Schedule E, line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_or_royalty_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Income or (loss) from rental real estate or royalty properties. Subtract line 19 from line 1 (rents) and/or line 2",
+            "(royalties). See U. S. Schedule E, line 21",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_32",
+          "line_id": "21",
+          "label": "Deductible rental real estate (loss) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_deductible_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "21 Deductible rental real estate (loss). Your rental real estate loss on line 20 may be limited. See U. S. Schedule E, line 22 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_33",
+          "line_id": "21",
+          "label": "Deductible rental real estate (loss). Your rental real estate loss on line 20 may be limited. See U. S. Schedule E, line 22",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_rental_real_estate_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Deductible rental real estate (loss). Your rental real estate loss on line 20 may be limited. See U. S. Schedule E, line 22 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_34",
+          "line_id": "22",
+          "label": "Income. Enter positive amounts shown on line 20. Do not include any (losses)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_and_royalty_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Income. Enter positive amounts shown on line 20. Do not include any (losses)",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_35",
+          "line_id": "23",
+          "label": "Losses. Enter royalty losses from line 20 or rental real estate (losses) from line 21 (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_and_royalty_losses_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "23 Losses. Enter royalty losses from line 20 or rental real estate (losses) from line 21",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_36",
+          "line_id": "23",
+          "label": "Losses. Enter royalty losses from line 20 or rental real estate (losses) from line 21",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_and_royalty_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Losses. Enter royalty losses from line 20 or rental real estate (losses) from line 21",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_37",
+          "line_id": "24",
+          "label": "Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount.) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "entity_total_rental_real_estate_and_royalty_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "24 Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount. )",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_38",
+          "line_id": "24",
+          "label": "Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "entity_total_rental_real_estate_and_royalty_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount. )",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_39",
+          "line_id": "25",
+          "label": "Fill in if this rental property used by you or your family for more than 14 days or more than 10 percent of the total number of days that the property was rented at fair market value",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "rental_property_personal_use_exceeded_limit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "25 Fill in if this rental property used by you or your family for more than 14 days or more than 10 percent of the total number of days that",
+            "the property was rented at fair market value. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ●"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_27",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_1.page_1.field_27\",\"line_id\":\"17\",\"label\":\"Add lines 3 through 16\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"expenses_lines_3_through_16\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"17 Add lines 3 through 16 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'expenses_lines_3_through_16'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_29",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_1.page_1.field_29\",\"line_id\":\"19\",\"label\":\"Total expenses. Add lines 17 and 18\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"19 Total expenses. Add lines 17 and 18. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_expenses'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_32",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_1.page_1.field_32\",\"line_id\":\"21\",\"label\":\"Deductible rental real estate (loss) (fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"calculated\",\"semantic_id\":\"deductible_rental_real_estate_loss_is_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\" Fill in oval if showing a loss\",\"21 Deductible rental real estate (loss). Your rental real estate loss on line 20 may be limited. See U. S. Schedule E, line 22 21\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'deductible_rental_real_estate_loss_is_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_37",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_1.page_1.field_37\",\"line_id\":\"24\",\"label\":\"Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount.) (fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"calculated\",\"semantic_id\":\"total_rental_real_estate_and_royalty_income_or_loss_is_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\" Fill in oval if showing a loss\",\"24 Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount. )\",\"24\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_rental_real_estate_and_royalty_income_or_loss_is_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_1.page_1.field_38",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_1.page_1.field_38\",\"line_id\":\"24\",\"label\":\"Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount.)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_rental_real_estate_and_royalty_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"24 Total rental real estate and royalty income or (loss). Combine lines 22 and 23. (Enter loss as negative amount. )\",\"24\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_rental_real_estate_and_royalty_income_or_loss'"
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "form_id": "ma.schedulee3",
+  "document_id": "ma.source_documents.2025_schedule_e_3",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_1",
+          "line_id": null,
+          "label": "Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_3",
+          "line_id": null,
+          "label": "Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "schedulee3_entity_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_4",
+          "line_id": null,
+          "label": "Federal Identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_fein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Federal Identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_5",
+          "line_id": null,
+          "label": "Estate/trust",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "entity_type",
+          "binding": "choice_option",
+          "group_id": "entity_type",
+          "option": "estate_trust",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only:",
+            "● Estate/trust"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_6",
+          "line_id": null,
+          "label": "REMIC",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "entity_type",
+          "binding": "choice_option",
+          "group_id": "entity_type",
+          "option": "remic",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only:",
+            "● REMIC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_7",
+          "line_id": null,
+          "label": "Farm",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "entity_type",
+          "binding": "choice_option",
+          "group_id": "entity_type",
+          "option": "farm",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only:",
+            "● Farm"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_8",
+          "line_id": null,
+          "label": "Enter amount of 90% refundable PTE Excise Credit claimed from the Massachusetts K-1 issued by this entity (see Schedule E instructions):",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulee3_pte_excise_credit_claimed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Enter amount of 90% refundable PTE Excise Credit claimed from the",
+            "Massachusetts K-1 issued by this entity (see Schedule E instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_9",
+          "line_id": "1",
+          "label": "Passive deduction or (loss) allowed. (Enter as positive amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_passive_deduction_or_loss_allowed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Passive deduction or (loss) allowed. (Enter as positive amount.). . . . . . . . . . . . . . . . . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_10",
+          "line_id": "2",
+          "label": "Passive income (from U.S. Schedule K-1)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_passive_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Passive income (from U.S. Schedule K-1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_11",
+          "line_id": "3",
+          "label": "Deduction or (loss) (from U.S. Schedule K-1). (Enter as positive amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_deduction_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "Deduction or (loss) (from U.S. Schedule K-1). (Enter as positive amount.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_12",
+          "line_id": "4",
+          "label": "Other income (from U.S. Schedule K-1)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_other_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4",
+            "Other income (from U.S. Schedule K-1)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_13",
+          "line_id": "5",
+          "label": "Combine lines 2 and 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_combined_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5",
+            "Combine lines 2 and 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_14",
+          "line_id": "6",
+          "label": "Combine lines 1 and 3 (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_combined_deductions_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Combine lines 1 and 3.",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_15",
+          "line_id": "6",
+          "label": "Combine lines 1 and 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_combined_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Combine lines 1 and 3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_16",
+          "line_id": "7",
+          "label": "Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_combined_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.).",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_17",
+          "line_id": "7",
+          "label": "Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_combined_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_18",
+          "line_id": "8",
+          "label": "Estate or non-grantor type income taxed from Form 2, if included on line 7",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_income_taxed_from_form_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Estate or non-grantor type income taxed from Form 2, if included on line 7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_19",
+          "line_id": "9",
+          "label": "Grantor type trust and non-Massachusetts estate and trust income or (loss). Subtract line 8 from line 7. (Enter loss as negative amount.) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "grantor_trust_and_non_ma_estate_trust_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Grantor type trust and non-Massachusetts estate and trust income or (loss). Subtract line 8 from line 7. (Enter loss",
+            "as negative amount.)",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_20",
+          "line_id": "9",
+          "label": "Grantor type trust and non-Massachusetts estate and trust income or (loss). Subtract line 8 from line 7. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "grantor_trust_and_non_ma_estate_trust_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Grantor type trust and non-Massachusetts estate and trust income or (loss). Subtract line 8 from line 7. (Enter loss",
+            "as negative amount.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_21",
+          "line_id": "10",
+          "label": "Interest (other than from Massachusetts banks) and dividends if included in line 9",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_interest_and_dividends_in_line_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Interest (other than from Massachusetts banks) and dividends if included in line 9."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_22",
+          "line_id": "11",
+          "label": "Adjustments to 5.0% income. Enclose statement",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estate_trust_adjustments_to_5_percent_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Adjustments to 5.0% income. Enclose statement."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_23",
+          "line_id": "12",
+          "label": "Subtotal. Combine lines 10 and 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "estate_trust_adjustments_subtotal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Subtotal. Combine lines 10 and 11."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_24",
+          "line_id": "13",
+          "label": "Income or (loss) from grantor-type trusts and non-Massachusetts estates and trusts. Subtract line 12 from line 9. (Enter loss as negative amount.) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "net_grantor_trust_and_non_ma_estate_trust_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "13 Income or (loss) from grantor-type trusts and non-Massachusetts estates and trusts. Subtract line 12 from line 9.",
+            "(Enter loss as negative amount.)",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_25",
+          "line_id": "13",
+          "label": "Income or (loss) from grantor-type trusts and non-Massachusetts estates and trusts. Subtract line 12 from line 9. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_grantor_trust_and_non_ma_estate_trust_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Income or (loss) from grantor-type trusts and non-Massachusetts estates and trusts. Subtract line 12 from line 9.",
+            "(Enter loss as negative amount.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_26",
+          "line_id": "14",
+          "label": "Excess inclusion (from U.S. Schedule Q, line 2c). Not less than 0",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_excess_inclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Excess inclusion (from U.S. Schedule Q, line 2c). Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_27",
+          "line_id": "15",
+          "label": "Taxable income or net (loss) (from U.S. Schedule Q, line 1b) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "schedule_e3_entity_remic_taxable_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "15 Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_28",
+          "line_id": "15",
+          "label": "Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_taxable_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_29",
+          "line_id": "16",
+          "label": "Income (from U.S. Schedule Q, line 3b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "remic_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Income (from U.S. Schedule Q, line 3b)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_30",
+          "line_id": "17",
+          "label": "Combine lines 15 and 16. (Enter loss as negative amount.) (fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "remic_combined_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "17 Combine lines 15 and 16. (Enter loss as negative amount.).",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_31",
+          "line_id": "17",
+          "label": "Combine lines 15 and 16. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remic_combined_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Combine lines 15 and 16. (Enter loss as negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_32",
+          "line_id": "18",
+          "label": "Net farm rental income or (loss) (from U.S. Form 4835). (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_farm_rental_income_or_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Net farm rental income or (loss) (from U.S. Form 4835). (Enter loss as negative amount.). . . . . . . . . . . . . 18"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_16",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_3.page_1.field_16\",\"line_id\":\"7\",\"label\":\"Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.) (fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"calculated\",\"semantic_id\":\"estate_trust_income_or_loss_is_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"7 Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.).\",\"Fill in oval if showing a loss\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'estate_trust_income_or_loss_is_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_17",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_3.page_1.field_17\",\"line_id\":\"7\",\"label\":\"Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"estate_trust_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"7 Estate and trust income or (loss). Combine lines 5 and 6. (Enter loss as negative amount.).\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'estate_trust_income_or_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_27",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_3.page_1.field_27\",\"line_id\":\"15\",\"label\":\"Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.) (fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"remic_taxable_income_or_loss_is_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15 Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.).\",\"Fill in oval if showing a loss\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 15 says to enter a loss as a negative amount and to fill in the oval if the line shows a loss. Whether the oval is filled therefore follows from the signed amount in field_28. The artifact instead asks the taxpayer a separate yes/no question (remic_taxable_income_or_loss_is_loss). That answer can contradict the entered amount. For example, a positive amount answered 'loss' makes the line 17 rules (field_30 and field_31) flip the sign, which changes the line 17 REMIC total carried to Schedule E line 53."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_3.page_1.field_27",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_3.page_1.field_27\",\"line_id\":\"15\",\"label\":\"Taxable income or net (loss) (from U.S. Schedule Q, line 1b) (fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"calculated\",\"semantic_id\":\"remic_taxable_income_or_loss_is_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15 Taxable income or net (loss) (from U.S. Schedule Q, line 1b). (Enter loss as negative amount.).\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'remic_taxable_income_or_loss_is_loss'"
+    }
+  ]
+}

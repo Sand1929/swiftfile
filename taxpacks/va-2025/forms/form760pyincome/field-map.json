@@ -1,0 +1,1848 @@
+{
+  "form_id": "va.form760pyincome",
+  "document_id": "va.source_documents.2025_760py_schedule_of_income",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_1",
+          "line_id": null,
+          "label": "Your Name",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "taxpayer.name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_2",
+          "line_id": null,
+          "label": "Your SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_3",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.wages_salaries_tips.federal.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Wages, salaries, tips, etc............................................1",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_4",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.wages_salaries_tips.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Wages, salaries, tips, etc............................................1",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_5",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.wages_salaries_tips.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Wages, salaries, tips, etc.",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_6",
+          "line_id": "2",
+          "label": "Interest and dividends Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.interest_dividends.federal.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.  Interest and dividends.................................................2",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_7",
+          "line_id": "2",
+          "label": "Interest and dividends Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.interest_dividends.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.  Interest and dividends.................................................2",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_8",
+          "line_id": "2",
+          "label": "Interest and dividends Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.interest_dividends.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Interest and dividends",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_9",
+          "line_id": "3",
+          "label": "Pension and other income Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.pension_and_other.federal.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Pension and other income..........................................3",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_10",
+          "line_id": "3",
+          "label": "Pension and other income Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.pension_and_other.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Pension and other income..........................................3",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_11",
+          "line_id": "3",
+          "label": "Pension and other income Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.pension_and_other.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Pension and other income",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_12",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_13",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_14",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_15",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.moving_expenses.federal.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Adjustments to income: moving expenses.................5",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_16",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.moving_expenses.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Adjustments to income: moving expenses.................5",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_17",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments.moving_expenses.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Adjustments to income: moving expenses",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_18",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.other.federal.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Other income adjustments (enclose explanation)",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_19",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.other.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Other income adjustments (enclose explanation)",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_20",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments.other.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Other income adjustments (enclose explanation)",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_21",
+          "line_id": "7",
+          "label": "Federal adjusted gross income (Line 4 less Lines 5 and 6) Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.federal_adjusted_gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal adjusted gross income",
+            "(Line 4 less Lines 5 and 6)*",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_22",
+          "line_id": "7",
+          "label": "Federal adjusted gross income (Line 4 less Lines 5 and 6) Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.federal_adjusted_gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal adjusted gross income",
+            "(Line 4 less Lines 5 and 6)*",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_23",
+          "line_id": "7",
+          "label": "Federal adjusted gross income (Line 4 less Lines 5 and 6) Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.federal_adjusted_gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal adjusted gross income",
+            "(Line 4 less Lines 5 and 6)*",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_24",
+          "line_id": "8",
+          "label": "Net conformity modifications Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modifications.net_conformity.federal.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Net conformity modifications",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_25",
+          "line_id": "8",
+          "label": "Net conformity modifications Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "modifications.net_conformity.va_resident.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Net conformity modifications",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_26",
+          "line_id": "8",
+          "label": "Net conformity modifications Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modifications.net_conformity.not_va_resident.taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Net conformity modifications",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_27",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column A1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.conformity_federal_adjusted_gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8).............................................................9",
+            "Column A1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_28",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column A2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.conformity_federal_adjusted_gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8).............................................................9",
+            "Column A2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_29",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column A3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.conformity_federal_adjusted_gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8).............................................................9",
+            "Column A3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_30",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.wages_salaries_tips.federal.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Wages, salaries, tips, etc............................................1",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_31",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.wages_salaries_tips.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Wages, salaries, tips, etc............................................1",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_32",
+          "line_id": "1",
+          "label": "Wages, salaries, tips, etc. Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.wages_salaries_tips.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Wages, salaries, tips, etc.",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_33",
+          "line_id": "2",
+          "label": "Interest and dividends Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.interest_dividends.federal.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.  Interest and dividends.................................................2",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_34",
+          "line_id": "2",
+          "label": "Interest and dividends Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.interest_dividends.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.  Interest and dividends.................................................2",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_35",
+          "line_id": "2",
+          "label": "Interest and dividends Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.interest_dividends.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Interest and dividends",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_36",
+          "line_id": "3",
+          "label": "Pension and other income Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.pension_and_other.federal.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Pension and other income..........................................3",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_37",
+          "line_id": "3",
+          "label": "Pension and other income Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income.pension_and_other.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Pension and other income..........................................3",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_38",
+          "line_id": "3",
+          "label": "Pension and other income Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income.pension_and_other.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Pension and other income",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_39",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_40",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_41",
+          "line_id": "4",
+          "label": "Gross income (add Lines 1, 2 and 3) Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Gross income (add Lines 1, 2 and 3)..........................4",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_42",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.moving_expenses.federal.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Adjustments to income: moving expenses.................5",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_43",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.moving_expenses.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Adjustments to income: moving expenses.................5",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_44",
+          "line_id": "5",
+          "label": "Adjustments to income: moving expenses Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments.moving_expenses.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Adjustments to income: moving expenses",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_45",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.other.federal.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Other income adjustments (enclose explanation).......6",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_46",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "adjustments.other.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Other income adjustments (enclose explanation).......6",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_47",
+          "line_id": "6",
+          "label": "Other income adjustments (enclose explanation) Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjustments.other.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Other income adjustments (enclose explanation)",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_48",
+          "line_id": "7",
+          "label": "Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.federal_adjusted_gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal Adjusted gross income",
+            "(Line 4 less Lines 5 and 6)**.......................................7",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_49",
+          "line_id": "7",
+          "label": "Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.federal_adjusted_gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal Adjusted gross income",
+            "(Line 4 less Lines 5 and 6)**.......................................7",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_50",
+          "line_id": "7",
+          "label": "Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.federal_adjusted_gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Federal Adjusted gross income",
+            "(Line 4 less Lines 5 and 6)**.......................................7",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_51",
+          "line_id": "8",
+          "label": "Net conformity modifications Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modifications.net_conformity.federal.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Net conformity modifications.......................................8",
+            "Column B1",
+            "Federal Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_52",
+          "line_id": "8",
+          "label": "Net conformity modifications Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "modifications.net_conformity.va_resident.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Net conformity modifications.......................................8",
+            "Column B2",
+            "While VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_53",
+          "line_id": "8",
+          "label": "Net conformity modifications Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "modifications.net_conformity.not_va_resident.spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Net conformity modifications",
+            "Column B3",
+            "While NOT VA Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_54",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B1 Federal Return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.conformity_federal_adjusted_gross_income.federal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "SECTION B",
+            "Column B1",
+            "Federal Return",
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8) ............................................................9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_55",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B2 While VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.conformity_federal_adjusted_gross_income.va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "SECTION B",
+            "Column B2",
+            "While VA Resident",
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8) ............................................................9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_56",
+          "line_id": "9",
+          "label": "Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B3 While NOT VA Resident",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.income.conformity_federal_adjusted_gross_income.not_va_resident",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "SECTION B",
+            "Column B3",
+            "While NOT VA Resident",
+            "9. Conformity Federal Adjusted Gross Income (add",
+            "Lines 7 and 8) ............................................................9"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_1",
+          "line_id": null,
+          "label": "Your Name",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_2",
+          "line_id": null,
+          "label": "Your SSN",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_3",
+          "line_id": "1",
+          "label": "Your exemption Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.personal_count.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "1. Your exemption..............................................................................1",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_4",
+          "line_id": "1",
+          "label": "Your exemption Column A You",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.personal_count.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "1. Your exemption..............................................................................1",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_5",
+          "line_id": "2",
+          "label": "Dependents Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.dependents_count.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "2. Dependents...................................................................................2",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_6",
+          "line_id": "2",
+          "label": "Dependents Column A You",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.dependents_count.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "2. Dependents...................................................................................2",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_7",
+          "line_id": "3",
+          "label": "Add Lines 1 and 2 Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.total_personal_and_dependents_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "3. Add Lines 1 and 2..........................................................................3",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_8",
+          "line_id": "3",
+          "label": "Add Lines 1 and 2 Column A You",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.total_personal_and_dependents_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "3. Add Lines 1 and 2..........................................................................3",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_9",
+          "line_id": "4",
+          "label": "Multiply Line 3 by $930 Column B Spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.personal_and_dependents_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "4. Multiply Line 3 by $930..................................................................4",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_10",
+          "line_id": "4",
+          "label": "Multiply Line 3 by $930 Column A You",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.personal_and_dependents_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "4. Multiply Line 3 by $930..................................................................4",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_11",
+          "line_id": "5",
+          "label": "65 or over Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.age_65_or_over_count.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "5. 65 or over......................................................................................5",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_12",
+          "line_id": "5",
+          "label": "65 or over Column A You",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.age_65_or_over_count.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "5. 65 or over......................................................................................5",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_13",
+          "line_id": "6",
+          "label": "Blind Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.blind_count.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "6. Blind...............................................................................................6",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_14",
+          "line_id": "6",
+          "label": "Blind Column A You",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prorated_exemptions.blind_count.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "6. Blind...............................................................................................6",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_15",
+          "line_id": "7",
+          "label": "Add Lines 5 and 6 Column B Spouse",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.total_age_65_and_blind_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7. Add Lines 5 and 6..........................................................................7",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_16",
+          "line_id": "7",
+          "label": "Add Lines 5 and 6 Column A You",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.total_age_65_and_blind_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7. Add Lines 5 and 6..........................................................................7",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_17",
+          "line_id": "8",
+          "label": "Multiply Line 7 by $800 Column B Spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.age_65_and_blind_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "8. Multiply Line 7 by $800..................................................................8",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_18",
+          "line_id": "8",
+          "label": "Multiply Line 7 by $800 Column A You",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.age_65_and_blind_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "8. Multiply Line 7 by $800..................................................................8",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_19",
+          "line_id": "9",
+          "label": "Add Lines 4 and 8 Column B Spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.total_unprorated_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "9. Add Lines 4 and 8..........................................................................9",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_20",
+          "line_id": "9",
+          "label": "Add Lines 4 and 8 Column A You",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.total_unprorated_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "9. Add Lines 4 and 8..........................................................................9",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_21",
+          "line_id": "10",
+          "label": "Enter the ratio amount from the Personal Exemption Ratio Schedule in the Form 760PY Instructions Column B Spouse",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "10. Enter the ratio amount from the Personal Exemption Ratio",
+            "Schedule in the Form 760PY Instructions................................... 10",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_22",
+          "line_id": "10",
+          "label": "Enter the ratio amount from the Personal Exemption Ratio Schedule in the Form 760PY Instructions Column A You",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "10. Enter the ratio amount from the Personal Exemption Ratio",
+            "Schedule in the Form 760PY Instructions................................... 10",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_23",
+          "line_id": "11",
+          "label": "Multiply Line 9 by Line 10 and enter the result in the appropriate column on Form 760PY, Line 13 Column B Spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "spouse.prorated_exemptions.prorated_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "11. Multiply Line 9 by Line 10 and enter the result in the appropriate",
+            "column on Form 760PY, Line 13.................................................. 11",
+            "Column B",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_24",
+          "line_id": "11",
+          "label": "Multiply Line 9 by Line 10 and enter the result in the appropriate column on Form 760PY, Line 13 Column A You",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prorated_exemptions.prorated_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "11. Multiply Line 9 by Line 10 and enter the result in the appropriate",
+            "column on Form 760PY, Line 13.................................................. 11",
+            "Column A",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_25",
+          "line_id": "1a",
+          "label": "If YOU moved into Virginia in 2025, prior state of residence",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "moving_info.prior_state_of_residence.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "1a. If YOU moved into Virginia in 2025, prior state of residence"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_26",
+          "line_id": "1b",
+          "label": "If YOU moved out of Virginia in 2025, state moved to",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "moving_info.state_moved_to.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "1b. If YOU moved out of Virginia in 2025, state moved to"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_27",
+          "line_id": "2a",
+          "label": "If SPOUSE moved into Virginia in 2025, prior state of residence",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "moving_info.prior_state_of_residence.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "2a. If SPOUSE moved into Virginia in 2025, prior state of residence"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_28",
+          "line_id": "2b",
+          "label": "If SPOUSE moved out of Virginia in 2025, state moved to",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "moving_info.state_moved_to.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "2b. If SPOUSE moved out of Virginia in 2025, state moved to"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_54",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_54\",\"line_id\":\"9\",\"label\":\"Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B1 Federal Return\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.conformity_federal_adjusted_gross_income.federal\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"SECTION B\",\"Column B1\",\"Federal Return\",\"9. Conformity Federal Adjusted Gross Income (add\",\"Lines 7 and 8) ............................................................9\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.conformity_federal_adjusted_gross_income.federal'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_56",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_56\",\"line_id\":\"9\",\"label\":\"Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.conformity_federal_adjusted_gross_income.not_va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"SECTION B\",\"Column B3\",\"While NOT VA Resident\",\"9. Conformity Federal Adjusted Gross Income (add\",\"Lines 7 and 8) ............................................................9\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.conformity_federal_adjusted_gross_income.not_va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_55",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_55\",\"line_id\":\"9\",\"label\":\"Conformity Federal Adjusted Gross Income (add Lines 7 and 8) Column B2 While VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.conformity_federal_adjusted_gross_income.va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"SECTION B\",\"Column B2\",\"While VA Resident\",\"9. Conformity Federal Adjusted Gross Income (add\",\"Lines 7 and 8) ............................................................9\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.conformity_federal_adjusted_gross_income.va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_48",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_48\",\"line_id\":\"7\",\"label\":\"Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B1 Federal Return\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.federal_adjusted_gross_income.federal\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"7. Federal Adjusted gross income\",\"(Line 4 less Lines 5 and 6)**.......................................7\",\"Column B1\",\"Federal Return\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.federal_adjusted_gross_income.federal'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_50",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_50\",\"line_id\":\"7\",\"label\":\"Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.federal_adjusted_gross_income.not_va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"7. Federal Adjusted gross income\",\"(Line 4 less Lines 5 and 6)**.......................................7\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.federal_adjusted_gross_income.not_va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_49",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_49\",\"line_id\":\"7\",\"label\":\"Federal Adjusted gross income (Line 4 less Lines 5 and 6) Column B2 While VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.federal_adjusted_gross_income.va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"7. Federal Adjusted gross income\",\"(Line 4 less Lines 5 and 6)**.......................................7\",\"Column B2\",\"While VA Resident\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.federal_adjusted_gross_income.va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_39\",\"line_id\":\"4\",\"label\":\"Gross income (add Lines 1, 2 and 3) Column B1 Federal Return\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.gross_income.federal\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"4. Gross income (add Lines 1, 2 and 3)..........................4\",\"Column B1\",\"Federal Return\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.gross_income.federal'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_41",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_41\",\"line_id\":\"4\",\"label\":\"Gross income (add Lines 1, 2 and 3) Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.gross_income.not_va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"4. Gross income (add Lines 1, 2 and 3)..........................4\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.gross_income.not_va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_40",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_40\",\"line_id\":\"4\",\"label\":\"Gross income (add Lines 1, 2 and 3) Column B2 While VA Resident\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"income.gross_income.va_resident\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"4. Gross income (add Lines 1, 2 and 3)..........................4\",\"Column B2\",\"While VA Resident\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'income.gross_income.va_resident'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_17",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_17\",\"line_id\":\"8\",\"label\":\"Multiply Line 7 by $800 Column B Spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.age_65_and_blind_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"8. Multiply Line 7 by $800..................................................................8\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.age_65_and_blind_amount'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_9",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_9\",\"line_id\":\"4\",\"label\":\"Multiply Line 3 by $930 Column B Spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.personal_and_dependents_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"4. Multiply Line 3 by $930..................................................................4\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.personal_and_dependents_amount'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_23",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_23\",\"line_id\":\"11\",\"label\":\"Multiply Line 9 by Line 10 and enter the result in the appropriate column on Form 760PY, Line 13 Column B Spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.prorated_exemption_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"11. Multiply Line 9 by Line 10 and enter the result in the appropriate\",\"column on Form 760PY, Line 13.................................................. 11\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.prorated_exemption_amount'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_21",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_21\",\"line_id\":\"10\",\"label\":\"Enter the ratio amount from the Personal Exemption Ratio Schedule in the Form 760PY Instructions Column B Spouse\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"10. Enter the ratio amount from the Personal Exemption Ratio\",\"Schedule in the Form 760PY Instructions................................... 10\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.ratio'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_15",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_15\",\"line_id\":\"7\",\"label\":\"Add Lines 5 and 6 Column B Spouse\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.total_age_65_and_blind_count\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"7. Add Lines 5 and 6..........................................................................7\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.total_age_65_and_blind_count'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_7",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_7\",\"line_id\":\"3\",\"label\":\"Add Lines 1 and 2 Column B Spouse\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.total_personal_and_dependents_count\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"3. Add Lines 1 and 2..........................................................................3\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.total_personal_and_dependents_count'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_19",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_19\",\"line_id\":\"9\",\"label\":\"Add Lines 4 and 8 Column B Spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"prorated_exemptions.total_unprorated_exemption_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"9. Add Lines 4 and 8..........................................................................9\",\"Column B\",\"Spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'prorated_exemptions.total_unprorated_exemption_amount'"
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_5\",\"line_id\":\"1\",\"label\":\"Wages, salaries, tips, etc. Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.wages_salaries_tips.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"1. Wages, salaries, tips, etc............................................1\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_8\",\"line_id\":\"2\",\"label\":\"Interest and dividends Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.interest_dividends.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"2.  Interest and dividends.................................................2\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_11\",\"line_id\":\"3\",\"label\":\"Pension and other income Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.pension_and_other.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"3. Pension and other income..........................................3\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_17",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_17\",\"line_id\":\"5\",\"label\":\"Adjustments to income: moving expenses Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"adjustments.moving_expenses.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"5. Adjustments to income: moving expenses.................5\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_20\",\"line_id\":\"6\",\"label\":\"Other income adjustments (enclose explanation) Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"adjustments.other.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"6. Other income adjustments (enclose explanation)\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_26\",\"line_id\":\"8\",\"label\":\"Net conformity modifications Column A3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"modifications.net_conformity.not_va_resident.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"8. Net conformity modifications\",\"Column A3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_32",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_32\",\"line_id\":\"1\",\"label\":\"Wages, salaries, tips, etc. Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.wages_salaries_tips.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"1. Wages, salaries, tips, etc............................................1\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_35",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_35\",\"line_id\":\"2\",\"label\":\"Interest and dividends Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.interest_dividends.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"2.  Interest and dividends.................................................2\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_38",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_38\",\"line_id\":\"3\",\"label\":\"Pension and other income Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income.pension_and_other.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"3. Pension and other income..........................................3\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_44",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_44\",\"line_id\":\"5\",\"label\":\"Adjustments to income: moving expenses Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"adjustments.moving_expenses.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"5. Adjustments to income: moving expenses.................5\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_47",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_47\",\"line_id\":\"6\",\"label\":\"Other income adjustments (enclose explanation) Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"adjustments.other.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"6. Other income adjustments (enclose explanation).......6\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_53",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_53\",\"line_id\":\"8\",\"label\":\"Net conformity modifications Column B3 While NOT VA Resident\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"modifications.net_conformity.not_va_resident.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"8. Net conformity modifications.......................................8\",\"Column B3\",\"While NOT VA Resident\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Part 1 Lines 1, 2, 3, 6, and 8 explicitly direct the taxpayer to enter the federal return total in Column 1, the Virginia-resident portion in Column 2, and 'the balance in Column 3', and the Line 7 instructions confirm that Columns 2 and 3 must sum to Column 1 (which also holds for Line 5 moving expenses). Currently, all twelve Column A3 and Column B3 rows (Lines 1, 2, 3, 5, 6, and 8 in Sections A and B) are mapped as input/user_entry, asking twelve redundant questions whose values can contradict Column 1 minus Column 2 and corrupt Line 9 Column 3, which flows directly to Form 760PY Line 7 as the subtraction for non-Virginia income."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_24\",\"line_id\":\"8\",\"label\":\"Net conformity modifications Column A1 Federal Return\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"modifications.net_conformity.federal.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"8. Net conformity modifications\",\"Column A1\",\"Federal Return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Line 8 (Net Conformity Modifications) direct taxpayers to complete Schedule 760PY ADJ, Lines 2a and 6a, and enter the net amount on Line 8, Column 1 of the Schedule of Income. Schedule 760PY ADJ already collects those exact amounts via `primary_conformity_addition` (Line 2a, Col A), `primary_conformity_subtraction` (Line 6a, Col A), `spouse_conformity_addition` (Line 2a, Col B), and `spouse_conformity_subtraction` (Line 6a, Col B) (which Form 760PY also reuses in its Age Deduction Worksheet). Instead, `page_1.field_24` (Column A1) and `page_1.field_51` (Column B1) are mapped as `input/user_entry` and ask separate facts (`modifications.net_conformity.federal.taxpayer` and `modifications.net_conformity.federal.spouse`), which can contradict Schedule 760PY ADJ or remain blank when the taxpayer enters conformity additions/subtractions on Schedule 760PY ADJ, distorting Line 8 Column 3, Line 9, Form 760PY Line 7, and the Standard Deduction Worksheet."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_51",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_51\",\"line_id\":\"8\",\"label\":\"Net conformity modifications Column B1 Federal Return\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"modifications.net_conformity.federal.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"8. Net conformity modifications.......................................8\",\"Column B1\",\"Federal Return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Line 8 (Net Conformity Modifications) direct taxpayers to complete Schedule 760PY ADJ, Lines 2a and 6a, and enter the net amount on Line 8, Column 1 of the Schedule of Income. Schedule 760PY ADJ already collects those exact amounts via `primary_conformity_addition` (Line 2a, Col A), `primary_conformity_subtraction` (Line 6a, Col A), `spouse_conformity_addition` (Line 2a, Col B), and `spouse_conformity_subtraction` (Line 6a, Col B) (which Form 760PY also reuses in its Age Deduction Worksheet). Instead, `page_1.field_24` (Column A1) and `page_1.field_51` (Column B1) are mapped as `input/user_entry` and ask separate facts (`modifications.net_conformity.federal.taxpayer` and `modifications.net_conformity.federal.spouse`), which can contradict Schedule 760PY ADJ or remain blank when the taxpayer enters conformity additions/subtractions on Schedule 760PY ADJ, distorting Line 8 Column 3, Line 9, Form 760PY Line 7, and the Standard Deduction Worksheet."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_1\",\"line_id\":null,\"label\":\"Your Name\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.name\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Your Name\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760PY collects the taxpayer's SSN using `primary_taxpayer_ssn` and name using `primary_taxpayer_first_name`, `primary_taxpayer_middle_initial`, `primary_taxpayer_last_name`, and `primary_taxpayer_suffix` (assembled into `Your Name` on Form 760PY Page 2). Schedule of Income instead asks brand-new facts `taxpayer.ssn` (`page_1.field_2`) and `taxpayer.name` (`page_1.field_1`), causing every Form 760PY filer to be asked twice for their name and SSN (or leaving Schedule of Income's headers blank when only Form 760PY inputs are provided). Additionally, Page 2's `Your Name` (`page_2.field_1`) and `Your SSN` (`page_2.field_2`) are mapped as `copy/copied` but call `fact(...)` instead of copying `page_1.field_1` and `page_1.field_2` with `field(context, ...)`."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_1.field_2\",\"line_id\":null,\"label\":\"Your SSN\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.ssn\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Your SSN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760PY collects the taxpayer's SSN using `primary_taxpayer_ssn` and name using `primary_taxpayer_first_name`, `primary_taxpayer_middle_initial`, `primary_taxpayer_last_name`, and `primary_taxpayer_suffix` (assembled into `Your Name` on Form 760PY Page 2). Schedule of Income instead asks brand-new facts `taxpayer.ssn` (`page_1.field_2`) and `taxpayer.name` (`page_1.field_1`), causing every Form 760PY filer to be asked twice for their name and SSN (or leaving Schedule of Income's headers blank when only Form 760PY inputs are provided). Additionally, Page 2's `Your Name` (`page_2.field_1`) and `Your SSN` (`page_2.field_2`) are mapped as `copy/copied` but call `fact(...)` instead of copying `page_1.field_1` and `page_1.field_2` with `field(context, ...)`."
+    },
+    {
+      "field_id": "va.source_documents.2025_760py_schedule_of_income.page_2.field_2",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_760py_schedule_of_income.page_2.field_2\",\"line_id\":null,\"label\":\"Your SSN\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer.ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Your SSN\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760PY collects the taxpayer's SSN using `primary_taxpayer_ssn` and name using `primary_taxpayer_first_name`, `primary_taxpayer_middle_initial`, `primary_taxpayer_last_name`, and `primary_taxpayer_suffix` (assembled into `Your Name` on Form 760PY Page 2). Schedule of Income instead asks brand-new facts `taxpayer.ssn` (`page_1.field_2`) and `taxpayer.name` (`page_1.field_1`), causing every Form 760PY filer to be asked twice for their name and SSN (or leaving Schedule of Income's headers blank when only Form 760PY inputs are provided). Additionally, Page 2's `Your Name` (`page_2.field_1`) and `Your SSN` (`page_2.field_2`) are mapped as `copy/copied` but call `fact(...)` instead of copying `page_1.field_1` and `page_1.field_2` with `field(context, ...)`."
+    }
+  ]
+}

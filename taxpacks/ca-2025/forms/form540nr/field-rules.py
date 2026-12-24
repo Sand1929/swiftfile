@@ -2,7 +2,7 @@
 def is_amended_return(context):
     val = fact(
         context,
-        "ca.form540nr.is_amended_return",
+        "is_amended_return",
         type="boolean",
         label="Amended Return Indicator",
         description="Check here if this is an AMENDED return.",
@@ -13,7 +13,7 @@ def is_amended_return(context):
 def fiscal_year_end_month(context):
     val = fact(
         context,
-        "ca.form540nr.fiscal_year_end_month",
+        "fiscal_year_end_month",
         type="text",
         label="Fiscal Year End Month",
         description="Fiscal year filers only: Enter month of year end: month",
@@ -35,7 +35,7 @@ def taxpayer_first_name(context):
 def taxpayer_middle_initial(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.middle_initial",
+        "taxpayer.middle_initial",
         type="text",
         label="Taxpayer Middle Initial",
         description="Initial",
@@ -57,7 +57,7 @@ def taxpayer_last_name(context):
 def taxpayer_suffix(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.suffix",
+        "taxpayer.suffix",
         type="text",
         label="Taxpayer Suffix",
         description="Suffix",
@@ -90,7 +90,7 @@ def spouse_first_name(context):
 def spouse_middle_initial(context):
     val = fact(
         context,
-        "ca.form540nr.spouse.middle_initial",
+        "spouse.middle_initial",
         type="text",
         label="Spouse Middle Initial",
         description="Initial",
@@ -112,7 +112,7 @@ def spouse_last_name(context):
 def spouse_suffix(context):
     val = fact(
         context,
-        "ca.form540nr.spouse.suffix",
+        "spouse.suffix",
         type="text",
         label="Spouse Suffix",
         description="Suffix",
@@ -134,7 +134,7 @@ def spouse_ssn_or_itin(context):
 def additional_information(context):
     val = fact(
         context,
-        "ca.form540nr.additional_information",
+        "additional_information",
         type="text",
         label="Additional Information",
         description="Additional information (see instructions)",
@@ -145,7 +145,7 @@ def additional_information(context):
 def pba_code(context):
     val = fact(
         context,
-        "ca.form540nr.pba_code",
+        "pba_code",
         type="text",
         label="Principal Business Activity Code",
         description="PBA code",
@@ -277,7 +277,7 @@ def spouse_date_of_birth(context):
 def taxpayer_prior_name(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.prior_name",
+        "taxpayer.prior_name",
         type="text",
         label="Taxpayer Prior Name",
         description="Your prior name (see instructions)",
@@ -288,7 +288,7 @@ def taxpayer_prior_name(context):
 def spouse_prior_name(context):
     val = fact(
         context,
-        "ca.form540nr.spouse.prior_name",
+        "spouse.prior_name",
         type="text",
         label="Spouse Prior Name",
         description="Spouse’s/RDP’s prior name (see instructions)",
@@ -299,7 +299,7 @@ def spouse_prior_name(context):
 def ca_filing_status_different_from_federal(context):
     val = fact(
         context,
-        "ca.form540nr.ca_filing_status_different_from_federal",
+        "is_ca_filing_status_different_from_federal",
         type="boolean",
         label="California Filing Status Different from Federal",
         description="If your California filing status is different from your federal filing status, check the box here",
@@ -367,7 +367,7 @@ def filing_status_married_filing_separately(context):
 def spouse_full_name(context):
     val = fact(
         context,
-        "ca.form540nr.spouse.full_name",
+        "spouse.full_name",
         type="text",
         label="Spouse or RDP Full Name",
         description="Enter spouse’s/RDP’s SSN or ITIN above and full name here.",
@@ -427,7 +427,7 @@ def qualifying_surviving_spouse_year_spouse_died(context):
 def qualifying_person_name(context):
     val = fact(
         context,
-        "ca.form540nr.qualifying_person_name",
+        "qualifying_person_name",
         type="text",
         label="Qualifying Person Name",
         description="See instructions.",
@@ -756,62 +756,62 @@ def senior_exemption_amount(context):
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_44', type='text', mode='user_entry')
 def dependent_1_first_name(context):
-    val = fact(context, 'ca.form540nr.dependent.first_name.dependent_1', type='text', label='Dependent 1 First Name', description='Dependent 1 First Name')
+    val = fact(context, 'dependent.first_name.dependent_1', type='text', label='Dependent 1 First Name', description='Dependent 1 First Name')
     return value(val, evidence=[embedded('Dependent 1'), embedded('First Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_45', type='text', mode='user_entry')
 def dependent_1_last_name(context):
-    val = fact(context, 'ca.form540nr.dependent.last_name.dependent_1', type='text', label='Dependent 1 Last Name', description='Dependent 1 Last Name')
+    val = fact(context, 'dependent.last_name.dependent_1', type='text', label='Dependent 1 Last Name', description='Dependent 1 Last Name')
     return value(val, evidence=[embedded('Dependent 1'), embedded('Last Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_46', type='text', mode='user_entry')
 def dependent_1_ssn(context):
-    val = fact(context, 'ca.form540nr.dependent.ssn.dependent_1', type='text', label='Dependent 1 SSN', description='Dependent 1 SSN')
+    val = fact(context, 'dependent.ssn.dependent_1', type='text', label='Dependent 1 SSN', description='Dependent 1 SSN')
     return value(val, evidence=[embedded('Dependent 1'), embedded('instructions.')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_47', type='text', mode='user_entry')
 def dependent_1_relationship(context):
-    val = fact(context, 'ca.form540nr.dependent.relationship.dependent_1', type='text', label="Dependent 1 Dependent's relationship to you", description="Dependent 1 Dependent's relationship to you")
+    val = fact(context, 'dependent.relationship.dependent_1', type='text', label="Dependent 1 Dependent's relationship to you", description="Dependent 1 Dependent's relationship to you")
     return value(val, evidence=[embedded('Dependent 1'), embedded('relationship')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_48', type='text', mode='user_entry')
 def dependent_2_first_name(context):
-    val = fact(context, 'ca.form540nr.dependent.first_name.dependent_2', type='text', label='Dependent 2 First Name', description='Dependent 2 First Name')
+    val = fact(context, 'dependent.first_name.dependent_2', type='text', label='Dependent 2 First Name', description='Dependent 2 First Name')
     return value(val, evidence=[embedded('Dependent 2'), embedded('First Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_49', type='text', mode='user_entry')
 def dependent_2_last_name(context):
-    val = fact(context, 'ca.form540nr.dependent.last_name.dependent_2', type='text', label='Dependent 2 Last Name', description='Dependent 2 Last Name')
+    val = fact(context, 'dependent.last_name.dependent_2', type='text', label='Dependent 2 Last Name', description='Dependent 2 Last Name')
     return value(val, evidence=[embedded('Dependent 2'), embedded('Last Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_50', type='text', mode='user_entry')
 def dependent_2_ssn(context):
-    val = fact(context, 'ca.form540nr.dependent.ssn.dependent_2', type='text', label='Dependent 2 SSN', description='Dependent 2 SSN')
+    val = fact(context, 'dependent.ssn.dependent_2', type='text', label='Dependent 2 SSN', description='Dependent 2 SSN')
     return value(val, evidence=[embedded('Dependent 2'), embedded('instructions.')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_51', type='text', mode='user_entry')
 def dependent_2_relationship(context):
-    val = fact(context, 'ca.form540nr.dependent.relationship.dependent_2', type='text', label="Dependent 2 Dependent's relationship to you", description="Dependent 2 Dependent's relationship to you")
+    val = fact(context, 'dependent.relationship.dependent_2', type='text', label="Dependent 2 Dependent's relationship to you", description="Dependent 2 Dependent's relationship to you")
     return value(val, evidence=[embedded('Dependent 2'), embedded('relationship')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_52', type='text', mode='user_entry')
 def dependent_3_first_name(context):
-    val = fact(context, 'ca.form540nr.dependent.first_name.dependent_3', type='text', label='Dependent 3 First Name', description='Dependent 3 First Name')
+    val = fact(context, 'dependent.first_name.dependent_3', type='text', label='Dependent 3 First Name', description='Dependent 3 First Name')
     return value(val, evidence=[embedded('Dependent 3'), embedded('First Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_53', type='text', mode='user_entry')
 def dependent_3_last_name(context):
-    val = fact(context, 'ca.form540nr.dependent.last_name.dependent_3', type='text', label='Dependent 3 Last Name', description='Dependent 3 Last Name')
+    val = fact(context, 'dependent.last_name.dependent_3', type='text', label='Dependent 3 Last Name', description='Dependent 3 Last Name')
     return value(val, evidence=[embedded('Dependent 3'), embedded('Last Name')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_54', type='text', mode='user_entry')
 def dependent_3_ssn(context):
-    val = fact(context, 'ca.form540nr.dependent.ssn.dependent_3', type='text', label='Dependent 3 SSN', description='Dependent 3 SSN')
+    val = fact(context, 'dependent.ssn.dependent_3', type='text', label='Dependent 3 SSN', description='Dependent 3 SSN')
     return value(val, evidence=[embedded('Dependent 3'), embedded('instructions.')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_55', type='text', mode='user_entry')
 def dependent_3_relationship(context):
-    val = fact(context, 'ca.form540nr.dependent.relationship.dependent_3', type='text', label="Dependent 3 Dependent's relationship to you", description="Dependent 3 Dependent's relationship to you")
+    val = fact(context, 'dependent.relationship.dependent_3', type='text', label="Dependent 3 Dependent's relationship to you", description="Dependent 3 Dependent's relationship to you")
     return value(val, evidence=[embedded('Dependent 3'), embedded('relationship')])
 
 @field_rule(target='ca.source_documents.2025_540nr.page_1.field_56', type='whole_number', mode='calculated', provides='ca.form540nr.dependent_exemption_count')
@@ -1244,6 +1244,28 @@ def itemized_or_standard_deduction(context):
         std_ev_extra = ev_std_dir
 
     if status_key == "married_filing_separately":
+        spouse_itemizes = fact(
+            context,
+            "spouse_itemizes_deductions",
+            type="boolean",
+            label="Does your spouse/RDP itemize deductions on a separate return?",
+        )
+        itemized_line_30 = semantic_value(context, "allowable_deductions", type="money")
+        if spouse_itemizes is True:
+            return value(
+                itemized_line_30 if itemized_line_30 is not None else dollars(0),
+                evidence=[ev_form, ev_mfs, ev_itemized],
+            )
+        if spouse_itemizes is False:
+            return value(
+                standard_deduction,
+                evidence=[ev_form, ev_mfs, ev_std_dir, std_ev_extra, std_ev],
+            )
+        if itemized_line_30 is not None:
+            return value(
+                max(itemized_line_30, standard_deduction),
+                evidence=[ev_form, ev_larger, ev_itemized, ev_std_dir, std_ev_extra, std_ev],
+            )
         return value(
             standard_deduction,
             evidence=[ev_form, ev_mfs, ev_std_dir, std_ev_extra, std_ev],
@@ -1533,7 +1555,7 @@ def line_31_tax(context):
     if base_tax is None or rate is None or amount_over is None:
         return no_value(evidence=[ev_form, ev_line31, ev_sched, ev_96])
     excess = line_19 - amount_over
-    schedule_tax = round_dollars(base_tax + excess * rate)
+    schedule_tax = round_dollars(base_tax + round_cents(excess * rate))
     return value(
         schedule_tax + tax_3803,
         evidence=[ev_form, ev_line31, ev_sched, ev_96, ev_step2, ev_step3, ev_step4, ev_3803],
@@ -5060,7 +5082,7 @@ def total_tax_line_74(context):
 def ca_income_tax_withheld_line_81(context):
     val = fact(
         context,
-        "ca.form540nr.ca_income_tax_withheld",
+        "ca_income_tax_withheld",
         type="money",
         label="California income tax withheld",
         description="Total California income tax withheld shown on your federal Forms W-2 (box 17), W-2G, and 1099. Do not include Form 592-B or 593 withholding.",
@@ -5140,7 +5162,7 @@ def withholding_form_592b_593_line_83(context):
 def refundable_motion_picture_credit_line_84(context):
     val = fact(
         context,
-        "ca.form540nr.refundable_motion_picture_credit",
+        "refundable_motion_picture_credit",
         type="money",
         label="Refundable Program 4.0 Motion Picture and Television Production Credit",
         description="Refundable Program 4.0 California Motion Picture and Television Production Credit from form FTB 3541, line 25.",
@@ -5374,7 +5396,10 @@ def overpaid_tax_applied_to_estimated_tax_line_102(context):
         label="Amount of line 101 applied to 2026 estimated tax",
         description="Amount of line 101 you want applied to your 2026 estimated tax.",
     )
-    return value(val, evidence=[ev_form, ev_instr])
+    if val is None:
+        return no_value(evidence=[ev_form, ev_instr])
+    line_101 = field(context, "ca.source_documents.2025_540nr.page_3.field_29", type="money", blank="zero")
+    return value(min(max(dollars(0), val), max(dollars(0), line_101)), evidence=[ev_form, ev_instr])
 
 
 @field_rule(
@@ -5976,7 +6001,7 @@ def amount_you_owe_line_121(context):
 def interest_and_penalties_line_122(context):
     val = fact(
         context,
-        "ca.form540nr.interest_and_penalties",
+        "interest_and_penalties",
         type="money",
         label="Interest, late return penalties, and late payment penalties",
         description="Interest, late return penalties, and late payment penalties.",
@@ -6239,7 +6264,7 @@ def refund_or_no_amount_due_line_125(context):
 def direct_deposit_amount_account_1_line_126(context):
     val = fact(
         context,
-        "ca.form540nr.direct_deposit.amount.account_1",
+        "direct_deposit.amount.account_1",
         type="money",
         label="Direct deposit amount (first account)",
         description="Portion of your line 125 refund you want directly deposited into the first account on line 126. Each deposit must be at least $1.",
@@ -6255,7 +6280,7 @@ def direct_deposit_amount_account_1_line_126(context):
 def direct_deposit_routing_number_account_1_line_126(context):
     val = fact(
         context,
-        "ca.form540nr.direct_deposit.routing_number.account_1",
+        "direct_deposit.routing_number.account_1",
         type="text",
         label="Routing number (first account)",
         description="Nine-digit routing number for the line 126 direct deposit account. The first two digits must be 01 through 12 or 21 through 32.",
@@ -6271,7 +6296,7 @@ def direct_deposit_routing_number_account_1_line_126(context):
 def direct_deposit_account_type_checking_account_1_line_126(context):
     acct = choice(
         context,
-        "ca.form540nr.direct_deposit.account_type.account_1",
+        "direct_deposit.account_type.account_1",
         label="Account type (first account)",
         options={"checking": "Checking", "savings": "Savings"},
         description="Type of the line 126 direct deposit account. Check only one box.",
@@ -6289,7 +6314,7 @@ def direct_deposit_account_type_checking_account_1_line_126(context):
 def direct_deposit_account_type_savings_account_1_line_126(context):
     acct = choice(
         context,
-        "ca.form540nr.direct_deposit.account_type.account_1",
+        "direct_deposit.account_type.account_1",
         label="Account type (first account)",
         options={"checking": "Checking", "savings": "Savings"},
         description="Type of the line 126 direct deposit account. Check only one box.",
@@ -6307,7 +6332,7 @@ def direct_deposit_account_type_savings_account_1_line_126(context):
 def direct_deposit_account_number_account_1_line_126(context):
     val = fact(
         context,
-        "ca.form540nr.direct_deposit.account_number.account_1",
+        "direct_deposit.account_number.account_1",
         type="text",
         label="Account number (first account)",
         description="Account number for the line 126 direct deposit account (up to 17 characters; include hyphens, omit spaces and special symbols).",
@@ -6357,14 +6382,14 @@ def direct_deposit_amount_account_2_line_127(context):
 
     routing_2 = fact(
         context,
-        "ca.form540nr.direct_deposit.routing_number.account_2",
+        "direct_deposit.routing_number.account_2",
         type="text",
         label="Routing number (second account)",
         description="Nine-digit routing number for the line 127 direct deposit account. The first two digits must be 01 through 12 or 21 through 32.",
     )
     account_2 = fact(
         context,
-        "ca.form540nr.direct_deposit.account_number.account_2",
+        "direct_deposit.account_number.account_2",
         type="text",
         label="Account number (second account)",
         description="Account number for the line 127 direct deposit account (up to 17 characters; include hyphens, omit spaces and special symbols).",
@@ -6395,7 +6420,7 @@ def direct_deposit_amount_account_2_line_127(context):
 def direct_deposit_routing_number_account_2_line_127(context):
     val = fact(
         context,
-        "ca.form540nr.direct_deposit.routing_number.account_2",
+        "direct_deposit.routing_number.account_2",
         type="text",
         label="Routing number (second account)",
         description="Nine-digit routing number for the line 127 direct deposit account. The first two digits must be 01 through 12 or 21 through 32.",
@@ -6411,7 +6436,7 @@ def direct_deposit_routing_number_account_2_line_127(context):
 def direct_deposit_account_type_checking_account_2_line_127(context):
     acct = choice(
         context,
-        "ca.form540nr.direct_deposit.account_type.account_2",
+        "direct_deposit.account_type.account_2",
         label="Account type (second account)",
         options={"checking": "Checking", "savings": "Savings"},
         description="Type of the line 127 direct deposit account. Check only one box.",
@@ -6429,7 +6454,7 @@ def direct_deposit_account_type_checking_account_2_line_127(context):
 def direct_deposit_account_type_savings_account_2_line_127(context):
     acct = choice(
         context,
-        "ca.form540nr.direct_deposit.account_type.account_2",
+        "direct_deposit.account_type.account_2",
         label="Account type (second account)",
         options={"checking": "Checking", "savings": "Savings"},
         description="Type of the line 127 direct deposit account. Check only one box.",
@@ -6447,7 +6472,7 @@ def direct_deposit_account_type_savings_account_2_line_127(context):
 def direct_deposit_account_number_account_2_line_127(context):
     val = fact(
         context,
-        "ca.form540nr.direct_deposit.account_number.account_2",
+        "direct_deposit.account_number.account_2",
         type="text",
         label="Account number (second account)",
         description="Account number for the line 127 direct deposit account (up to 17 characters; include hyphens, omit spaces and special symbols).",
@@ -6580,7 +6605,7 @@ def taxpayer_ssn_or_itin_page_6(context):
 def taxpayer_signature_date_page_6(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.signature_date",
+        "taxpayer.signature_date",
         type="date",
         label="Date",
         description="Date",
@@ -6595,7 +6620,7 @@ def taxpayer_signature_date_page_6(context):
 def taxpayer_email_address_page_6(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.email_address",
+        "taxpayer.email_address",
         type="text",
         label="Your email address. Enter only one email address.",
         description="Your email address. Enter only one email address.",
@@ -6613,7 +6638,7 @@ def taxpayer_email_address_page_6(context):
 def taxpayer_phone_number_page_6(context):
     val = fact(
         context,
-        "ca.form540nr.taxpayer.phone_number",
+        "taxpayer.phone_number",
         type="text",
         label="Preferred phone number",
         description="Preferred phone number",
@@ -6628,7 +6653,7 @@ def taxpayer_phone_number_page_6(context):
 def paid_preparer_name_page_6(context):
     val = fact(
         context,
-        "ca.form540nr.paid_preparer.name",
+        "paid_preparer_name",
         type="text",
         label="Print paid preparer’s name",
         description="Print paid preparer’s name",
@@ -6673,7 +6698,7 @@ def paid_preparer_firm_name_page_6(context):
 def paid_preparer_ptin_page_6(context):
     val = fact(
         context,
-        "ca.form540nr.paid_preparer.ptin",
+        "paid_preparer_ptin",
         type="text",
         label="PTIN",
         description="PTIN",
@@ -6718,7 +6743,7 @@ def paid_preparer_firm_fein_page_6(context):
 def third_party_designee_authorization_yes(context):
     selected = choice(
         context,
-        "ca.form540nr.third_party_designee_authorization",
+        "third_party_designee_authorization",
         label="Third Party Designee Authorization",
         options={
             "no": "No",
@@ -6738,7 +6763,7 @@ def third_party_designee_authorization_yes(context):
 def third_party_designee_authorization_no(context):
     selected = choice(
         context,
-        "ca.form540nr.third_party_designee_authorization",
+        "third_party_designee_authorization",
         label="Third Party Designee Authorization",
         options={
             "no": "No",
@@ -6758,7 +6783,7 @@ def third_party_designee_authorization_no(context):
 def third_party_designee_name(context):
     val = fact(
         context,
-        "ca.form540nr.third_party_designee.name",
+        "third_party_designee.name",
         type="text",
         label="Print Third Party Designee’s Name",
         description="Print Third Party Designee’s Name",
@@ -6773,7 +6798,7 @@ def third_party_designee_name(context):
 def third_party_designee_phone_number(context):
     val = fact(
         context,
-        "ca.form540nr.third_party_designee.phone_number",
+        "third_party_designee.phone_number",
         type="text",
         label="Telephone Number",
         description="Telephone Number",

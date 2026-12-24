@@ -89,7 +89,7 @@ def taxpayer_names_as_shown_on_return(context):
             )
             spouse_mi = fact(
                 context,
-                "ca.form540nr.spouse.middle_initial",
+                "spouse.middle_initial",
                 type="text",
                 label="Spouse's/RDP's middle initial",
             )
@@ -101,7 +101,7 @@ def taxpayer_names_as_shown_on_return(context):
             )
             spouse_suffix = fact(
                 context,
-                "ca.form540nr.spouse.suffix",
+                "spouse.suffix",
                 type="text",
                 label="Spouse's/RDP's name suffix",
             )
@@ -144,19 +144,19 @@ def taxpayer_names_as_shown_on_return(context):
         if status_2ez == "married_filing_jointly":
             spouse_first = fact(
                 context,
-                "first_name.spouse",
+                "spouse_first_name",
                 type="text",
                 label="Spouse's/RDP's first name",
             )
             spouse_mi = fact(
                 context,
-                "middle_initial.spouse",
+                "spouse.middle_initial",
                 type="text",
                 label="Spouse's/RDP's middle initial",
             )
             spouse_last = fact(
                 context,
-                "last_name.spouse",
+                "spouse_last_name",
                 type="text",
                 label="Spouse's/RDP's last name",
             )

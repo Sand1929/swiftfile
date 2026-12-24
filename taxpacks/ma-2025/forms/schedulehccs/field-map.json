@@ -1,0 +1,225 @@
+{
+  "form_id": "ma.schedulehccs",
+  "document_id": "ma.source_documents.2025_schedule_hc_cs",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name.first",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name.middle_initial",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name.last",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_5",
+          "line_id": "3",
+          "label": "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_third_health_insurance_company_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART A. YOUR HEALTH INSURANCE",
+            "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_6",
+          "line_id": "3",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_third_health_insurance_subscriber_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART A. YOUR HEALTH INSURANCE",
+            "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)",
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_7",
+          "line_id": "4",
+          "label": "4. NAME OF FOURTH INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_fourth_health_insurance_company_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART A. YOUR HEALTH INSURANCE",
+            "4. NAME OF FOURTH INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_8",
+          "line_id": "4",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_fourth_health_insurance_subscriber_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART A. YOUR HEALTH INSURANCE",
+            "4. NAME OF FOURTH INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY (from box 1 of Form MA 1099-HC)",
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_9",
+          "line_id": "3",
+          "label": "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_third_health_insurance_company_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART B. SPOUSE’S HEALTH INSURANCE (you must complete even if covered under same insurance plan)",
+            "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_10",
+          "line_id": "3",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_third_health_insurance_subscriber_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART B. SPOUSE’S HEALTH INSURANCE (you must complete even if covered under same insurance plan)",
+            "3. NAME OF THIRD INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)",
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_11",
+          "line_id": "4",
+          "label": "4. NAME OF FOURTH INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_fourth_health_insurance_company_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "4. NAME OF FOURTH INSURANCE COMPANY OR ADMINISTRATOR IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc_cs.page_1.field_12",
+          "line_id": "4",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_fourth_health_insurance_subscriber_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

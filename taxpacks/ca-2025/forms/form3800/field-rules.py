@@ -20,13 +20,13 @@ def child_name_as_shown_on_return(context):
             context, "taxpayer_first_name", type="text", label="Your first name"
         )
         middle_initial = fact(
-            context, "ca.form540nr.taxpayer.middle_initial", type="text", label="Initial"
+            context, "taxpayer.middle_initial", type="text", label="Initial"
         )
         last_name = fact(
             context, "taxpayer_last_name", type="text", label="Last name"
         )
         suffix = fact(
-            context, "ca.form540nr.taxpayer.suffix", type="text", label="Suffix"
+            context, "taxpayer.suffix", type="text", label="Suffix"
         )
     else:
         if form540_name is not None and form540_name != "":

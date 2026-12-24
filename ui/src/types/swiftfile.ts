@@ -81,7 +81,7 @@ export interface W2 {
   box2_federal_income_tax_withheld: number;
   box3_social_security_wages: number;
   box4_social_security_tax_withheld: number;
-  box5_medicare_wages: number;
+  box5_medicare_wages: number | null;
   box6_medicare_tax_withheld: number;
   box10_dependent_care_benefits: number;
   box12_codes: string[];

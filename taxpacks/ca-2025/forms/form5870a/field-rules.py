@@ -1,11 +1,11 @@
 @field_rule(target="ca.source_documents.2025_5870a.page_1.field_1", type="text", mode="user_entry")
 def taxpayer_name(context):
-    name = fact(context, "ca.form5870a.taxpayer_name", type="text", label="Name(s) as shown on your tax return")
+    name = fact(context, "taxpayer_name", type="text", label="Name(s) as shown on your tax return")
     return value(name, evidence=[embedded("Name(s) as shown on your tax return")])
 
 @field_rule(target="ca.source_documents.2025_5870a.page_1.field_2", type="text", mode="user_entry")
 def taxpayer_tin(context):
-    tin = fact(context, "ca.form5870a.taxpayer_tin", type="text", label="SSN or ITIN")
+    tin = fact(context, "taxpayer_tin", type="text", label="SSN or ITIN")
     return value(tin, evidence=[embedded("SSN or ITIN")])
 
 @field_rule(target="ca.source_documents.2025_5870a.page_1.field_3", type="text", mode="user_entry")

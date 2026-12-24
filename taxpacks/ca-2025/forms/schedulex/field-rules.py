@@ -8,9 +8,9 @@ def amended_return_taxpayer_name(context):
     if nr_name is not None or nr_agi is not None or nr_exempt is not None:
         primary = nr_name if nr_name is not None else ""
         sp_first = fact(context, "spouse_first_name", type="text", label="Spouse's/RDP's first name")
-        sp_mi = fact(context, "ca.form540nr.spouse.middle_initial", type="text", label="Spouse's/RDP's middle initial")
+        sp_mi = fact(context, "spouse.middle_initial", type="text", label="Spouse's/RDP's middle initial")
         sp_last = fact(context, "spouse_last_name", type="text", label="Spouse's/RDP's last name")
-        sp_suffix = fact(context, "ca.form540nr.spouse.suffix", type="text", label="Spouse's/RDP's suffix")
+        sp_suffix = fact(context, "spouse.suffix", type="text", label="Spouse's/RDP's suffix")
         spouse_name = ""
         for part in (sp_first, sp_mi, sp_last, sp_suffix):
             if part is not None and part != "":
@@ -31,9 +31,9 @@ def amended_return_taxpayer_name(context):
     ez_ssn = semantic_value(context, "side_2_taxpayer_ssn_or_itin", type="text")
     if ez_name is not None or ez_income is not None or ez_ssn is not None:
         primary = ez_name if ez_name is not None else ""
-        sp_first = fact(context, "first_name.spouse", type="text", label="Spouse's/RDP's first name")
-        sp_mi = fact(context, "middle_initial.spouse", type="text", label="Spouse's/RDP's middle initial")
-        sp_last = fact(context, "last_name.spouse", type="text", label="Spouse's/RDP's last name")
+        sp_first = fact(context, "spouse_first_name", type="text", label="Spouse's/RDP's first name")
+        sp_mi = fact(context, "spouse.middle_initial", type="text", label="Spouse's/RDP's middle initial")
+        sp_last = fact(context, "spouse_last_name", type="text", label="Spouse's/RDP's last name")
         sp_suffix = fact(context, "name_suffix.spouse", type="text", label="Spouse's/RDP's suffix")
         spouse_name = ""
         for part in (sp_first, sp_mi, sp_last, sp_suffix):

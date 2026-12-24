@@ -29,9 +29,9 @@ def ftb3804cr_taxpayer_name(context):
         fs = choice(context, "filing_status", label="Filing status", options={"single": "Single", "married_filing_jointly": "Married/RDP filing jointly", "married_filing_separately": "Married/RDP filing separately", "head_of_household": "Head of household", "qualifying_surviving_spouse": "Qualifying surviving spouse/RDP"})
         if fs == "married_filing_jointly":
             sf = fact(context, "spouse_first_name", type="text", label="Spouse's/RDP's first name")
-            sm = fact(context, "ca.form540nr.spouse.middle_initial", type="text", label="Spouse's/RDP's middle initial")
+            sm = fact(context, "spouse.middle_initial", type="text", label="Spouse's/RDP's middle initial")
             sl = fact(context, "spouse_last_name", type="text", label="Spouse's/RDP's last name")
-            sx = fact(context, "ca.form540nr.spouse.suffix", type="text", label="Spouse's/RDP's suffix")
+            sx = fact(context, "spouse.suffix", type="text", label="Spouse's/RDP's suffix")
             sp_name = ""
             if sf is not None and sf != "":
                 sp_name = sf

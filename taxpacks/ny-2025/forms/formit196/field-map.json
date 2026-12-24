@@ -1,0 +1,1156 @@
+{
+  "form_id": "ny.formit196",
+  "document_id": "ny.source_documents.it196_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on your Form IT-201 or IT-203",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on your Form IT-201 or IT-203"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_3",
+          "line_id": "1",
+          "label": "Medical and dental expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "medical_and_dental_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Medical and dental expenses",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_4",
+          "line_id": "2",
+          "label": "Enter amount from Form IT-201 or IT-203, line 19",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter amount from Form IT-201 or IT-203, line 19",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_5",
+          "line_id": "3",
+          "label": "Multiply line 2 by 10% (0.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_expense_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Multiply line 2 by 10% (0.10)",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_6",
+          "line_id": "4",
+          "label": "Subtract line 3 from line 1 (if line 3 is more than line 1, leave blank)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_medical_and_dental_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Subtract line 3 from line 1 (if line 3 is more than line 1, leave blank)",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_7",
+          "line_id": "5a",
+          "label": "Income taxes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "state_and_local_tax_deduction_type",
+          "binding": "choice_option",
+          "group_id": "state_and_local_tax_type",
+          "option": "income_taxes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 State and local (Mark an X in only one box)",
+            "a",
+            "Income taxes - or - b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_8",
+          "line_id": "5b",
+          "label": "General sales tax",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "state_and_local_tax_deduction_type",
+          "binding": "choice_option",
+          "group_id": "state_and_local_tax_type",
+          "option": "general_sales_tax",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 State and local (Mark an X in only one box)",
+            "General sales tax ..."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_9",
+          "line_id": "5",
+          "label": "State and local (Income taxes or General sales tax)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_income_or_sales_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 State and local (Mark an X in only one box)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_10",
+          "line_id": "6",
+          "label": "State and local real estate taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_real_estate_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 State and local real estate taxes",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_11",
+          "line_id": "7",
+          "label": "State and local personal property taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_personal_property_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 State and local personal property taxes ...........................",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_12",
+          "line_id": "8",
+          "label": "Other taxes. List type and amount",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_taxes_type_and_amount_description.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1",
+          "format": "default",
+          "evidence": [
+            "8 Other taxes. List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_13",
+          "line_id": "8",
+          "label": "Other taxes. List type and amount (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_taxes_type_and_amount_description.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_2",
+          "format": "default",
+          "evidence": [
+            "8 Other taxes. List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_14",
+          "line_id": "8",
+          "label": "Other taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Other taxes. List type and amount",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_15",
+          "line_id": "9",
+          "label": "Add lines 5 through 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxes_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Add lines 5 through 8 ..................................................................................................................",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_16",
+          "line_id": "10",
+          "label": "Home mortgage interest and points reported to you on federal Form 1098",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_and_points_reported_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Home mortgage interest and points reported to you on",
+            "federal Form 1098 ......................................................... 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_17",
+          "line_id": "11",
+          "label": "Home mortgage interest not reported on Form 1098 - seller name, identifying number, and address (line 1)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_seller_info.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1",
+          "format": "default",
+          "evidence": [
+            "11 Home mortgage interest not reported to you on federal",
+            "Form 1098. If paid to the person from whom you",
+            "bought the home, show that person’s name, identifying",
+            "number, and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_18",
+          "line_id": "11",
+          "label": "Home mortgage interest not reported on Form 1098 - seller name, identifying number, and address (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_seller_info.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_2",
+          "format": "default",
+          "evidence": [
+            "11 Home mortgage interest not reported to you on federal",
+            "Form 1098. If paid to the person from whom you",
+            "bought the home, show that person’s name, identifying",
+            "number, and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_19",
+          "line_id": "11",
+          "label": "Home mortgage interest not reported to you on federal Form 1098",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_not_reported_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Home mortgage interest not reported to you on federal",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_20",
+          "line_id": "12",
+          "label": "Points not reported to you on federal Form 1098",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "points_not_reported_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Points not reported to you on federal Form 1098 ............. 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_21",
+          "line_id": "14",
+          "label": "Investment interest",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_interest",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Investment interest ........................................................... 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_22",
+          "line_id": "15",
+          "label": "Add lines 10 through 14",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_interest_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Add lines 10 through 14 .............................................................................................................. 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_23",
+          "line_id": "16",
+          "label": "Gifts by cash or check",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gifts_to_charity_cash_or_check",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Gifts by cash or check ...................................................... 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_24",
+          "line_id": "16a",
+          "label": "Qualified contributions included in line 16",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_charitable_contributions_in_line_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16a Qualified contributions",
+            "included in line 16..... 16a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_25",
+          "line_id": "16b",
+          "label": "Contributions to New York Charitable Gifts Trust Fund included in line 16a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "charitable_gifts_trust_fund_contributions_in_line_16a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16b Contributions to New",
+            "York Charitable Gifts",
+            "Trust Fund included",
+            "in line 16a ................ 16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_26",
+          "line_id": "17",
+          "label": "Other than by cash or check",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gifts_to_charity_noncash",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Other than by cash or check ............................................. 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_27",
+          "line_id": "18",
+          "label": "Carryover from prior year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "charitable_contributions_prior_year_carryover",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Carryover from prior year .................................................. 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_1.field_28",
+          "line_id": "19",
+          "label": "Add lines 16, 17, and 18",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_charitable_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Add lines 16, 17, and 18 ............................................................................................................. 19"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_2",
+          "line_id": "20",
+          "label": "Casualty or theft loss(es) other than federal qualified disaster losses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "casualty_or_theft_losses_other_than_federal_qualified_disaster_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Casualty or theft loss(es) other than federal qualified disaster losses (see instructions)",
+            "20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_3",
+          "line_id": "21",
+          "label": "Unreimbursed employee expenses – job travel, union dues, etc.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unreimbursed_employee_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Unreimbursed employee expenses – job travel,",
+            "union dues, etc.",
+            "21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_4",
+          "line_id": "22",
+          "label": "Job related education expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "job_related_education_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Job related education expenses",
+            "22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_5",
+          "line_id": "23",
+          "label": "Tax preparation fees",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_preparation_fees",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Tax preparation fees",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_6",
+          "line_id": "24",
+          "label": "Other expenses – investment, safe deposit box, etc. List type and amount",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_type_and_amount_description.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1",
+          "format": "default",
+          "evidence": [
+            "24 Other expenses – investment, safe deposit box, etc.",
+            "List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_7",
+          "line_id": "24",
+          "label": "Other expenses – investment, safe deposit box, etc. List type and amount (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses_type_and_amount_description.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_2",
+          "format": "default",
+          "evidence": [
+            "24 Other expenses – investment, safe deposit box, etc.",
+            "List type and amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_8",
+          "line_id": "24",
+          "label": "Other expenses – investment, safe deposit box, etc.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Other expenses – investment, safe deposit box, etc.",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_9",
+          "line_id": "25",
+          "label": "Add lines 21 through 24",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_job_expenses_and_certain_miscellaneous_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "25 Add lines 21 through 24",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_10",
+          "line_id": "26",
+          "label": "Enter amount from Form IT-201 or IT-203, line 19",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_adjusted_gross_income_miscellaneous_deductions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "26 Enter amount from Form IT-201 or IT-203, line 19",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_11",
+          "line_id": "27",
+          "label": "Multiply line 26 by 2% (0.02)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "miscellaneous_deductions_limitation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "27 Multiply line 26 by 2% (0.02)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_12",
+          "line_id": "28",
+          "label": "Subtract line 27 from line 25 (if line 27 is more than line 25, leave blank)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_job_expenses_and_miscellaneous_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "28 Subtract line 27 from line 25 (if line 27 is more than line 25, leave blank)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_13",
+          "line_id": "29",
+          "label": "Gambling losses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gambling_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "29 Gambling losses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_14",
+          "line_id": "30",
+          "label": "Casualty and theft losses of income-producing property (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "casualty_and_theft_losses_income_producing_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "30 Casualty and theft losses of income-producing property",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_15",
+          "line_id": "31",
+          "label": "Federal estate tax on income in respect of a decedent (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_estate_tax_income_in_respect_of_decedent",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "31 Federal estate tax on income in respect of a decedent",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_16",
+          "line_id": "32",
+          "label": "Deduction for amortizable bond premiums (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amortizable_bond_premiums_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "32 Deduction for amortizable bond premiums (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_17",
+          "line_id": "33",
+          "label": "An ordinary loss attributable to a contingent payment debt instrument or an inflation-indexed debt instrument",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ordinary_loss_contingent_payment_or_inflation_indexed_debt_instrument",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "33 An ordinary loss attributable to a contingent payment",
+            "debt instrument or an inflation-indexed debt instrument 33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_18",
+          "line_id": "34",
+          "label": "Deduction for repayment of amounts under a claim of right if over $3000 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "repayment_under_claim_of_right_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "34 Deduction for repayment of amounts under a claim of",
+            "right if over $3000 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_19",
+          "line_id": "35",
+          "label": "Certain unrecovered investments in a pension (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unrecovered_investments_in_pension",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "35 Certain unrecovered investments in a pension (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_20",
+          "line_id": "36",
+          "label": "Impairment-related work expenses of a disabled person (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "impairment_related_work_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "36 Impairment-related work expenses of a disabled person",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_21",
+          "line_id": "37",
+          "label": "Federal qualified disaster loss (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_qualified_disaster_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "37 Federal qualified disaster loss (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_22",
+          "line_id": "38",
+          "label": "Other itemized deductions from partnerships (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_itemized_deductions_from_partnerships",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "38 Other itemized deductions from partnerships (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_23",
+          "line_id": "39",
+          "label": "Add lines 29 through 38",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "39 Add lines 29 through 38"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_24",
+          "line_id": null,
+          "label": "Is Form IT-201 or IT-203, line 19, over $204,400? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal_agi_over_itemized_deduction_limit",
+          "binding": "choice_option",
+          "group_id": "federal_agi_over_itemized_deduction_limit",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Is Form IT-201 or IT-203, line 19, over $204,400? (Mark an X in the appropriate box)",
+            "If No, your deduction is not limited. Add the amounts in the far right column for"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_25",
+          "line_id": null,
+          "label": "Is Form IT-201 or IT-203, line 19, over $204,400? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "federal_agi_over_itemized_deduction_limit",
+          "binding": "choice_option",
+          "group_id": "federal_agi_over_itemized_deduction_limit",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Is Form IT-201 or IT-203, line 19, over $204,400? (Mark an X in the appropriate box)",
+            "If Yes, your deduction may be limited. See the Line 40, Total itemized deductions worksheet, in the instructions to compute the"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_2.field_26",
+          "line_id": "40",
+          "label": "Total itemized deductions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total itemized deductions",
+            "40"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_1",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_2",
+          "line_id": "41",
+          "label": "State, local, and foreign income taxes (or general sales tax, if applicable), and other subtraction adjustments (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtraction_adjustments_to_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "41 State, local, and foreign income taxes (or general sales tax, if applicable), and other",
+            "subtraction adjustments (see instructions) ................................................................................. 41"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_3",
+          "line_id": "42",
+          "label": "Subtract line 41 from line 40 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deductions_less_subtraction_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "42 Subtract line 41 from line 40 (see instructions) .............................................................................. 42"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_4",
+          "line_id": "43",
+          "label": "College tuition itemized deduction (Form IT-203 filers only, IT-201 filers leave blank and skip to line 44) (Form IT-203-B, line 2; see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "college_tuition_itemized_deduction",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "43 College tuition itemized deduction (Form IT-203 filers only, IT-201 filers leave blank and skip to line 44)",
+            "(Form IT-203-B, line 2; see instructions) ........................................................................................ 43"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_5",
+          "line_id": "44",
+          "label": "Addition adjustments (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_adjustments_to_itemized_deductions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "44 Addition adjustments (see instructions) ......................................................................................... 44"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_6",
+          "line_id": "45",
+          "label": "Add lines 42, 43, and 44",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deductions_subtotal_after_additions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "45 Add lines 42, 43, and 44 ............................................................................................................. 45"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_7",
+          "line_id": "46",
+          "label": "Itemized deduction adjustment (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deduction_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "46 Itemized deduction adjustment (see instructions) .......................................................................... 46"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_8",
+          "line_id": "47",
+          "label": "Itemized deduction after adjustment (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deductions_after_adjustment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "47 Itemized deduction after adjustment (see instructions) ................................................................. 47"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_9",
+          "line_id": "48",
+          "label": "College tuition itemized deduction (Form IT-201 filers only, IT-203 filers leave blank and skip to line 49) (See Form IT-272, Claim for College Tuition Credit or Itemized Deduction) (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_qualified_college_tuition_expenses",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "48 College tuition itemized deduction (Form IT-201 filers only, IT-203 filers leave blank and skip to",
+            "line 49) (See Form IT-272, Claim for College Tuition Credit or Itemized Deduction) (see instructions) .... 48"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it196_2025_fill_in.page_3.field_10",
+          "line_id": "49",
+          "label": "New York State itemized deduction (add lines 47 and 48; enter on Form IT-201, line 34 or Form IT-203, line 33) (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "new_york_state_itemized_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "49 New York State itemized deduction (add lines 47 and 48; enter on Form IT-201, line 34 or",
+            "Form IT-203, line 33) (see instructions) .......................................................................................... 49"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

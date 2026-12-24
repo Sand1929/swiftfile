@@ -1,0 +1,861 @@
+{
+  "form_id": "va.schedulehci",
+  "document_id": "va.source_documents.2025_schedule_hci",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_1",
+          "line_id": null,
+          "label": "Your Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_2",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer.name_as_shown_on_return",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_3",
+          "line_id": null,
+          "label": "Department of Medical Assistance Services (DMAS) and the Department of Social Services (VDSS), to determine eligibility for medical assistance services.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "share_info_dmas_vdss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Department of Medical Assistance Services (DMAS) and the Department of Social Services (VDSS), to determine",
+            "eligibility for medical assistance services."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_4",
+          "line_id": null,
+          "label": "Virginia Health Benefit Exchange (VHBE) to determine eligibility for health coverage through Virginia’s Insurance Marketplace.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "share_info_vhbe",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Virginia Health Benefit Exchange (VHBE) to determine eligibility for health coverage through Virginia’s Insurance",
+            "Marketplace."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_5",
+          "line_id": null,
+          "label": "Email",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "preferred_contact_method",
+          "binding": "choice_option",
+          "group_id": "preferred_contact_method",
+          "option": "email",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Indicate your preferred method of contact by filling in the appropriate oval below and providing your information.",
+            "Email"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_6",
+          "line_id": null,
+          "label": "Email address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Email",
+            "Email address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_7",
+          "line_id": null,
+          "label": "Spouse’s Email",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "preferred_contact_method",
+          "binding": "choice_option",
+          "group_id": "preferred_contact_method",
+          "option": "spouse_email",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Indicate your preferred method of contact by filling in the appropriate oval below and providing your information.",
+            "Spouse’s Email"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse’s Email Email address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse.email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse’s Email",
+            "Email address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_9",
+          "line_id": null,
+          "label": "Phone",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "preferred_contact_method",
+          "binding": "choice_option",
+          "group_id": "preferred_contact_method",
+          "option": "phone",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Indicate your preferred method of contact by filling in the appropriate oval below and providing your information.",
+            "Phone"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_10",
+          "line_id": null,
+          "label": "Daytime number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.daytime_phone",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Phone",
+            "Daytime number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_11",
+          "line_id": null,
+          "label": "Mail",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "preferred_contact_method",
+          "binding": "choice_option",
+          "group_id": "preferred_contact_method",
+          "option": "mail",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mail",
+            "Provide address below if different from the information you provided on page one of your Virginia income tax return."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_12",
+          "line_id": null,
+          "label": "Number and Street",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hci_contact_address.street",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mail",
+            "Provide address below if different from the information you provided on page one of your Virginia income tax return.",
+            "Number and Street"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_13",
+          "line_id": null,
+          "label": "City, Town, or Post Office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hci_contact_address.city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Provide address below if different from the information you provided on page one of your Virginia income tax return.",
+            "City, Town, or Post Office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_14",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hci_contact_address.state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_15",
+          "line_id": null,
+          "label": "ZIP Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "hci_contact_address.zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Provide address below if different from the information you provided on page one of your Virginia income tax return.",
+            "ZIP Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_16",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_1.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "First Name",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_17",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_1.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "Last Name",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_18",
+          "line_id": "1",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_1.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Dependents",
+            "Birth Date",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_19",
+          "line_id": "2",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_2.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "First Name",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_20",
+          "line_id": "2",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_2.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "Last Name",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_21",
+          "line_id": "2",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_2.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Dependents",
+            "Birth Date",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_22",
+          "line_id": "3",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_3.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "First Name",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_23",
+          "line_id": "3",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_3.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "Last Name",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_24",
+          "line_id": "3",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_3.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Dependents",
+            "Birth Date",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_25",
+          "line_id": "4",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_4.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "First Name",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_26",
+          "line_id": "4",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_4.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "Dependents",
+            "Last Name",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_27",
+          "line_id": "4",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_4.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Dependents",
+            "Birth Date",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_28",
+          "line_id": "5",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_5.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "First Name",
+            "5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_29",
+          "line_id": "5",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_5.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "Last Name",
+            "5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_30",
+          "line_id": "5",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_5.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Birth Date",
+            "5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_31",
+          "line_id": "6",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_6.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "First Name",
+            "6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_32",
+          "line_id": "6",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_6.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "Last Name",
+            "6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_33",
+          "line_id": "6",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_6.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Birth Date",
+            "6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_34",
+          "line_id": "7",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_7.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "First Name",
+            "7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_35",
+          "line_id": "7",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_7.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "Last Name",
+            "7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_36",
+          "line_id": "7",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_7.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Birth Date",
+            "7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_37",
+          "line_id": "8",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_8.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "8.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_38",
+          "line_id": "8",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_8.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "8.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_39",
+          "line_id": "8",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_8.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "8.",
+            "Birth Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_40",
+          "line_id": "9",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_9.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "9.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_41",
+          "line_id": "9",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_9.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "9.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_42",
+          "line_id": "9",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_9.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "9.",
+            "Birth Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_43",
+          "line_id": "10",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_10.first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "10.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_44",
+          "line_id": "10",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_10.last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "10.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_hci.page_1.field_45",
+          "line_id": "10",
+          "label": "Birth Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_10.date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "10.",
+            "Birth Date"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_hci.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_hci.page_1.field_12\",\"line_id\":null,\"label\":\"Number and Street\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.street_address\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Number and Street\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): Schedule HCI's 'Number and Street' box sits under the 'Mail' contact option. The form says 'Provide address below if different from the information you provided on page one of your Virginia income tax return.' So the field holds an alternate contact mailing address, not the taxpayer's return address. The rule handles this correctly: it asks for the contact method, then whether the address differs, then the fact 'hci_contact_address.street'. The field map instead labels the field with the shared semantic_id 'taxpayer.street_address', which is wrong and is what causes the mismatch the lead reports. The fix belongs in the field map, which should use the contact-address semantic the rule already asks for. The rule itself does not need to change."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_hci.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_hci.page_1.field_13\",\"line_id\":null,\"label\":\"City, Town, or Post Office\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.city\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"City, Town, or Post Office\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): The page prints the City, Town, or Post Office box (field_13) under the Mail option: 'Provide address below if different from the information you provided on page one of your Virginia income tax return.' It is a separate contact address used only when Mail is chosen and the address differs from the return. So it is not the return's taxpayer.city. The rule handles this correctly by gating on Mail and on the address differing, then asking for hci_contact_address.city. The mismatch the lead flagged is real, but the field map is what is wrong: its semantic_id taxpayer.city should be the rule's contact-address ID."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_hci.page_1.field_14",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_hci.page_1.field_14\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.state\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): There is a real mismatch between the field map and the rule, but the field map is what's wrong. Field_14 is the 'State' box at y=420, in the address block under the 'Mail' oval. That oval reads: 'Provide address below if different from the information you provided on page one of your Virginia income tax return.' So this box holds the state of a separate contact mailing address, filled only when that address differs from the return. It is not the taxpayer's return state. The rule correctly gates on the Mail choice and on whether the address differs, then asks for 'hci_contact_address.state'. The field map should declare that same semantic_id instead of 'taxpayer.state'. The rule needs no change."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_hci.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_hci.page_1.field_15\",\"line_id\":null,\"label\":\"ZIP Code\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer.zip_code\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"ZIP Code\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_input): The lead is real, but the fix belongs in the field map, not the rule. Schedule HCI prints the Mail address block (Number and Street; City, Town, or Post Office; State; ZIP Code) under 'Mail: Provide address below if different from the information you provided on page one of your Virginia income tax return.' Field_15 is therefore the ZIP Code of a separate contact address that is filled only when it differs from the return address. It is not the taxpayer's return ZIP. The rule correctly asks for that contact ZIP (fact 'hci_contact_address.zip_code'), and only when Mail is selected and the address differs. The field map wrongly gives this field the semantic_id 'taxpayer.zip_code', which is what produces the mismatch. The field map's semantic_id should be changed to match the value the rule actually collects."
+    }
+  ]
+}

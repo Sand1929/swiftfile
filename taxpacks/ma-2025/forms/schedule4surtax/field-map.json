@@ -1,0 +1,174 @@
+{
+  "form_id": "ma.schedule4surtax",
+  "document_id": "ma.source_documents.2025_schedule_4_surtax",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_1",
+          "line_id": null,
+          "label": "NAME OF TAXPAYER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "NAME OF TAXPAYER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_2",
+          "line_id": null,
+          "label": "SOCIAL SECURITY/EMPLOYER IDENTIFICATION NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_identification_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY/EMPLOYER IDENTIFICATION NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the amount from Form 1, line 19; Form 1-NR/PY, line 23; Form 2, line 21; Form M-990T-62, line 21; or Form 3M, line 1. Not less than zero.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "return.total_5_percent_income_after_exemptions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1",
+            "Enter the amount from Form 1, line 19; Form 1-NR/PY, line 23; Form 2, line 21; Form M-990T-62, line 21;",
+            "or Form 3M, line 1. Not less than zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_4",
+          "line_id": "2",
+          "label": "Enter the amount from Form 1, Schedule B line 37; Form 1-NR/PY, Schedule B line 37; Form 2, line 29; Form M-990T-62, line 25; or Form 3M, Schedule B, line 27. Not less than zero",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_interest_dividends_and_capital_gains_after_exemptions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2",
+            "Enter the amount from Form 1, Schedule B line 37; Form 1-NR/PY, Schedule B line 37; Form 2, line 29;",
+            "Form M-990T-62, line 25; or Form 3M, Schedule B, line 27. Not less than zero"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_5",
+          "line_id": "3",
+          "label": "Enter the amount from Form 1, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 1-NR/PY, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 2, line 37; or Form 3M, Schedule D, line 16; Not less than zero.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "taxable_long_term_capital_gains_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "Enter the amount from Form 1, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h;",
+            "Form 1-NR/PY, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 2, line 37;",
+            "or Form 3M, Schedule D, line 16; Not less than zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_6",
+          "line_id": "4",
+          "label": "Combine lines 1 through 3. Note: If less than $1,083,150, the 4% Surtax does not apply. Do not submit this schedule",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combined_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4",
+            "Combine lines 1 through 3. Note: If less than $1,083,150, the 4% Surtax does not apply. Do not submit this schedule"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_7",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_subject_to_surtax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Subtract line 5 from line 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_8",
+          "line_id": "7",
+          "label": "Multiply line 6 by .04 (4%) and enter this amount on Form 1, line 28b; Form 1-NR/PY, line 32b; Form 2, line 41b; Form M-990T-62, line 29b; or Form 3M, line 9b.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "surtax_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7",
+            "Multiply line 6 by .04 (4%) and enter this amount on Form 1, line 28b; Form 1-NR/PY, line 32b;",
+            "Form 2, line 41b; Form M-990T-62, line 29b; or Form 3M, line 9b."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_4_surtax.page_1.field_3\",\"line_id\":\"1\",\"label\":\"Enter the amount from Form 1, line 19; Form 1-NR/PY, line 23; Form 2, line 21; Form M-990T-62, line 21; or Form 3M, line 1. Not less than zero.\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"taxable_income_part_b\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"Enter the amount from Form 1, line 19; Form 1-NR/PY, line 23; Form 2, line 21; Form M-990T-62, line 21;\",\"or Form 3M, line 1. Not less than zero.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 4 line 1 tells the filer to enter the amount from Form 1, line 19. Form 1 is part of the package. Form 1, page 2, prints line 19 as '5.0% INCOME AFTER EXEMPTIONS. Subtract line 18 from line 17.' The Form 1 package publishes that value as return.total_5_percent_income_after_exemptions. The field is instead mapped to 'taxable_income_part_b', which no package form publishes, so the rule falls back to asking the taxpayer. The copy should read Form 1's published line 19 value. The other sources listed (Form 1-NR/PY, Form 2, M-990T-62, Form 3M) are not in this package."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_4_surtax.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_4_surtax.page_1.field_5\",\"line_id\":\"3\",\"label\":\"Enter the amount from Form 1, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 1-NR/PY, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 2, line 37; or Form 3M, Schedule D, line 16; Not less than zero.\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"taxable_income_part_c\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3\",\"Enter the amount from Form 1, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h;\",\"Form 1-NR/PY, Schedule D, line 21 or Schedule D-IS, sum of part 3, column 1, lines 26 a-h; Form 2, line 37;\",\"or Form 3M, Schedule D, line 16; Not less than zero.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule 4 line 3 says to enter the amount from Form 1, Schedule D, line 21 (or the Schedule D-IS equivalent). On the MA Schedule D PDF, line 21 is 'Taxable long-term capital gains. Subtract line 20 from line 19. Not less than 0.' The Schedule D field map binds that line (field_42) as a calculated output with semantic_id 'taxable_long_term_capital_gains_amount'. The Schedule 4 copy field instead uses 'taxable_income_part_c', which no package form publishes, so the rule falls back to asking the taxpayer. The copy should use Schedule D line 21's semantic_id."
+    }
+  ]
+}

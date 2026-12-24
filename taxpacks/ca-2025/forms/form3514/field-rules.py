@@ -407,7 +407,7 @@ def eitc_investment_income(context):
         )
         raw_fed_7a = fact(
             context,
-            "capital_gain_or_loss_federal_amount",
+            "capital_gain_or_loss_federal",
             type="money",
             label="Capital gain or (loss) (federal Form 1040 or 1040-SR, line 7a)",
             description="Amount from federal Form 1040 or 1040-SR, line 7a.",
@@ -3779,21 +3779,21 @@ def business_income_or_loss(context):
     if return_form == "form_540nr":
         raw_line_1 = fact(
             context,
-            "business_income_or_loss_federal_amount",
+            "business_income_or_loss_federal",
             type="money",
             label="Business income or (loss) (federal Schedule 1 (Form 1040), line 3)",
             description="Business income or (loss) from federal Schedule 1 (Form 1040), line 3.",
         )
         raw_line_2 = fact(
             context,
-            "farm_income_or_loss_federal_amount",
+            "farm_income_or_loss_federal",
             type="money",
             label="Farm income or (loss) (federal Schedule 1 (Form 1040), line 6)",
             description="Farm income or (loss) from federal Schedule 1 (Form 1040), line 6.",
         )
         raw_line_4 = fact(
             context,
-            "deductible_part_of_self_employment_tax_federal_amount",
+            "deductible_part_of_self_employment_tax_federal",
             type="money",
             label="Deductible part of self-employment tax (federal Schedule 1 (Form 1040), line 15)",
             description="Deductible part of self-employment tax from federal Schedule 1 (Form 1040), line 15.",

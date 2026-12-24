@@ -24,9 +24,9 @@ def parent_names_as_shown_on_return(context):
         primary_name = name_540nr
         if primary_name is None or primary_name == "":
             first = fact(context, "taxpayer_first_name", type="text", label="Your first name")
-            middle = fact(context, "ca.form540nr.taxpayer.middle_initial", type="text", label="Your middle initial")
+            middle = fact(context, "taxpayer.middle_initial", type="text", label="Your middle initial")
             last = fact(context, "taxpayer_last_name", type="text", label="Your last name")
-            suffix = fact(context, "ca.form540nr.taxpayer.suffix", type="text", label="Your name suffix")
+            suffix = fact(context, "taxpayer.suffix", type="text", label="Your name suffix")
             primary_name = ""
             for part in (first, middle, last, suffix):
                 if part is not None and part != "":
@@ -56,7 +56,7 @@ def parent_names_as_shown_on_return(context):
             )
             spouse_middle = fact(
                 context,
-                "ca.form540nr.spouse.middle_initial",
+                "spouse.middle_initial",
                 type="text",
                 label="Spouse's/RDP's middle initial",
             )
@@ -68,7 +68,7 @@ def parent_names_as_shown_on_return(context):
             )
             spouse_suffix = fact(
                 context,
-                "ca.form540nr.spouse.suffix",
+                "spouse.suffix",
                 type="text",
                 label="Spouse's/RDP's name suffix",
             )

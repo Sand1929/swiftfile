@@ -1,0 +1,958 @@
+{
+  "form_id": "ny.formit241",
+  "document_id": "ny.source_documents.it241_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Fiscal-year filers enter tax period: beginning",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_beginning_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Fiscal-year filers enter tax period:",
+            "beginning"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Fiscal-year filers enter tax period: and ending",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_ending_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Fiscal-year filers enter tax period:",
+            "and ending"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_id",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Part 1 column A Purchase date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_purchase_date.bioheating_purchase_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Purchase date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Part 1 column B Gallons of bioheating fuel eligible for credit",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_gallons.bioheating_purchase_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_1",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Gallons of bioheating fuel",
+            "eligible for credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Part 1 column C Percentage of biodiesel per gallon of bioheating fuel (enter as a decimal; at least .06, not to exceed .20)",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_biodiesel_percentage.bioheating_purchase_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_1",
+          "format": "percent_int",
+          "evidence": [
+            "C",
+            "Percentage of biodiesel per gallon of bioheating fuel",
+            "(enter as a decimal; at least .06, not to exceed .20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Part 1 column D Multiply column B by column C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "clean_heating_fuel_credit_amount_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_1",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Multiply column B by column C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Part 1 column A Purchase date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_purchase_date.bioheating_purchase_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Purchase date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Part 1 column B Gallons of bioheating fuel eligible for credit",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_gallons.bioheating_purchase_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_2",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Gallons of bioheating fuel",
+            "eligible for credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_11",
+          "line_id": null,
+          "label": "Part 1 column C Percentage of biodiesel per gallon of bioheating fuel (enter as a decimal; at least .06, not to exceed .20)",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_biodiesel_percentage.bioheating_purchase_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_2",
+          "format": "percent_int",
+          "evidence": [
+            "C",
+            "Percentage of biodiesel per gallon of bioheating fuel",
+            "(enter as a decimal; at least .06, not to exceed .20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "Part 1 column D Multiply column B by column C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "clean_heating_fuel_credit_amount_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_2",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Multiply column B by column C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "Part 1 column A Purchase date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_purchase_date.bioheating_purchase_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Purchase date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_14",
+          "line_id": null,
+          "label": "Part 1 column B Gallons of bioheating fuel eligible for credit",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_gallons.bioheating_purchase_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_3",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Gallons of bioheating fuel",
+            "eligible for credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "Part 1 column C Percentage of biodiesel per gallon of bioheating fuel (enter as a decimal; at least .06, not to exceed .20)",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_biodiesel_percentage.bioheating_purchase_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_3",
+          "format": "percent_int",
+          "evidence": [
+            "C",
+            "Percentage of biodiesel per gallon of bioheating fuel",
+            "(enter as a decimal; at least .06, not to exceed .20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Part 1 column D Multiply column B by column C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "clean_heating_fuel_credit_amount_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_3",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Multiply column B by column C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_17",
+          "line_id": null,
+          "label": "Part 1 column A Purchase date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_purchase_date.bioheating_purchase_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Purchase date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_18",
+          "line_id": null,
+          "label": "Part 1 column B Gallons of bioheating fuel eligible for credit",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_gallons.bioheating_purchase_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_4",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Gallons of bioheating fuel",
+            "eligible for credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_19",
+          "line_id": null,
+          "label": "Part 1 column C Percentage of biodiesel per gallon of bioheating fuel (enter as a decimal; at least .06, not to exceed .20)",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_biodiesel_percentage.bioheating_purchase_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_4",
+          "format": "percent_int",
+          "evidence": [
+            "C",
+            "Percentage of biodiesel per gallon of bioheating fuel",
+            "(enter as a decimal; at least .06, not to exceed .20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "Part 1 column D Multiply column B by column C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "clean_heating_fuel_credit_amount_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "bioheating_purchase_4",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Multiply column B by column C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_21",
+          "line_id": "1",
+          "label": "Total of column D amounts from additional forms, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "clean_heating_fuel_credit_additional_forms",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Total of column D amounts from additional forms, if any..............................................................",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_22",
+          "line_id": "2",
+          "label": "Clean heating fuel credit (add the column D amounts, including any amount on line 1; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "clean_heating_fuel_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Clean heating fuel credit (add the column D amounts, including any amount on line 1; see instructions).....",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "Part 2 Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.pass_through_entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_1",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_24",
+          "line_id": null,
+          "label": "Part 2 Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.pass_through_entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_1",
+          "format": "default",
+          "evidence": [
+            "Type",
+            "For Type, enter P for partnership, S for S corporation, or ET for estate or trust."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_25",
+          "line_id": null,
+          "label": "Part 2 Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.pass_through_entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_1",
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_26",
+          "line_id": null,
+          "label": "Part 2 Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.pass_through_entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_2",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_27",
+          "line_id": null,
+          "label": "Part 2 Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.pass_through_entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_2",
+          "format": "default",
+          "evidence": [
+            "Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_28",
+          "line_id": null,
+          "label": "Part 2 Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.pass_through_entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_2",
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_29",
+          "line_id": null,
+          "label": "Part 2 Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.pass_through_entity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_3",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_30",
+          "line_id": null,
+          "label": "Part 2 Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.pass_through_entity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_3",
+          "format": "default",
+          "evidence": [
+            "Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_31",
+          "line_id": null,
+          "label": "Part 2 Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.pass_through_entity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_3",
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_32",
+          "line_id": null,
+          "label": "Part 2 Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.pass_through_entity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_4",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_33",
+          "line_id": null,
+          "label": "Part 2 Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.pass_through_entity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_4",
+          "format": "default",
+          "evidence": [
+            "Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_34",
+          "line_id": null,
+          "label": "Part 2 Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.pass_through_entity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "pass_through_entity_4",
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_35",
+          "line_id": "3",
+          "label": "Partner 3 Enter your share of the credit from your partnership",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "partnership_share_of_clean_heating_fuel_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Partner",
+            "3 Enter your share of the credit from your partnership ......................................",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_36",
+          "line_id": "4",
+          "label": "S corporation shareholder 4 Enter your share of the credit from your S corporation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "s_corporation_shareholder_share_of_clean_heating_fuel_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "S corporation",
+            "shareholder",
+            "4 Enter your share of the credit from your S corporation ...................................",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_37",
+          "line_id": "5",
+          "label": "Beneficiary 5 Enter your share of the credit from the fiduciary’s Form IT-241, Part 4, column C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_share_of_clean_heating_fuel_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Beneficiary",
+            "5 Enter your share of the credit from the fiduciary’s Form IT-241, Part 4,",
+            "column C......................................................................................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_38",
+          "line_id": "6",
+          "label": "6 Total (add lines 3, 4, and 5)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_pass_through_clean_heating_fuel_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Total (add lines 3, 4, and 5) ................................................................................",
+            "6"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Total (fiduciaries, enter the amount from line 2 plus the amount from line 6)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "fiduciary_total_clean_heating_fuel_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total (fiduciaries, enter the amount from line 2 plus the amount from line 6)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_2",
+          "line_id": null,
+          "label": "Part 4 column A Beneficiary’s name (same as on Form IT-205, Schedule C)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "default",
+          "evidence": [
+            "Beneficiary’s name (same as on Form IT-205, Schedule C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_3",
+          "line_id": null,
+          "label": "Part 4 column B Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_id.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_4",
+          "line_id": null,
+          "label": "Part 4 column C Share of clean heating fuel credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_allocated_share_of_clean_heating_fuel_credit.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Share of clean heating fuel credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_5",
+          "line_id": null,
+          "label": "Part 4 column A Beneficiary’s name (same as on Form IT-205, Schedule C)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "default",
+          "evidence": [
+            "Beneficiary’s name (same as on Form IT-205, Schedule C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_6",
+          "line_id": null,
+          "label": "Part 4 column B Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_id.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_7",
+          "line_id": null,
+          "label": "Part 4 column C Share of clean heating fuel credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_allocated_share_of_clean_heating_fuel_credit.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Share of clean heating fuel credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_8",
+          "line_id": null,
+          "label": "Part 4 Fiduciary column B Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Fiduciary",
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_9",
+          "line_id": null,
+          "label": "Part 4 Fiduciary column C Share of clean heating fuel credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_share_of_clean_heating_fuel_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Fiduciary",
+            "Share of clean heating fuel credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_10",
+          "line_id": "7",
+          "label": "Individual and partnership 7 Enter the amount, or your share of the amount, from line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "individual_and_partnership_clean_heating_fuel_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Individual and partnership",
+            "7 Enter the amount, or your share of the amount, from line 2 ...."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_11",
+          "line_id": "8",
+          "label": "Partner, S corporation shareholder, beneficiary 8 Enter the amount from line 6",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_pass_through_clean_heating_fuel_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Partner, S corporation",
+            "shareholder, beneficiary",
+            "8 Enter the amount from line 6....................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_12",
+          "line_id": "9",
+          "label": "Fiduciary 9 Enter the amount from Part 4, Fiduciary line, column C",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "fiduciary_clean_heating_fuel_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Fiduciary",
+            "9 Enter the amount from Part 4, Fiduciary line, column C .........."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it241_2025_fill_in.page_2.field_13",
+          "line_id": "10",
+          "label": "10 Total clean heating fuel credit (add lines 7, 8, and 9; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_clean_heating_fuel_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Total clean heating fuel credit",
+            "(add lines 7, 8, and 9; see instructions) ......................................"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_8",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it241_2025_fill_in.page_1.field_8\",\"line_id\":null,\"label\":\"Part 1 column D Multiply column B by column C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"clean_heating_fuel_credit_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"bioheating_purchase_1\",\"evidence\":[\"D\",\"Multiply column B by column C\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'clean_heating_fuel_credit_amount'"
+    },
+    {
+      "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_12",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it241_2025_fill_in.page_1.field_12\",\"line_id\":null,\"label\":\"Part 1 column D Multiply column B by column C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"clean_heating_fuel_credit_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"bioheating_purchase_2\",\"evidence\":[\"D\",\"Multiply column B by column C\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'clean_heating_fuel_credit_amount'"
+    },
+    {
+      "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_16",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it241_2025_fill_in.page_1.field_16\",\"line_id\":null,\"label\":\"Part 1 column D Multiply column B by column C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"clean_heating_fuel_credit_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"bioheating_purchase_3\",\"evidence\":[\"D\",\"Multiply column B by column C\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'clean_heating_fuel_credit_amount'"
+    },
+    {
+      "field_id": "ny.source_documents.it241_2025_fill_in.page_1.field_20",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it241_2025_fill_in.page_1.field_20\",\"line_id\":null,\"label\":\"Part 1 column D Multiply column B by column C\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"clean_heating_fuel_credit_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"bioheating_purchase_4\",\"evidence\":[\"D\",\"Multiply column B by column C\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'clean_heating_fuel_credit_amount'"
+    }
+  ]
+}

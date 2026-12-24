@@ -1,0 +1,1721 @@
+{
+  "form_id": "ny.formit216",
+  "document_id": "ny.source_documents.it216_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_3",
+          "line_id": "1",
+          "label": "1 Is your New York State filing status Married filing separate return, and did you check box A on your federal Form 2441, Child and Dependent Care Expenses? (If yes, see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "mfs_checked_box_a_federal_form_2441",
+          "binding": "choice_option",
+          "group_id": "mfs_checked_box_a_federal_form_2441",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Is your New York State filing status Married filing separate return, and did you check box A on your federal",
+            "Form 2441, Child and Dependent Care Expenses? (If yes, see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_4",
+          "line_id": "1",
+          "label": "1 Is your New York State filing status Married filing separate return, and did you check box A on your federal Form 2441, Child and Dependent Care Expenses? (If yes, see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "mfs_checked_box_a_federal_form_2441",
+          "binding": "choice_option",
+          "group_id": "mfs_checked_box_a_federal_form_2441",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Is your New York State filing status Married filing separate return, and did you check box A on your federal",
+            "Form 2441, Child and Dependent Care Expenses? (If yes, see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_5",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider A – Care provider name (first name, middle initial, and last name, or business name)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_name.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care. (If you have more than two providers, see instructions.)",
+            "1st",
+            "Care",
+            "provider",
+            "A – Care provider name (first name, middle initial, and last name, or business name)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_6",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider C – Identifying number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_tin.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "digits_only",
+          "evidence": [
+            "2 Persons or organizations who provided the care. (If you have more than two providers, see instructions.)",
+            "1st",
+            "Care",
+            "provider",
+            "C – Identifying number (SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_7",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider D – Amount paid (see instr.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_amount_paid.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Persons or organizations who provided the care. (If you have more than two providers, see instructions.)",
+            "1st",
+            "Care",
+            "provider",
+            "D – Amount paid (see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_8",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider B – Number and street",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_street_address.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "1st\nCare\nprovider",
+            "B – Number and street"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_9",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_city.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "1st\nCare\nprovider",
+            "City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_10",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_state.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "1st\nCare\nprovider",
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_11",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 1st Care provider ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_zip.care_provider_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_1",
+          "format": "digits_only",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "1st\nCare\nprovider",
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_12",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider A – Care provider name (first name, middle initial, and last name, or business name)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_name.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "A – Care provider name (first name, middle initial, and last name, or business name)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_13",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider C – Identifying number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_tin.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "digits_only",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "C – Identifying number (SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_14",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider D – Amount paid (see instr.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_amount_paid.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "D – Amount paid (see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_15",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider B – Number and street",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_street_address.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "B – Number and street"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_16",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_city.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_17",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_state.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "default",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_18",
+          "line_id": "2",
+          "label": "2 Persons or organizations who provided the care. 2nd Care provider ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "care_provider_zip.care_provider_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "care_provider_2",
+          "format": "digits_only",
+          "evidence": [
+            "2 Persons or organizations who provided the care.",
+            "2nd\nCare\nprovider",
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_19",
+          "line_id": "3",
+          "label": "3 Total number of qualifying persons you are claiming.",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "total_qualifying_persons",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_20",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 A – First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "default",
+          "evidence": [
+            "3",
+            "A",
+            "First",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_21",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 A – MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_middle_initial.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "default",
+          "evidence": [
+            "3",
+            "A",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_22",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 B – Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "default",
+          "evidence": [
+            "3",
+            "B",
+            "Last",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_23",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 B – Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_suffix.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "default",
+          "evidence": [
+            "3",
+            "B",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_24",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 C – Qualified expenses paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses_paid.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "C",
+            "Qualified",
+            "expenses paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_25",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 D – Person with disability",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_has_disability.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "default",
+          "evidence": [
+            "3",
+            "D",
+            "Person",
+            "with",
+            "disability"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_26",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 E – Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "digits_only",
+          "evidence": [
+            "3",
+            "E",
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_27",
+          "line_id": "3",
+          "label": "3 Qualifying person 1 F – Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_dob.qualifying_person_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3",
+            "F",
+            "Date of birth",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_28",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 A – First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "default",
+          "evidence": [
+            "3",
+            "A",
+            "First",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_29",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 A – MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_middle_initial.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "default",
+          "evidence": [
+            "3",
+            "A",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_30",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 B – Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "default",
+          "evidence": [
+            "3",
+            "B",
+            "Last",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_31",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 B – Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_suffix.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "default",
+          "evidence": [
+            "3",
+            "B",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_32",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 C – Qualified expenses paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses_paid.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "C",
+            "Qualified",
+            "expenses paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_33",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 D – Person with disability",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_has_disability.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "default",
+          "evidence": [
+            "3",
+            "D",
+            "Person",
+            "with",
+            "disability",
+            "(see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_34",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 E – Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "digits_only",
+          "evidence": [
+            "3",
+            "E",
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_35",
+          "line_id": "3",
+          "label": "3 Qualifying person 2 F – Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_dob.qualifying_person_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3",
+            "F",
+            "Date of birth",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_36",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 A – First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "A",
+            "First",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_37",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 A – MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_middle_initial.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_38",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 B – Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "B",
+            "Last",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_39",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 B – Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_suffix.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_40",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 C – Qualified expenses paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses_paid.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "C",
+            "Qualified",
+            "expenses paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_41",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 D – Person with disability",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_has_disability.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "D",
+            "Person",
+            "with",
+            "disability",
+            "(see instr.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_42",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 E – Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "digits_only",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "E",
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_43",
+          "line_id": "3",
+          "label": "3 Qualifying person 3 F – Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_dob.qualifying_person_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "F",
+            "Date of birth",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_44",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 A – First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "A",
+            "First",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_45",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 A – MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_middle_initial.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "A",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_46",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 B – Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "B",
+            "Last",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_47",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 B – Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_suffix.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "B",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_48",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 C – Qualified expenses paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses_paid.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "C",
+            "Qualified",
+            "expenses paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_49",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 D – Person with disability",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_has_disability.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "default",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "D",
+            "Person",
+            "with",
+            "disability"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_50",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 E – Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "digits_only",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "E",
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_51",
+          "line_id": "3",
+          "label": "3 Qualifying person 4 F – Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_dob.qualifying_person_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_4",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3 Total number of qualifying persons you are claiming.",
+            "F",
+            "Date of birth",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_52",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 A – First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_first_name.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "default",
+          "evidence": [
+            "A",
+            "First",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_53",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 A – MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_middle_initial.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_54",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 B – Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_last_name.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Last",
+            "name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_55",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 B – Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_suffix.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "default",
+          "evidence": [
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_56",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 C – Qualified expenses paid",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_qualified_expenses_paid.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "C",
+            "Qualified",
+            "expenses paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_57",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 D – Person with disability",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_has_disability.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Person",
+            "with",
+            "disability"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_58",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 E – Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_ssn.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "digits_only",
+          "evidence": [
+            "E",
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_59",
+          "line_id": "3",
+          "label": "3 Qualifying person 5 F – Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "qualifying_person_dob.qualifying_person_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "qualifying_person_5",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "F",
+            "Date of birth",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_60",
+          "line_id": "3a",
+          "label": "3a Total of line 3, column C amounts. Include amounts from additional sheet(s), if any",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualified_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3a Total of line 3, column C amounts. Include amounts from additional sheet(s), if any ............................. 3a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_61",
+          "line_id": "3b",
+          "label": "3b Enter the amount from Worksheet 1, line 16, if applicable (see instr.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_1_line_16_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3b Enter the amount from Worksheet 1, line 16, if applicable (see instr.) 3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_62",
+          "line_id": "4",
+          "label": "4 Can you claim an exemption for all the qualified persons listed on line 3 and any additional sheet(s)? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "can_claim_exemption_all_qualifying_persons",
+          "binding": "choice_option",
+          "group_id": "can_claim_exemption_all_qualifying_persons",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Can you claim an exemption for all the qualified persons listed on line 3 and any additional sheet(s)?...................... Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_63",
+          "line_id": "4",
+          "label": "4 Can you claim an exemption for all the qualified persons listed on line 3 and any additional sheet(s)? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "can_claim_exemption_all_qualifying_persons",
+          "binding": "choice_option",
+          "group_id": "can_claim_exemption_all_qualifying_persons",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_64",
+          "line_id": "5",
+          "label": "5 Enter the smallest of: – line 3a above; or – line 3b above; or – 3,000 if one qualifying person, 6,000 if two qualifying persons, 7,500 if three qualifying persons, 8,500 if four qualifying persons, or 9,000 if five or more qualifying persons",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_expenses_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Enter the smallest of:",
+            "– line 3a above; or",
+            "– line 3b above; or",
+            "– 3,000 if one qualifying person, 6,000 if two qualifying persons, 7,500 if three qualifying persons,",
+            "8,500 if four qualifying persons, or 9,000 if five or more qualifying persons .....................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_65",
+          "line_id": "6",
+          "label": "6 Enter your earned income (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_earned_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Enter your earned income (see instructions)",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_66",
+          "line_id": "7",
+          "label": "7 If your filing status is Married filing joint return, enter your spouse’s earned income; all others, enter the amount from line 6 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "spouse_earned_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 If your filing status is Married filing joint return, enter your spouse’s earned income;",
+            "all others, enter the amount from line 6 (see instructions) .....................................................................",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_67",
+          "line_id": "8",
+          "label": "8 Enter the smallest of line 5, 6, or 7. (If the amount is zero or less, enter 0.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "smallest_expenses_or_earned_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Enter the smallest of line 5, 6, or 7. (If the amount is zero or less, enter 0.) .................................................",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_68",
+          "line_id": "9",
+          "label": "9 Enter the amount from Form IT-201, line 19 or IT-203, line 19, Federal amount column",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_agi",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Enter the amount from Form IT-201, line 19 or IT-203,",
+            "line 19, Federal amount column.............................................",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_69",
+          "line_id": "10",
+          "label": "10 Enter the decimal amount that applies to the amount on line 9 from the Table for line 10 in the instr.",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "child_and_dependent_care_applicable_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "percent_int",
+          "evidence": [
+            "10 Enter the decimal amount that applies to the amount on line 9 from the Table for line 10 in the instr.... 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_1.field_70",
+          "line_id": "11",
+          "label": "11 Multiply line 8 by the decimal amount on line 10 (enter here and on line 12 on the back)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tentative_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Multiply line 8 by the decimal amount on line 10 (enter here and on line 12 on the back) ............................ 11"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_1",
+          "line_id": "12",
+          "label": "12 Amount from line 11",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tentative_child_and_dependent_care_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Amount from line 11................................................................................................................................ 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_2",
+          "line_id": "13",
+          "label": "13 Enter your New York adjusted gross income (Form IT-201 filers, line 33; Form IT-203 filers, line 32)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "new_york_adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Enter your New York adjusted gross income (Form IT-201 filers,",
+            "line 33; Form IT-203 filers, line 32) ................................................"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_3",
+          "line_id": "13",
+          "label": "13 Use the New York State child and dependent care credit limitation table in the instructions to determine the decimal to be entered on this line",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "child_and_dependent_care_credit_limitation_rate",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Use the New York State child and dependent care",
+            "credit limitation table in the instructions to determine the decimal to be entered on this line.............. 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_4",
+          "line_id": "14",
+          "label": "14 Multiply line 12 by the decimal amount on line 13. This is your New York State child and dependent care credit (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nys_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Multiply line 12 by the decimal amount on line 13. This is your New York State child and dependent",
+            "care credit (see instructions) .................................................................................................................. 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_5",
+          "line_id": "15",
+          "label": "15 Enter the amount from Form IT-203, line 40",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_less_household_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Enter the amount from Form IT-203, line 40 .......................................................................................... 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_6",
+          "line_id": "16",
+          "label": "16 Subtract line 15 from line 14. This is your excess child and dependent care credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "it216_excess_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Subtract line 15 from line 14. This is your excess child and dependent care credit ........................ 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_7",
+          "line_id": "17",
+          "label": "17 Enter the amount from Form IT-203-ATT, line 29 (If you are not required to file Form IT-203-ATT, leave blank and continue on line 18 below.)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "other_nys_taxes_lines_24_and_27",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Enter the amount from Form IT-203-ATT, line 29 (If you are not required to file Form IT-203-ATT, leave",
+            "blank and continue on line 18 below.) ....................................................................................................... 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_8",
+          "line_id": "18",
+          "label": "18 Subtract line 17 from line 16. This is your remaining excess child and dependent care credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_excess_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Subtract line 17 from line 16. This is your remaining excess child and dependent care credit  ..... 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_9",
+          "line_id": "19",
+          "label": "19 Enter the amount from line 19, Column D, of Part-year resident income allocation worksheet, in Form IT-203-I",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_year_resident_ny_source_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Enter the amount from line 19, Column D, of Part-year resident",
+            "income allocation worksheet, in Form IT-203-I ..................... 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_10",
+          "line_id": "20",
+          "label": "20 Enter the amount from Form IT-203, line 19, Federal amount column",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_adjusted_gross_income.federal",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Enter the amount from Form IT-203, line 19,",
+            "Federal amount column......................................................... 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_11",
+          "line_id": "21",
+          "label": "21 Divide line 19 by line 20 (round the result to the fourth decimal place). This amount cannot exceed 100% (1.0000) (see instructions)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "part_year_resident_ny_source_income_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "21 Divide line 19 by line 20 (round the result to the fourth decimal place).",
+            "This amount cannot exceed 100% (1.0000) (see instructions) ............................................................... 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_12",
+          "line_id": "22",
+          "label": "22 Multiply line 18 by line 21. Enter the result here and on Form IT-203-ATT, line 9. This is the refundable portion of your New York State part-year resident child and dependent care credit.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nys_part_year_resident_refundable_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Multiply line 18 by line 21. Enter the result here and on Form IT-203-ATT, line 9. This is the",
+            "refundable portion of your New York State part-year resident child and dependent care credit.  22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_13",
+          "line_id": "23",
+          "label": "23 Enter the portion of the total expenses from line 3a that was paid for children under 4 years old",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "expenses_paid_for_children_under_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Enter the portion of the total expenses from line 3a that was paid for children under 4 years old ......... 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_14",
+          "line_id": "24",
+          "label": "24 Refundable New York City child and dependent care credit (from Worksheet 2, line 7 or line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nyc_refundable_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Refundable New York City child and dependent care credit (from Worksheet 2, line 7 or line 13) ............... 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_15",
+          "line_id": "25",
+          "label": "25 Add lines 14 and 24; also enter this amount on Form IT-201, line 64",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_refundable_nys_and_nyc_child_and_dependent_care_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "25 Add lines 14 and 24; also enter this amount on Form IT-201, line 64.................................................... 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_16",
+          "line_id": "26",
+          "label": "26 Part-year New York City resident nonrefundable New York City child and dependent care credit (from Worksheet 2, line 8); also enter this amount on Form IT-201-ATT, line 9a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_nyc_resident_nonrefundable_credit_it201",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "26 Part-year New York City resident nonrefundable New York City child and dependent care credit",
+            "(from Worksheet 2, line 8); also enter this amount on Form IT-201-ATT, line 9a .................................... 26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_17",
+          "line_id": "27",
+          "label": "27 Nonrefundable portion of your part-year New York City resident New York City child and dependent care credit (from Worksheet 2, line 8); also enter this amount on Form IT-203, line 52",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_nyc_resident_nonrefundable_credit_it203",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "27 Nonrefundable portion of your part-year New York City resident New York City child and dependent",
+            "care credit (from Worksheet 2, line 8); also enter this amount on Form IT-203, line 52 .......................... 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_18",
+          "line_id": "28",
+          "label": "28 Refundable portion of your part-year New York City resident New York City child and dependent care credit (from Worksheet 2, line 13); also enter this amount on Form IT-203-ATT, line 9a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_year_nyc_resident_refundable_credit_it203",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "28 Refundable portion of your part-year New York City resident New York City child and dependent",
+            "care credit (from Worksheet 2, line 13); also enter this amount on Form IT-203-ATT, line 9a ................. 28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_19",
+          "line_id": "29",
+          "label": "29 Enter the amount from Worksheet 2, line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_2_line_10_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "29 Enter the amount from Worksheet 2, line 10 .......................................................................................... 29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_20",
+          "line_id": "30",
+          "label": "30 Enter the amount from Worksheet 2, line 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_2_line_11_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "30 Enter the amount from Worksheet 2, line 11 .......................................................................................... 30"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it216_2025_fill_in.page_2.field_6",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it216_2025_fill_in.page_2.field_6\",\"line_id\":\"16\",\"label\":\"16 Subtract line 15 from line 14. This is your excess child and dependent care credit\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excess_child_and_dependent_care_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16 Subtract line 15 from line 14. This is your excess child and dependent care credit ........................ 16\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'excess_child_and_dependent_care_credit'"
+    }
+  ]
+}

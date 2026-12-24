@@ -1,0 +1,1351 @@
+{
+  "form_id": "ny.formit1099r",
+  "document_id": "ny.source_documents.it1099r_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_id",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Corrected (1099-R)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_corrected.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "1099-R  Record 1",
+            "Corrected (1099-R)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Recipient’s identification number for this 1099-R",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "recipient_id.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "digits_only",
+          "evidence": [
+            "Recipient’s identification",
+            "number for this 1099-R..................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_5",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 1)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_1.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_6",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_2.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_7",
+          "line_id": "B",
+          "label": "Box B Payer’s federal identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_federal_id.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "digits_only",
+          "evidence": [
+            "Box B Payer’s federal identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_8",
+          "line_id": "1",
+          "label": "Box 1 Gross distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_distribution_amount.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 1 Gross distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_9",
+          "line_id": "2a",
+          "label": "Box 2a Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxable_amount.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 2a Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_10",
+          "line_id": "2b",
+          "label": "Box 2b Taxable amount not determined",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_taxable_amount_not_determined.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Box 2b Taxable amount not determined"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_11",
+          "line_id": "2b",
+          "label": "Box 2b Total distribution",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_total_distribution.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Total distribution......................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_12",
+          "line_id": "3",
+          "label": "Box 3 Capital gain (included in box 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_amount.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 3 Capital gain (included in box 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_13",
+          "line_id": "7",
+          "label": "Box 7 Distribution code(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "distribution_code.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Box 7 Distribution code(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_14",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (whole percent)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_whole.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "percent_int",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_15",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (fractional percent)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_fraction.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "percent_dec",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_16",
+          "line_id": "9b",
+          "label": "Box 9b Employee contributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "employee_contributions_amount.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 9b Employee contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_17",
+          "line_id": "10",
+          "label": "Box 10 Amount allocable to IRR within 5 years",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amount_allocable_to_irr_within_5_years.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 10 Amount allocable to IRR within 5 years"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_18",
+          "line_id": "11",
+          "label": "Box 11 1st year of desig. Roth contrib.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_year_designated_roth_contributions.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "date_yyyy",
+          "evidence": [
+            "Box 11 1st year of desig. Roth contrib."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_19",
+          "line_id": "14",
+          "label": "Box 14 State tax withheld (for NY State)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_tax_withheld.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 14 State tax withheld (for NY State)",
+            "N Y"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_20",
+          "line_id": "16",
+          "label": "Box 16 State distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_distribution_amount.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 16 State distribution",
+            "NY State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_21",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_1_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_22",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_1_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_23",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality a",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_1_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_a",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_24",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality b",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_1_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_b",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_25",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_1_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_26",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_1_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_27",
+          "line_id": "C",
+          "label": "Box C Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.record_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_1",
+          "format": "default",
+          "evidence": [
+            "Box C Account number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_28",
+          "line_id": null,
+          "label": "Corrected (1099-R)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_corrected.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "1099-R  Record 2",
+            "Corrected (1099-R)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_29",
+          "line_id": null,
+          "label": "Recipient’s identification number for this 1099-R",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "recipient_id.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "digits_only",
+          "evidence": [
+            "Recipient’s identification",
+            "number for this 1099-R..................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_30",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 1)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_1.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_31",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_2.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_32",
+          "line_id": "B",
+          "label": "Box B Payer’s federal identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_federal_id.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "digits_only",
+          "evidence": [
+            "Box B Payer’s federal identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_33",
+          "line_id": "1",
+          "label": "Box 1 Gross distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_distribution_amount.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 1 Gross distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_34",
+          "line_id": "2a",
+          "label": "Box 2a Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxable_amount.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 2a Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_35",
+          "line_id": "2b",
+          "label": "Box 2b Taxable amount not determined",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_taxable_amount_not_determined.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Box 2b Taxable amount not determined"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_36",
+          "line_id": "2b",
+          "label": "Box 2b Total distribution",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_total_distribution.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Total distribution......................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_37",
+          "line_id": "3",
+          "label": "Box 3 Capital gain (included in box 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_amount.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 3 Capital gain (included in box 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_38",
+          "line_id": "7",
+          "label": "Box 7 Distribution code(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "distribution_code.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Box 7 Distribution code(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_39",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (whole percent)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_whole.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "percent_int",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_40",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (fractional percent)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_fraction.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "percent_dec",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_41",
+          "line_id": "9b",
+          "label": "Box 9b Employee contributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "employee_contributions_amount.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 9b Employee contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_42",
+          "line_id": "10",
+          "label": "Box 10 Amount allocable to IRR within 5 years",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amount_allocable_to_irr_within_5_years.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 10 Amount allocable to IRR within 5 years"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_43",
+          "line_id": "11",
+          "label": "Box 11 1st year of desig. Roth contrib.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_year_designated_roth_contributions.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "date_yyyy",
+          "evidence": [
+            "Box 11 1st year of desig. Roth contrib."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_44",
+          "line_id": "14",
+          "label": "Box 14 State tax withheld (for NY State)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_tax_withheld.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 14 State tax withheld (for NY State)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_45",
+          "line_id": "16",
+          "label": "Box 16 State distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_distribution_amount.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 16 State distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_46",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_2_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_47",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_2_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_48",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality a",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_2_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_a",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_49",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality b",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_2_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_b",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_50",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_2_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_51",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_2_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_1.field_52",
+          "line_id": "C",
+          "label": "Box C Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.record_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_2",
+          "format": "default",
+          "evidence": [
+            "Box C Account number"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Corrected (1099-R)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_corrected.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Corrected (1099-R)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_2",
+          "line_id": null,
+          "label": "Recipient’s identification number for this 1099-R",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "recipient_id.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "digits_only",
+          "evidence": [
+            "Recipient’s identification",
+            "number for this 1099-R..................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_3",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 1)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_1.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_4",
+          "line_id": "A",
+          "label": "Box A Payer’s name and full address (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_name_and_address_line_2.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Box A Payer’s name and full address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_5",
+          "line_id": "B",
+          "label": "Box B Payer’s federal identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "payer_federal_id.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "digits_only",
+          "evidence": [
+            "Box B Payer’s federal identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_6",
+          "line_id": "1",
+          "label": "Box 1 Gross distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gross_distribution_amount.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 1 Gross distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_7",
+          "line_id": "2a",
+          "label": "Box 2a Taxable amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxable_amount.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 2a Taxable amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_8",
+          "line_id": "2b",
+          "label": "Box 2b Taxable amount not determined",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_taxable_amount_not_determined.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Box 2b Taxable amount not determined"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_9",
+          "line_id": "2b",
+          "label": "Box 2b Total distribution",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_total_distribution.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Total distribution......................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_10",
+          "line_id": "3",
+          "label": "Box 3 Capital gain (included in box 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_amount.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 3 Capital gain (included in box 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_11",
+          "line_id": "7",
+          "label": "Box 7 Distribution code(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "distribution_code.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Box 7 Distribution code(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_12",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (whole percent)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_whole.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "percent_int",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_13",
+          "line_id": "9a",
+          "label": "Box 9a Percentage of distribution (fractional percent)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "distribution_percentage_fraction.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "percent_dec",
+          "evidence": [
+            "Box 9a Percentage of distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_14",
+          "line_id": "9b",
+          "label": "Box 9b Employee contributions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "employee_contributions_amount.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 9b Employee contributions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_15",
+          "line_id": "10",
+          "label": "Box 10 Amount allocable to IRR within 5 years",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amount_allocable_to_irr_within_5_years.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 10 Amount allocable to IRR within 5 years"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_16",
+          "line_id": "11",
+          "label": "Box 11 1st year of desig. Roth contrib.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "first_year_designated_roth_contributions.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "date_yyyy",
+          "evidence": [
+            "Box 11 1st year of desig. Roth contrib."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_17",
+          "line_id": "14",
+          "label": "Box 14 State tax withheld (for NY State)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_tax_withheld.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 14 State tax withheld (for NY State)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_18",
+          "line_id": "16",
+          "label": "Box 16 State distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_distribution_amount.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 16 State distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_19",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_3_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_20",
+          "line_id": "17",
+          "label": "Box 17 Local tax withheld (NYC or Yonkers) Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_tax_withheld.record_3_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 17 Local tax withheld (NYC or Yonkers)",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_21",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality a",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_3_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_a",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_22",
+          "line_id": "18",
+          "label": "Box 18 Locality name Locality b",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "locality_name.record_3_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_b",
+          "format": "default",
+          "evidence": [
+            "Box 18 Locality name",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_23",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_3_locality_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_24",
+          "line_id": "19",
+          "label": "Box 19 Local distribution Locality b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "local_distribution_amount.record_3_locality_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3_locality_b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Box 19 Local distribution",
+            "Locality b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it1099r_2025_fill_in.page_2.field_25",
+          "line_id": "C",
+          "label": "Box C Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.record_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "record_3",
+          "format": "default",
+          "evidence": [
+            "Box C Account number"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

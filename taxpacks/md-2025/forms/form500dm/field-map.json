@@ -1,0 +1,562 @@
+{
+  "form_id": "md.form500dm",
+  "document_id": "md.source_documents.2025_form_500dm",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_1",
+          "line_id": null,
+          "label": "OR FISCAL YEAR BEGINNING",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_begin_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "OR FISCAL YEAR BEGINNING"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_2",
+          "line_id": null,
+          "label": "2025, ENDING",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_end_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "2025, ENDING"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_3",
+          "line_id": null,
+          "label": "Name of taxpayer(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_4",
+          "line_id": null,
+          "label": "Taxpayer Identification Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Taxpayer Identification Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_5",
+          "line_id": "1",
+          "label": "1. Depreciation Deductions - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_deductions_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Depreciation Deductions",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_6",
+          "line_id": "1",
+          "label": "1. Depreciation Deductions - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_deductions_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Depreciation Deductions",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_7",
+          "line_id": "1",
+          "label": "1. Depreciation Deductions - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "depreciation_deductions_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Depreciation Deductions",
+            "Subtract the amount in Column 2",
+            "from the amount in Column 1 and enter in Column 3. If less",
+            "than 0, enter as a negative amount (-).",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_8",
+          "line_id": "2",
+          "label": "2. NOL Deductions - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nol_deductions_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2. NOL Deductions",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_9",
+          "line_id": "2",
+          "label": "2. NOL Deductions - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nol_deductions_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2. NOL Deductions",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_10",
+          "line_id": "2",
+          "label": "2. NOL Deductions - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nol_deductions_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2. NOL Deductions",
+            "Subtract the amount in Column 2 from the",
+            "amount in Column 1 and enter in Column 3. If less than 0,",
+            "enter as a negative amount (-).",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_11",
+          "line_id": "3",
+          "label": "3. Original Issue Discounts - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_issue_discounts_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Original Issue Discounts",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_12",
+          "line_id": "3",
+          "label": "3. Original Issue Discounts - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_issue_discounts_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Original Issue Discounts",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_13",
+          "line_id": "3",
+          "label": "3. Original Issue Discounts - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "original_issue_discounts_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Original Issue Discounts",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_14",
+          "line_id": "4",
+          "label": "4. Discharge of Business Indebtedness - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "discharge_of_business_indebtedness_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Discharge of Business Indebtedness",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_15",
+          "line_id": "4",
+          "label": "4. Discharge of Business Indebtedness - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "discharge_of_business_indebtedness_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Discharge of Business Indebtedness",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_16",
+          "line_id": "4",
+          "label": "4. Discharge of Business Indebtedness - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "discharge_of_business_indebtedness_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Discharge of Business Indebtedness",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_17",
+          "line_id": "5",
+          "label": "5. Expensing Domestic R&E - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "expensing_domestic_re_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Expensing Domestic R&E",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_18",
+          "line_id": "5",
+          "label": "5. Expensing Domestic R&E - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "expensing_domestic_re_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Expensing Domestic R&E",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_19",
+          "line_id": "5",
+          "label": "5. Expensing Domestic R&E - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "expensing_domestic_re_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Expensing Domestic R&E",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_20",
+          "line_id": "6",
+          "label": "6. Business ATI Calculation - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_ati_calculation_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Business ATI Calculation Subtract the amount in Column 2",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_21",
+          "line_id": "6",
+          "label": "6. Business ATI Calculation - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_ati_calculation_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Business ATI Calculation Subtract the amount in Column 2",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_22",
+          "line_id": "6",
+          "label": "6. Business ATI Calculation - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "business_ati_calculation_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6. Business ATI Calculation Subtract the amount in Column 2",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_23",
+          "line_id": "7",
+          "label": "7. IRC 168(n) Depreciation - Column 1 Federal Return as Filed",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "irc_168n_depreciation_fed_as_filed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. IRC 168(n) Depreciation Subtract the amount in Column 2",
+            "Column 1",
+            "Federal Return as Filed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_24",
+          "line_id": "7",
+          "label": "7. IRC 168(n) Depreciation - Column 2 Federal Return without Decoupled Provisions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "irc_168n_depreciation_fed_without_decoupled",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. IRC 168(n) Depreciation Subtract the amount in Column 2",
+            "Column 2",
+            "Federal Return without",
+            "Decoupled Provisions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_25",
+          "line_id": "7",
+          "label": "7. IRC 168(n) Depreciation - Column 3 Difference Increase/Decrease (-)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "irc_168n_depreciation_difference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. IRC 168(n) Depreciation Subtract the amount in Column 2",
+            "Column 3",
+            "Difference Increase/",
+            "Decrease (-)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_26",
+          "line_id": "8",
+          "label": "8. Other Changes (See instructions.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_changes_difference",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Other Changes (See instructions.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_500dm.page_1.field_27",
+          "line_id": "9",
+          "label": "9. Decoupling from PTE. (See instructions.).",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "decoupling_from_pte",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9. Decoupling from PTE. (See instructions.)."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_500dm.page_1.field_5",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "lines 1 through 4",
+      "message": "line 1 is mapped as a user-entered input, but lookup table md.form500dm.part_a_codes (Part A Decoupling Modification Reporting Codes) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_500dm.page_1.field_6",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "lines 1 through 4",
+      "message": "line 1 is mapped as a user-entered input, but lookup table md.form500dm.part_a_codes (Part A Decoupling Modification Reporting Codes) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_500dm.page_1.field_17",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "lines 5 through 7",
+      "message": "line 5 is mapped as a user-entered input, but lookup table md.form500dm.part_b_codes (Part B Decoupling Modification Reporting Codes) produces it; confirm it is not computed from the table"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_500dm.page_1.field_18",
+      "page": 1,
+      "code": "table_line_input",
+      "evidence": "lines 5 through 7",
+      "message": "line 5 is mapped as a user-entered input, but lookup table md.form500dm.part_b_codes (Part B Decoupling Modification Reporting Codes) produces it; confirm it is not computed from the table"
+    }
+  ]
+}

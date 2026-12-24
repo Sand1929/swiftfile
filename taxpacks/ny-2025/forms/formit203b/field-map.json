@@ -1,0 +1,2288 @@
+{
+  "form_id": "ny.formit203b",
+  "document_id": "ny.source_documents.it203b_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Form IT-203",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) and occupation(s) as shown on Form IT-203"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Occupation(s) as shown on Form IT-203",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_occupation",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) and occupation(s) as shown on Form IT-203"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_4",
+          "line_id": "1a",
+          "label": "1a Total days (see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_total_days.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1a Total days (see instructions)",
+            "1a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_5",
+          "line_id": "1b",
+          "label": "1b Saturdays and Sundays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_saturdays_sundays.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1b Saturdays and Sundays (not worked)",
+            "1b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_6",
+          "line_id": "1c",
+          "label": "1c Holidays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_holidays.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1c Holidays (not worked)",
+            "1c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_7",
+          "line_id": "1d",
+          "label": "1d Sick leave",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_sick_leave.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1d Sick leave",
+            "1d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_8",
+          "line_id": "1e",
+          "label": "1e Vacation",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_vacation.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1e Vacation",
+            "1e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_9",
+          "line_id": "1f",
+          "label": "1f Other nonworking days",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_other_days.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1f Other nonworking days",
+            "1f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_10",
+          "line_id": "1g",
+          "label": "1g Total nonworking days (add lines 1b through 1f)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_nonworking_days_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1g Total nonworking days (add lines 1b through 1f)",
+            "1g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_11",
+          "line_id": "1h",
+          "label": "1h Total days worked in year at this job (subtract line 1g from line 1a)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_days_worked_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1h Total days worked in year at this job (subtract line 1g from line 1a)",
+            "1h"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_12",
+          "line_id": "1i",
+          "label": "1i Total days included in line 1h worked outside New York State",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_outside_nys.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1i Total days included in line 1h worked outside New York State",
+            "1i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_13",
+          "line_id": "1j",
+          "label": "1j Enter number of days worked at home included in line 1i amount",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_at_home.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1j Enter number of days worked at home included in line 1i amount",
+            "1j"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_14",
+          "line_id": "1k",
+          "label": "1k Subtract line 1j from line 1i",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_outside_nys_net_home_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1k Subtract line 1j from line 1i",
+            "1k"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_15",
+          "line_id": "1l",
+          "label": "1l Days worked in New York State (subtract line 1k from line 1h)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_in_nys_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1l Days worked in New York State (subtract line 1k from line 1h)",
+            "1l"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_16",
+          "line_id": "1m",
+          "label": "1m Enter number of days from line 1h above",
+          "value_type": "whole_number",
+          "mode": "copied",
+          "semantic_id": "wage_allocation_total_days_worked_job_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1m Enter number of days from line 1h above",
+            "1m"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_17",
+          "line_id": "1n",
+          "label": "1n Divide line 1l by line 1m; round the result to the fourth decimal place",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_percentage_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "default",
+          "evidence": [
+            "1n Divide line 1l by line 1m; round the result to the fourth decimal place",
+            "1n"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_18",
+          "line_id": "1o",
+          "label": "1o Wages, salaries, tips, etc. (to be allocated)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_wages_to_allocate.job_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1o Wages, salaries, tips, etc. (to be allocated)",
+            "1o"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_19",
+          "line_id": "1p",
+          "label": "1p New York State allocated wage and salary income (multiply line 1n by line 1o)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_allocated_wage_income_job_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1p New York State allocated wage and salary income (multiply line 1n by line 1o)",
+            "1p"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "Mark an X in the box if NYS living quarters were maintained for you or by you for the entire tax year",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_maintained_entire_year_indicator",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box if NYS living quarters were maintained for you or by you for the entire tax year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_21",
+          "line_id": null,
+          "label": "A – Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_street_address.living_quarters_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_1",
+          "format": "default",
+          "evidence": [
+            "A – Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_22",
+          "line_id": null,
+          "label": "B – City, village, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_city.living_quarters_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_1",
+          "format": "default",
+          "evidence": [
+            "B – City, village, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "D – ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_zip_code.living_quarters_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_1",
+          "format": "digits_only",
+          "evidence": [
+            "D – ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_24",
+          "line_id": null,
+          "label": "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_still_maintained_indicator.living_quarters_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_1",
+          "format": "default",
+          "evidence": [
+            "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+            "E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_25",
+          "line_id": null,
+          "label": "A – Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_street_address.living_quarters_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_2",
+          "format": "default",
+          "evidence": [
+            "A – Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_26",
+          "line_id": null,
+          "label": "B – City, village, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_city.living_quarters_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_2",
+          "format": "default",
+          "evidence": [
+            "B – City, village, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_27",
+          "line_id": null,
+          "label": "D – ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_zip_code.living_quarters_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_2",
+          "format": "digits_only",
+          "evidence": [
+            "D – ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_28",
+          "line_id": null,
+          "label": "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_still_maintained_indicator.living_quarters_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_2",
+          "format": "default",
+          "evidence": [
+            "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+            "E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_29",
+          "line_id": null,
+          "label": "A – Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_street_address.living_quarters_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_3",
+          "format": "default",
+          "evidence": [
+            "A – Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_30",
+          "line_id": null,
+          "label": "B – City, village, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_city.living_quarters_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_3",
+          "format": "default",
+          "evidence": [
+            "B – City, village, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_31",
+          "line_id": null,
+          "label": "D – ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_zip_code.living_quarters_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_3",
+          "format": "digits_only",
+          "evidence": [
+            "D – ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_32",
+          "line_id": null,
+          "label": "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_still_maintained_indicator.living_quarters_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_3",
+          "format": "default",
+          "evidence": [
+            "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+            "E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_33",
+          "line_id": null,
+          "label": "A – Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_street_address.living_quarters_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_4",
+          "format": "default",
+          "evidence": [
+            "A – Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_34",
+          "line_id": null,
+          "label": "B – City, village, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_city.living_quarters_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_4",
+          "format": "default",
+          "evidence": [
+            "B – City, village, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_35",
+          "line_id": null,
+          "label": "D – ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_zip_code.living_quarters_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_4",
+          "format": "digits_only",
+          "evidence": [
+            "D – ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_36",
+          "line_id": null,
+          "label": "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "living_quarters_still_maintained_indicator.living_quarters_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "living_quarters_4",
+          "format": "default",
+          "evidence": [
+            "For column E, mark an X in the box if the living quarters are still maintained for or by you.",
+            "E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_37",
+          "line_id": null,
+          "label": "Enter the number of days spent in New York State in this tax year",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "days_spent_in_nys",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the number of days spent in New York State in this tax year"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Enter your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Enter your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_2",
+          "line_id": "1",
+          "label": "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "claimed_as_dependent_indicator",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? ....",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_3",
+          "line_id": "1",
+          "label": "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "claimed_as_dependent_indicator",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? ....",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_4",
+          "line_id": "A",
+          "label": "Eligible student 1 A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_first_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_5",
+          "line_id": "A",
+          "label": "Eligible student 1 A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_middle_initial.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_6",
+          "line_id": "A",
+          "label": "Eligible student 1 A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_last_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_7",
+          "line_id": "A",
+          "label": "Eligible student 1 A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_suffix.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_8",
+          "line_id": "B",
+          "label": "Eligible student 1 B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_ssn.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "B  Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_9",
+          "line_id": "C",
+          "label": "Eligible student 1 C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_dob.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "C Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_10",
+          "line_id": "D",
+          "label": "Eligible student 1 D Is the student claimed as a dependent on your NYS return? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_claimed_as_dependent_group",
+          "option": "yes",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_11",
+          "line_id": "D",
+          "label": "Eligible student 1 D Is the student claimed as a dependent on your NYS return? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_claimed_as_dependent_group",
+          "option": "no",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_12",
+          "line_id": "E",
+          "label": "Eligible student 1 E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_ein.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "digits_only",
+          "evidence": [
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_13",
+          "line_id": "F",
+          "label": "Eligible student 1 F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_14",
+          "line_id": "G",
+          "label": "Eligible student 1 G Were expenses for undergraduate tuition? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_undergraduate_expenses_group",
+          "option": "yes",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_15",
+          "line_id": "G",
+          "label": "Eligible student 1 G Were expenses for undergraduate tuition? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_undergraduate_expenses_group",
+          "option": "no",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_16",
+          "line_id": "H",
+          "label": "Eligible student 1 H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_qualified_expenses.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "H Amount of qualified college tuition",
+            "expenses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_17",
+          "line_id": "I",
+          "label": "Eligible student 1 I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_allowable_expenses_student_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "I Enter the lesser",
+            "of line H or 10,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_18",
+          "line_id": "A",
+          "label": "Eligible student 2 A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_first_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_19",
+          "line_id": "A",
+          "label": "Eligible student 2 A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_middle_initial.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_20",
+          "line_id": "A",
+          "label": "Eligible student 2 A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_last_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_21",
+          "line_id": "A",
+          "label": "Eligible student 2 A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_suffix.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_22",
+          "line_id": "B",
+          "label": "Eligible student 2 B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_ssn.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "B",
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_23",
+          "line_id": "C",
+          "label": "Eligible student 2 C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_dob.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "C Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_24",
+          "line_id": "D",
+          "label": "Eligible student 2 D Is the student claimed as a dependent on your NYS return? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_claimed_as_dependent_indicator_student_2",
+          "option": "yes",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_25",
+          "line_id": "D",
+          "label": "Eligible student 2 D Is the student claimed as a dependent on your NYS return? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_claimed_as_dependent_indicator_student_2",
+          "option": "no",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_26",
+          "line_id": "E",
+          "label": "Eligible student 2 E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_ein.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "digits_only",
+          "evidence": [
+            "2",
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_27",
+          "line_id": "F",
+          "label": "Eligible student 2 F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "2",
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_28",
+          "line_id": "G",
+          "label": "Eligible student 2 G Were expenses for undergraduate tuition? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_undergraduate_expenses_student_2",
+          "option": "yes",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions)................................................. Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_29",
+          "line_id": "G",
+          "label": "Eligible student 2 G Were expenses for undergraduate tuition? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_undergraduate_expenses_student_2",
+          "option": "no",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions).................................................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_30",
+          "line_id": "H",
+          "label": "Eligible student 2 H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_qualified_expenses.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "H Amount of qualified college tuition",
+            "expenses (see instructions) ..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_31",
+          "line_id": "I",
+          "label": "Eligible student 2 I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_allowable_expenses_student_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "I Enter the lesser",
+            "of line H or 10,000 ....."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_32",
+          "line_id": "A",
+          "label": "Eligible student 3 A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_first_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_33",
+          "line_id": "A",
+          "label": "Eligible student 3 A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_middle_initial.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_34",
+          "line_id": "A",
+          "label": "Eligible student 3 A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_last_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_35",
+          "line_id": "A",
+          "label": "Eligible student 3 A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_suffix.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_36",
+          "line_id": "B",
+          "label": "Eligible student 3 B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_ssn.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "B  Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_37",
+          "line_id": "C",
+          "label": "Eligible student 3 C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_student_dob.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "C Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_38",
+          "line_id": "D",
+          "label": "Eligible student 3 D Is the student claimed as a dependent on your NYS return? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_3_claimed_as_dependent",
+          "option": "yes",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "D Is the student claimed as a dependent on your NYS return? (see instructions) ...................... Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_39",
+          "line_id": "D",
+          "label": "Eligible student 3 D Is the student claimed as a dependent on your NYS return? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_student_claimed_as_dependent_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_3_claimed_as_dependent",
+          "option": "no",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "D Is the student claimed as a dependent on your NYS return? (see instructions) ...................... Yes",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_40",
+          "line_id": "E",
+          "label": "Eligible student 3 E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_ein.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_41",
+          "line_id": "F",
+          "label": "Eligible student 3 F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_college_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_42",
+          "line_id": "G",
+          "label": "Eligible student 3 G Were expenses for undergraduate tuition? (see instructions) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_3_undergrad_expenses",
+          "option": "yes",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "G Were expenses for undergraduate tuition? (see instructions)................................................. Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_43",
+          "line_id": "G",
+          "label": "Eligible student 3 G Were expenses for undergraduate tuition? (see instructions) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "college_tuition_undergraduate_expenses_indicator",
+          "binding": "choice_option",
+          "group_id": "college_tuition_student_3_undergrad_expenses",
+          "option": "no",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "G Were expenses for undergraduate tuition? (see instructions)................................................. Yes",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_44",
+          "line_id": "H",
+          "label": "Eligible student 3 H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "college_tuition_qualified_expenses.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "H Amount of qualified college tuition",
+            "expenses (see instructions) ..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_45",
+          "line_id": "I",
+          "label": "Eligible student 3 I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_allowable_expenses_student_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "I Enter the lesser",
+            "of line H or 10,000 ....."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_46",
+          "line_id": "2",
+          "label": "2 College tuition itemized deduction (total the line I amounts for all eligible students; include amounts from any additional sheets). Also enter this amount on Form IT-196, New York Resident, Nonresident, and Part-Year Resident Itemized Deductions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_itemized_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 College tuition itemized deduction (total the line I amounts for all eligible students; include amounts from any additional sheets).",
+            "Also enter this amount on Form IT-196, New York Resident, Nonresident, and Part-Year Resident",
+            "Itemized Deductions................................................................................................................................",
+            "2"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_1",
+          "line_id": null,
+          "label": "Enter your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Enter your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_2",
+          "line_id": "2a",
+          "label": "2a Total days (see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_total_days.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2a Total days (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_3",
+          "line_id": "2b",
+          "label": "2b Saturdays and Sundays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_saturdays_sundays.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2b Saturdays and Sundays (not worked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_4",
+          "line_id": "2c",
+          "label": "2c Holidays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_holidays.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2c Holidays (not worked)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_5",
+          "line_id": "2d",
+          "label": "2d Sick leave",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_sick_leave.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2d Sick leave"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_6",
+          "line_id": "2e",
+          "label": "2e Vacation",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_vacation.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2e Vacation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_7",
+          "line_id": "2f",
+          "label": "2f Other nonworking days",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_other_days.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2f Other nonworking days"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_8",
+          "line_id": "2g",
+          "label": "2g Total nonworking days (add lines 2b through 2f)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_nonworking_days_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2g Total nonworking days (add lines 2b through 2f)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_9",
+          "line_id": "2h",
+          "label": "2h Total days worked in year at this job (subtract line 2g from line 2a)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_days_worked_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2h Total days worked in year at this job (subtract line 2g from line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_10",
+          "line_id": "2i",
+          "label": "2i Total days included in line 2h worked outside New York State",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_outside_nys.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2i Total days included in line 2h worked outside New York State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_11",
+          "line_id": "2j",
+          "label": "2j Enter number of days worked at home included in line 2i amount",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_at_home.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2j Enter number of days worked at home included in line 2i amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_12",
+          "line_id": "2k",
+          "label": "2k Subtract line 2j from line 2i",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_outside_nys_net_home_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2k Subtract line 2j from line 2i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_13",
+          "line_id": "2l",
+          "label": "2l Days worked in New York State (subtract line 2k from line 2h)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_in_nys_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2l Days worked in New York State (subtract line 2k from line 2h)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_14",
+          "line_id": "2m",
+          "label": "2m Enter number of days from line 2h above",
+          "value_type": "whole_number",
+          "mode": "copied",
+          "semantic_id": "wage_allocation_total_days_worked_job_2",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2m Enter number of days from line 2h above"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_15",
+          "line_id": "2n",
+          "label": "2n Divide line 2l by line 2m; round the result to the fourth decimal place",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_percentage_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "default",
+          "evidence": [
+            "2n Divide line 2l by line 2m; round the result to the fourth decimal place"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_16",
+          "line_id": "2o",
+          "label": "2o Wages, salaries, tips, etc. (to be allocated)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_wages_to_allocate.job_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2o Wages, salaries, tips, etc. (to be allocated)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_17",
+          "line_id": "2p",
+          "label": "2p New York State allocated wage and salary income (multiply line 2n by line 2o)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_allocated_wage_income_job_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2p New York State allocated wage and salary income (multiply line 2n by line 2o)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_18",
+          "line_id": "3a",
+          "label": "3a Total days (see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_total_days.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3a Total days (see instructions)",
+            "3a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_19",
+          "line_id": "3b",
+          "label": "3b Saturdays and Sundays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_saturdays_sundays.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3b Saturdays and Sundays (not worked)",
+            "3b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_20",
+          "line_id": "3c",
+          "label": "3c Holidays (not worked)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_holidays.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3c Holidays (not worked)",
+            "3c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_21",
+          "line_id": "3d",
+          "label": "3d Sick leave",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_sick_leave.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3d Sick leave",
+            "3d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_22",
+          "line_id": "3e",
+          "label": "3e Vacation",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_vacation.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3e Vacation",
+            "3e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_23",
+          "line_id": "3f",
+          "label": "3f Other nonworking days",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_nonworking_other_days.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3f Other nonworking days",
+            "3f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_24",
+          "line_id": "3g",
+          "label": "3g Total nonworking days (add lines 3b through 3f)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_nonworking_days_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3g Total nonworking days (add lines 3b through 3f)",
+            "3g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_25",
+          "line_id": "3h",
+          "label": "3h Total days worked in year at this job (subtract line 3g from line 3a)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_total_days_worked_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3h Total days worked in year at this job (subtract line 3g from line 3a)",
+            "3h"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_26",
+          "line_id": "3i",
+          "label": "3i Total days included in line 3h worked outside New York State",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_outside_nys.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3i Total days included in line 3h worked outside New York State",
+            "3i"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_27",
+          "line_id": "3j",
+          "label": "3j Enter number of days worked at home included in line 3i amount",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_days_worked_at_home.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3j Enter number of days worked at home included in line 3i amount",
+            "3j"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_28",
+          "line_id": "3k",
+          "label": "3k Subtract line 3j from line 3i",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_outside_nys_net_home_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3k Subtract line 3j from line 3i",
+            "3k"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_29",
+          "line_id": "3l",
+          "label": "3l Days worked in New York State (subtract line 3k from line 3h)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_days_worked_in_nys_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3l Days worked in New York State (subtract line 3k from line 3h)",
+            "3l"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_30",
+          "line_id": "3m",
+          "label": "3m Enter number of days from line 3h above",
+          "value_type": "whole_number",
+          "mode": "copied",
+          "semantic_id": "wage_allocation_total_days_worked_job_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3m Enter number of days from line 3h above",
+            "3m"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_31",
+          "line_id": "3n",
+          "label": "3n Divide line 3l by line 3m; round the result to the fourth decimal place",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_percentage_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "default",
+          "evidence": [
+            "3n Divide line 3l by line 3m; round the result to the fourth decimal place",
+            "3n"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_32",
+          "line_id": "3o",
+          "label": "3o Wages, salaries, tips, etc. (to be allocated)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wage_allocation_wages_to_allocate.job_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3o Wages, salaries, tips, etc. (to be allocated)",
+            "3o"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_33",
+          "line_id": "3p",
+          "label": "3p New York State allocated wage and salary income (multiply line 3n by line 3o)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "wage_allocation_nys_allocated_wage_income_job_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "job_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3p New York State allocated wage and salary income (multiply line 3n by line 3o)",
+            "3p"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_17",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_2.field_17\",\"line_id\":\"I\",\"label\":\"Eligible student 1 I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"college_tuition_allowable_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_1\",\"evidence\":[\"I Enter the lesser\",\"of line H or 10,000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'college_tuition_allowable_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_31",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_2.field_31\",\"line_id\":\"I\",\"label\":\"Eligible student 2 I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"college_tuition_allowable_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_2\",\"evidence\":[\"I Enter the lesser\",\"of line H or 10,000 .....\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'college_tuition_allowable_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_2.field_45",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_2.field_45\",\"line_id\":\"I\",\"label\":\"Eligible student 3 I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"college_tuition_allowable_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_3\",\"evidence\":[\"Eligible\",\"student\",\"3\",\"I Enter the lesser\",\"of line H or 10,000 .....\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'college_tuition_allowable_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_15",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_15\",\"line_id\":\"1l\",\"label\":\"1l Days worked in New York State (subtract line 1k from line 1h)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_in_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1l Days worked in New York State (subtract line 1k from line 1h)\",\"1l\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_in_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_13",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_13\",\"line_id\":\"2l\",\"label\":\"2l Days worked in New York State (subtract line 2k from line 2h)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_in_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2l Days worked in New York State (subtract line 2k from line 2h)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_in_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_29",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_29\",\"line_id\":\"3l\",\"label\":\"3l Days worked in New York State (subtract line 3k from line 3h)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_in_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3l Days worked in New York State (subtract line 3k from line 3h)\",\"3l\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_in_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_14\",\"line_id\":\"1k\",\"label\":\"1k Subtract line 1j from line 1i\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_outside_nys_net_home\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1k Subtract line 1j from line 1i\",\"1k\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_outside_nys_net_home'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_12",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_12\",\"line_id\":\"2k\",\"label\":\"2k Subtract line 2j from line 2i\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_outside_nys_net_home\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2k Subtract line 2j from line 2i\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_outside_nys_net_home'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_28",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_28\",\"line_id\":\"3k\",\"label\":\"3k Subtract line 3j from line 3i\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_days_worked_outside_nys_net_home\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3k Subtract line 3j from line 3i\",\"3k\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_days_worked_outside_nys_net_home'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_19",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_19\",\"line_id\":\"1p\",\"label\":\"1p New York State allocated wage and salary income (multiply line 1n by line 1o)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_allocated_wage_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1p New York State allocated wage and salary income (multiply line 1n by line 1o)\",\"1p\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_allocated_wage_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_17",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_17\",\"line_id\":\"2p\",\"label\":\"2p New York State allocated wage and salary income (multiply line 2n by line 2o)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_allocated_wage_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2p New York State allocated wage and salary income (multiply line 2n by line 2o)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_allocated_wage_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_33",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_33\",\"line_id\":\"3p\",\"label\":\"3p New York State allocated wage and salary income (multiply line 3n by line 3o)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_allocated_wage_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3p New York State allocated wage and salary income (multiply line 3n by line 3o)\",\"3p\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_allocated_wage_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_17",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_17\",\"line_id\":\"1n\",\"label\":\"1n Divide line 1l by line 1m; round the result to the fourth decimal place\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_percentage\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1n Divide line 1l by line 1m; round the result to the fourth decimal place\",\"1n\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_percentage'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_15",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_15\",\"line_id\":\"2n\",\"label\":\"2n Divide line 2l by line 2m; round the result to the fourth decimal place\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_percentage\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2n Divide line 2l by line 2m; round the result to the fourth decimal place\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_percentage'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_31",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_31\",\"line_id\":\"3n\",\"label\":\"3n Divide line 3l by line 3m; round the result to the fourth decimal place\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_nys_percentage\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3n Divide line 3l by line 3m; round the result to the fourth decimal place\",\"3n\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_nys_percentage'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_11",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_11\",\"line_id\":\"1h\",\"label\":\"1h Total days worked in year at this job (subtract line 1g from line 1a)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_days_worked\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1h Total days worked in year at this job (subtract line 1g from line 1a)\",\"1h\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_days_worked'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_9",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_9\",\"line_id\":\"2h\",\"label\":\"2h Total days worked in year at this job (subtract line 2g from line 2a)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_days_worked\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2h Total days worked in year at this job (subtract line 2g from line 2a)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_days_worked'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_25",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_25\",\"line_id\":\"3h\",\"label\":\"3h Total days worked in year at this job (subtract line 3g from line 3a)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_days_worked\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3h Total days worked in year at this job (subtract line 3g from line 3a)\",\"3h\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_days_worked'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_1.field_10",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_1.field_10\",\"line_id\":\"1g\",\"label\":\"1g Total nonworking days (add lines 1b through 1f)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_nonworking_days\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_1\",\"evidence\":[\"1g Total nonworking days (add lines 1b through 1f)\",\"1g\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_nonworking_days'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_8",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_8\",\"line_id\":\"2g\",\"label\":\"2g Total nonworking days (add lines 2b through 2f)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_nonworking_days\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_2\",\"evidence\":[\"2g Total nonworking days (add lines 2b through 2f)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_nonworking_days'"
+    },
+    {
+      "field_id": "ny.source_documents.it203b_2025_fill_in.page_3.field_24",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it203b_2025_fill_in.page_3.field_24\",\"line_id\":\"3g\",\"label\":\"3g Total nonworking days (add lines 3b through 3f)\",\"value_type\":\"whole_number\",\"mode\":\"calculated\",\"semantic_id\":\"wage_allocation_total_nonworking_days\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"job_3\",\"evidence\":[\"3g Total nonworking days (add lines 3b through 3f)\",\"3g\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'wage_allocation_total_nonworking_days'"
+    }
+  ]
+}

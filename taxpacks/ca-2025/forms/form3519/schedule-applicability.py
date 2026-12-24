@@ -17,7 +17,7 @@ def form3519_payment_voucher_required(context):
         line_1 = nr_total_tax
         ca_withheld = fact(
             context,
-            "ca.form540nr.ca_income_tax_withheld",
+            "ca_income_tax_withheld",
             type="money",
             label="California income tax withheld",
         )
@@ -29,7 +29,7 @@ def form3519_payment_voucher_required(context):
         )
         motion_picture_credit = fact(
             context,
-            "ca.form540nr.refundable_motion_picture_credit",
+            "refundable_motion_picture_credit",
             type="money",
             label="Refundable Program 4.0 California Motion Picture and Television Production Credit",
         )

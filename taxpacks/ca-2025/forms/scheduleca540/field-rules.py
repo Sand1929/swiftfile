@@ -6870,10 +6870,8 @@ def schedule_ca_deduction_larger_of_itemized_or_standard(context):
                 line_29 if line_29 is not None else dollars(0),
                 evidence=[form_line, form_transfer, instr_line_30, instr_mfs_note],
             )
-        if spouse_itemizes is None:
-            return no_value(
-                evidence=[form_line, form_transfer, instr_line_30, instr_mfs_note]
-            )
+        if spouse_itemizes is False:
+            pass
 
     table_standard_deduction = lookup(
         context,
@@ -6914,7 +6912,7 @@ def schedule_ca_deduction_larger_of_itemized_or_standard(context):
         ws_line_3 = max(ws_line_1, ws_line_2)
         ws_line_4 = table_standard_deduction
         standard_deduction = min(ws_line_3, ws_line_4)
-        if status == "married_filing_separately":
+        if status == "married_filing_separately" and spouse_itemizes is False:
             return value(
                 standard_deduction,
                 evidence=[
@@ -6931,7 +6929,7 @@ def schedule_ca_deduction_larger_of_itemized_or_standard(context):
         )
 
     standard_deduction = table_standard_deduction
-    if status == "married_filing_separately":
+    if status == "married_filing_separately" and spouse_itemizes is False:
         return value(
             standard_deduction,
             evidence=[form_line, form_transfer, instr_mfs_note],

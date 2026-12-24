@@ -1,0 +1,1941 @@
+{
+  "form_id": "ny.formit225",
+  "document_id": "ny.source_documents.it225_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_identifying_number",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Mark an X in the box identifying the return you are filing: IT-201",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_filed",
+          "binding": "choice_option",
+          "group_id": "return_filed",
+          "option": "IT-201",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box identifying the return you are filing:",
+            "IT-201"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Mark an X in the box identifying the return you are filing: IT-203",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_filed",
+          "binding": "choice_option",
+          "group_id": "return_filed",
+          "option": "IT-203",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box identifying the return you are filing:",
+            "IT-203"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Mark an X in the box identifying the return you are filing: IT-204",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_filed",
+          "binding": "choice_option",
+          "group_id": "return_filed",
+          "option": "IT-204",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box identifying the return you are filing:",
+            "IT-204"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Mark an X in the box identifying the return you are filing: IT-205",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_filed",
+          "binding": "choice_option",
+          "group_id": "return_filed",
+          "option": "IT-205",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box identifying the return you are filing:",
+            "IT-205"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_7",
+          "line_id": "1a",
+          "label": "Schedule A, Part 1, line 1a Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1a",
+          "format": "default",
+          "evidence": [
+            "1a",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_8",
+          "line_id": "1a",
+          "label": "Schedule A, Part 1, line 1a Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_9",
+          "line_id": "1a",
+          "label": "Schedule A, Part 1, line 1a Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_10",
+          "line_id": "1b",
+          "label": "Schedule A, Part 1, line 1b Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1b",
+          "format": "default",
+          "evidence": [
+            "1b",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_11",
+          "line_id": "1b",
+          "label": "Schedule A, Part 1, line 1b Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_12",
+          "line_id": "1b",
+          "label": "Schedule A, Part 1, line 1b Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_13",
+          "line_id": "1c",
+          "label": "Schedule A, Part 1, line 1c Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1c",
+          "format": "default",
+          "evidence": [
+            "1c",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_14",
+          "line_id": "1c",
+          "label": "Schedule A, Part 1, line 1c Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_15",
+          "line_id": "1c",
+          "label": "Schedule A, Part 1, line 1c Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_16",
+          "line_id": "1d",
+          "label": "Schedule A, Part 1, line 1d Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1d",
+          "format": "default",
+          "evidence": [
+            "1d",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_17",
+          "line_id": "1d",
+          "label": "Schedule A, Part 1, line 1d Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1d",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_18",
+          "line_id": "1d",
+          "label": "Schedule A, Part 1, line 1d Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1d",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_19",
+          "line_id": "1e",
+          "label": "Schedule A, Part 1, line 1e Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1e",
+          "format": "default",
+          "evidence": [
+            "1e",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_20",
+          "line_id": "1e",
+          "label": "Schedule A, Part 1, line 1e Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1e",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_21",
+          "line_id": "1e",
+          "label": "Schedule A, Part 1, line 1e Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1e",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_22",
+          "line_id": "1f",
+          "label": "Schedule A, Part 1, line 1f Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1f",
+          "format": "default",
+          "evidence": [
+            "1f",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_23",
+          "line_id": "1f",
+          "label": "Schedule A, Part 1, line 1f Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1f",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_24",
+          "line_id": "1f",
+          "label": "Schedule A, Part 1, line 1f Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1f",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_25",
+          "line_id": "1g",
+          "label": "Schedule A, Part 1, line 1g Number A -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_1g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1g",
+          "format": "default",
+          "evidence": [
+            "1g",
+            "A -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_26",
+          "line_id": "1g",
+          "label": "Schedule A, Part 1, line 1g Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_1g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1g",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_27",
+          "line_id": "1g",
+          "label": "Schedule A, Part 1, line 1g Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_1g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1g",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_28",
+          "line_id": "2",
+          "label": "Total (add column A, lines 1a through 1g)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "addition_part_1_lines_1a_through_1g_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Total (add column A, lines 1a through 1g)",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_29",
+          "line_id": "3",
+          "label": "Total of Schedule A, Part 1, column A amounts from additional Form(s) IT-225, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_part_1_additional_forms_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Total of Schedule A, Part 1, column A amounts from additional Form(s) IT-225, if any",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_30",
+          "line_id": "4",
+          "label": "Add lines 2 and 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "addition_part_1_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Add lines 2 and 3",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_31",
+          "line_id": "5a",
+          "label": "Schedule A, Part 2, line 5a Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5a",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5a",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_32",
+          "line_id": "5a",
+          "label": "Schedule A, Part 2, line 5a Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_33",
+          "line_id": "5a",
+          "label": "Schedule A, Part 2, line 5a Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_34",
+          "line_id": "5b",
+          "label": "Schedule A, Part 2, line 5b Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5b",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5b",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_35",
+          "line_id": "5b",
+          "label": "Schedule A, Part 2, line 5b Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_36",
+          "line_id": "5b",
+          "label": "Schedule A, Part 2, line 5b Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_37",
+          "line_id": "5c",
+          "label": "Schedule A, Part 2, line 5c Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5c",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5c",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_38",
+          "line_id": "5c",
+          "label": "Schedule A, Part 2, line 5c Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_39",
+          "line_id": "5c",
+          "label": "Schedule A, Part 2, line 5c Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_40",
+          "line_id": "5d",
+          "label": "Schedule A, Part 2, line 5d Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5d",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5d",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_41",
+          "line_id": "5d",
+          "label": "Schedule A, Part 2, line 5d Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_42",
+          "line_id": "5d",
+          "label": "Schedule A, Part 2, line 5d Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_43",
+          "line_id": "5e",
+          "label": "Schedule A, Part 2, line 5e Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5e",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5e",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_44",
+          "line_id": "5e",
+          "label": "Schedule A, Part 2, line 5e Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_45",
+          "line_id": "5e",
+          "label": "Schedule A, Part 2, line 5e Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_46",
+          "line_id": "5f",
+          "label": "Schedule A, Part 2, line 5f Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5f",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5f",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_47",
+          "line_id": "5f",
+          "label": "Schedule A, Part 2, line 5f Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_48",
+          "line_id": "5f",
+          "label": "Schedule A, Part 2, line 5f Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "B - NYS allocated amount",
+            "5f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_49",
+          "line_id": "5g",
+          "label": "Schedule A, Part 2, line 5g Number EA -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "addition_code_5g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5g",
+          "format": "default",
+          "evidence": [
+            "5 New York State additions",
+            "Number",
+            "5g",
+            "EA -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_50",
+          "line_id": "5g",
+          "label": "Schedule A, Part 2, line 5g Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_total_amount_5g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 New York State additions",
+            "A - Total amount",
+            "5g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_51",
+          "line_id": "5g",
+          "label": "Schedule A, Part 2, line 5g Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_nys_allocated_amount_5g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_5g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5g",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_52",
+          "line_id": "6",
+          "label": "Total (add column A, lines 5a through 5g)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "addition_part_2_lines_5a_through_5g_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Total (add column A, lines 5a through 5g)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_53",
+          "line_id": "7",
+          "label": "Total of Schedule A, Part 2, column A amounts from additional Form(s) IT-225, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "addition_part_2_additional_forms_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Total of Schedule A, Part 2, column A amounts from additional Form(s) IT-225, if any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_54",
+          "line_id": "8",
+          "label": "Add lines 6 and 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "addition_part_2_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Add lines 6 and 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_1.field_55",
+          "line_id": "9",
+          "label": "Total additions (add lines 4 and 8; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_additions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Total additions (add lines 4 and 8; see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_1",
+          "line_id": "10a",
+          "label": "Schedule B, Part 1, line 10a Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10a",
+          "format": "default",
+          "evidence": [
+            "10a  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_2",
+          "line_id": "10a",
+          "label": "Schedule B, Part 1, line 10a Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10a  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_3",
+          "line_id": "10a",
+          "label": "Schedule B, Part 1, line 10a Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10a  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_4",
+          "line_id": "10b",
+          "label": "Schedule B, Part 1, line 10b Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10b",
+          "format": "default",
+          "evidence": [
+            "10b  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_5",
+          "line_id": "10b",
+          "label": "Schedule B, Part 1, line 10b Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10b  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_6",
+          "line_id": "10b",
+          "label": "Schedule B, Part 1, line 10b Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10b  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_7",
+          "line_id": "10c",
+          "label": "Schedule B, Part 1, line 10c Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10c",
+          "format": "default",
+          "evidence": [
+            "10c  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_8",
+          "line_id": "10c",
+          "label": "Schedule B, Part 1, line 10c Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10c  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_9",
+          "line_id": "10c",
+          "label": "Schedule B, Part 1, line 10c Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10c  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_10",
+          "line_id": "10d",
+          "label": "Schedule B, Part 1, line 10d Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10d",
+          "format": "default",
+          "evidence": [
+            "10d  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_11",
+          "line_id": "10d",
+          "label": "Schedule B, Part 1, line 10d Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10d  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_12",
+          "line_id": "10d",
+          "label": "Schedule B, Part 1, line 10d Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10d  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_13",
+          "line_id": "10e",
+          "label": "Schedule B, Part 1, line 10e Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10e",
+          "format": "default",
+          "evidence": [
+            "10e  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_14",
+          "line_id": "10e",
+          "label": "Schedule B, Part 1, line 10e Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10e  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_15",
+          "line_id": "10e",
+          "label": "Schedule B, Part 1, line 10e Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10e  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_16",
+          "line_id": "10f",
+          "label": "Schedule B, Part 1, line 10f Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10f",
+          "format": "default",
+          "evidence": [
+            "10f  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_17",
+          "line_id": "10f",
+          "label": "Schedule B, Part 1, line 10f Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10f  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_18",
+          "line_id": "10f",
+          "label": "Schedule B, Part 1, line 10f Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10f  S -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_19",
+          "line_id": "10g",
+          "label": "Schedule B, Part 1, line 10g Number S -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_10g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10g",
+          "format": "default",
+          "evidence": [
+            "10g  S -",
+            "Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_20",
+          "line_id": "10g",
+          "label": "Schedule B, Part 1, line 10g Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_10g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10g  S -",
+            "A - Total amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_21",
+          "line_id": "10g",
+          "label": "Schedule B, Part 1, line 10g Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_10g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_10g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10g",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_22",
+          "line_id": "11",
+          "label": "Total (add column A, lines 10a through 10g)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtraction_part_1_lines_10a_through_10g_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Total (add column A, lines 10a through 10g)",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_23",
+          "line_id": "12",
+          "label": "Total of Schedule B, Part 1, column A amounts from additional Form(s) IT-225, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_part_1_additional_forms_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Total of Schedule B, Part 1, column A amounts from additional Form(s) IT-225, if any",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_24",
+          "line_id": "13",
+          "label": "Add lines 11 and 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtraction_part_1_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Add lines 11 and 12",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_25",
+          "line_id": "14a",
+          "label": "Schedule B, Part 2, line 14a Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14a",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14a  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_26",
+          "line_id": "14a",
+          "label": "Schedule B, Part 2, line 14a Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14a  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_27",
+          "line_id": "14a",
+          "label": "Schedule B, Part 2, line 14a Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14a",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14a  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_28",
+          "line_id": "14b",
+          "label": "Schedule B, Part 2, line 14b Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14b",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14b  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_29",
+          "line_id": "14b",
+          "label": "Schedule B, Part 2, line 14b Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14b  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_30",
+          "line_id": "14b",
+          "label": "Schedule B, Part 2, line 14b Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14b",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14b  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_31",
+          "line_id": "14c",
+          "label": "Schedule B, Part 2, line 14c Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14c",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14c  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_32",
+          "line_id": "14c",
+          "label": "Schedule B, Part 2, line 14c Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14c  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_33",
+          "line_id": "14c",
+          "label": "Schedule B, Part 2, line 14c Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14c",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14c",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14c  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_34",
+          "line_id": "14d",
+          "label": "Schedule B, Part 2, line 14d Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14d",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14d  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_35",
+          "line_id": "14d",
+          "label": "Schedule B, Part 2, line 14d Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14d  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_36",
+          "line_id": "14d",
+          "label": "Schedule B, Part 2, line 14d Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14d",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14d",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14d  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_37",
+          "line_id": "14e",
+          "label": "Schedule B, Part 2, line 14e Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14e",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14e  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_38",
+          "line_id": "14e",
+          "label": "Schedule B, Part 2, line 14e Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14e  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_39",
+          "line_id": "14e",
+          "label": "Schedule B, Part 2, line 14e Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14e",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14e",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14e  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_40",
+          "line_id": "14f",
+          "label": "Schedule B, Part 2, line 14f Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14f",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14f  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_41",
+          "line_id": "14f",
+          "label": "Schedule B, Part 2, line 14f Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14f  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_42",
+          "line_id": "14f",
+          "label": "Schedule B, Part 2, line 14f Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14f",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14f",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "B - NYS allocated amount",
+            "14f  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_43",
+          "line_id": "14g",
+          "label": "Schedule B, Part 2, line 14g Number ES -",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_code_14g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14g",
+          "format": "default",
+          "evidence": [
+            "14 New York State subtractions",
+            "Number",
+            "14g  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_44",
+          "line_id": "14g",
+          "label": "Schedule B, Part 2, line 14g Column A - Total amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_total_amount_14g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 New York State subtractions",
+            "A - Total amount",
+            "14g  ES -"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_45",
+          "line_id": "14g",
+          "label": "Schedule B, Part 2, line 14g Column B - NYS allocated amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_nys_allocated_amount_14g",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_14g",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14g  ES -",
+            "B - NYS allocated amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_46",
+          "line_id": "15",
+          "label": "Total (add column A, lines 14a through 14g)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtraction_part_2_lines_14a_through_14g_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Total (add column A, lines 14a through 14g)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_47",
+          "line_id": "16",
+          "label": "Total of Schedule B, Part 2, column A amounts from additional Form(s) IT-225, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subtraction_part_2_additional_forms_total",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Total of Schedule B, Part 2, column A amounts from additional Form(s) IT-225, if any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_48",
+          "line_id": "17",
+          "label": "Add lines 15 and 16",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtraction_part_2_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Add lines 15 and 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_49",
+          "line_id": "18",
+          "label": "Total subtractions (add lines 13 and 17; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_subtractions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Total subtractions (add lines 13 and 17; see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it225_2025_fill_in.page_2.field_49",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it225_2025_fill_in.page_2.field_49\",\"line_id\":\"18\",\"label\":\"Total subtractions (add lines 13 and 17; see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_subtractions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"18 Total subtractions (add lines 13 and 17; see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_subtractions'"
+    }
+  ]
+}

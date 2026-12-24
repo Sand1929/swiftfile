@@ -1,0 +1,1205 @@
+{
+  "form_id": "va.scheduleadj",
+  "document_id": "va.source_documents.2025_schedule_adj",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_1",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_2",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_taxpayer_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_3",
+          "line_id": "1",
+          "label": "Interest on obligations of other states, exempt from federal income tax but not from state tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_obligations_other_states",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1.",
+            "Interest on obligations of other states, exempt from federal income tax but not from state tax............. 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_4",
+          "line_id": "2a",
+          "label": "CONFORMITY ADDITION - SEE INSTRUCTIONS.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "conformity_addition",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a. CONFORMITY ADDITION - SEE INSTRUCTIONS. ...................................................................... 2a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_5",
+          "line_id": "2b",
+          "label": "Other Addition Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_addition_code.addition_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "addition_1",
+          "format": "default",
+          "evidence": [
+            "2b.– 2c. Refer to the Form 760 instructions for Other Addition Codes.",
+            "Code",
+            "2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_6",
+          "line_id": "2b",
+          "label": "Other additions to federal adjusted gross income dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_addition_amount.addition_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "addition_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2b",
+            "Dollar Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_7",
+          "line_id": "2c",
+          "label": "Other Addition Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_addition_code.addition_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "addition_2",
+          "format": "default",
+          "evidence": [
+            "2b.– 2c. Refer to the Form 760 instructions for Other Addition Codes.",
+            "Code",
+            "2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_8",
+          "line_id": "2c",
+          "label": "Other additions to federal adjusted gross income dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_addition_amount.addition_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "addition_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2c",
+            "Dollar Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_9",
+          "line_id": "3",
+          "label": "Total Additions. Add Lines 1 and 2a - 2c. Enter here and on Form 760, Line 2.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_total_additions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3.",
+            "Total Additions. Add Lines 1 and 2a - 2c. Enter here and on Form 760, Line 2................................... 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_10",
+          "line_id": "4",
+          "label": "Income (interest, dividends, or gains) from obligations or securities of the U.S. exempt from state income tax, but not from federal tax",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income_us_obligations_exempt_state_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4.",
+            "Income (interest, dividends, or gains) from obligations or securities of the U.S. exempt\nfrom state income tax, but not from federal tax...................................................................................... 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_11",
+          "line_id": "5a",
+          "label": "Enter YOUR disability subtraction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_disability_subtraction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5a. Enter YOUR disability subtraction................................................................................................... 5a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_12",
+          "line_id": "5b",
+          "label": "Enter SPOUSE’s disability subtraction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "spouse_disability_subtraction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5b. Enter SPOUSE’s disability subtraction............................................................................................ 5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_13",
+          "line_id": "6a",
+          "label": "CONFORMITY SUBTRACTION - SEE INSTRUCTIONS.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "conformity_subtraction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6a. CONFORMITY SUBTRACTION - SEE INSTRUCTIONS............................................................... 6a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_14",
+          "line_id": "6b",
+          "label": "Other Subtraction Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_code.subtraction_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_1",
+          "format": "default",
+          "evidence": [
+            "6b.– 6d. Refer to the Form 760 instructions for Other Subtraction Codes.",
+            "Code",
+            "6b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_15",
+          "line_id": "6b",
+          "label": "Other subtractions as provided in instructions dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_amount.subtraction_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_16",
+          "line_id": "6c",
+          "label": "Other Subtraction Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_code.subtraction_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_2",
+          "format": "default",
+          "evidence": [
+            "6b.– 6d. Refer to the Form 760 instructions for Other Subtraction Codes.",
+            "Code",
+            "6c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_17",
+          "line_id": "6c",
+          "label": "Other subtractions as provided in instructions dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_amount.subtraction_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_18",
+          "line_id": "6d",
+          "label": "Other Subtraction Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_code.subtraction_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_3",
+          "format": "default",
+          "evidence": [
+            "6b.– 6d. Refer to the Form 760 instructions for Other Subtraction Codes.",
+            "Code",
+            "6d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_19",
+          "line_id": "6d",
+          "label": "Other subtractions as provided in instructions dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_subtraction_amount.subtraction_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "subtraction_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_20",
+          "line_id": "7",
+          "label": "Total Subtractions. Add Lines 4, 5a, 5b, and 6a - 6d. Enter here and on Form 760, Line 7.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_total_subtractions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7.",
+            "Total Subtractions. Add Lines 4, 5a, 5b, and 6a - 6d. Enter here and on Form 760, Line 7................ 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_21",
+          "line_id": "8a",
+          "label": "Deductions from Virginia Adjusted Gross Income Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "deduction_code.deduction_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_1",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "8.\nRefer to the Form 760 instructions for Deduction Codes.",
+            "8a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_22",
+          "line_id": "8a",
+          "label": "Deductions from Virginia Adjusted Gross Income loss",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "deduction_is_loss.deduction_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_1",
+          "format": "default",
+          "evidence": [
+            "8a",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_23",
+          "line_id": "8a",
+          "label": "Deductions from Virginia Adjusted Gross Income dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deduction_amount.deduction_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8a",
+            ". 00"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_24",
+          "line_id": "8b",
+          "label": "Deductions from Virginia Adjusted Gross Income Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "deduction_code.deduction_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_2",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_25",
+          "line_id": "8b",
+          "label": "Deductions from Virginia Adjusted Gross Income loss",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "deduction_is_loss.deduction_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_2",
+          "format": "default",
+          "evidence": [
+            "8b",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_26",
+          "line_id": "8b",
+          "label": "Deductions from Virginia Adjusted Gross Income dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deduction_amount.deduction_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8b",
+            ". 00"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_27",
+          "line_id": "8c",
+          "label": "Deductions from Virginia Adjusted Gross Income Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "deduction_code.deduction_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_3",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "8c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_28",
+          "line_id": "8c",
+          "label": "Deductions from Virginia Adjusted Gross Income loss",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "deduction_is_loss.deduction_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_3",
+          "format": "default",
+          "evidence": [
+            "8c",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_29",
+          "line_id": "8c",
+          "label": "Deductions from Virginia Adjusted Gross Income dollar amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deduction_amount.deduction_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "deduction_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8c",
+            ". 00"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_30",
+          "line_id": "9",
+          "label": "Total Deductions loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "total_deductions_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9.",
+            "Total Deductions. Add Lines 8a - 8c. Enter here and on Form 760, Line 13....................................... 9",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_31",
+          "line_id": "9",
+          "label": "Total Deductions. Add Lines 8a - 8c. Enter here and on Form 760, Line 13.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_total_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9.",
+            "Total Deductions. Add Lines 8a - 8c. Enter here and on Form 760, Line 13....................................... 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_1.field_32",
+          "line_id": "-",
+          "label": "Use Schedule ADJS if you are claiming more additions, subtractions or deductions than the Schedule ADJ allows.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_schedule_adjs_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Use Schedule ADJS if you are claiming more additions, subtractions or deductions than the Schedule ADJ allows."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_1",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number",
+            "Page 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_2",
+          "line_id": null,
+          "label": "Family VAGI Name You",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "family_vagi_taxpayer_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Name",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_3",
+          "line_id": null,
+          "label": "Family VAGI Social Security Number You",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Social Security Number",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_4",
+          "line_id": "10",
+          "label": "Family VAGI Virginia Adjusted Gross Income (VAGI) You",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "virginia_adjusted_gross_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Virginia Adjusted Gross Income (VAGI)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_5",
+          "line_id": null,
+          "label": "Family VAGI Name Spouse",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "family_vagi_spouse_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Name",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_6",
+          "line_id": null,
+          "label": "Family VAGI Social Security Number Spouse",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "spouse_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Social Security Number",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_7",
+          "line_id": null,
+          "label": "Family VAGI Virginia Adjusted Gross Income (VAGI) Spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "family_member_vagi.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Virginia Adjusted Gross Income (VAGI)",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_8",
+          "line_id": null,
+          "label": "Family VAGI Name Dependent 1",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "family_member_name.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Name",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_9",
+          "line_id": null,
+          "label": "Family VAGI Social Security Number Dependent 1",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "family_member_ssn.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Social Security Number",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_10",
+          "line_id": null,
+          "label": "Family VAGI Virginia Adjusted Gross Income (VAGI) Dependent 1",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "family_member_vagi.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Virginia Adjusted Gross Income (VAGI)",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_11",
+          "line_id": null,
+          "label": "Family VAGI Name Dependent 2",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "family_member_name.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Name",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_12",
+          "line_id": null,
+          "label": "Family VAGI Social Security Number Dependent 2",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "family_member_ssn.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Social Security Number",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_13",
+          "line_id": null,
+          "label": "Family VAGI Virginia Adjusted Gross Income (VAGI) Dependent 2",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "family_member_vagi.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Family VAGI",
+            "Virginia Adjusted Gross Income (VAGI)",
+            "Dependent"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_14",
+          "line_id": "10",
+          "label": "Total Family VAGI loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "total_family_vagi_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10.",
+            "Total",
+            "Enter total Family VAGI here.",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_15",
+          "line_id": "10",
+          "label": "Total Family VAGI",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_family_vagi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10.",
+            "Total",
+            "Enter total Family VAGI here."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_16",
+          "line_id": "11",
+          "label": "Enter the total number of exemptions reported in the table above.",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "total_exemptions_in_table",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11.",
+            "Enter the total number of exemptions reported in the table above. Next, refer to the Poverty",
+            "Guidelines Table in the Form 760 instructions to see if you qualify for this credit..........................................................11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_17",
+          "line_id": "12",
+          "label": "If you qualify for this credit, enter the number of personal and dependent exemptions reported on your Form 760 (see instructions).",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "low_income_credit_exemptions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "12.",
+            "If you qualify for this credit, enter the number of personal and dependent exemptions reported on",
+            "your Form 760 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_18",
+          "line_id": "13",
+          "label": "Multiply Line 12 by $300. Enter the result on Line 13. If you do not qualify for the Tax Credit for Low-Income Individuals but claimed the Earned Income Credit on your federal return, enter $0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_credit_for_low_income_individuals",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.",
+            "Multiply Line 12 by $300. Enter the result on Line 13. If you do not qualify for the Tax Credit for",
+            "Low-Income Individuals but claimed the Earned Income Credit on your federal return, enter $0..................................13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_19",
+          "line_id": "14",
+          "label": "Enter the amount of Earned Income Credit claimed on your federal return. If you did not claim the Earned Income Credit on your federal return, enter $0.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_earned_income_credit_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14.",
+            "Enter the amount of Earned Income Credit claimed on your federal return."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_20",
+          "line_id": "16b",
+          "label": "Multiply Line 14 by 20% (.20) This is a refundable credit.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "refundable_earned_income_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16b. Multiply Line 14 by 20% (.20) This is a refundable credit...............................................................................................16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_21",
+          "line_id": "17",
+          "label": "Choose the credit option that benefits you the most. You may claim a refundable credit equal to the amount on Line 16b above OR a nonrefundable credit equal to the lesser of the amount on Line 13 above or the amount on Form 760, Line 18 reduced by any Credit for Tax Paid to Another State computed on Schedule OSC. Enter the credit amount here and on Line 23 of Form 760.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_for_low_income_individuals_or_earned_income_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17.",
+            "Choose the credit option that benefits you the most. You may claim a refundable credit equal",
+            "to the amount on Line 16b above OR a nonrefundable credit equal to the lesser of the amount",
+            "on Line 13 above or the amount on Form 760, Line 18 reduced by any Credit for Tax Paid to",
+            "Another State computed on Schedule OSC. Enter the credit amount here and on Line 23",
+            "of Form 760................................................................................................................................................................17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_22",
+          "line_id": "18",
+          "label": "Addition to tax",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_addition_to_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18.",
+            "Addition to tax........................................................................................................................................ 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_23",
+          "line_id": "19",
+          "label": "Late Filing Penalty",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "penalty_type",
+          "binding": "choice_option",
+          "group_id": "penalty_type",
+          "option": "late_filing_penalty",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "19.",
+            "Penalty",
+            "Late Filing Penalty"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_24",
+          "line_id": "19",
+          "label": "Extension Penalty",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "penalty_type",
+          "binding": "choice_option",
+          "group_id": "penalty_type",
+          "option": "extension_penalty",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "19.",
+            "Penalty",
+            "Extension Penalty ...................................... 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_25",
+          "line_id": "19",
+          "label": "Penalty",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "penalty_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19.",
+            "Penalty",
+            "Extension Penalty ...................................... 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_26",
+          "line_id": "20",
+          "label": "Interest (accrued on the tax you owe)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_accrued_on_tax_owed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20.",
+            "Interest (accrued on the tax you owe).................................................................................................... 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_adj.page_2.field_27",
+          "line_id": "21",
+          "label": "Total Addition to Tax, Penalty, and Interest (add Lines 18 through 20). Enter here and on Line 32 of Form 760.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_adj_total_addition_to_tax_penalty_and_interest",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21.",
+            "Total Addition to Tax, Penalty, and Interest (add Lines 18 through 20).",
+            "Enter here and on Line 32 of Form 760................................................................................................. 21"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_1.field_9",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_1.field_9\",\"line_id\":\"3\",\"label\":\"Total Additions. Add Lines 1 and 2a - 2c. Enter here and on Form 760, Line 2.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_additions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3.\",\"Total Additions. Add Lines 1 and 2a - 2c. Enter here and on Form 760, Line 2................................... 3\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_additions'"
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_1.field_20",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_1.field_20\",\"line_id\":\"7\",\"label\":\"Total Subtractions. Add Lines 4, 5a, 5b, and 6a - 6d. Enter here and on Form 760, Line 7.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_subtractions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"7.\",\"Total Subtractions. Add Lines 4, 5a, 5b, and 6a - 6d. Enter here and on Form 760, Line 7................ 7\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_subtractions'"
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_1.field_31",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_1.field_31\",\"line_id\":\"9\",\"label\":\"Total Deductions. Add Lines 8a - 8c. Enter here and on Form 760, Line 13.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_deductions\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9.\",\"Total Deductions. Add Lines 8a - 8c. Enter here and on Form 760, Line 13....................................... 9\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_deductions'"
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_27",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_27\",\"line_id\":\"21\",\"label\":\"Total Addition to Tax, Penalty, and Interest (add Lines 18 through 20). Enter here and on Line 32 of Form 760.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_addition_to_tax_penalty_and_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"21.\",\"Total Addition to Tax, Penalty, and Interest (add Lines 18 through 20).\",\"Enter here and on Line 32 of Form 760................................................................................................. 21\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_addition_to_tax_penalty_and_interest'"
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_17",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_17\",\"line_id\":\"12\",\"label\":\"If you qualify for this credit, enter the number of personal and dependent exemptions reported on your Form 760 (see instructions).\",\"value_type\":\"whole_number\",\"mode\":\"copied\",\"semantic_id\":\"personal_and_dependent_exemptions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12.\",\"If you qualify for this credit, enter the number of personal and dependent exemptions reported on\",\"your Form 760 (see instructions)....................................................................................................................................12\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule ADJ line 12 asks for the number of personal and dependent exemptions reported on Form 760. The instructions (page 31) add: 'Do not include exemptions for age 65 or older and blind.' Form 760 counts exactly these exemptions (You + Spouse if Filing Status 2 + Dependents) in the 'Total Section A' box, which is multiplied by $930. The 65-or-over and blind exemptions are counted separately in Section B. Form 760 publishes 'exemptions_section_a_total', but the field copies 'personal_and_dependent_exemptions', which no package form publishes. As a result, the rule falls back to asking the taxpayer instead of reading the Form 760 value."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_22",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_22\",\"line_id\":\"18\",\"label\":\"Addition to tax\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"addition_to_tax\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"18.\",\"Addition to tax........................................................................................................................................ 18\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_asks_for_computed_value): Schedule ADJ Line 18 is not a value the taxpayer should type in. The Form 760 instructions say: \"Line 18 Addition to Tax: Use Form 760C to compute any addition to tax ... Use Form 760F if at least 66 2/3% of your income is derived from farming, fishing and/or being a merchant seaman.\" Form 760C line 25 (field_77, semantic addition_to_tax, calculated) says to \"Enter here and on the 'Addition to Tax' line on your income tax return.\" Form 760F line 12 says to \"Enter the amount from Line 12 on the Addition to Tax line on your income tax return\"; it is field_27, semantic addition_to_tax_balance_due, calculated. Mapping Line 18 as user_entry with a fact() prompt duplicates an amount the package already calculates. A plain copy of 760C addition_to_tax would leave out 760F filers. Line 18 should therefore be a calculated output that reads whichever of the two forms applies. It needs its own semantic_id, because addition_to_tax is already the output of 760C."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_1.field_32",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_1.field_32\",\"line_id\":null,\"label\":\"Use Schedule ADJS if you are claiming more additions, subtractions or deductions than the Schedule ADJ allows. Refer to the Form 760 Instructions for Other Codes. Fill in this oval.\",\"value_type\":\"boolean\",\"mode\":\"copied\",\"semantic_id\":\"schedule_adjs_attached\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Use Schedule ADJS if you are claiming more additions, subtractions or deductions than the Schedule ADJ\",\"allows. Refer to the Form 760 Instructions for Other Codes. Fill in this oval.........................................................\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The oval says to use Schedule ADJS when claiming more additions, subtractions, or deductions than Schedule ADJ allows. The rule asks the taxpayer whether ADJS is attached, but the answer follows from whether Schedule ADJS publishes any nonzero totals. Those totals are already added into Lines 3, 7, and 9, so a separate answer can contradict them."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_4",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_4\",\"line_id\":null,\"label\":\"Family VAGI Virginia Adjusted Gross Income (VAGI) You\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"family_member_vagi.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Family VAGI\",\"Virginia Adjusted Gross Income (VAGI)\",\"You\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions for Line 10 say to enter your VAGI \"from Line 9, Form 760\". Form 760 publishes that amount as virginia_adjusted_gross_income, with the loss flag virginia_adjusted_gross_income_is_loss. The field is instead mapped as a user entry and asks the taxpayer for family_member_vagi.taxpayer. The answer can contradict the computed VAGI, and that changes total family VAGI (Line 10). Line 10 decides whether the taxpayer meets the poverty guideline, which drives the Credit for Low-Income Individuals on Lines 13 and 17."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_19",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_19\",\"line_id\":\"14\",\"label\":\"Enter the amount of Earned Income Credit claimed on your federal return. If you did not claim the Earned Income Credit on your federal return, enter $0.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"federal_earned_income_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14.\",\"Enter the amount of Earned Income Credit claimed on your federal return. If you did not claim the\",\"Earned Income Credit on your federal return, enter $0..................................................................................................14\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760 (page_1.field_31) already collects the amount of federal Earned Income Credit claimed using fact ID federal_earned_income_credit_amount, while Schedule ADJ Line 14 (page_2.field_19) asks for the exact same figure using a different fact ID (federal_earned_income_credit). This prompts the taxpayer twice for the same federal EIC amount and risks Schedule ADJ Line 14, 16b, and 17 omitting or contradicting the federal EIC entered on Form 760."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_6",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_6\",\"line_id\":null,\"label\":\"Family VAGI Social Security Number Spouse\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"family_member_ssn.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Family VAGI\",\"Social Security Number\",\"Spouse\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760 (page_1.field_9) already collects spouse_ssn, but Schedule ADJ page_2.field_6 asks for a separate fact family_member_ssn.spouse without checking filing status. This asks married taxpayers for their spouse's SSN twice (and asks single filers unnecessarily). Furthermore, on a Married Filing Jointly return where page_2.field_4 automatically copies joint VAGI from Form 760 Line 9 and Spouse VAGI (field_7) is blank, omitting the duplicate Schedule ADJ spouse inputs causes Line 11 (page_2.field_16) to count only 1 family member instead of 2, comparing joint VAGI against the 1-person Poverty Guideline ($15,650) instead of the 2-person guideline ($21,150) and wrongly denying the Credit for Low-Income Individuals."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_3",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_3\",\"line_id\":null,\"label\":\"Family VAGI Social Security Number You\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"family_member_ssn.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Family VAGI\",\"Social Security Number\",\"You\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule ADJ page_1.field_1, page_2.field_1, and Form 760 page_1.field_4 all use taxpayer_ssn, but the You row of the Family VAGI table (page_2.field_3) asks a separate user_entry fact family_member_ssn.taxpayer, prompting the taxpayer for their own SSN a second time."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_17",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_17\",\"line_id\":\"12\",\"label\":\"If you qualify for this credit, enter the number of personal and dependent exemptions reported on your Form 760 (see instructions).\",\"value_type\":\"whole_number\",\"mode\":\"copied\",\"semantic_id\":\"exemptions_section_a_total\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12.\",\"If you qualify for this credit, enter the number of personal and dependent exemptions reported on\",\"your Form 760 (see instructions)....................................................................................................................................12\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 12 explicitly states 'If you qualify for this credit, enter the number of personal and dependent exemptions reported on your Form 760 (see instructions).' Currently page_2.field_17 is mapped as an unconditional copy of exemptions_section_a_total, so it populates Line 12 with an exemption count even when the taxpayer does not qualify for the Credit for Low-Income Individuals (for example, when Family VAGI exceeds the Poverty Guidelines or a disqualifying deduction/subtraction is claimed)."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_1.field_2\",\"line_id\":null,\"label\":\"Name(s) as shown on Virginia return\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer_name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on Virginia return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Field page_1.field_2 ('Name(s) as shown on Virginia return') is mapped as copy/copied with semantic_id 'taxpayer_name' and asks fact(context, 'taxpayer_name', label='First Name, Middle Initial, and Last Name (of Both If Joint) - OR - Name of Estate or Trust'). Form 760 does not collect or publish a 'taxpayer_name' fact—it collects taxpayer_first_name, taxpayer_middle_initial, taxpayer_last_name, and (on joint returns) spouse_first_name, spouse_middle_initial, and spouse_last_name—and Schedule ADJ applies only to individual Form 760 returns, not estates or trusts. As a result, the taxpayer is asked to re-enter their name(s) under a redundant fact ID with an inapplicable estate/trust prompt."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_2",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_2\",\"line_id\":null,\"label\":\"Family VAGI Name You\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"family_member_name.taxpayer\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Family VAGI\",\"Name\",\"You\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): In the Page 2 Family VAGI table ('You' row), page_2.field_3 copies 'taxpayer_ssn' and page_2.field_4 copies 'virginia_adjusted_gross_income' from Form 760, but page_2.field_2 is mapped as input/user_entry and asks the taxpayer for a separate fact 'family_member_name.taxpayer'. Because Form 760 already collects 'taxpayer_first_name', 'taxpayer_middle_initial', and 'taxpayer_last_name', asking the taxpayer for their own name again is redundant."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_adj.page_2.field_5",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_adj.page_2.field_5\",\"line_id\":null,\"label\":\"Family VAGI Name Spouse\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"family_member_name.spouse\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Family VAGI\",\"Name\",\"Spouse\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): In the Page 2 Family VAGI table ('Spouse' row), page_2.field_6 copies 'spouse_ssn' from Form 760 for married filers, but page_2.field_5 is mapped as input/user_entry and asks the taxpayer for a separate fact 'family_member_name.spouse'. Form 760 already collects the spouse's name via 'spouse_first_name', 'spouse_middle_initial', and 'spouse_last_name' (for Filing Status 2) and 'spouse_name_filing_separately' (for Filing Status 3), so asking the spouse's name again is redundant."
+    }
+  ]
+}

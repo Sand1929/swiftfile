@@ -1,0 +1,1605 @@
+{
+  "form_id": "ma.schedulelp",
+  "document_id": "ma.source_documents.2025_schedule_lp",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1, 1-NR/PY or 2",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1, 1-NR/PY or 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number(s)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_3",
+          "line_id": "1a",
+          "label": "Address of Massachusetts unit under an emergency lead management plan. Include unit or apartment number, if applicable.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_unit_address.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1a Address of Massachusetts unit under an emergency lead management plan. Include unit or apartment number, if applicable."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_4",
+          "line_id": "1b",
+          "label": "License number of risk assessor",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_risk_assessor_license_number.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1b.",
+            "License number",
+            "of risk assessor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_5",
+          "line_id": "1c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_compliance_or_payment_date.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "1c. Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_6",
+          "line_id": "1d",
+          "label": "Total cost of qualified interim control measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_measures_cost.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1d. Total cost of qualified",
+            "interim control",
+            "measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_7",
+          "line_id": "1e",
+          "label": "Enter 50% of col. d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_measures_cost_half_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1e.",
+            "Enter 50%",
+            "of col. d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_8",
+          "line_id": "1f",
+          "label": "Enter the lesser of col. e or $1,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_credit_allowable_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1f.",
+            "Enter the lesser",
+            "of col. e or $1,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_9",
+          "line_id": "2a",
+          "label": "Address.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_unit_address.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2a Address."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_10",
+          "line_id": "2b",
+          "label": "License number of risk assessor",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_risk_assessor_license_number.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2b",
+            "License number",
+            "of risk assessor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_11",
+          "line_id": "2c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_compliance_or_payment_date.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "2c",
+            "Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_12",
+          "line_id": "2d",
+          "label": "Total cost of qualified interim control measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_measures_cost.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2d",
+            "Total cost of qualified",
+            "interim control",
+            "measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_13",
+          "line_id": "2e",
+          "label": "Enter 50% of col. d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_measures_cost_half_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2e",
+            "Enter 50%",
+            "of col. d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_14",
+          "line_id": "2f",
+          "label": "Enter the lesser of col. e or $1,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_credit_allowable_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2f",
+            "Enter the lesser",
+            "of col. e or $1,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_15",
+          "line_id": "3a",
+          "label": "Address.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_unit_address.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3a Address."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_16",
+          "line_id": "3b",
+          "label": "License number of risk assessor",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_risk_assessor_license_number.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3b",
+            "License number",
+            "of risk assessor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_17",
+          "line_id": "3c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_compliance_or_payment_date.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "3c",
+            "Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_18",
+          "line_id": "3d",
+          "label": "Total cost of qualified interim control measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interim_control_measures_cost.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3d",
+            "Total cost of qualified",
+            "interim control",
+            "measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_19",
+          "line_id": "3e",
+          "label": "Enter 50% of col. d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_measures_cost_half_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3e",
+            "Enter 50%",
+            "of col. d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_20",
+          "line_id": "3f",
+          "label": "Enter the lesser of col. e or $1,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_credit_allowable_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3f",
+            "Enter the lesser",
+            "of col. e or $1,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_21",
+          "line_id": "4",
+          "label": "Total amounts qualifying for interim control deleading. Add all amounts in col. f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interim_control_credit_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Total amounts qualifying for interim control deleading. Add all amounts in col. f . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1, 1-NR/PY or 2",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1, 1-NR/PY or 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_3",
+          "line_id": "1a",
+          "label": "Address of Massachusetts unit deleaded. Include unit or apartment number, if applicable.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_unit_address.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1a Address of Massachusetts unit deleaded. Include unit or apartment number, if applicable."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_4",
+          "line_id": "1b",
+          "label": "License number of inspector of final deleading",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_inspector_license_number.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1b.",
+            "License number",
+            "of inspector of",
+            "final deleading"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_5",
+          "line_id": "1c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_compliance_or_payment_date.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "1c.",
+            "Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_6",
+          "line_id": "1d",
+          "label": "Total cost of qualified lead removal or covering measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_measures_cost.unit_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1d.",
+            "Total cost of qualified",
+            "lead removal or",
+            "covering measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_7",
+          "line_id": "1e",
+          "label": "Total cost or $3,000, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_measures_cost_capped_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1e.",
+            "Total cost or",
+            "$3,000, whichever",
+            "is less"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_8",
+          "line_id": "1f",
+          "label": "Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_credit_allowable_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_1",
+          "format": "default",
+          "evidence": [
+            "1f. Subtract from col. e",
+            "any entry in Part 1, col. f",
+            "or any entry from 2018",
+            "through 2024 of Sch. LP,",
+            "Part 1, col. f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_9",
+          "line_id": "2a",
+          "label": "Address.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_unit_address.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2a Address."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_10",
+          "line_id": "2b",
+          "label": "License number of inspector of final deleading",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_inspector_license_number.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2b",
+            "License number",
+            "of inspector of",
+            "final deleading"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_11",
+          "line_id": "2c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_compliance_or_payment_date.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "2c",
+            "Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_12",
+          "line_id": "2d",
+          "label": "Total cost of qualified lead removal or covering measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_measures_cost.unit_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2d",
+            "Total cost of qualified",
+            "lead removal or",
+            "covering measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_13",
+          "line_id": "2e",
+          "label": "Total cost or $3,000, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_measures_cost_capped_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2e",
+            "Total cost or",
+            "$3,000, whichever",
+            "is less"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_14",
+          "line_id": "2f",
+          "label": "Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_credit_allowable_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_2",
+          "format": "default",
+          "evidence": [
+            "2f",
+            "1f. Subtract from col. e",
+            "any entry in Part 1, col. f",
+            "or any entry from 2018",
+            "through 2024 of Sch. LP,",
+            "Part 1, col. f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_15",
+          "line_id": "3a",
+          "label": "Address.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_unit_address.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3a Address."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_16",
+          "line_id": "3b",
+          "label": "License number of inspector of final deleading",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_inspector_license_number.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3b",
+            "License number",
+            "of inspector of",
+            "final deleading"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_17",
+          "line_id": "3c",
+          "label": "Date of compliance or payment, whichever is later",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_compliance_or_payment_date.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "3c",
+            "Date of compliance",
+            "or payment,",
+            "whichever is later"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_18",
+          "line_id": "3d",
+          "label": "Total cost of qualified lead removal or covering measures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "full_compliance_measures_cost.unit_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3d",
+            "Total cost of qualified",
+            "lead removal or",
+            "covering measures"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_19",
+          "line_id": "3e",
+          "label": "Total cost or $3,000, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_measures_cost_capped_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3e",
+            "Total cost or",
+            "$3,000, whichever",
+            "is less"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_20",
+          "line_id": "3f",
+          "label": "Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_credit_allowable_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unit_3",
+          "format": "default",
+          "evidence": [
+            "3f",
+            "Subtract from col. e",
+            "any entry in Part 1, col. f",
+            "or any entry from 2018",
+            "through 2024 of Sch. LP,",
+            "Part 1, col. f"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_21",
+          "line_id": "4",
+          "label": "Total amounts qualifying for full compliance deleading. Add all amounts in col. f",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "full_compliance_credit_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Total amounts qualifying for full compliance deleading. Add all amounts in col. f."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_22",
+          "line_id": "5",
+          "label": "Total Lead Paint Credits for this year. Add Part 1, line 4 and Part 2, line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_current_year_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Total Lead Paint Credits for this year. Add Part 1, line 4 and Part 2, line 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_23",
+          "line_id": "6",
+          "label": "Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_prior_year_unused",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_24",
+          "line_id": "7",
+          "label": "Massachusetts Lead Paint Credit available this year. Add lines 5 and 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts Lead Paint Credit available this year. Add lines 5 and 6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_25",
+          "line_id": "8",
+          "label": "Total tax from return (Form 1, line 28; Form 1-NR/PY, line 32; or Form 2, line 41) less Limited Income Credit, and/or Credit for Taxes Paid to Other Jurisdictions, and/or certain other credits, if any. Not less than 0. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_less_certain_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8 Total tax from return (Form 1, line 28; Form 1-NR/PY, line 32; or Form 2, line 41) less Limited Income Credit, and/or",
+            "Credit for Taxes Paid to Other Jurisdictions, and/or certain other credits, if any. Not less than 0. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_26",
+          "line_id": "9",
+          "label": "Massachusetts Lead Paint Credit allowable this year (smaller of lines 7 or 8)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9",
+            "Massachusetts Lead Paint Credit allowable this year (smaller of lines 7 or 8). Enter here and on Schedule CMS."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_27",
+          "line_id": "10",
+          "label": "2019 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2019",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2019",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "a. Unused credits from prior years",
+            "and current year credit",
+            "2019",
+            "(2024 Sch. LP, line 11, col. c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_28",
+          "line_id": "10",
+          "label": "2019 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2019",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2019"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_29",
+          "line_id": "10",
+          "label": "2019 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2019",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "2019"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_30",
+          "line_id": "10",
+          "label": "2020 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2020",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "a. Unused credits from prior years",
+            "and current year credit",
+            "2020",
+            "(2024 Sch. LP, line 11, col. c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_31",
+          "line_id": "10",
+          "label": "2020 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2020"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_32",
+          "line_id": "10",
+          "label": "2020 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "2020"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_33",
+          "line_id": "10",
+          "label": "2021 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2021",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "a. Unused credits from prior years",
+            "and current year credit",
+            "2021",
+            "(2024 Sch. LP, line 11, col. c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_34",
+          "line_id": "10",
+          "label": "2021 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2021"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_35",
+          "line_id": "10",
+          "label": "2021 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "2021"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_36",
+          "line_id": "10",
+          "label": "2022 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2022",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "2022",
+            "(2024 Sch. LP, line 11, col. c)",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_37",
+          "line_id": "10",
+          "label": "2022 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "2022",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_38",
+          "line_id": "10",
+          "label": "2022 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "2022",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_39",
+          "line_id": "10",
+          "label": "2023 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2023",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "2023",
+            "(2024 Sch. LP, line 11, col. c)",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_40",
+          "line_id": "10",
+          "label": "2023 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "2023",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_41",
+          "line_id": "10",
+          "label": "2023 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "2023",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_42",
+          "line_id": "10",
+          "label": "2024 Unused credits from prior years and current year credit (2024 Sch. LP, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lead_paint_credit_carryover_available.2024",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "2024",
+            "(2024 Sch. LP, line 11, col. c)",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_43",
+          "line_id": "10",
+          "label": "2024 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "2024",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_44",
+          "line_id": "10",
+          "label": "2024 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "2024",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_45",
+          "line_id": "10",
+          "label": "2025 Unused credits from prior years and current year credit (2025 Sch. LP, line 5)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "lead_paint_credit_current_year_total",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "2025",
+            "(2025 Sch. LP, line 5)",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_46",
+          "line_id": "10",
+          "label": "2025 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "2025",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_47",
+          "line_id": "10",
+          "label": "2025 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "2025",
+            "c. Unused credit available",
+            "Subtract col. b from col. a",
+            "Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_48",
+          "line_id": "11",
+          "label": "Totals. Unused credits from prior years and current year credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_available_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11",
+            "Totals",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_49",
+          "line_id": "11",
+          "label": "Totals. Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_used_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11",
+            "Totals",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_50",
+          "line_id": "11",
+          "label": "Totals. Unused credit available",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lead_paint_credit_carryover_remaining_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11",
+            "Totals",
+            "c. Unused credit available",
+            "Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_51",
+          "line_id": "11",
+          "label": "Totals. For",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11",
+            "Totals",
+            "c. Unused credit available",
+            "For"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_8",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_8\",\"line_id\":\"1f\",\"label\":\"Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_1\",\"evidence\":[\"1f. Subtract from col. e\",\"any entry in Part 1, col. f\",\"or any entry from 2018\",\"through 2024 of Sch. LP,\",\"Part 1, col. f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_14",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_14\",\"line_id\":\"2f\",\"label\":\"Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_2\",\"evidence\":[\"2f\",\"1f. Subtract from col. e\",\"any entry in Part 1, col. f\",\"or any entry from 2018\",\"through 2024 of Sch. LP,\",\"Part 1, col. f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_20",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_20\",\"line_id\":\"3f\",\"label\":\"Subtract from col. e any entry in Part 1, col. f or any entry from 2018 through 2024 of Sch. LP, Part 1, col. f\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_3\",\"evidence\":[\"3f\",\"Subtract from col. e\",\"any entry in Part 1, col. f\",\"or any entry from 2018\",\"through 2024 of Sch. LP,\",\"Part 1, col. f\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_7",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_7\",\"line_id\":\"1e\",\"label\":\"Total cost or $3,000, whichever is less\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_measures_cost_capped\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_1\",\"evidence\":[\"1e.\",\"Total cost or\",\"$3,000, whichever\",\"is less\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_measures_cost_capped'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_13",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_13\",\"line_id\":\"2e\",\"label\":\"Total cost or $3,000, whichever is less\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_measures_cost_capped\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_2\",\"evidence\":[\"2e\",\"Total cost or\",\"$3,000, whichever\",\"is less\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_measures_cost_capped'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_19",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_19\",\"line_id\":\"3e\",\"label\":\"Total cost or $3,000, whichever is less\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"full_compliance_measures_cost_capped\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_3\",\"evidence\":[\"3e\",\"Total cost or\",\"$3,000, whichever\",\"is less\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'full_compliance_measures_cost_capped'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_8",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_8\",\"line_id\":\"1f\",\"label\":\"Enter the lesser of col. e or $1,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_1\",\"evidence\":[\"1f.\",\"Enter the lesser\",\"of col. e or $1,000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_14\",\"line_id\":\"2f\",\"label\":\"Enter the lesser of col. e or $1,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_2\",\"evidence\":[\"2f\",\"Enter the lesser\",\"of col. e or $1,000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_20",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_20\",\"line_id\":\"3f\",\"label\":\"Enter the lesser of col. e or $1,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_credit_allowable\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_3\",\"evidence\":[\"3f\",\"Enter the lesser\",\"of col. e or $1,000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_credit_allowable'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_7",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_7\",\"line_id\":\"1e\",\"label\":\"Enter 50% of col. d\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_measures_cost_half\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_1\",\"evidence\":[\"1e.\",\"Enter 50%\",\"of col. d\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_measures_cost_half'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_13",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_13\",\"line_id\":\"2e\",\"label\":\"Enter 50% of col. d\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_measures_cost_half\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_2\",\"evidence\":[\"2e\",\"Enter 50%\",\"of col. d\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_measures_cost_half'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_1.field_19",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_1.field_19\",\"line_id\":\"3e\",\"label\":\"Enter 50% of col. d\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"interim_control_measures_cost_half\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unit_3\",\"evidence\":[\"3e\",\"Enter 50%\",\"of col. d\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'interim_control_measures_cost_half'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_29",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_29\",\"line_id\":\"10\",\"label\":\"2019 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2019\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"2019\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_32",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_32\",\"line_id\":\"10\",\"label\":\"2020 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2020\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"2020\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_35",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_35\",\"line_id\":\"10\",\"label\":\"2021 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2021\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"2021\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_38",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_38\",\"line_id\":\"10\",\"label\":\"2022 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2022\",\"evidence\":[\"2022\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"Amount\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_41",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_41\",\"line_id\":\"10\",\"label\":\"2023 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"2023\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"Amount\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_44",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_44\",\"line_id\":\"10\",\"label\":\"2024 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"2024\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"Amount\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_47",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_47\",\"line_id\":\"10\",\"label\":\"2025 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_remaining\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"2025\",\"c. Unused credit available\",\"Subtract col. b from col. a\",\"Amount\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_remaining'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_28",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_28\",\"line_id\":\"10\",\"label\":\"2019 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2019\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"b. Portion used\",\"this year\",\"2019\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_31",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_31\",\"line_id\":\"10\",\"label\":\"2020 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2020\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"b. Portion used\",\"this year\",\"2020\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_34",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_34\",\"line_id\":\"10\",\"label\":\"2021 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2021\",\"evidence\":[\"10 Complete only if line 7 is greater than line 8, or if you have unused credits from prior years.\",\"b. Portion used\",\"this year\",\"2021\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_37",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_37\",\"line_id\":\"10\",\"label\":\"2022 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2022\",\"evidence\":[\"2022\",\"b. Portion used\",\"this year\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_40",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_40\",\"line_id\":\"10\",\"label\":\"2023 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"2023\",\"b. Portion used\",\"this year\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_43",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_43\",\"line_id\":\"10\",\"label\":\"2024 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"2024\",\"b. Portion used\",\"this year\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_46",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_46\",\"line_id\":\"10\",\"label\":\"2025 Portion used this year\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_carryover_used\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"2025\",\"b. Portion used\",\"this year\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'lead_paint_credit_carryover_used'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_51",
+      "page": 2,
+      "code": "instruction_mapping_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_51\",\"line_id\":\"11\",\"label\":\"Totals. For\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":null,\"binding\":\"unresolved\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11\",\"Totals\",\"For\"],\"reason\":\"Stray field widget on line 11 under 'For' column with no visible fillable line or entry instruction on the form.\"}",
+      "message": "Instruction evidence corrected an unresolved field mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_23",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_23\",\"line_id\":\"6\",\"label\":\"Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"lead_paint_credit_prior_year_unused\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6 Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 6 is 2024 Schedule LP line 11 col. c. The line 10 col. a rows for 2019–2024 break down that same amount, each labeled '(2024 Sch. LP, line 11, col. c)'. Asking line 6 as a separate fact lets the two answers disagree. Line 7, and therefore line 9, can then use a carryover that differs from the amounts allocated in Part 4."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_lp.page_2.field_23",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_lp.page_2.field_23\",\"line_id\":\"6\",\"label\":\"Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"lead_paint_credit_prior_year_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6 Enter unused credits from prior year (from 2024 Schedule LP, line 11, col. c).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 6 enters unused Lead Paint Credits from the taxpayer's prior-year return (2024 Schedule LP, line 11, col. c), which cannot be calculated from 2025 form fields (and can include 2018 credits that do not appear in 2025 Part 4). Although field-rules.py correctly implements page_2.field_23 as mode='user_entry' calling fact('lead_paint_credit_prior_year_unused'), the field map incorrectly binds it as output/calculated."
+    }
+  ]
+}

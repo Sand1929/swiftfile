@@ -1,0 +1,827 @@
+{
+  "form_id": "ny.formit230",
+  "document_id": "ny.source_documents.it230_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identification number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_id",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Part 1 – Did you use federal Form 4972 to figure your federal tax on lump-sum distributions? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "used_federal_form_4972",
+          "binding": "choice_option",
+          "group_id": "used_federal_form_4972",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Part 1 – Did you use federal Form 4972 to figure your federal tax on lump-sum distributions?",
+            "Yes  (If Yes, submit this form, and a copy of federal Form 4972 with Form IT-201, IT-203, or IT-205.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "From New York State or the United States or political subdivision.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "lump_sum_distribution_from_nys_or_us_or_political_subdivision",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "From New York State or the United States or political subdivision."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Part 1 – Did you use federal Form 4972 to figure your federal tax on lump-sum distributions? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "used_federal_form_4972",
+          "binding": "choice_option",
+          "group_id": "used_federal_form_4972",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Part 1 – Did you use federal Form 4972 to figure your federal tax on lump-sum distributions?",
+            "No  (If No, do not complete the rest of this form. Your lump-sum distribution does not qualify for the separate tax on lump-sum distributions.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_6",
+          "line_id": "1",
+          "label": "1 Capital gain part from federal Form 4972, Part II, line 6",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "capital_gain_part_form_4972",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Capital gain part from federal Form 4972, Part II, line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_7",
+          "line_id": "2",
+          "label": "2 Multiply line 1 by 5.4% (0.054) and enter in New York State column",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_tax_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Multiply line 1 by 5.4% (0.054) and enter in New York State column",
+            "New York State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_8",
+          "line_id": "2",
+          "label": "(New York City and part-year New York City residents use both columns; multiply line 1 by 1.72% (0.0172) and enter in New York City column)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "capital_gain_tax_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "use both columns; multiply line 1 by 1.72% (0.0172)",
+            "and enter in New York City column)",
+            "New York City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_9",
+          "line_id": "3",
+          "label": "3 Amount from federal Form 4972, Part III, line 8 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "amount_from_federal_form_4972_part_iii_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Amount from federal Form 4972, Part III, line 8 (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_10",
+          "line_id": "4",
+          "label": "4 Death benefit exclusion (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "death_benefit_exclusion",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Death benefit exclusion (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_11",
+          "line_id": "5",
+          "label": "5 Subtract line 4 from line 3 (total taxable amount)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Subtract line 4 from line 3 (total taxable amount)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_12",
+          "line_id": "6",
+          "label": "6 Current actuarial value of annuity from federal Form 4972, Part III, line 11",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "annuity_actuarial_value_form_4972",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Current actuarial value of annuity from federal Form 4972, Part III, line 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_13",
+          "line_id": "7",
+          "label": "7 Add lines 5 and 6 (adjusted total taxable amount). If this amount is $70,000 or more, skip lines 8 through 11, and enter this amount on line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_total_taxable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Add lines 5 and 6 (adjusted total taxable amount). If this amount is $70,000 or more,",
+            "skip lines 8 through 11, and enter this amount on line 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_14",
+          "line_id": "8",
+          "label": "8 Multiply line 7 by 50% (0.50) but do not enter more than 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance_preliminary",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Multiply line 7 by 50% (0.50) but do not enter more than 10,000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_15",
+          "line_id": "9",
+          "label": "9 Subtract $20,000 from line 7. If line 7 is $20,000 or less, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_taxable_amount_excess_over_20000",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Subtract $20,000 from line 7. If line 7 is $20,000 or less, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_16",
+          "line_id": "10",
+          "label": "10 Multiply line 9 by 20% (0.20)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_taxable_amount_reduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Multiply line 9 by 20% (0.20)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_17",
+          "line_id": "11",
+          "label": "11 Subtract line 10 from line 8 (minimum distribution allowance)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Subtract line 10 from line 8 (minimum distribution allowance)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_18",
+          "line_id": "12",
+          "label": "12 Subtract line 11 from line 7",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_total_taxable_amount_less_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Subtract line 11 from line 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_19",
+          "line_id": "13",
+          "label": "13 Federal estate tax attributable to lump-sum distribution",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_estate_tax_lump_sum_distribution",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Federal estate tax attributable to lump-sum distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_1.field_20",
+          "line_id": "14",
+          "label": "14 Subtract line 13 from line 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_lump_sum_distribution_net_of_estate_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Subtract line 13 from line 12"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_1",
+          "line_id": "15",
+          "label": "15 Divide line 6 by line 7 and round the result to the fourth decimal place. If line 6 is zero, leave blank",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "annuity_taxable_ratio_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "default",
+          "evidence": [
+            "15 Divide line 6 by line 7 and round the result to the fourth",
+            "decimal place. If line 6 is zero, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_2",
+          "line_id": "15",
+          "label": "15 Divide line 6 by line 7 and round the result to the fourth decimal place. If line 6 is zero, leave blank",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "annuity_taxable_ratio_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "default",
+          "evidence": [
+            "15 Divide line 6 by line 7 and round the result to the fourth",
+            "decimal place. If line 6 is zero, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_3",
+          "line_id": "16",
+          "label": "16 Multiply line 11 by the decimal amount on line 15. If line 15 is zero, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance_annuity_portion_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Multiply line 11 by the decimal amount on line 15.",
+            "If line 15 is zero, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_4",
+          "line_id": "16",
+          "label": "16 Multiply line 11 by the decimal amount on line 15. If line 15 is zero, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "minimum_distribution_allowance_annuity_portion_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Multiply line 11 by the decimal amount on line 15.",
+            "If line 15 is zero, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_5",
+          "line_id": "17",
+          "label": "17 Subtract line 16 from line 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_actuarial_value_less_allowance_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Subtract line 16 from line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_6",
+          "line_id": "17",
+          "label": "17 Subtract line 16 from line 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_actuarial_value_less_allowance_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Subtract line 16 from line 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_7",
+          "line_id": "18",
+          "label": "18 Multiply line 14 by 10% (0.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_lump_sum_distribution_ten_percent_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Multiply line 14 by 10% (0.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_8",
+          "line_id": "18",
+          "label": "18 Multiply line 14 by 10% (0.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_lump_sum_distribution_ten_percent_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Multiply line 14 by 10% (0.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_9",
+          "line_id": "19",
+          "label": "19 Tax on line 18 amount (use the New York State tax rate schedule on page 4 of the instructions; New York City and part-year New York City residents must also use the New York City tax rate schedule on page 4 of the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_taxable_amount_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Tax on line 18 amount (use the New York State tax rate schedule",
+            "on page 4 of the instructions; New York City and part-year New",
+            "York City residents must also use the New York City tax rate",
+            "schedule on page 4 of the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_10",
+          "line_id": "19",
+          "label": "19 Tax on line 18 amount (use the New York State tax rate schedule on page 4 of the instructions; New York City and part-year New York City residents must also use the New York City tax rate schedule on page 4 of the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_taxable_amount_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Tax on line 18 amount (use the New York State tax rate schedule",
+            "on page 4 of the instructions; New York City and part-year New",
+            "York City residents must also use the New York City tax rate",
+            "schedule on page 4 of the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_11",
+          "line_id": "20",
+          "label": "20 Multiply line 19 by ten. If line 6 is blank, skip lines 21 through 23 and enter this amount on line 24",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_taxable_amount_ten_times_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Multiply line 19 by ten. If line 6 is blank, skip lines 21",
+            "through 23 and enter this amount on line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_12",
+          "line_id": "20",
+          "label": "20 Multiply line 19 by ten. If line 6 is blank, skip lines 21 through 23 and enter this amount on line 24",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_taxable_amount_ten_times_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Multiply line 19 by ten. If line 6 is blank, skip lines 21",
+            "through 23 and enter this amount on line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_13",
+          "line_id": "21",
+          "label": "21 Multiply line 17 by 10% (0.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_actuarial_value_ten_percent_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Multiply line 17 by 10% (0.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_14",
+          "line_id": "21",
+          "label": "21 Multiply line 17 by 10% (0.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "annuity_actuarial_value_ten_percent_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Multiply line 17 by 10% (0.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_15",
+          "line_id": "22",
+          "label": "22 Tax on line 21 amount (use the New York State tax rate schedule on page 4 of the instructions; New York City and part-year New York City residents must also use the New York City tax rate schedule on page 4 of the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_annuity_actuarial_value_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Tax on line 21 amount (use the New York State tax rate",
+            "schedule on page 4 of the instructions; New York City and",
+            "part-year New York City residents must also use the New York",
+            "City tax rate schedule on page 4 of the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_16",
+          "line_id": "22",
+          "label": "22 Tax on line 21 amount (use the New York State tax rate schedule on page 4 of the instructions; New York City and part-year New York City residents must also use the New York City tax rate schedule on page 4 of the instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_annuity_actuarial_value_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Tax on line 21 amount (use the New York State tax rate",
+            "schedule on page 4 of the instructions; New York City and",
+            "part-year New York City residents must also use the New York",
+            "City tax rate schedule on page 4 of the instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_17",
+          "line_id": "23",
+          "label": "23 Multiply line 22 by ten",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_annuity_actuarial_value_ten_times_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Multiply line 22 by ten"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_18",
+          "line_id": "23",
+          "label": "23 Multiply line 22 by ten",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_ten_percent_annuity_actuarial_value_ten_times_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Multiply line 22 by ten"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_19",
+          "line_id": "24",
+          "label": "24 Subtract line 23 from line 20. This is your tax on lump-sum distribution using the 10-year option",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Subtract line 23 from line 20. This is your tax on",
+            "lump-sum distribution using the 10-year option"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_20",
+          "line_id": "24",
+          "label": "24 Subtract line 23 from line 20. This is your tax on lump-sum distribution using the 10-year option",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Subtract line 23 from line 20. This is your tax on",
+            "lump-sum distribution using the 10-year option"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_21",
+          "line_id": "a",
+          "label": "a Enter the amount from line 24 (New York City and part-year New York City residents: use both columns)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nys",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "a Enter the amount from line 24 (New York City and part‑year",
+            "New York City residents: use both columns)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_22",
+          "line_id": "a",
+          "label": "a Enter the amount from line 24 (New York City and part-year New York City residents: use both columns)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nyc",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "a Enter the amount from line 24 (New York City and part‑year",
+            "New York City residents: use both columns)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_23",
+          "line_id": "b",
+          "label": "b Enter your percentage of the total distribution",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "multiple_recipients_percentage_of_total_distribution_nys",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "default",
+          "evidence": [
+            "b Enter your percentage of the total distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_24",
+          "line_id": "b",
+          "label": "b Enter your percentage of the total distribution",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "multiple_recipients_percentage_of_total_distribution_nyc",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "default",
+          "evidence": [
+            "b Enter your percentage of the total distribution"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_25",
+          "line_id": "c",
+          "label": "c Multiply line a by line b. Enter the result here and as follows:",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_recipients_tax_share_nys",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nys",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c Multiply line a by line b. Enter the result here and as follows:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it230_2025_fill_in.page_2.field_26",
+          "line_id": "c",
+          "label": "c Multiply line a by line b. Enter the result here and as follows:",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_recipients_tax_share_nyc",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nyc",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c Multiply line a by line b. Enter the result here and as follows:"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

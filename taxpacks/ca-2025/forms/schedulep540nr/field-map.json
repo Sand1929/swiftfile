@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on Form 540NR"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Your SSN or ITIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "1 If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard",
             "deduction from Form 540NR, line 18, and go to line 6",
@@ -66,6 +69,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Medical and dental expenses. Enter the smaller of federal Schedule A (Form 1040), line 4, or 2½% (.025)",
             "of federal Form 1040 or 1040-SR, line 11b. See instructions",
@@ -84,6 +88,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "3 Personal property taxes and real property taxes. See instructions",
             "3"
@@ -101,6 +106,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Certain interest on a home mortgage not used to buy, build, or improve your home. See instructions",
             "4"
@@ -118,6 +124,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "5 Miscellaneous itemized deductions. See instructions",
             "5"
@@ -135,6 +142,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Refund of personal property taxes and real property taxes. See instructions",
             "6",
@@ -154,6 +162,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7 Investment interest expense adjustment. See instructions",
             "7"
@@ -171,6 +180,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8 Post-1986 depreciation. See instructions",
             "8"
@@ -188,6 +198,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9 Adjusted gain or loss. See instructions",
             "9"
@@ -205,6 +216,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions",
             "10"
@@ -217,11 +229,12 @@
           "label": "Passive activities adjustment. See instructions",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.schedulep540nr.passive_activities_adjustment",
+          "semantic_id": "passive_activities_adjustment",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "11 Passive activities adjustment. See instructions",
             "11"
@@ -239,6 +252,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12 Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a",
             "12"
@@ -256,6 +270,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "a Circulation expenditures"
           ],
@@ -267,11 +282,12 @@
           "label": "Depletion",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.schedulep540nr.depletion",
+          "semantic_id": "depletion",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "b Depletion"
           ],
@@ -288,6 +304,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "c Installment sales"
           ],
@@ -304,6 +321,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "d Intangible drilling costs"
           ],
@@ -320,6 +338,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "e Long-term contracts"
           ],
@@ -336,6 +355,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "f",
             "Loss limitations"
@@ -353,6 +373,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "g Mining costs",
             "g _____________________"
@@ -365,11 +386,12 @@
           "label": "Patron’s adjustment",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.schedulep540nr.patrons_adjustment",
+          "semantic_id": "patrons_adjustment",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "h Patron’s adjustment",
             "h _____________________"
@@ -387,6 +409,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "i",
             "Pollution control facilities",
@@ -405,6 +428,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "j",
             "Research and experimental costs",
@@ -423,6 +447,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "k Tax shelter farm activities",
             "k _____________________"
@@ -440,6 +465,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "l",
             "Related adjustments",
@@ -458,6 +484,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Add amounts on line a through line l, and enter total here",
             "13"
@@ -475,6 +502,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "14 Total Adjustments and Preferences. Combine line 1 through line 13",
             "14"
@@ -492,6 +520,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "15 Enter taxable income from Form 540NR, line 19. See instructions",
             "15"
@@ -509,6 +538,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "16 Net operating loss (NOL) deduction from Schedule CA (540NR), Part Il, Section B, line 9b1, line 9b2, and line 9b3,",
             "column B. Enter as a positive amount"
@@ -521,11 +551,12 @@
           "label": "AMTI exclusion. See instructions (subtracted)",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.schedulep540nr.amti_exclusion",
+          "semantic_id": "amti_exclusion",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "17 AMTI exclusion. See instructions"
           ],
@@ -542,6 +573,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "18 If your federal adjusted gross income (AGI) is less than the amount for your filing status (listed below), skip this line",
             "and go to line 19. If you itemized deductions and your federal AGI is more than the amount for your filing status,",
@@ -560,6 +592,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "19 Combine line 14 through line 18"
           ],
@@ -576,6 +609,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "20 Alternative minimum tax NOL deduction. See instructions"
           ],
@@ -592,6 +626,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "21 Alternative Minimum Taxable Income. Subtract line 20 from line 19 (if married/RDP filing separately and line 21",
             "is more than $479,188, see instructions)"
@@ -614,6 +649,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "22 Exemption Amount. (If this schedule is for certain children under age 24, see instructions.)"
           ],
@@ -630,6 +666,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "23 Subtract line 22 from Part I, line 21. If zero or less, enter 0 . See instructions.",
             "- -"
@@ -647,6 +684,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "24 Total Tentative Minimum Tax (TMT). Multiply line 23 by 7% (.07)"
           ],
@@ -663,6 +701,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California adjusted gross income (AGI) from Schedule CA (540NR), Part IV, line 1"
           ],
@@ -679,6 +718,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "26 NOL adjustment, if any, included on Schedule CA (540NR), Part II, Section B, line 9b1, line 9b2, and line 9b3, column E.",
             "Enter as a positive number"
@@ -696,6 +736,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "27 Alternative Minimum Tax Income (AMTI) exclusion. See instructions",
             "(",
@@ -714,6 +755,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "28 Combine line 25 through line 27"
           ],
@@ -730,6 +772,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "a Investment interest expense"
           ],
@@ -746,6 +789,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "b Post-1986 depreciation"
           ],
@@ -762,6 +806,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "c Adjusted gain or loss"
           ],
@@ -778,6 +823,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "d Incentive stock options and CQSOs"
           ],
@@ -794,6 +840,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "e Passive activities"
           ],
@@ -810,6 +857,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "f",
             "Beneficiaries of estates & trusts"
@@ -827,6 +875,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "g Circulation expenditures"
           ],
@@ -843,6 +892,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "h Depletion"
           ],
@@ -859,6 +909,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "i",
             "Installment sales"
@@ -876,6 +927,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "j",
             "Intangible drilling costs"
@@ -893,6 +945,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "k Long-term contracts"
           ],
@@ -909,6 +962,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "l",
             "Loss limitations"
@@ -926,6 +980,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "m Mining costs"
           ],
@@ -942,6 +997,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "n Patron’s adjustment"
           ],
@@ -958,6 +1014,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "o Pollution control facilities"
           ],
@@ -974,6 +1031,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "p Research and experimental costs"
           ],
@@ -990,6 +1048,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "q Tax shelter farm activities"
           ],
@@ -1006,6 +1065,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "r Related adjustments"
           ],
@@ -1022,6 +1082,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Add amounts on line a through line r, and enter total here",
             "29"
@@ -1039,6 +1100,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "30 Combine line 28 and line 29"
           ],
@@ -1055,6 +1117,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "31 California Alternative Minimum Tax (AMT) net operating loss (NOL) deduction. See instructions"
           ],
@@ -1071,6 +1134,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "32 California AMT AGI. Subtract line 31 from line 30. If you did not itemize deductions, enter the result here and on line 40",
             "and skip line 33 through line 39. If you itemized deductions, enter the result here and continue to line 33"
@@ -1088,6 +1152,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "33 Itemized deductions (before federal AGI limitation and proration). Enter the amount from Schedule CA (540NR),",
             "Part III, line 28"
@@ -1105,6 +1170,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "a Medical and dental expense, enter amount from Part I, line 2",
             "a _____________________"
@@ -1122,6 +1188,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "b Personal property taxes and real property taxes, enter amount from Part I, line 3",
             "b _____________________"
@@ -1139,6 +1206,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "c Interest on home mortgage, enter amount from Part I, line 4",
             "c _____________________"
@@ -1156,6 +1224,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "d Miscellaneous itemized deductions, enter amount from Part I, line 5",
             "d _____________________"
@@ -1173,6 +1242,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "e Investment interest expense adjustment, enter amount from Part I, line 7",
             "e _____________________"
@@ -1190,6 +1260,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Combine amounts on line a through line e, and enter total here",
             "34",
@@ -1209,6 +1280,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "35 Total AMT Itemized Deductions. Combine line 33 and line 34",
             "35"
@@ -1226,6 +1298,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "36 Total AMTI. Enter the amount from Part I, line 21",
             "36"
@@ -1243,6 +1316,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "37 Total AMT AGI. Add line 35 and line 36",
             "37"
@@ -1260,6 +1334,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "38 AMT Itemized Deduction Percentage. Divide line 32 by line 37. Do not enter more than 1.0000",
             "38",
@@ -1278,6 +1353,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "39",
             "Prorated AMT Itemized Deductions. Multiply line 35 by line 38"
@@ -1295,6 +1371,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "40",
             "California AMTI. Subtract line 39 from line 32"
@@ -1312,6 +1389,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "41",
             "Total TMT. Enter the amount from line 24"
@@ -1329,6 +1407,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "42",
             "California AMT Rate. Divide line 41 by amount from Part I, line 21"
@@ -1346,6 +1425,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "43",
             "California TMT. Multiply line 40 by line 42"
@@ -1363,6 +1443,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "44",
             "Regular Tax. Enter the amount from Form 540NR, line 37"
@@ -1380,6 +1461,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "45",
             "Alternative Minimum Tax. Subtract line 44 from line 43. If zero or less, enter 0 here and on Form 540NR, line 71.",
@@ -1403,6 +1485,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "1 Enter the amount from Form 540NR, line 42",
             "1"
@@ -1420,6 +1503,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Enter the tentative minimum tax from Side 2, Part II, line 43",
             "2"
@@ -1437,6 +1521,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Subtract line 2 from line 1. If zero or less enter 0 and see instructions.",
             "- -",
@@ -1451,11 +1536,12 @@
           "label": "Code: 162 Prison inmate labor credit (FTB 3507), (a) Credit amount",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.schedulep540nr.prison_inmate_labor_credit_amount",
+          "semantic_id": "prison_inmate_labor_credit",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Code: 162 Prison inmate labor credit (FTB 3507)",
             "4",
@@ -1476,6 +1562,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Code: 162 Prison inmate labor credit (FTB 3507)",
             "4",
@@ -1496,6 +1583,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4 Code: 162 Prison inmate labor credit (FTB 3507)",
             "4",
@@ -1517,6 +1605,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
             "5",
@@ -1537,6 +1626,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
             "5",
@@ -1557,6 +1647,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5 Code: 232 Child and dependent care expenses credit (FTB 3506)",
             "5",
@@ -1578,6 +1669,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "digits_only",
           "evidence": [
             "6 Code:"
           ],
@@ -1594,6 +1686,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -1610,6 +1703,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "default",
           "evidence": [
             "(a)",
             "Credit",
@@ -1628,6 +1722,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "default",
           "evidence": [
             "(b)*",
             "Credit used",
@@ -1646,6 +1741,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "default",
           "evidence": [
             "(c)",
             "Tax balance that",
@@ -1665,6 +1761,7 @@
           "group_id": null,
           "option": null,
           "component": "line_6",
+          "format": "default",
           "evidence": [
             "(d)",
             "Credit",
@@ -1683,6 +1780,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "digits_only",
           "evidence": [
             "7 Code:"
           ],
@@ -1699,6 +1797,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -1715,6 +1814,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "default",
           "evidence": [
             "(a)\nCredit\namount"
           ],
@@ -1731,6 +1831,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "default",
           "evidence": [
             "(b)*\nCredit used"
           ],
@@ -1747,6 +1848,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "default",
           "evidence": [
             "(c)\nTax balance that\n\nmay be offset\n\nby credits"
           ],
@@ -1763,6 +1865,7 @@
           "group_id": null,
           "option": null,
           "component": "line_7",
+          "format": "default",
           "evidence": [
             "(d)\nCredit\ncarryover"
           ],
@@ -1779,6 +1882,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "digits_only",
           "evidence": [
             "8 Code:"
           ],
@@ -1795,6 +1899,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -1811,6 +1916,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "default",
           "evidence": [
             "(a)",
             "Credit",
@@ -1829,6 +1935,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "default",
           "evidence": [
             "(b)*",
             "Credit used",
@@ -1847,6 +1954,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "default",
           "evidence": [
             "(c)",
             "Tax balance that",
@@ -1866,6 +1974,7 @@
           "group_id": null,
           "option": null,
           "component": "line_8",
+          "format": "default",
           "evidence": [
             "(d)",
             "Credit",
@@ -1884,6 +1993,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "digits_only",
           "evidence": [
             "9 Code:"
           ],
@@ -1900,6 +2010,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -1916,6 +2027,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "default",
           "evidence": [
             "(a)",
             "Credit",
@@ -1934,6 +2046,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "default",
           "evidence": [
             "(b)*",
             "Credit used",
@@ -1952,6 +2065,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "default",
           "evidence": [
             "(c)",
             "Tax balance that",
@@ -1971,6 +2085,7 @@
           "group_id": null,
           "option": null,
           "component": "line_9",
+          "format": "default",
           "evidence": [
             "(d)",
             "Credit",
@@ -1989,6 +2104,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10 Code: 188 Credit for prior year alternative minimum tax"
           ],
@@ -2005,6 +2121,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10 Code: 188 Credit for prior year alternative minimum tax",
             "(a)\nCredit\namount"
@@ -2022,6 +2139,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10 Code: 188 Credit for prior year alternative minimum tax",
             "(b)*\nCredit used\nthis year"
@@ -2039,6 +2157,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10 Code: 188 Credit for prior year alternative minimum tax",
             "(c)\nTax balance that\nmay be offset\nby credits"
@@ -2056,6 +2175,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10 Code: 188 Credit for prior year alternative minimum tax",
             "(d)\nCredit\ncarryover"
@@ -2073,6 +2193,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "11 If Part III, line 3 is zero, enter the amount from line 1. If line 3 is more than\nzero, enter the total of line 2 and the last entry in column (c) . . . . . . . . . . . . . . . . . 11"
           ],
@@ -2089,6 +2210,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12 Code: 170 Credit for joint custody head of household",
             "Credit from",
@@ -2108,6 +2230,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "Percentage"
           ],
@@ -2124,6 +2247,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12 Code: 170 Credit for joint custody head of household",
             "(a)",
@@ -2144,6 +2268,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12 Code: 170 Credit for joint custody head of household",
             "(b)*",
@@ -2163,6 +2288,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12 Code: 170 Credit for joint custody head of household",
             "(c)",
@@ -2183,6 +2309,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Credit from",
             "Form 540NR,",
@@ -2201,6 +2328,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "Percentage"
           ],
@@ -2217,6 +2345,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "13 Code: 173 Credit for dependent parent",
             "(a)",
@@ -2237,6 +2366,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "13 Code: 173 Credit for dependent parent",
             "(b)*",
@@ -2256,6 +2386,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "13 Code: 173 Credit for dependent parent",
             "(c)",
@@ -2276,6 +2407,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "See line 53 instructions on Form 540NR."
           ],
@@ -2292,6 +2424,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_fixed_4",
           "evidence": [
             "Percentage"
           ],
@@ -2308,6 +2441,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "14 Code: 163 Credit for senior head of household",
             "(a)",
@@ -2327,6 +2461,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "14 Code: 163 Credit for senior head of household",
             "(b)*",
@@ -2346,6 +2481,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "14 Code: 163 Credit for senior head of household",
             "(c)",
@@ -2366,6 +2502,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "15 Nonrefundable renter’s credit"
           ],
@@ -2382,6 +2519,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "15 Nonrefundable renter’s credit",
             "(b)*",
@@ -2401,6 +2539,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "15 Nonrefundable renter’s credit",
             "(c)",
@@ -2421,6 +2560,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "16 Code:"
           ],
@@ -2437,6 +2577,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -2453,6 +2594,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "(a)",
             "Credit",
@@ -2471,6 +2613,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "(b)*",
             "Credit used",
@@ -2489,6 +2632,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "(c)",
             "Tax balance that",
@@ -2508,6 +2652,7 @@
           "group_id": null,
           "option": null,
           "component": "line_16",
+          "format": "default",
           "evidence": [
             "(d)",
             "Credit",
@@ -2526,6 +2671,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "17 Code:"
           ],
@@ -2542,6 +2688,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -2558,6 +2705,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "(a)\nCredit\namount",
             "17"
@@ -2575,6 +2723,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "(b)*\nCredit used\nthis year",
             "17"
@@ -2592,6 +2741,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "(c)\nTax balance that\nmay be offset\nby credits",
             "17"
@@ -2609,6 +2759,7 @@
           "group_id": null,
           "option": null,
           "component": "line_17",
+          "format": "default",
           "evidence": [
             "(d)\nCredit\ncarryover",
             "17"
@@ -2626,6 +2777,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "18 Code:"
           ],
@@ -2642,6 +2794,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -2658,6 +2811,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "(a)",
             "Credit",
@@ -2676,6 +2830,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "(b)*",
             "Credit used",
@@ -2694,6 +2849,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "(c)",
             "Tax balance that",
@@ -2713,6 +2869,7 @@
           "group_id": null,
           "option": null,
           "component": "line_18",
+          "format": "default",
           "evidence": [
             "(d)",
             "Credit",
@@ -2731,6 +2888,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "19 Code:"
           ],
@@ -2747,6 +2905,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "Credit Name:"
           ],
@@ -2763,6 +2922,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "19",
             "(a)\nCredit\namount"
@@ -2780,6 +2940,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "19",
             "(b)*\nCredit used\nthis year"
@@ -2797,6 +2958,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "19",
             "(c)\nTax balance that\nmay be offset\nby credits"
@@ -2814,6 +2976,7 @@
           "group_id": null,
           "option": null,
           "component": "line_19",
+          "format": "default",
           "evidence": [
             "19",
             "(d)\nCredit\ncarryover"
@@ -2831,6 +2994,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "B3 Other state tax credit",
             "20 Code: 187 Other state tax credit",
@@ -2849,6 +3013,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "20 Code: 187 Other state tax credit",
             "(b)*\nCredit used\nthis year"
@@ -2866,6 +3031,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "20 Code: 187 Other state tax credit",
             "(c)\nTax balance that\nmay be offset\nby credits"
@@ -2883,6 +3049,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21 Code: 242 Pass-through entity elective tax credit",
             ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
@@ -2900,6 +3067,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21 Code: 242 Pass-through entity elective tax credit",
             ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
@@ -2917,6 +3085,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21 Code: 242 Pass-through entity elective tax credit",
             ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
@@ -2934,6 +3103,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21 Code: 242 Pass-through entity elective tax credit",
             ". . . . . . . . . . . . . . . . . . . . . . . . . . .21"
@@ -2951,6 +3121,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "22 Enter your alternative minimum tax from Side 2, Part II, line 45",
             ". . . . . . . . . . . . . . . 22"
@@ -2968,6 +3139,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
             ". . . . . . . . . . 23"
@@ -2985,6 +3157,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
             ". . . . . . . . . . 23"
@@ -3002,6 +3175,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
             ". . . . . . . . . . 23"
@@ -3019,6 +3193,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23 Code: 180 Solar energy credit carryover from Section B2, column (d)",
             ". . . . . . . . . . 23"
@@ -3036,6 +3211,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
             "(a)\nCredit\namount"
@@ -3053,6 +3229,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
             "(b)*\nCredit used\nthis year"
@@ -3070,6 +3247,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
             "(c)\nTax balance that\nmay be offset\nby credits"
@@ -3087,6 +3265,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24 Code: 181 Commercial solar energy credit carryover from Section B2,\ncolumn (d)",
             "(d)\nCredit\ncarryover"
@@ -3104,6 +3283,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "25 Adjusted AMT. Enter the balance from line 24, column (c) here and on\nForm 540NR, line 71",
             "25"

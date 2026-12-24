@@ -1,0 +1,1100 @@
+{
+  "form_id": "ma.scheduleb",
+  "document_id": "ma.source_documents.2025_schedule_b",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_5",
+          "line_id": "16",
+          "label": "Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_losses_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "16 Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_6",
+          "line_id": "17",
+          "label": "Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and held for one year or less (from U.S. Form 4797). See instructions. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_business_property_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "17 Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and",
+            "held for one year or less (from U.S. Form 4797). See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_7",
+          "line_id": "18",
+          "label": "Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40). If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "prior_short_term_unused_losses_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "18 Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_8",
+          "line_id": "1",
+          "label": "Total interest income (from U.S. Form 1040, lines 2a and 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_interest_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Total interest income (from U.S. Form 1040, lines 2a and 2b). . . . . . . . . . . . . . . . . . . . . . . . . . . .1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_9",
+          "line_id": "2",
+          "label": "Total ordinary dividends (from U.S. Schedule B, Part II, line 6. If U.S. Schedule B not filed, from U.S. 1040, line 3b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ordinary_dividends",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Total ordinary dividends (from U.S. Schedule B, Part II, line 6. If U.S. Schedule B not filed, from",
+            "U.S. 1040, line 3b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_10",
+          "line_id": "3",
+          "label": "Other interest and dividends not included above (enclose statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_interest_and_dividends",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Other interest and dividends not included above (enclose statement) . . . . . . . . . . . . . . . . 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_11",
+          "line_id": "4",
+          "label": "Total interest and dividends. Add lines 1, 2 and 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Total interest and dividends. Add lines 1, 2 and 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_12",
+          "line_id": "5",
+          "label": "Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_b_massachusetts_bank_interest",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_13",
+          "line_id": "6a",
+          "label": "Other interest and dividends to be excluded. Include interest on U.S./ Commonwealth debt obligations and interest and dividends taxed directly to Massachusetts estates and trusts. (enclose statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "excluded_interest_and_dividends",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 a. Other interest and dividends to be excluded. Include interest on U.S./ Commonwealth debt obligations",
+            "and interest and dividends taxed directly to Massachusetts estates and trusts. (enclose statement) . . . . . . . . 6a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_14",
+          "line_id": "6b",
+          "label": "Part-Year/Nonresidents only. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_year_nonresident_excluded_interest_and_dividends",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Part-Year/Nonresidents only. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . 6b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_15",
+          "line_id": "7",
+          "label": "Subtotal: Line 4 minus lines 5, 6a and 6b. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interest_and_dividends_subtotal_before_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Subtotal: Line 4 minus lines 5, 6a and 6b. Not less than 0 . . . . . . . . . . . . . . . . . . . 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_16",
+          "line_id": "8",
+          "label": "Allowable deductions from your trade or business (from Massachusetts Schedule C-2). See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "allowable_deduction_against_interest_and_dividends",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Allowable deductions from your trade or business (from Massachusetts Schedule C-2). See instructions . . . . . . . 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_17",
+          "line_id": "9",
+          "label": "Subtotal: Subtract line 8 from line 7. Not less than 0. Enter here and go to Part 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_interest_and_dividend_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Subtotal: Subtract line 8 from line 7. Not less than 0. Enter here and go to Part 2 . . . . . . . . . . . . . . . . 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_18",
+          "line_id": "10",
+          "label": "Massachusetts short-term capital gains (included in U.S. Schedule D, lines 1 through 5, col. h). See worksheet in instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "massachusetts_short_term_capital_gains",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Massachusetts short-term capital gains (included in U.S. Schedule D, lines 1 through 5, col. h).",
+            "See worksheet in instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_19",
+          "line_id": "11",
+          "label": "Massachusetts long-term capital gains on collectibles and pre-1996 installment sales (from Massachusetts Schedule D, line 12)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_gains_collectibles_pre_1996_installment_sales_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Massachusetts long-term capital gains on collectibles and pre-1996 installment sales (from Massachusetts",
+            "Schedule D, line 12) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_20",
+          "line_id": "12",
+          "label": "Massachusetts gain on the sale, exchange or involuntary conversion of property used in a trade or business and held for one year or less (from U.S. Form 4797). See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_business_property_gain",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Massachusetts gain on the sale, exchange or involuntary conversion of property used in a trade or business and held",
+            "for one year or less (from U.S. Form 4797). See instructions . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_21",
+          "line_id": "13a",
+          "label": "Add lines 10, 11 and 12",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_subtotal",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 a. Add lines 10, 11 and 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_22",
+          "line_id": "13b",
+          "label": "Part-Year/Nonresidents only. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_year_nonresident_excluded_short_term_gains",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Part-Year/Nonresidents only. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_23",
+          "line_id": "13c",
+          "label": "Subtract line 13b from line 13a. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_after_exclusions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Subtract line 13b from line 13a. Not less than 0"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_24",
+          "line_id": "14",
+          "label": "Allowable deductions from your trade or business (from Mass. Schedule C-2). See instructions",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "allowable_deduction_against_schedule_b_capital_gains",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Allowable deductions from your trade or business (from Mass. Schedule C-2). See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_25",
+          "line_id": "15",
+          "label": "Subtotal: Subtract line 14 from line 13c. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_short_term_capital_gains_before_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Subtotal: Subtract line 14 from line 13c. Not less than 0"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_26",
+          "line_id": "16",
+          "label": "Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "massachusetts_short_term_capital_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_27",
+          "line_id": "17",
+          "label": "Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and held for one year or less (from U.S. Form 4797). See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "short_term_business_property_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17 Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and",
+            "held for one year or less (from U.S. Form 4797). See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_1.field_28",
+          "line_id": "18",
+          "label": "Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40).",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_short_term_unused_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40)."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_1",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_2",
+          "line_id": "39",
+          "label": "Total taxable 8.5% and 12% capital gains. Subtract line 38 from line 37. Not less than 0. If no entry on Part 2, line 11, enter result here and on Form 1, line 23a or Form 1-NR/PY, line 27a. Otherwise, enter result here and complete the Taxable Capital Gains Worksheet in the instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxable_capital_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total taxable 8.5% and 12% capital gains. Subtract line 38 from line 37. Not less than 0. If no entry on Part 2,",
+            "line 11, enter result here and on Form 1, line 23a or Form 1-NR/PY, line 27a. Otherwise, enter result here and",
+            "complete the Taxable Capital Gains Worksheet in the instructions.",
+            "39"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_3",
+          "line_id": "40",
+          "label": "Massachusetts available short-term losses for carryover in 2026. Enter amount from line 23. If line 23 was not completed, enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_carryover_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "40 Massachusetts available short-term losses for carryover in 2026. Enter amount from line 23. If line 23 was not",
+            "completed, enter 0",
+            "40"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_4",
+          "line_id": "19a",
+          "label": "Combine lines 15, 16, 17 and 18. Full-year residents, omit line 19b and enter this amount in line 19c; Part-year residents and nonresidents, complete lines 19b and 19c. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_combined_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "19 a. Combine lines 15, 16, 17 and 18. Full-year residents, omit line 19b and enter this amount in line 19c;",
+            "Part-year residents and nonresidents, complete lines 19b and 19c",
+            "19a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_5",
+          "line_id": "19b",
+          "label": "Part-Year/Nonresidents only. See instructions. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "part_year_nonresident_short_term_capital_losses_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "b. Part-Year/Nonresidents only. See instructions",
+            "19b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_6",
+          "line_id": "19c",
+          "label": "Exclude line 19b (losses) from line 19a. If 0 or greater, omit lines 20 through 23 and enter this amount in line 24. If less than 0, complete line 20. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_after_exclusions_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "c. Exclude line 19b (losses) from line 19a. If 0 or greater, omit lines 20 through 23 and enter this",
+            "amount in line 24. If less than 0, complete line 20",
+            "19c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_7",
+          "line_id": "21",
+          "label": "Available short-term losses. Combine lines 19c and 20. See instructions. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "available_short_term_losses_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "21 Available short-term losses. Combine lines 19c and 20. See instructions",
+            "21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_8",
+          "line_id": "23",
+          "label": "Short-term losses available for carryover in 2026. Combine lines 21 and 22 and enter result here and in line 40, omit lines 24 through 28, and complete Part 3. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_available_for_carryover_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "23 Short-term losses available for carryover in 2026. Combine lines 21 and 22 and enter result here",
+            "and in line 40, omit lines 24 through 28, and complete Part 3",
+            "23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_9",
+          "line_id": "40",
+          "label": "Massachusetts available short-term losses for carryover in 2026. Enter amount from line 23. If line 23 was not completed, enter 0. If a loss, mark an X in box",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_carryover_next_year_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "40 Massachusetts available short-term losses for carryover in 2026. Enter amount from line 23. If line 23 was not",
+            "completed, enter 0",
+            "40"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_10",
+          "line_id": "19a",
+          "label": "Combine lines 15, 16, 17 and 18. Full-year residents, omit line 19b and enter this amount in line 19c; Part-year residents and nonresidents, complete lines 19b and 19c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 a. Combine lines 15, 16, 17 and 18. Full-year residents, omit line 19b and enter this amount in line 19c;",
+            "Part-year residents and nonresidents, complete lines 19b and 19c",
+            "19a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_11",
+          "line_id": "19b",
+          "label": "Part-Year/Nonresidents only. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_year_nonresident_short_term_capital_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Part-Year/Nonresidents only. See instructions . . . . . . . . . . . . . . . . . . 19b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_12",
+          "line_id": "19c",
+          "label": "Exclude line 19b (losses) from line 19a. If 0 or greater, omit lines 20 through 23 and enter this amount in line 24. If less than 0, complete line 20",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_capital_gains_combined_after_exclusions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Exclude line 19b (losses) from line 19a. If 0 or greater, omit lines 20 through 23 and enter this",
+            "amount in line 24. If less than 0, complete line 20 . . . . . . . . . . . . . . . . . . 19c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_13",
+          "line_id": "20",
+          "label": "Short-term losses applied against interest and dividends. Enter the smaller of line 9 or line 19c (considered as a positive amount). Not more than $2,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_applied_against_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Short-term losses applied against interest and dividends. Enter the smaller of line 9 or line 19c",
+            "(considered as a positive amount). Not more than $2,000 . . . . . . . . . . . . . . . . . . . . . . . . 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_14",
+          "line_id": "21",
+          "label": "Available short-term losses. Combine lines 19c and 20. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "available_short_term_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Available short-term losses. Combine lines 19c and 20. See instructions . . . . . . . . . . . . . . . . . 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_15",
+          "line_id": "22",
+          "label": "Short-term losses applied against long-term gains. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_applied_against_long_term_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Short-term losses applied against long-term gains. See instructions . . . . . . . . . . . . . . . . . . 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_16",
+          "line_id": "23",
+          "label": "Short-term losses available for carryover in 2026. Combine lines 21 and 22 and enter result here and in line 40, omit lines 24 through 28, and complete Part 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_available_for_carryover",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Short-term losses available for carryover in 2026. Combine lines 21 and 22 and enter result here",
+            "and in line 40, omit lines 24 through 28, and complete Part 3 . . . . . . . . . . . . . . . . . . 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_17",
+          "line_id": "24",
+          "label": "Short-term gains and long-term gains on collectibles. Enter amount from line 19c. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gains_and_long_term_gains_on_collectibles",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Short-term gains and long-term gains on collectibles. Enter amount from line 19c. See instructions . . . . . . . . 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_18",
+          "line_id": "25",
+          "label": "Long-term losses applied against short-term gain. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_losses_applied_against_short_term_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "25 Long-term losses applied against short-term gain. See instructions . . . . . . . . . . . . . . . . . . 25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_19",
+          "line_id": "26",
+          "label": "Subtotal. Subtract line 25 from line 24",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gains_after_long_term_losses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "26 Subtotal. Subtract line 25 from line 24 . . . . . . . . . . . . . . . . . . . . . . . . . . 26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_20",
+          "line_id": "27",
+          "label": "Long-term gains deduction. Complete only if lines 11 and 26 are greater than 0. From worksheet in instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_gains_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "27 Long-term gains deduction. Complete only if lines 11 and 26 are greater than 0. From worksheet in instructions. . . . 27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_21",
+          "line_id": "28",
+          "label": "Short-term gains after long-term gains deduction. Subtract line 27 from line 26",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gains_after_long_term_gains_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "28 Short-term gains after long-term gains deduction. Subtract line 27 from line 26 . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_22",
+          "line_id": "29",
+          "label": "Enter the amount from line 9",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_interest_and_dividends_part_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "29 Enter the amount from line 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_23",
+          "line_id": "30",
+          "label": "Short-term losses applied against interest and dividends. Enter the amount from line 20",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_losses_applied_against_interest_and_dividends_part_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "30 Short-term losses applied against interest and dividends. Enter the amount from line 20 . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_24",
+          "line_id": "31",
+          "label": "Subtotal interest and dividends. Subtract line 30 from line 29. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtotal_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "31 Subtotal interest and dividends. Subtract line 30 from line 29. See instructions . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_25",
+          "line_id": "32",
+          "label": "Long-term losses applied against interest and dividends (from worksheet) Not more than $2,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_losses_applied_against_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "32 Long-term losses applied against interest and dividends (from worksheet) Not more than $2,000 . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_26",
+          "line_id": "33",
+          "label": "Adjusted interest and dividends. Subtract line 32 from line 31",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "33 Adjusted interest and dividends. Subtract line 32 from line 31 . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_27",
+          "line_id": "34",
+          "label": "Enter the amount from line 28",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "short_term_gains_after_long_term_gains_deduction_part_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "34 Enter the amount from line 28 . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_28",
+          "line_id": "35",
+          "label": "Adjusted gross interest, dividends and certain capital gains. Add lines 33 and 34",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_gross_interest_dividends_and_certain_capital_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "35 Adjusted gross interest, dividends and certain capital gains. Add lines 33 and 34 . . . . . . . . . . . . . . . ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_29",
+          "line_id": "36",
+          "label": "Excess exemptions (from worksheet), only if Form 1, line 18 is greater than Form 1, line 17 or Form 1-NR/PY, line 22 is greater than Form 1-NR/PY, line 21 and not married filing separately",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_exemptions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Excess exemptions (from worksheet), only if Form 1, line 18 is greater than Form 1, line 17 or",
+            "Form 1-NR/PY, line 22 is greater than Form 1-NR/PY, line 21 and not married filing separately . . . . . . . . . . . . . . . 36"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_30",
+          "line_id": "37",
+          "label": "Subtract line 36 from line 35. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "adjusted_gross_interest_dividends_and_capital_gains_after_exemptions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "37 Subtract line 36 from line 35. Not less than 0 . . . . . . . . . . . . . . . . . 37"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_b.page_2.field_31",
+          "line_id": "38",
+          "label": "If line 37 is greater than or equal to line 9, enter the amount from line 9 here and on Form 1, line 20 or Form 1-NR/PY, line 24. If line 37 is less than line 9, enter the amount from line 37 here and on Form 1, line 20 or Form 1-NR/PY, line 24",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "taxable_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "If line 37 is greater than or equal to line 9, enter the amount from line 9 here and on Form 1, line 20",
+            "or Form 1-NR/PY, line 24. If line 37 is less than line 9, enter the amount from line 37 here and on",
+            "Form 1, line 20 or Form 1-NR/PY, line 24 . . . . . . . . . . . . . . . . . . . . . . . . . 38"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_12\",\"line_id\":\"5\",\"label\":\"Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"massachusetts_bank_interest\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7) . . . . . . . . . . . . . . 5\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule B line 5 says to take the amount from Form 1, line 5 (or Form 1-NR/PY, line 7). Form 1 page 2 line 5, 'Massachusetts bank interest', is field_7 in the Form 1 field map. That field is a taxpayer input (binding input, mode user_entry, semantic_id 'return.massachusetts_bank_interest'), so Form 1 does not publish a calculated value for line 5. Schedule B's copy of 'massachusetts_bank_interest' therefore has no provider. A copy pointed at 'return.massachusetts_bank_interest' is also rejected, because only outputs are published. Line 5 on both forms is the same taxpayer-entered amount. The Schedule B field should be an input sharing Form 1's semantic_id 'return.massachusetts_bank_interest', so both lines read one taxpayer fact and the taxpayer is not asked twice under a different ID."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_19\",\"line_id\":\"11\",\"label\":\"Massachusetts long-term capital gains on collectibles and pre-1996 installment sales (from Massachusetts Schedule D, line 12)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"massachusetts_collectibles_gains\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11 Massachusetts long-term capital gains on collectibles and pre-1996 installment sales (from Massachusetts\",\"Schedule D, line 12) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_copy_has_no_provider): Schedule B line 11 prints '(from Massachusetts Schedule D, line 12)'. Schedule D line 12 prints 'Long-term gains on collectibles and pre-1996 installment sales. See instructions. Also enter amount in Schedule B, Part 2, line 11.' In the ma.scheduled field map, line 12 is field_30, a taxpayer input (binding input, user_entry) with semantic_id 'long_term_gains_collectibles_pre_1996_installment_sales_amount'. Because it is an input, Schedule D publishes nothing for line 12 that a copy can read. Schedule B's copy of 'massachusetts_collectibles_gains' therefore has no provider. The fix is to make Schedule B line 11 a user_entry input that shares Schedule D line 12's semantic_id, so the taxpayer gives one answer and both lines use it."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_12\",\"line_id\":\"5\",\"label\":\"Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"return.massachusetts_bank_interest\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Total interest from Massachusetts banks (from Form 1, line 5 or Form 1-NR/PY, line 7) . . . . . . . . . . . . . . 5\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule B line 5 instructs the taxpayer to enter total interest from Massachusetts banks 'from Form 1, line 5 or Form 1-NR/PY, line 7'. Form 1 line 5 uses the fact ID 'return.massachusetts_bank_interest', whereas Form 1-NR/PY line 7 (and Schedule B's own applicability decision for non-full-year residents) uses 'massachusetts_bank_interest'. Because page_1.field_12 is mapped as input/user_entry with semantic_id 'return.massachusetts_bank_interest', Form 1-NR/PY filers are asked a duplicate question under a different fact ID, and if only Form 1-NR/PY's 'massachusetts_bank_interest' is populated, Schedule B line 5 is blank/$0 and Massachusetts bank interest is not excluded on line 7\u2014causing it to be taxed twice (on Form 1-NR/PY line 7 and again on line 24 via Schedule B line 38)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_5\",\"line_id\":\"16\",\"label\":\"Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions. If a loss, mark an X in box\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"short_term_capital_losses_is_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16 Massachusetts short-term capital losses (included in U.S. Schedule D, lines 1 through 5, col. h). See instructions. . 16\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 16 (short-term capital losses), 17 (short-term business property losses), 18 (prior short-term unused losses), and 19b (part-year/nonresident excluded short-term losses, which the instructions state 'Must be less than 0') exclusively report losses\u2014gains are entered on lines 10, 12, and 13b, and all downstream rules (lines 19a, 19c, 21, 23, and 27) unconditionally treat positive amounts on lines 16, 17, 18, and 19b as losses without reading their checkboxes. Mapping page_1.field_5, page_1.field_6, page_1.field_7, and page_2.field_5 as input/user_entry asks the taxpayer four redundant yes/no questions that can contradict the computed return (for instance, reporting a loss amount on line 16 while leaving its loss box unchecked, or marking the box when the amount is $0)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_6\",\"line_id\":\"17\",\"label\":\"Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and held for one year or less (from U.S. Form 4797). See instructions. If a loss, mark an X in box\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"short_term_business_property_loss_is_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"17 Massachusetts loss on the sale, exchange or involuntary conversion of property used in a trade or business and\",\"held for one year or less (from U.S. Form 4797). See instructions. . . . . . . . . . . . . . . . . . 17\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 16 (short-term capital losses), 17 (short-term business property losses), 18 (prior short-term unused losses), and 19b (part-year/nonresident excluded short-term losses, which the instructions state 'Must be less than 0') exclusively report losses\u2014gains are entered on lines 10, 12, and 13b, and all downstream rules (lines 19a, 19c, 21, 23, and 27) unconditionally treat positive amounts on lines 16, 17, 18, and 19b as losses without reading their checkboxes. Mapping page_1.field_5, page_1.field_6, page_1.field_7, and page_2.field_5 as input/user_entry asks the taxpayer four redundant yes/no questions that can contradict the computed return (for instance, reporting a loss amount on line 16 while leaving its loss box unchecked, or marking the box when the amount is $0)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_1.field_7\",\"line_id\":\"18\",\"label\":\"Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40). If a loss, mark an X in box\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"prior_short_term_unused_losses_is_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"18 Prior short-term unused losses for years beginning after 1981 (from 2024 Massachusetts Schedule B, line 40). . . 18\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 16 (short-term capital losses), 17 (short-term business property losses), 18 (prior short-term unused losses), and 19b (part-year/nonresident excluded short-term losses, which the instructions state 'Must be less than 0') exclusively report losses\u2014gains are entered on lines 10, 12, and 13b, and all downstream rules (lines 19a, 19c, 21, 23, and 27) unconditionally treat positive amounts on lines 16, 17, 18, and 19b as losses without reading their checkboxes. Mapping page_1.field_5, page_1.field_6, page_1.field_7, and page_2.field_5 as input/user_entry asks the taxpayer four redundant yes/no questions that can contradict the computed return (for instance, reporting a loss amount on line 16 while leaving its loss box unchecked, or marking the box when the amount is $0)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_b.page_2.field_5",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_b.page_2.field_5\",\"line_id\":\"19b\",\"label\":\"Part-Year/Nonresidents only. See instructions. If a loss, mark an X in box\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"part_year_nonresident_short_term_capital_losses_is_loss\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b. Part-Year/Nonresidents only. See instructions\",\"19b\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Lines 16 (short-term capital losses), 17 (short-term business property losses), 18 (prior short-term unused losses), and 19b (part-year/nonresident excluded short-term losses, which the instructions state 'Must be less than 0') exclusively report losses\u2014gains are entered on lines 10, 12, and 13b, and all downstream rules (lines 19a, 19c, 21, 23, and 27) unconditionally treat positive amounts on lines 16, 17, 18, and 19b as losses without reading their checkboxes. Mapping page_1.field_5, page_1.field_6, page_1.field_7, and page_2.field_5 as input/user_entry asks the taxpayer four redundant yes/no questions that can contradict the computed return (for instance, reporting a loss amount on line 16 while leaving its loss box unchecked, or marking the box when the amount is $0)."
+    }
+  ]
+}

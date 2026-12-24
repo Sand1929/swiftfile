@@ -1,27 +1,104 @@
-"""Sandboxed, tax-law-free executor for TaxPack-owned `intake-rules.py` modules.
+"""Tax-law-free declarative intake evaluator for TaxPack `intake-bindings.json` and optional `input-rules.py`.
 
 Translates raw `TaxReturnInput` source documents into a normalized read-only dict,
-runs the TaxPack's SHA-256-verified, AST-sandboxed `intake-rules.py`, and overlays
-user manual answers/elections. Zero jurisdiction- or tax-year-specific tax law lives here.
+evaluates the TaxPack's SHA-256-verified `intake-bindings.json` (and optional AST-sandboxed
+`@input_rule` `input-rules.py` overrides), attaches automatic provenance (`SourceContribution`),
+and overlays user manual answers/elections. Zero jurisdiction- or tax-year-specific tax law lives here.
 """
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
 from datetime import date as Date
 from decimal import Decimal
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from swiftfile.engine.money import Money, dsl_cents, dsl_dollars, dsl_round_dollars
 from swiftfile.engine.runner import JurisdictionEvaluationResult
 from swiftfile.engine.sandbox import exec_sandboxed_module
 from swiftfile.model.taxpayer import Filer, TaxReturnInput
-from swiftfile.taxpack.models import LoadedTaxPack
+from swiftfile.taxpack.models import (
+    ChoiceIfExistsIntakeBinding,
+    ConstIntakeBinding,
+    CountIntakeBinding,
+    DocumentSumSource,
+    ExistsIntakeBinding,
+    FieldIntakeBinding,
+    FilingStatusDiffersIntakeBinding,
+    IndexedIntakeBinding,
+    IntakeBindingsArtifact,
+    LoadedTaxPack,
+    MapChoiceIntakeBinding,
+    ScalarIntakeBinding,
+    SumIntakeBinding,
+    UserQuestionIntakeBinding,
+)
 from swiftfile.trace.models import SourceContribution
 
 _KNOWN_JURISDICTION_PREFIXES = frozenset({"federal", "ca", "ny", "ma", "va", "md"})
+
+_DOC_COLLECTION_KEY: dict[str, tuple[str, str | None, str, str]] = {
+    "w2": ("w2s", None, "w2", "employer_name"),
+    "w2.state_rows": ("w2s", "state_rows", "w2", "employer_name"),
+    "w2.box12_items": ("w2s", "box12_items", "w2", "employer_name"),
+    "1099_int": ("form1099_ints", None, "1099_int", "payer_name"),
+    "1099_int.state_rows": ("form1099_ints", "state_rows", "1099_int", "payer_name"),
+    "1099_div": ("form1099_divs", None, "1099_div", "payer_name"),
+    "1099_div.state_rows": ("form1099_divs", "state_rows", "1099_div", "payer_name"),
+    "1099_g": ("form1099_gs", None, "1099_g", "payer_name"),
+    "1099_g.state_rows": ("form1099_gs", "state_rows", "1099_g", "payer_name"),
+    "1099_nec": ("form1099_necs", None, "1099_nec", "payer_name"),
+    "1099_nec.state_rows": ("form1099_necs", "state_rows", "1099_nec", "payer_name"),
+    "1099_r": ("form1099_rs", None, "1099_r", "payer_name"),
+    "1099_r.state_rows": ("form1099_rs", "state_rows", "1099_r", "payer_name"),
+    "1099_b": ("form1099_bs", None, "1099_b", "broker_name"),
+    "1099_b.lots": ("form1099_bs", "lots", "1099_b", "broker_name"),
+    "1098": ("form1098s", None, "1098", "lender_name"),
+}
+
+_DOC_DISPLAY_PREFIX: dict[str, str] = {
+    "w2": "W-2",
+    "1099_int": "1099-INT",
+    "1099_div": "1099-DIV",
+    "1099_g": "1099-G",
+    "1099_nec": "1099-NEC",
+    "1099_r": "1099-R",
+    "1099_b": "1099-B",
+    "1098": "1098",
+}
+
+_CTC_QUALIFYING_RELATIONSHIPS: frozenset[str] = frozenset(
+    {
+        "child",
+        "son",
+        "daughter",
+        "stepchild",
+        "stepson",
+        "stepdaughter",
+        "foster_child",
+        "foster_son",
+        "foster_daughter",
+        "adopted_child",
+        "adopted_son",
+        "adopted_daughter",
+        "sibling",
+        "brother",
+        "sister",
+        "stepbrother",
+        "stepsister",
+        "half_brother",
+        "half_sister",
+        "grandchild",
+        "grandson",
+        "granddaughter",
+        "great_grandchild",
+        "niece",
+        "nephew",
+        "descendant",
+    }
+)
 
 
 @dataclass
@@ -65,6 +142,15 @@ class CompiledInputs:
         self.handled_input_ids.update(input_ids)
 
 
+@dataclass(frozen=True)
+class ResolvedInput:
+    """Result of pulling a single input ID through `IntakeResolver`."""
+
+    value: Any
+    source_kind: Literal["binding", "input_rule", "unbound"]
+    provenance: tuple[SourceContribution, ...] = ()
+
+
 def _intake_date(*args: Any) -> Date:
     if len(args) == 1:
         val = args[0]
@@ -95,7 +181,7 @@ def _serialize_filer(filer: Filer) -> dict[str, Any]:
 
 
 def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
-    """Build a pure-data, Money-typed dictionary view of `TaxReturnInput` for `intake-rules.py`."""
+    """Build a pure-data, Money-typed dictionary view of `TaxReturnInput` for intake evaluation."""
     return {
         "tax_year": model.tax_year,
         "filing_status": model.filing_status.value if model.filing_status is not None else None,
@@ -147,7 +233,9 @@ def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
                 "box2_federal_income_tax_withheld": Money(w2.box2_federal_income_tax_withheld),
                 "box3_social_security_wages": Money(w2.box3_social_security_wages),
                 "box4_social_security_tax_withheld": Money(w2.box4_social_security_tax_withheld),
-                "box5_medicare_wages": Money(w2.box5_medicare_wages),
+                "box5_medicare_wages": (
+                    Money(w2.box5_medicare_wages) if w2.box5_medicare_wages is not None else None
+                ),
                 "box6_medicare_tax_withheld": Money(w2.box6_medicare_tax_withheld),
                 "box10_dependent_care_benefits": Money(w2.box10_dependent_care_benefits),
                 "box12_codes": list(w2.box12_codes),
@@ -269,7 +357,9 @@ def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
                 "recipient_filer_id": f.recipient_filer_id,
                 "payer_name": f.payer_name,
                 "box1_gross_distribution": Money(f.box1_gross_distribution),
-                "box2a_taxable_amount": Money(f.box2a_taxable_amount),
+                "box2a_taxable_amount": (
+                    Money(f.box2a_taxable_amount) if f.box2a_taxable_amount is not None else None
+                ),
                 "box4_federal_income_tax_withheld": Money(f.box4_federal_income_tax_withheld),
                 "box7_distribution_code": f.box7_distribution_code,
                 "ira_sep_simple": f.ira_sep_simple,
@@ -318,6 +408,708 @@ def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
     }
 
 
+def _as_money(val: Any) -> Money:
+    if isinstance(val, Money):
+        return val
+    if val is None or isinstance(val, bool):
+        return Money(Decimal(0))
+    if isinstance(val, (int, Decimal)):
+        return Money(Decimal(val))
+    return Money(Decimal(str(val)))
+
+
+def _state_residency_entry(ret: Mapping[str, Any], state_code: str) -> Mapping[str, Any] | None:
+    target = state_code.upper()
+    for entry in ret.get("state_residencies") or ():
+        if str(entry.get("state") or "").upper() == target:
+            return entry
+    return None
+
+
+def _state_residency_status(ret: Mapping[str, Any], state_code: str) -> str | None:
+    entry = _state_residency_entry(ret, state_code)
+    if entry is not None:
+        return str(entry.get("status") or "full_year")
+    addr = ret.get("address")
+    if isinstance(addr, Mapping) and str(addr.get("state") or "").upper() == state_code.upper():
+        return "full_year"
+    return None
+
+
+def _dep_dob(dep: Mapping[str, Any]) -> Date | None:
+    raw = dep.get("date_of_birth")
+    if isinstance(raw, Date):
+        return raw
+    if isinstance(raw, str) and raw:
+        return Date.fromisoformat(raw)
+    return None
+
+
+def _is_ctc_qualifying_relationship(relationship: Any) -> bool:
+    if not relationship:
+        return False
+    norm = str(relationship).strip().lower().replace("-", "_").replace(" ", "_")
+    return norm in _CTC_QUALIFYING_RELATIONSHIPS
+
+
+def _filer_or_spouse_has_valid_ssn(ret: Mapping[str, Any]) -> bool:
+    pf = ret.get("primary_filer")
+    sp = ret.get("spouse")
+    pf_ok = (
+        isinstance(pf, Mapping)
+        and pf.get("tin_type") == "ssn"
+        and len(str(pf.get("tin_normalized") or "")) == 9
+    )
+    if pf_ok:
+        return True
+    if str(ret.get("filing_status") or "") != "married_filing_jointly":
+        return False
+    return (
+        isinstance(sp, Mapping)
+        and sp.get("tin_type") == "ssn"
+        and len(str(sp.get("tin_normalized") or "")) == 9
+    )
+
+
+def _is_ctc_dependent(ret: Mapping[str, Any], dep: Mapping[str, Any], tax_year: int) -> bool:
+    dob = _dep_dob(dep)
+    if dob is None or dob <= Date(tax_year - 17, 12, 31):
+        return False
+    if not _is_ctc_qualifying_relationship(dep.get("relationship")):
+        return False
+    months = dep.get("months_lived_with_taxpayer")
+    if months is None or int(months) <= 6:
+        return False
+    if dep.get("tin_type") != "ssn" or len(str(dep.get("tin_normalized") or "")) != 9:
+        return False
+    return _filer_or_spouse_has_valid_ssn(ret)
+
+
+def _matches_locality(locality_name: str | None, expected: str) -> bool:
+    norm = str(locality_name or "").strip().upper()
+    if not norm:
+        return False
+    exp = expected.upper()
+    if exp == "NYC":
+        return norm in {
+            "NYC",
+            "NEW YORK CITY",
+            "NEW YORK",
+            "NY CITY",
+            "MANHATTAN",
+            "BROOKLYN",
+            "QUEENS",
+            "BRONX",
+            "STATEN ISLAND",
+        }
+    if exp == "YONKERS":
+        return norm.startswith("YONK")
+    return norm == exp
+
+
+def _row_matches_where(
+    ret: Mapping[str, Any],
+    doc_kind: str,
+    parent: Mapping[str, Any],
+    row: Mapping[str, Any],
+    where: Mapping[str, bool | str],
+) -> bool:
+    for key, expected in where.items():
+        if key == "state":
+            if str(row.get("state") or "").upper() != str(expected).upper():
+                return False
+        elif key == "code":
+            if str(row.get("code") or "").upper() != str(expected).upper():
+                return False
+        elif key == "distribution_code_contains":
+            raw_code = str(row.get("box7_distribution_code") or "").upper()
+            if str(expected).upper() not in raw_code:
+                return False
+        elif key == "locality":
+            if not _matches_locality(row.get("box20_locality_name"), str(expected)):
+                return False
+        elif key == "owner":
+            owner_id = parent.get("filer_id") or parent.get("recipient_filer_id")
+            spouse = ret.get("spouse")
+            spouse_id = spouse.get("id") if isinstance(spouse, Mapping) else None
+            is_spouse = spouse_id is not None and owner_id == spouse_id
+            if expected == "spouse" and not is_spouse:
+                return False
+            if expected == "primary" and is_spouse:
+                return False
+        elif key == "term":
+            raw_term = str(row.get("term") or "").lower()
+            if expected == "short" and not raw_term.startswith("short"):
+                return False
+            if expected == "long" and not raw_term.startswith("long"):
+                return False
+        elif key == "has_adjustment":
+            adj = _as_money(row.get("adjustment_amount"))
+            has_adj = adj != Money(Decimal(0)) or bool(row.get("adjustment_code"))
+            if bool(expected) != has_adj:
+                return False
+        else:
+            actual = row.get(key) if key in row else parent.get(key)
+            if actual != expected:
+                return False
+    del doc_kind
+    return True
+
+
+def _compute_row_amount(row: Mapping[str, Any], source: DocumentSumSource) -> Money:
+    if source.expr in {"positive_gain", "positive_loss", "net_gain"}:
+        proceeds = _as_money(row.get("proceeds"))
+        basis = _as_money(row.get("cost_basis"))
+        adj = _as_money(row.get("adjustment_amount"))
+        gain = proceeds - basis + adj
+        if source.expr == "positive_gain":
+            return max(Money(Decimal(0)), gain)
+        if source.expr == "positive_loss":
+            return max(Money(Decimal(0)), Money(Decimal(0)) - gain)
+        return gain
+
+    if not source.fields:
+        return Money(Decimal(0))
+
+    if len(source.fields) == 1 and source.fallback_field is not None:
+        primary_val = row.get(source.fields[0])
+        if primary_val is None:
+            return _as_money(row.get(source.fallback_field))
+        return _as_money(primary_val)
+
+    total = Money(Decimal(0))
+    for fname in source.fields:
+        total = total + _as_money(row.get(fname))
+    return total
+
+
+def _extract_source_rows(
+    ret: Mapping[str, Any],
+    source: DocumentSumSource,
+) -> list[tuple[Money, SourceContribution]]:
+    ret_key, sub_key, doc_type, name_field = _DOC_COLLECTION_KEY[source.doc]
+    display_prefix = _DOC_DISPLAY_PREFIX[doc_type]
+    docs = ret.get(ret_key) or ()
+    results: list[tuple[Money, SourceContribution]] = []
+
+    for doc in docs:
+        doc_id = str(doc.get("id") or "")
+        entity_name = str(doc.get(name_field) or "")
+        if sub_key is None:
+            if not _row_matches_where(ret, source.doc, doc, doc, source.where):
+                continue
+            amt = _compute_row_amount(doc, source)
+            tag = SourceContribution(
+                doc_type=doc_type,
+                doc_id=doc_id,
+                label=f"{display_prefix} ({entity_name}) {source.label}",
+                amount_cents=amt.to_int_cents(),
+            )
+            results.append((amt, tag))
+        else:
+            sub_rows = doc.get(sub_key) or ()
+            matched_sub = [
+                row
+                for row in sub_rows
+                if _row_matches_where(ret, source.doc, doc, row, source.where)
+            ]
+            matched_rows: list[tuple[Money, SourceContribution]] = []
+            for row in matched_sub:
+                amt = _compute_row_amount(row, source)
+                desc = str(row.get("description") or "")
+                suffix = f"{desc} {source.label}".strip() if desc else source.label
+                tag = SourceContribution(
+                    doc_type=doc_type,
+                    doc_id=doc_id,
+                    label=f"{display_prefix} ({entity_name}) {suffix}",
+                    amount_cents=amt.to_int_cents(),
+                )
+                matched_rows.append((amt, tag))
+
+            has_nonzero_matched = any(amt != Money(Decimal(0)) for amt, _ in matched_rows)
+            if has_nonzero_matched:
+                results.extend(matched_rows)
+            elif source.fallback_when_full_year_field and "state" in source.where:
+                st = str(source.where["state"]).upper()
+                if _state_residency_status(ret, st) == "full_year":
+                    amt = _as_money(doc.get(source.fallback_when_full_year_field))
+                    if amt != Money(Decimal(0)):
+                        tag = SourceContribution(
+                            doc_type=doc_type,
+                            doc_id=doc_id,
+                            label=f"{display_prefix} ({entity_name}) {source.label} ({st} resident default)",
+                            amount_cents=amt.to_int_cents(),
+                        )
+                        results.append((amt, tag))
+                    elif matched_rows:
+                        results.extend(matched_rows)
+                elif matched_rows:
+                    results.extend(matched_rows)
+            elif matched_rows:
+                results.extend(matched_rows)
+    return results
+
+
+_INPUT_RULE_CACHE: dict[
+    tuple[Path, str], tuple[LoadedTaxPack, dict[str, Callable[..., Any]]]
+] = {}
+
+
+def _compile_input_rules(pack: LoadedTaxPack) -> dict[str, Callable[..., Any]]:
+    if not pack.input_rules_source:
+        return {}
+    key = (pack.root_dir, pack.manifest.pack_version)
+    cached = _INPUT_RULE_CACHE.get(key)
+    if cached is not None and cached[0] is pack:
+        return cached[1]
+
+    compiled: dict[str, Callable[..., Any]] = {}
+
+    def _input_rule(
+        *, target: str, type: str
+    ) -> Callable[[Callable[..., Any]], Callable[..., Any]]:
+        del type
+
+        def decorator(fn: Callable[..., Any]) -> Callable[..., Any]:
+            compiled[target] = fn
+            return fn
+
+        return decorator
+
+    env: dict[str, Any] = {
+        "input_rule": _input_rule,
+        "value": lambda val, evidence=(): ("value", val),
+        "no_value": lambda evidence=(): ("no_value", None),
+        "dollars": dsl_dollars,
+        "cents": dsl_cents,
+        "round_dollars": dsl_round_dollars,
+        "date": _intake_date,
+        "whole_number": int,
+        "Money": Money,
+        "Decimal": Decimal,
+    }
+    exec_sandboxed_module(
+        pack.input_rules_source,
+        filename=str(pack.input_rules_path or f"{pack.pack_key}/input-rules.py"),
+        env=env,
+    )
+    _INPUT_RULE_CACHE[key] = (pack, compiled)
+    return compiled
+
+
+class IntakeResolver:
+    """Pull-based evaluator for declarative `intake-bindings.json` + optional `@input_rule`s."""
+
+    def __init__(
+        self,
+        artifact: IntakeBindingsArtifact,
+        ret: Mapping[str, Any],
+        federal: Mapping[str, Any] | None = None,
+        *,
+        input_rules: Mapping[str, Callable[..., Any]] | None = None,
+    ) -> None:
+        self.artifact = artifact
+        self.ret = ret
+        self.federal = federal or {}
+        self._input_rules = dict(input_rules or {})
+        self._indexed_lookup: dict[str, tuple[IndexedIntakeBinding, int]] = {}
+        for idx_binding in artifact.indexed_bindings:
+            for slot_idx, slot_target in enumerate(idx_binding.slot_targets):
+                self._indexed_lookup[slot_target] = (idx_binding, slot_idx)
+        self._cache: dict[str, ResolvedInput] = {}
+
+    def bound_target_ids(self) -> set[str]:
+        ids = {
+            tid
+            for tid, binding in self.artifact.bindings.items()
+            if not isinstance(binding, UserQuestionIntakeBinding)
+        }
+        ids.update(self._indexed_lookup)
+        ids.update(self._input_rules)
+        return ids
+
+    def resolve(self, target_id: str) -> ResolvedInput:
+        cached = self._cache.get(target_id)
+        if cached is not None:
+            return cached
+        result = self._resolve_uncached(target_id)
+        self._cache[target_id] = result
+        return result
+
+    def _resolve_uncached(self, target_id: str) -> ResolvedInput:
+        if target_id in self._input_rules:
+            fn = self._input_rules[target_id]
+            out = fn(self.ret, self.federal)
+            if isinstance(out, tuple) and len(out) == 2 and out[0] == "value":
+                return ResolvedInput(value=out[1], source_kind="input_rule")
+            return ResolvedInput(value=None, source_kind="input_rule")
+
+        if target_id in self._indexed_lookup:
+            idx_binding, slot_idx = self._indexed_lookup[target_id]
+            return self._eval_indexed(idx_binding, slot_idx)
+
+        binding = self.artifact.bindings.get(target_id)
+        if binding is None or isinstance(binding, UserQuestionIntakeBinding):
+            return ResolvedInput(value=None, source_kind="unbound")
+
+        return self._eval_scalar(binding)
+
+    def _resolve_path(self, path: str) -> tuple[Any, str]:
+        if path.startswith("federal.semantic_values."):
+            sem_key = path.removeprefix("federal.semantic_values.")
+            sems = self.federal.get("semantic_values")
+            if isinstance(sems, Mapping):
+                return sems.get(sem_key), "federal"
+            return None, "federal"
+
+        if path.startswith("state_residency."):
+            st = path.split(".", 1)[1]
+            return _state_residency_status(self.ret, st), st
+        if path.startswith("state_residency_start."):
+            st = path.split(".", 1)[1]
+            entry = _state_residency_entry(self.ret, st)
+            return (entry.get("start_date") if entry is not None else None), st
+        if path.startswith("state_residency_end."):
+            st = path.split(".", 1)[1]
+            entry = _state_residency_entry(self.ret, st)
+            return (entry.get("end_date") if entry is not None else None), st
+
+        cur: Any = self.ret
+        doc_id = "profile"
+        for idx, part in enumerate(path.split(".")):
+            if not isinstance(cur, Mapping):
+                return None, doc_id
+            cur = cur.get(part)
+            if idx == 0 and isinstance(cur, Mapping) and cur.get("id"):
+                doc_id = str(cur["id"])
+        return cur, doc_id
+
+    def _eval_scalar(self, binding: ScalarIntakeBinding) -> ResolvedInput:
+        tax_year = int(self.ret.get("tax_year") or self.artifact.tax_year)
+
+        if isinstance(binding, ConstIntakeBinding):
+            if binding.when_present == "address" and self.ret.get("address") is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            if binding.when_present == "spouse" and self.ret.get("spouse") is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            return ResolvedInput(value=binding.value, source_kind="binding")
+
+        if isinstance(binding, FieldIntakeBinding):
+            if binding.when_present == "spouse" and self.ret.get("spouse") is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            if (
+                binding.when_filing_status is not None
+                and str(self.ret.get("filing_status") or "") != binding.when_filing_status
+            ):
+                return ResolvedInput(value=None, source_kind="binding")
+            raw, doc_id = self._resolve_path(binding.path)
+            if raw is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            val: Any
+            if binding.transform == "identity":
+                val = raw
+            elif binding.transform == "nonempty_str":
+                val = raw if raw else None
+            elif binding.transform == "first_and_middle":
+                if not isinstance(raw, Mapping):
+                    return ResolvedInput(value=None, source_kind="binding")
+                first = str(raw.get("first_name") or "")
+                mid = str(raw.get("middle_initial") or "")
+                val = f"{first} {mid}" if mid else first
+            elif binding.transform == "full_name":
+                if not isinstance(raw, Mapping):
+                    return ResolvedInput(value=None, source_kind="binding")
+                first = str(raw.get("first_name") or "")
+                mid = str(raw.get("middle_initial") or "")
+                last = str(raw.get("last_name") or "")
+                first_mid = f"{first} {mid}" if mid else first
+                val = f"{first_mid} {last}".strip()
+            elif binding.transform == "first_4_letters":
+                letters = "".join(ch for ch in str(raw) if ch.isalpha())
+                val = letters[:4].upper() if letters else None
+            elif binding.transform == "valid_ssn":
+                if not isinstance(raw, Mapping):
+                    return ResolvedInput(value=None, source_kind="binding")
+                tin_norm = str(raw.get("tin_normalized") or "")
+                val = raw.get("tin_type") == "ssn" and len(tin_norm) == 9
+            elif binding.transform == "either_valid_ssn":
+                val = _filer_or_spouse_has_valid_ssn(self.ret)
+            elif binding.transform == "age_65_or_older":
+                dob = Date.fromisoformat(raw) if isinstance(raw, str) else raw
+                val = bool(dob <= Date(tax_year - 64, 1, 1))
+            elif binding.transform == "date_month_2digit":
+                dt = Date.fromisoformat(raw) if isinstance(raw, str) else raw
+                val = f"{dt.month:02d}"
+            elif binding.transform == "date_day_2digit":
+                dt = Date.fromisoformat(raw) if isinstance(raw, str) else raw
+                val = f"{dt.day:02d}"
+            elif binding.transform == "date_year_4digit":
+                dt = Date.fromisoformat(raw) if isinstance(raw, str) else raw
+                val = f"{dt.year:04d}"
+            elif binding.transform == "equals_head_of_household":
+                val = str(raw) == "head_of_household"
+            elif binding.transform == "is_negative":
+                val = _as_money(raw) < Money(Decimal(0))
+            elif binding.transform == "boolean_to_yes_no":
+                val = "yes" if bool(raw) else "no"
+            elif binding.transform == "is_full_year_resident":
+                val = str(raw) == "full_year"
+            elif binding.transform == "is_full_year_resident_yes_no":
+                val = "yes" if str(raw) == "full_year" else "no"
+            elif binding.transform == "is_part_year_resident":
+                val = str(raw) == "part_year"
+            elif binding.transform == "is_nonresident":
+                val = str(raw) == "nonresident"
+            elif binding.transform == "is_nonresident_or_part_year":
+                val = str(raw) in {"nonresident", "part_year"}
+            else:
+                val = raw
+
+            if val is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            tag = SourceContribution(
+                doc_type=binding.source_doc_type,
+                doc_id=doc_id,
+                label=binding.source_label,
+                amount_cents=val.to_int_cents() if isinstance(val, Money) else None,
+            )
+            return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
+
+        if isinstance(binding, MapChoiceIntakeBinding):
+            if binding.when_present == "spouse" and self.ret.get("spouse") is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            raw, _ = self._resolve_path(binding.path)
+            if raw is None:
+                return ResolvedInput(value=binding.default, source_kind="binding")
+            raw_str = str(raw)
+            if (
+                binding.dependent_single_override is not None
+                and raw_str == "single"
+                and bool((self.ret.get("primary_filer") or {}).get("can_be_claimed_as_dependent"))
+            ):
+                return ResolvedInput(
+                    value=binding.dependent_single_override, source_kind="binding"
+                )
+            mapped = binding.mapping.get(raw_str, binding.default)
+            return ResolvedInput(value=mapped, source_kind="binding")
+
+        if isinstance(binding, FilingStatusDiffersIntakeBinding):
+            raw_status = self.ret.get("filing_status")
+            if raw_status is None:
+                return ResolvedInput(value=False, source_kind="binding")
+            mapped = binding.mapping.get(str(raw_status), str(raw_status))
+            return ResolvedInput(value=(mapped != str(raw_status)), source_kind="binding")
+
+        if isinstance(binding, CountIntakeBinding):
+            deps = self.ret.get("dependents") or ()
+            if binding.filter == "all":
+                cnt = len(deps)
+            elif binding.filter == "ctc_qualifying_child":
+                cnt = sum(1 for dep in deps if _is_ctc_dependent(self.ret, dep, tax_year))
+            elif binding.filter == "ctc_under_4":
+                cnt = sum(
+                    1
+                    for dep in deps
+                    if _is_ctc_dependent(self.ret, dep, tax_year)
+                    and _dep_dob(dep) is not None
+                    and _dep_dob(dep) > Date(tax_year - 4, 12, 31)  # type: ignore[operator]
+                )
+            elif binding.filter == "ctc_age_4_to_16":
+                cnt = sum(
+                    1
+                    for dep in deps
+                    if _is_ctc_dependent(self.ret, dep, tax_year)
+                    and _dep_dob(dep) is not None
+                    and Date(tax_year - 17, 12, 31) < _dep_dob(dep) <= Date(tax_year - 4, 12, 31)  # type: ignore[operator]
+                )
+            elif binding.filter == "md_ctc_under_6_or_disabled":
+                cnt = sum(
+                    1
+                    for dep in deps
+                    if _is_ctc_qualifying_relationship(dep.get("relationship"))
+                    and (
+                        bool(dep.get("is_disabled"))
+                        or (_dep_dob(dep) is not None and _dep_dob(dep) > Date(tax_year - 6, 12, 31))  # type: ignore[operator]
+                    )
+                )
+            else:
+                cnt = sum(1 for dep in deps if not _is_ctc_dependent(self.ret, dep, tax_year))
+            out: Any = cnt > binding.gt if binding.gt is not None else cnt
+            if binding.as_yes_no:
+                out = "yes" if bool(out) else "no"
+            return ResolvedInput(value=out, source_kind="binding")
+
+        if isinstance(binding, SumIntakeBinding):
+            total = Money(Decimal(0))
+            tags: list[SourceContribution] = []
+            matched_any = False
+            for src in binding.sources:
+                for amt, tag in _extract_source_rows(self.ret, src):
+                    matched_any = True
+                    if amt != Money(Decimal(0)):
+                        total = total + amt
+                        tags.append(tag)
+            if not tags:
+                if binding.default_zero or (binding.emit_zero_if_matched and matched_any):
+                    val_zero: Any = 0 if binding.split_part is not None else Money(Decimal(0))
+                    return ResolvedInput(value=val_zero, source_kind="binding")
+                return ResolvedInput(value=None, source_kind="binding")
+            if binding.abs_value:
+                total = Money(abs(total.cents))
+            if binding.split_part == "dollars":
+                whole_cents = int(total.cents)
+                whole_dollars = (
+                    -(abs(whole_cents) // 100) if whole_cents < 0 else (whole_cents // 100)
+                )
+                return ResolvedInput(
+                    value=whole_dollars, source_kind="binding", provenance=tuple(tags)
+                )
+            if binding.split_part == "cents":
+                return ResolvedInput(
+                    value=abs(int(total.cents)) % 100, source_kind="binding", provenance=tuple(tags)
+                )
+            return ResolvedInput(value=total, source_kind="binding", provenance=tuple(tags))
+
+        if isinstance(binding, ExistsIntakeBinding):
+            total = Money(Decimal(0))
+            matched_any = False
+            tags = []
+            for src in binding.sources:
+                for amt, tag in _extract_source_rows(self.ret, src):
+                    matched_any = True
+                    total = total + amt
+                    if amt != Money(Decimal(0)):
+                        tags.append(tag)
+            if binding.lt_sum is not None:
+                if not matched_any:
+                    return ResolvedInput(value=binding.default, source_kind="binding")
+                return ResolvedInput(
+                    value=(total < Money(Decimal(binding.lt_sum) * Decimal(100))),
+                    source_kind="binding",
+                    provenance=tuple(tags),
+                )
+            if binding.gt_amount is not None:
+                return ResolvedInput(
+                    value=(total > Money(Decimal(binding.gt_amount) * Decimal(100))),
+                    source_kind="binding",
+                    provenance=tuple(tags),
+                )
+            return ResolvedInput(
+                value=(matched_any or binding.default),
+                source_kind="binding",
+                provenance=tuple(tags),
+            )
+
+        if isinstance(binding, ChoiceIfExistsIntakeBinding):
+            tags = []
+            matched = False
+            for src in binding.sources:
+                for amt, tag in _extract_source_rows(self.ret, src):
+                    if amt != Money(Decimal(0)) or not src.fields:
+                        matched = True
+                        tags.append(tag)
+            if not matched:
+                return ResolvedInput(value=None, source_kind="binding")
+            return ResolvedInput(
+                value=binding.choice_value, source_kind="binding", provenance=tuple(tags)
+            )
+
+        return ResolvedInput(value=None, source_kind="unbound")
+
+    def _eval_indexed(self, binding: IndexedIntakeBinding, slot_idx: int) -> ResolvedInput:
+        tax_year = int(self.ret.get("tax_year") or self.artifact.tax_year)
+
+        if binding.doc == "dependents":
+            deps = self.ret.get("dependents") or ()
+            if slot_idx >= len(deps):
+                return ResolvedInput(value=None, source_kind="binding")
+            dep = deps[slot_idx]
+            dep_id = str(dep.get("id") or f"dependent_{slot_idx + 1}")
+            label = f"Dependent {dep.get('first_name') or ''} {dep.get('last_name') or ''}".strip()
+            tag = SourceContribution(doc_type="dependent", doc_id=dep_id, label=label)
+            months = dep.get("months_lived_with_taxpayer")
+            months_int = int(months) if months is not None else 0
+
+            val: Any
+            if binding.transform == "identity":
+                val = dep.get(binding.field)
+                if binding.field == "tin_formatted" and not val:
+                    val = None
+            elif binding.transform == "first_and_middle":
+                first = str(dep.get("first_name") or "")
+                mid = str(dep.get("middle_initial") or "")
+                val = f"{first} {mid}" if mid else first
+            elif binding.transform == "full_name":
+                first = str(dep.get("first_name") or "")
+                last = str(dep.get("last_name") or "")
+                val = f"{first} {last}".strip() or None
+            elif binding.transform == "lived_over_half":
+                val = months_int > 6
+            elif binding.transform == "lived_in_us_over_half":
+                if self.ret.get("address") is None:
+                    return ResolvedInput(value=None, source_kind="binding")
+                val = months_int > 6
+            elif binding.transform == "days_in_state":
+                val = (months_int * 365 + 6) // 12
+            elif binding.transform == "ctc_or_odc_choice":
+                val = (
+                    "child_tax_credit"
+                    if _is_ctc_dependent(self.ret, dep, tax_year)
+                    else "credit_for_other_dependents"
+                )
+            else:
+                val = dep.get(binding.field)
+            if val is None:
+                return ResolvedInput(value=None, source_kind="binding")
+            return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
+
+        if binding.doc == "1099_int":
+            items = [
+                doc
+                for doc in (self.ret.get("form1099_ints") or ())
+                if (
+                    _as_money(doc.get("box1_interest_income"))
+                    + _as_money(doc.get("box3_us_savings_bonds_interest"))
+                )
+                != Money(Decimal(0))
+            ]
+            if slot_idx >= len(items):
+                return ResolvedInput(value=None, source_kind="binding")
+            item = items[slot_idx]
+            amt = _as_money(item.get("box1_interest_income")) + _as_money(
+                item.get("box3_us_savings_bonds_interest")
+            )
+            tag = SourceContribution(
+                doc_type="1099_int",
+                doc_id=str(item.get("id") or ""),
+                label=f"1099-INT ({item.get('payer_name') or ''}) Taxable interest",
+                amount_cents=amt.to_int_cents(),
+            )
+            val = amt if binding.transform == "sum_int_taxable" else item.get(binding.field)
+            return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
+
+        if binding.doc == "1099_div":
+            items = [
+                doc
+                for doc in (self.ret.get("form1099_divs") or ())
+                if _as_money(doc.get("box1a_ordinary_dividends")) != Money(Decimal(0))
+            ]
+            if slot_idx >= len(items):
+                return ResolvedInput(value=None, source_kind="binding")
+            item = items[slot_idx]
+            amt = _as_money(item.get("box1a_ordinary_dividends"))
+            tag = SourceContribution(
+                doc_type="1099_div",
+                doc_id=str(item.get("id") or ""),
+                label=f"1099-DIV ({item.get('payer_name') or ''}) Box 1a Ordinary dividends",
+                amount_cents=amt.to_int_cents(),
+            )
+            val = amt if binding.field == "box1a_ordinary_dividends" else item.get(binding.field)
+            return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
+
+        return ResolvedInput(value=None, source_kind="unbound")
+
+
 def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, jurisdiction: str) -> None:
     prefix = f"{jurisdiction}."
     for key, val in model.manual_facts.items():
@@ -342,86 +1134,21 @@ def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, juris
         compiled.row_inputs.setdefault(coll, []).extend(dict(r) for r in rows)
 
 
-_INTAKE_FN_CACHE: dict[tuple[Path, str], tuple[LoadedTaxPack, tuple[Callable[..., Any], ...]]] = {}
+def _registry_kinds_and_types_by_target(
+    pack: LoadedTaxPack,
+) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
+    aliases = pack.registry.aliases
+    kinds: dict[str, set[str]] = {}
+    types: dict[str, set[str]] = {}
+    for entry in pack.registry.inputs:
+        canon = aliases.get(entry.requirement.id, entry.requirement.id)
+        kinds.setdefault(canon, set()).add(entry.requirement.kind)
+        types.setdefault(canon, set()).add(entry.requirement.type.value)
+    return kinds, types
 
 
-def _compile_intake_rules(pack: LoadedTaxPack) -> tuple[Callable[..., Any], ...]:
-    key = (pack.root_dir, pack.manifest.pack_version)
-    cached = _INTAKE_FN_CACHE.get(key)
-    if cached is not None and cached[0] is pack:
-        return cached[1]
-
-    if not pack.intake_rules_source:
-        return ()
-
-    fns: list[Callable[..., Any]] = []
-
-    def _intake_rule() -> Callable[[Callable[..., Any]], Callable[..., Any]]:
-        def decorator(fn: Callable[..., Any]) -> Callable[..., Any]:
-            fns.append(fn)
-            return fn
-
-        return decorator
-
-    def _source(
-        doc_type: str, doc_id: str, label: str, amount: Money | int | None = None
-    ) -> SourceContribution:
-        cents = (
-            amount.to_int_cents()
-            if isinstance(amount, Money)
-            else (int(amount) if amount is not None else None)
-        )
-        return SourceContribution(doc_type=doc_type, doc_id=doc_id, label=label, amount_cents=cents)
-
-    def _set_fact(
-        ctx: CompiledInputs, fact_id: str, value: Any, src: SourceContribution | None = None
-    ) -> None:
-        ctx.set_fact(fact_id, value, src)
-
-    def _add_money(
-        ctx: CompiledInputs,
-        fact_id: str,
-        amount: Money | int,
-        src: SourceContribution | None = None,
-    ) -> None:
-        ctx.add_money(fact_id, amount, src)
-
-    def _set_choice(ctx: CompiledInputs, choice_id: str, value: Any) -> None:
-        ctx.choices[choice_id] = value
-
-    def _set_election(ctx: CompiledInputs, election_id: str, value: bool) -> None:
-        ctx.elections[election_id] = bool(value)
-
-    def _mark_handled(ctx: CompiledInputs, *input_ids: str) -> None:
-        ctx.mark_handled(*input_ids)
-
-    env: dict[str, Any] = {
-        "intake_rule": _intake_rule,
-        "source": _source,
-        "set_fact": _set_fact,
-        "add_money": _add_money,
-        "set_choice": _set_choice,
-        "set_election": _set_election,
-        "mark_handled": _mark_handled,
-        "dollars": dsl_dollars,
-        "cents": dsl_cents,
-        "round_dollars": dsl_round_dollars,
-        "date": _intake_date,
-        "Money": Money,
-        "Decimal": Decimal,
-    }
-    exec_sandboxed_module(
-        pack.intake_rules_source,
-        filename=str(pack.intake_rules_path or f"{pack.pack_key}/intake-rules.py"),
-        env=env,
-    )
-    compiled_tuple = tuple(fns)
-    _INTAKE_FN_CACHE[key] = (pack, compiled_tuple)
-    return compiled_tuple
-
-
-def _minimal_legacy_fallback(compiled: CompiledInputs, model: TaxReturnInput) -> None:
-    """Minimal fallback ONLY for legacy synthetic packs that omit `intake-rules.py`."""
+def _minimal_synthetic_fallback(compiled: CompiledInputs, model: TaxReturnInput) -> None:
+    """Minimal fallback ONLY for tiny synthetic test packs that omit `intake-bindings.json`."""
     if model.filing_status is not None:
         compiled.choices["filing_status"] = model.filing_status.value
     for w2 in model.w2s:
@@ -437,10 +1164,9 @@ def run_taxpack_intake(
     model: TaxReturnInput,
     federal_result: JurisdictionEvaluationResult | None = None,
 ) -> CompiledInputs:
-    """Execute a TaxPack's sandboxed `intake-rules.py` against `TaxReturnInput`."""
+    """Evaluate a TaxPack's declarative `intake-bindings.json` (and optional `input-rules.py`)."""
     compiled = CompiledInputs(jurisdiction=pack.jurisdiction)
-    fns = _compile_intake_rules(pack)
-    if fns:
+    if pack.intake_bindings is not None:
         ret_data = serialize_return_for_intake(model)
         fed_data: dict[str, Any] = (
             {
@@ -450,10 +1176,31 @@ def run_taxpack_intake(
             if federal_result is not None
             else {}
         )
-        for fn in fns:
-            fn(compiled, ret_data, fed_data)
+        input_rules = _compile_input_rules(pack)
+        resolver = IntakeResolver(
+            pack.intake_bindings,
+            ret_data,
+            fed_data,
+            input_rules=input_rules,
+        )
+        kinds_by_id, types_by_id = _registry_kinds_and_types_by_target(pack)
+        for tid in sorted(resolver.bound_target_ids()):
+            compiled.handled_input_ids.add(tid)
+            res = resolver.resolve(tid)
+            if res.value is None:
+                continue
+            target_kinds = kinds_by_id.get(tid) or {"fact"}
+            target_types = types_by_id.get(tid) or set()
+            if "choice" in target_kinds or "choice" in target_types:
+                compiled.choices[tid] = res.value
+            if "election" in target_kinds and isinstance(res.value, bool):
+                compiled.elections[tid] = res.value
+            if "fact" in target_kinds or not (target_kinds & {"choice", "election"}):
+                compiled.facts[tid] = res.value
+            if res.provenance:
+                compiled.contributions.setdefault(tid, []).extend(res.provenance)
     else:
-        _minimal_legacy_fallback(compiled, model)
+        _minimal_synthetic_fallback(compiled, model)
 
     _apply_scoped_manuals(compiled, model, pack.jurisdiction)
     return compiled

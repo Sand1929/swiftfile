@@ -1,0 +1,688 @@
+{
+  "form_id": "ny.formit221",
+  "document_id": "ny.source_documents.it221_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on your return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on your return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Yourself Date you retired (if after December 31, 1976)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "retirement_date.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date you retired (if after December 31, 1976). Also enter this\ndate in the space provided on the Physician’s statement on page 2.",
+            "Yourself"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Yourself Employer’s name (also give payer’s name, if other than employer)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disability_payer_name.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Employer’s name\n (also give payer’s name, if other than employer)",
+            "Yourself"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Your Spouse Date you retired (if after December 31, 1976)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "retirement_date.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date you retired (if after December 31, 1976). Also enter this\ndate in the space provided on the Physician’s statement on page 2.",
+            "Your\nSpouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Your Spouse Employer’s name (also give payer’s name, if other than employer)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disability_payer_name.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Employer’s name\n (also give payer’s name, if other than employer)",
+            "Your\nSpouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Mark an X in the box if you did not live with your spouse during any part of the tax year.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "did_not_live_with_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box if you did not live with your spouse during any part of the tax year."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_8",
+          "line_id": "1",
+          "label": "Column A (yourself) 1 Enter total disability pay you received during this tax year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_disability_pay.taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "1 Enter total disability pay you received during this tax year ...........",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_9",
+          "line_id": "1",
+          "label": "Column B (your spouse) 1 Enter total disability pay you received during this tax year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_disability_pay.spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "1 Enter total disability pay you received during this tax year ...........",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_10",
+          "line_id": "2",
+          "label": "Column A (yourself) 2 Multiply $100 by the number of weeks for which your disability payments were at least $100. Enter total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_at_least_100_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "2 Multiply $100 by the number of weeks for which your disability",
+            "payments were at least $100. Enter total...................................",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_11",
+          "line_id": "2",
+          "label": "Column B (your spouse) 2 Multiply $100 by the number of weeks for which your disability payments were at least $100. Enter total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_at_least_100_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "2 Multiply $100 by the number of weeks for which your disability",
+            "payments were at least $100. Enter total...................................",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_12",
+          "line_id": "3",
+          "label": "Column A (yourself) 3 If you received disability payments of less than $100 for any week, enter the total amount you received for all such weeks",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_less_than_100_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "3 If you received disability payments of less than $100 for any",
+            "week, enter the total amount you received for all such weeks...",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_13",
+          "line_id": "3",
+          "label": "Column B (your spouse) 3 If you received disability payments of less than $100 for any week, enter the total amount you received for all such weeks",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_less_than_100_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "3 If you received disability payments of less than $100 for any",
+            "week, enter the total amount you received for all such weeks...",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_14",
+          "line_id": "4",
+          "label": "Column A (yourself) 4 If you received disability payments for less than a week, enter the smaller amount of either the amount you received or the highest exclusion allowable for the period (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_partial_week_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "4 If you received disability payments for less than a week, enter",
+            "the smaller amount of either the amount you received or the",
+            "highest exclusion allowable for the period (see instructions) ........",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_15",
+          "line_id": "4",
+          "label": "Column B (your spouse) 4 If you received disability payments for less than a week, enter the smaller amount of either the amount you received or the highest exclusion allowable for the period (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excludable_disability_pay_partial_week_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "4 If you received disability payments for less than a week, enter",
+            "the smaller amount of either the amount you received or the",
+            "highest exclusion allowable for the period (see instructions) ........",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_16",
+          "line_id": "5",
+          "label": "Column A (yourself) 5 Add lines 2, 3, and 4. Enter the total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_excludable_disability_pay_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "5 Add lines 2, 3, and 4. Enter the total..............................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_17",
+          "line_id": "5",
+          "label": "Column B (your spouse) 5 Add lines 2, 3, and 4. Enter the total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_excludable_disability_pay_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "5 Add lines 2, 3, and 4. Enter the total..............................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_18",
+          "line_id": "6",
+          "label": "6 Add amounts on line 5, columns A and B. Enter the total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_excludable_disability_pay_combined",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Add amounts on line 5, columns A and B. Enter the total..............................................................",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_19",
+          "line_id": "7",
+          "label": "7 Enter amount from Form IT-201, line 19, or Form IT-203, line 19, Federal amount column",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_agi",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Enter amount from Form IT-201, line 19, or",
+            "Form IT-203, line 19, Federal amount column ...........................................................................",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_20",
+          "line_id": "9",
+          "label": "9 Subtract line 8 from line 7. If line 8 is larger than line 7, enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "excess_agi_over_base",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Subtract line 8 from line 7. If line 8 is larger than line 7, enter 0 ...................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_21",
+          "line_id": "10",
+          "label": "10 Subtract line 9 from line 6. If line 9 is larger than line 6, stop; you cannot claim any disability income exclusion",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_disability_income_exclusion",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Subtract line 9 from line 6. If line 9 is larger than line 6, stop;",
+            "you cannot claim any disability income exclusion ..................................................................... 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_22",
+          "line_id": "11",
+          "label": "Column A (yourself) 11 Enter line 10 amount in Column A. This is your disability income exclusion. However, if both spouses received disability pay, see instructions for proration.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disability_income_exclusion_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column A (yourself)",
+            "11 Enter line 10 amount in Column A. This is your disability income",
+            "exclusion. However, if both spouses received disability pay,",
+            "see instructions for proration. .................................................... 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_23",
+          "line_id": "11",
+          "label": "Column B (your spouse) 11 Enter line 10 amount in Column A. This is your disability income exclusion. However, if both spouses received disability pay, see instructions for proration.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disability_income_exclusion_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Column B (your spouse)",
+            "11 Enter line 10 amount in Column A. This is your disability income",
+            "exclusion. However, if both spouses received disability pay,",
+            "see instructions for proration. .................................................... 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_24",
+          "line_id": null,
+          "label": "Statement of permanent and total disability: If you filed a Physician’s statement for this disability for tax year 1984, or you filed a Physician’s statement for tax years after 1984 and your physician marked an X in box B on the Physician’s statement, and due to your continued disabled condition you were unable to engage in any substantial gainful activity in this tax year, mark an X in this box",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "previously_filed_physician_statement_continued_disability",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Statement of permanent and total disability",
+            "If you filed a Physician’s statement for this disability for tax year 1984, or you filed a Physician’s statement for tax",
+            "years after 1984 and your physician marked an X in box B on the Physician’s statement, and due to your continued",
+            "disabled condition you were unable to engage in any substantial gainful activity in this tax year, mark an X in this box ..........."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Name of patient",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "patient_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "I certify that:",
+            "Name of patient"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_2",
+          "line_id": null,
+          "label": "Date retired if after December 31, 1976 (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "patient_retirement_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date retired if after December 31, 1976 (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_3",
+          "line_id": null,
+          "label": "A The disability has lasted or can be expected to last continuously for at least a year.............",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "physician_statement_certification_type",
+          "binding": "choice_option",
+          "group_id": "physician_statement_certification_type",
+          "option": "A",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in box A or B below and sign. Mark only one box.",
+            "A",
+            "The disability has lasted or can be expected",
+            "to last continuously for at least a year............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_4",
+          "line_id": null,
+          "label": "A Physician’s signature Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "physician_signature_date.box_a",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "box_a",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Physician’s signature",
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_5",
+          "line_id": null,
+          "label": "B There is no reasonable probability that the disabled condition will ever improve...............",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "physician_statement_certification_type",
+          "binding": "choice_option",
+          "group_id": "physician_statement_certification_type",
+          "option": "B",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in box A or B below and sign. Mark only one box.",
+            "B",
+            "There is no reasonable probability that the",
+            "disabled condition will ever improve..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_6",
+          "line_id": null,
+          "label": "B Physician’s signature Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "physician_signature_date.box_b",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "box_b",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "B",
+            "Physician’s signature",
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_7",
+          "line_id": null,
+          "label": "Physician’s name (print or type)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "physician_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Physician’s name (print or type)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it221_2025_fill_in.page_2.field_8",
+          "line_id": null,
+          "label": "Physician’s address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "physician_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Physician’s address"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_22",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_22\",\"line_id\":\"11\",\"label\":\"Column A (yourself) 11 Enter line 10 amount in Column A. This is your disability income exclusion. However, if both spouses received disability pay, see instructions for proration.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"disability_income_exclusion\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Column A (yourself)\",\"11 Enter line 10 amount in Column A. This is your disability income\",\"exclusion. However, if both spouses received disability pay,\",\"see instructions for proration. .................................................... 11\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'disability_income_exclusion'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_23",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_23\",\"line_id\":\"11\",\"label\":\"Column B (your spouse) 11 Enter line 10 amount in Column A. This is your disability income exclusion. However, if both spouses received disability pay, see instructions for proration.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"disability_income_exclusion\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Column B (your spouse)\",\"11 Enter line 10 amount in Column A. This is your disability income\",\"exclusion. However, if both spouses received disability pay,\",\"see instructions for proration. .................................................... 11\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'disability_income_exclusion'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_10",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_10\",\"line_id\":\"2\",\"label\":\"Column A (yourself) 2 Multiply $100 by the number of weeks for which your disability payments were at least $100. Enter total\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_at_least_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Column A (yourself)\",\"2 Multiply $100 by the number of weeks for which your disability\",\"payments were at least $100. Enter total...................................\",\"2\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_at_least_100'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_11",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_11\",\"line_id\":\"2\",\"label\":\"Column B (your spouse) 2 Multiply $100 by the number of weeks for which your disability payments were at least $100. Enter total\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_at_least_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Column B (your spouse)\",\"2 Multiply $100 by the number of weeks for which your disability\",\"payments were at least $100. Enter total...................................\",\"2\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_at_least_100'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_12",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_12\",\"line_id\":\"3\",\"label\":\"Column A (yourself) 3 If you received disability payments of less than $100 for any week, enter the total amount you received for all such weeks\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_less_than_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Column A (yourself)\",\"3 If you received disability payments of less than $100 for any\",\"week, enter the total amount you received for all such weeks...\",\"3\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_less_than_100'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_13",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_13\",\"line_id\":\"3\",\"label\":\"Column B (your spouse) 3 If you received disability payments of less than $100 for any week, enter the total amount you received for all such weeks\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_less_than_100\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Column B (your spouse)\",\"3 If you received disability payments of less than $100 for any\",\"week, enter the total amount you received for all such weeks...\",\"3\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_less_than_100'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_14\",\"line_id\":\"4\",\"label\":\"Column A (yourself) 4 If you received disability payments for less than a week, enter the smaller amount of either the amount you received or the highest exclusion allowable for the period (see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_partial_week\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Column A (yourself)\",\"4 If you received disability payments for less than a week, enter\",\"the smaller amount of either the amount you received or the\",\"highest exclusion allowable for the period (see instructions) ........\",\"4\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_partial_week'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_15",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_15\",\"line_id\":\"4\",\"label\":\"Column B (your spouse) 4 If you received disability payments for less than a week, enter the smaller amount of either the amount you received or the highest exclusion allowable for the period (see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"excludable_disability_pay_partial_week\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Column B (your spouse)\",\"4 If you received disability payments for less than a week, enter\",\"the smaller amount of either the amount you received or the\",\"highest exclusion allowable for the period (see instructions) ........\",\"4\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'excludable_disability_pay_partial_week'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_16",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_16\",\"line_id\":\"5\",\"label\":\"Column A (yourself) 5 Add lines 2, 3, and 4. Enter the total\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_excludable_disability_pay\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"Column A (yourself)\",\"5 Add lines 2, 3, and 4. Enter the total..............................................\",\"5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_excludable_disability_pay'"
+    },
+    {
+      "field_id": "ny.source_documents.it221_2025_fill_in.page_1.field_17",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it221_2025_fill_in.page_1.field_17\",\"line_id\":\"5\",\"label\":\"Column B (your spouse) 5 Add lines 2, 3, and 4. Enter the total\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_excludable_disability_pay\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"spouse\",\"evidence\":[\"Column B (your spouse)\",\"5 Add lines 2, 3, and 4. Enter the total..............................................\",\"5\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_excludable_disability_pay'"
+    }
+  ]
+}

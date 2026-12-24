@@ -1,0 +1,453 @@
+{
+  "form_id": "ma.schedulec2",
+  "document_id": "ma.source_documents.2025_schedule_c_2",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_1",
+          "line_id": "1",
+          "label": "Total 5.0% income or (loss) (from Form 1, line 10; Form 1-NR/PY, line 12; Form NRCR, line 5a; or Form 2, line 7)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "return.total_5_percent_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total 5.0% income or (loss) (from Form 1, line 10; Form 1-NR/PY, line 12; Form NRCR, line 5a; or Form 2, line 7)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_2",
+          "line_id": "1",
+          "label": "Total 5.0% income or (loss) - Fill in oval if showing a loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "total_5_percent_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_3",
+          "line_id": "3",
+          "label": "Abandoned Building Renovation Deduction (from Schedule C, line 30; Schedule E, line 57; or Form 2, Schedule E, line 3)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_c2_abandoned_building_renovation_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Abandoned Building Renovation Deduction (from Schedule C, line 30; Schedule E, line 57; or Form 2, Schedule E,",
+            "line 3)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_4",
+          "line_id": "4",
+          "label": "Combine lines 1, 2 and 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_1_2_and_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Combine lines 1, 2 and 3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_5",
+          "line_id": "4",
+          "label": "Combine lines 1, 2 and 3 - Fill in oval if showing a loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_1_2_and_3_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_6",
+          "line_id": "5",
+          "label": "Additional adjusted gross income deductions (from Form 1 or Form 1-NR/PY, Schedule Y, total of lines 2 through 9b and 10; or Form 2, line 8. See Form 2 instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_c2.additional_agi_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Additional adjusted gross income deductions (from Form 1 or Form 1-NR/PY, Schedule Y, total of lines 2 through 9b",
+            "and 10; or Form 2, line 8. See Form 2 instructions).."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_7",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "subtract_line_5_from_line_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Subtract line 5 from line 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_8",
+          "line_id": "6",
+          "label": "Subtract line 5 from line 4 - Fill in oval if showing a loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "subtract_line_5_from_line_4_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_9",
+          "line_id": "7a",
+          "label": "Schedule B capital gains effectively connected with the active conduct of your trade or business (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_b_capital_gains_effectively_connected",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "a. Schedule B capital gains effectively connected with the active conduct of your trade or business (attach statement) 7a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_10",
+          "line_id": "7b",
+          "label": "Schedule B capital gains from passive activities allowed to offset (losses) from passive activities in the current taxable year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_b_capital_gains_from_passive_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Schedule B capital gains from passive activities allowed to offset (losses) from passive activities in the current",
+            "taxable year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_11",
+          "line_id": "7",
+          "label": "Add lines 7a and 7b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "add_lines_7a_and_7b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Add lines 7a and 7b. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_12",
+          "line_id": "8",
+          "label": "Allowable deduction. Enter the smaller of line 6 (considered as a positive amount) or line 7 here and in Schedule B, line 14 (Forms 1, 1-NR/PY or MA NRCR); or Schedule B, line 16 (Form 2)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_deduction_against_schedule_b_capital_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Allowable deduction. Enter the smaller of line 6 (considered as a positive amount) or line 7 here and in Schedule B,",
+            "line 14 (Forms 1, 1-NR/PY or MA NRCR); or Schedule B, line 16 (Form 2). . . . . . . . . . . . . . . . . . . 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_13",
+          "line_id": "9",
+          "label": "Combine lines 6 and 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_6_and_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Combine lines 6 and 8. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_14",
+          "line_id": "9",
+          "label": "Combine lines 6 and 8 - Fill in oval if showing a loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_6_and_8_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "9 Combine lines 6 and 8. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_15",
+          "line_id": "10a",
+          "label": "Interest (other than from Massachusetts banks) and dividends effectively connected with the active conduct of your trade or business (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_and_dividends_effectively_connected",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "a. Interest (other than from Massachusetts banks) and dividends effectively connected with the active conduct of",
+            ".your trade or business (attach statement). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_16",
+          "line_id": "10b",
+          "label": "Interest (other than from Massachusetts banks) and dividends from passive activities allowed to offset (losses) from passive activities in the current taxable year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_and_dividends_from_passive_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Interest (other than from Massachusetts banks) and dividends from passive activities allowed to offset (losses)",
+            "from passive activities in the current taxable year . . . . . . . . . . . . . . . . . . . . . . . . . . . 10b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_17",
+          "line_id": "10",
+          "label": "Add lines 10a and 10b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "add_lines_10a_and_10b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Add lines 10a and 10b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_18",
+          "line_id": "11",
+          "label": "Allowable deduction. Enter the smaller of line 9 (considered as a positive amount) or line 10 here and in Schedule B, line 8 of Forms 1, 1-NR/PY or MA NRCR; or Form 2, Schedule B, line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_deduction_against_interest_and_dividends",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Allowable deduction. Enter the smaller of line 9 (considered as a positive amount) or line 10 here and in Schedule B,",
+            "line 8 of Forms 1, 1-NR/PY or MA NRCR; or Form 2, Schedule B, line 10. . . . . . . . . . . . . . . . . . . 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_19",
+          "line_id": "12",
+          "label": "Combine lines 9 and 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_9_and_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 Combine lines 9 and 11 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_20",
+          "line_id": "12",
+          "label": "Combine lines 9 and 11 - Fill in oval if showing a loss",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "combine_lines_9_and_11_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            " Fill in oval if showing a loss",
+            "12 Combine lines 9 and 11 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_21",
+          "line_id": "13a",
+          "label": "Long-term capital gains effectively connected with the active conduct of your trade or business (attach statement)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gains_effectively_connected",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "a. Long-term capital gains effectively connected with the active conduct of your trade or business (attach statement) . 13a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_22",
+          "line_id": "13b",
+          "label": "Long-term capital gains from passive activities allowed to offset (losses) from passive activities in the current taxable year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gains_from_passive_activities",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Long-term capital gains from passive activities allowed to offset (losses) from passive activities in the current",
+            "taxable year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_23",
+          "line_id": "13",
+          "label": "Add lines 13a and 13b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "add_lines_13a_and_13b",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Add lines 13a and 13b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_24",
+          "line_id": "14",
+          "label": "Allowable deduction. Enter the smaller of line 12 (considered as a positive amount) or line 13 here and in Schedule D, line 18 of Forms 1, 1-NR/PY or MA NRCR; or Form 2, Schedule D, line 17",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowable_deduction_against_long_term_capital_gains",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Allowable deduction. Enter the smaller of line 12 (considered as a positive amount) or line 13 here and in Schedule D,",
+            "line 18 of Forms 1, 1-NR/PY or MA NRCR; or Form 2, Schedule D, line 17. . . . . . . . . . . . . . . . . . . 14"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_c_2.page_1.field_1\",\"line_id\":\"1\",\"label\":\"Total 5.0% income or (loss) (from Form 1, line 10; Form 1-NR/PY, line 12; Form NRCR, line 5a; or Form 2, line 7)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"total_5_percent_income_or_loss\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Total 5.0% income or (loss) (from Form 1, line 10; Form 1-NR/PY, line 12; Form NRCR, line 5a; or Form 2, line 7)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule C-2 line 1 says to take Total 5.0% income or (loss) from Form 1, line 10. Form 1 is in the package. Form 1 line 10 prints 'TOTAL 5.0% INCOME. Add lines 3 through 9', and Form 1 publishes it as 'return.total_5_percent_income'. The separate 'return.total_5_percent_income_after_deductions' and '..._after_exemptions' values belong to later lines. The field is already mapped as copy/copied, but its semantic_id 'total_5_percent_income_or_loss' is not published by any package form, so the rule falls back to asking the taxpayer. The semantic_id should be the published Form 1 value."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_c_2.page_1.field_6\",\"line_id\":\"5\",\"label\":\"Additional adjusted gross income deductions (from Form 1 or Form 1-NR/PY, Schedule Y, total of lines 2 through 9b and 10; or Form 2, line 8. See Form 2 instructions)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"additional_adjusted_gross_income_deductions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Additional adjusted gross income deductions (from Form 1 or Form 1-NR/PY, Schedule Y, total of lines 2 through 9b\",\"and 10; or Form 2, line 8. See Form 2 instructions)..\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule C-2 line 5 asks for the total of Schedule Y lines 2 through 9b and 10. Schedule Y prints no subtotal for that range; its only total is line 19, which adds lines 1 through 18. No package form publishes 'additional_adjusted_gross_income_deductions', so the copy binding has no provider and the rule asks the taxpayer. The Schedule Y lines it needs are all published inputs, so line 5 should be calculated from them."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_c_2.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_c_2.page_1.field_3\",\"line_id\":\"3\",\"label\":\"Abandoned Building Renovation Deduction (from Schedule C, line 30; Schedule E, line 57; or Form 2, Schedule E, line 3)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"abandoned_building_renovation_deduction\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Abandoned Building Renovation Deduction (from Schedule C, line 30; Schedule E, line 57; or Form 2, Schedule E,\",\"line 3).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule C-2, line 3 ('Abandoned Building Renovation Deduction (from Schedule C, line 30; Schedule E, line 57; or Form 2, Schedule E, line 3)') is mapped as binding 'copy' / mode 'copied' with semantic_id 'abandoned_building_renovation_deduction', but neither ma.schedulec (line 30) nor ma.schedulee (line 57) publishes a money value for this deduction, and Form 2 is not in the package. Because no package form publishes this value, the rule must ask the taxpayer, and the field map should be updated to binding 'input' and mode 'user_entry'."
+    }
+  ]
+}

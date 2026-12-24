@@ -1,0 +1,2565 @@
+{
+  "form_id": "ma.schedulecrs",
+  "document_id": "ma.source_documents.2025_schedule_crs",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_1",
+          "line_id": null,
+          "label": "For calendar year 2025 or taxable year beginning",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "tax_year_begin_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "For calendar year 2025 or taxable year beginning"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_2",
+          "line_id": null,
+          "label": "and ending",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "tax_year_end_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "and ending"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_3",
+          "line_id": null,
+          "label": "Name of taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_4",
+          "line_id": null,
+          "label": "Identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_5",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_6",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_7",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_8",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_9",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_10",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_11",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_1",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_12",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_13",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_14",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_15",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_16",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_17",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_18",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_2",
+          "format": "default",
+          "evidence": [
+            "1 List any credit for which recapture is taking place.",
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_19",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_20",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_21",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_22",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_23",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_24",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_25",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_3",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_26",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_27",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_28",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_29",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_30",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_31",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_32",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_4",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_33",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_34",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_35",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_36",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_37",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_38",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_39",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_5",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_40",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_41",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_42",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_43",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_44",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_45",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_46",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_6",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_47",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_48",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_49",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_50",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_51",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_52",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_53",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_7",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_54",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_55",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_56",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_57",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_58",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_59",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_60",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_8",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_61",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_62",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_63",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_64",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_65",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_66",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_67",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_9",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_68",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_69",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_70",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_71",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_72",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_73",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_74",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_10",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_75",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_76",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_77",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_78",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_79",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_80",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_81",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_11",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_82",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_83",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_84",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_85",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_86",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_87",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_88",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_12",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_89",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_90",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_91",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_92",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_93",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_94",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_95",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_13",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_13",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_96",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_97",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_98",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_99",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_100",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_101",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_14",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_102",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_14",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_14",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_103",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_104",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_105",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_106",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_107",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_108",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_15",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_109",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_15",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_15",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_110",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_111",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_112",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_113",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_114",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_115",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_16",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_116",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_16",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_16",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_117",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_118",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_119",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_120",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_121",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_122",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_17",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_123",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_17",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_17",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_124",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_125",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_126",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_127",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_128",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_129",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_18",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_130",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_18",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_18",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_131",
+          "line_id": "1",
+          "label": "Credit type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "credit_type.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Credit type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_132",
+          "line_id": "1",
+          "label": "Period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "period_end_date.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Period end date",
+            "(mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_133",
+          "line_id": "1",
+          "label": "Certificate number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "certificate_number.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Certificate",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_134",
+          "line_id": "1",
+          "label": "Original amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "original_credit_amount.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Original amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_135",
+          "line_id": "1",
+          "label": "Revised amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "revised_credit_amount.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Revised amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_136",
+          "line_id": "1",
+          "label": "Credit never used",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credit_never_used_amount.recapture_19",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Credit never",
+            "used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_137",
+          "line_id": "1",
+          "label": "Addition to excise",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recapture_addition_to_excise_row_19",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "recapture_19",
+          "format": "default",
+          "evidence": [
+            "Addition to",
+            "excise"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_11",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_11\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_1\",\"evidence\":[\"1 List any credit for which recapture is taking place.\",\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_18",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_18\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_2\",\"evidence\":[\"1 List any credit for which recapture is taking place.\",\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_25",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_25\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_3\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_32",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_32\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_4\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_39\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_5\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_46",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_46\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_6\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_53",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_53\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_7\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_60",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_60\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_8\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_67",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_67\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_9\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_74",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_74\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_10\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_81",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_81\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_11\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_88",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_88\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_12\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_95",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_95\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_13\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_102",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_102\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_14\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_109",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_109\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_15\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_116",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_116\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_16\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_123",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_123\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_17\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_130",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_130\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_18\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_crs.page_1.field_137",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_crs.page_1.field_137\",\"line_id\":\"1\",\"label\":\"Addition to excise\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"recapture_addition_to_excise\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"recapture_19\",\"evidence\":[\"Addition to\",\"excise\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'recapture_addition_to_excise'"
+    }
+  ]
+}

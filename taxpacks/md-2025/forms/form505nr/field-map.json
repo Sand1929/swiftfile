@@ -1,0 +1,647 @@
+{
+  "form_id": "md.form505nr",
+  "document_id": "md.source_documents.2025_form_505nr",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_1",
+          "line_id": null,
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary",
+          "format": "default",
+          "evidence": [
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_3",
+          "line_id": null,
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary",
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_4",
+          "line_id": "1",
+          "label": "Enter Taxable net income from Form 505, Line 31 (or Form 515, Line 32).",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nonresident_taxable_net_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1. Enter Taxable net income from Form 505, Line 31 (or Form 515, Line 32)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_5",
+          "line_id": "2",
+          "label": "Enter tax from Tax Table or Computation Worksheet Schedules I or II. Continue to Part II.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_before_modifications",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2. Enter tax from Tax Table or Computation Worksheet Schedules I or II. Continue to Part II."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_6",
+          "line_id": "3",
+          "label": "Enter your federal adjusted gross income from Form 505 (or Form 515), Line 17 (Column 1).",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "adjusted_gross_income_federal",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3. Enter your federal adjusted gross income from Form 505",
+            "(or Form 515), Line 17 (Column 1)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_7",
+          "line_id": "3a",
+          "label": "Earned Income (See instructions. ).",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "earned_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3a. Earned Income (See instructions. )."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_8",
+          "line_id": "4",
+          "label": "Enter your federal adjusted gross income plus additions from Form 505 (or 515) Line 21.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_federal_agi_and_maryland_additions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Enter your federal adjusted gross income plus additions from Form 505 (or 515) Line 21."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_9",
+          "line_id": "5",
+          "label": "Enter the Taxable Military Income of a Nonresident from Line 22 of Form 505.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "taxable_military_income_nonresident",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5. Enter the Taxable Military Income of a Nonresident from Line 22 of Form 505."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_10",
+          "line_id": "6a",
+          "label": "Enter your subtractions from Line 23 of Form 505 or Form 515.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "subtractions.total_subtractions",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6a. Enter your subtractions from Line 23 of Form 505 or Form 515."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_11",
+          "line_id": "6b",
+          "label": "6b. Enter non-Maryland income from Form 505 (or 515) not included on Lines 5 or 6a of this form (See instructions. ).",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "non_maryland_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6b. Enter non-Maryland income from Form 505 (or 515) not included on Lines 5",
+            "or 6a of this form (See instructions. )."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_12",
+          "line_id": "7",
+          "label": "7. Add Lines 5 through 6b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "non_maryland_income_and_subtractions_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7. Add Lines 5 through 6b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_13",
+          "line_id": "8",
+          "label": "8. Maryland Adjusted Gross Income. Subtract Line 7 from Line 4.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonresident_maryland_adjusted_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8. Maryland Adjusted Gross Income. Subtract Line 7 from Line 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_14",
+          "line_id": "9",
+          "label": "9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and Line 3 is 0 or less, the factor is 1. 000000",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "maryland_income_factor_integer_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer_part",
+          "format": "default",
+          "evidence": [
+            "9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and",
+            "cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and",
+            "Line 3 is 0 or less, the factor is 1. 000000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_15",
+          "line_id": "9",
+          "label": "9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and Line 3 is 0 or less, the factor is 1. 000000",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "maryland_income_factor_decimal_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal_part",
+          "format": "default",
+          "evidence": [
+            "9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and",
+            "cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and",
+            "Line 3 is 0 or less, the factor is 1. 000000"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_16",
+          "line_id": "10a",
+          "label": "10. Deduction amount. If you are using the standard deduction, multiply the standard deduction on Form 505, Line 26a, by Line 9 of this form and enter on Line 10a.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "apportioned_standard_deduction_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10. Deduction amount.",
+            "If you are using the standard deduction, multiply the standard",
+            "deduction on Form 505, Line 26a, by Line 9 of this form and enter on Line 10a."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_17",
+          "line_id": "10b",
+          "label": "If you are itemizing your deductions, multiply the deduction on Form 505, Line 26e, by Line 9 of this form and enter on Line 10b.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "itemized_deductions_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "If you are itemizing your deductions, multiply the deduction on",
+            "Form 505, Line 26e, by Line 9 of this form and enter on Line 10b."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_18",
+          "line_id": "11",
+          "label": "11. Net income (Subtract Line 10a or 10b from Line 8. ).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maryland_net_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11. Net income (Subtract Line 10a or 10b from Line 8. )."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_19",
+          "line_id": "12",
+          "label": "12. Exemption amount. Multiply the total exemption amount on Form 505, Line 28 (or Form 515, Line 29) by Line 9.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maryland_exemption_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12. Exemption amount. Multiply the total exemption amount on Form 505, Line 28",
+            "(or Form 515, Line 29) by Line 9."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_20",
+          "line_id": "13",
+          "label": "13. Maryland Taxable Net Income (Subtract Line 12 from Line 11. ).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maryland_taxable_net_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13. Maryland Taxable Net Income (Subtract Line 12 from Line 11. )."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_21",
+          "line_id": "14",
+          "label": "14. Enter the tax amount from Line 2 of this form.",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_before_modifications",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14. Enter the tax amount from Line 2 of this form. . . . . . . . . . . . . . 14."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_22",
+          "line_id": "15",
+          "label": "15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1. If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0.",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "maryland_nonresident_factor_integer_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "integer_part",
+          "format": "default",
+          "evidence": [
+            "15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1.",
+            "If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0. . . . . . . . . . . 15."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_23",
+          "line_id": "15",
+          "label": "15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1. If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0.",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "maryland_nonresident_factor_decimal_part",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "decimal_part",
+          "format": "default",
+          "evidence": [
+            "15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1.",
+            "If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0. . . . . . . . . . . 15."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_24",
+          "line_id": "16",
+          "label": "16. Maryland Tax. Multiply Line 14 by Line 15. Enter this amount on Form 505, Line 32a (Form 515, Line 33).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "maryland_nonresident_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16. Maryland Tax. Multiply Line 14 by Line 15. Enter this amount on Form 505, Line 32a",
+            "(Form 515, Line 33). . . . . . . . . . . . . . . . . . . . . . . 16."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_25",
+          "line_id": "18",
+          "label": "18. Local Income Tax. Multiply Line 13 of this form by the local rate of the Maryland county (or Baltimore City) where you are employed. Enter this amount on Form 515, Line 39. If Line 13 is 0 or less, enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "local_income_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18. Local Income Tax. Multiply Line 13 of this form by the local rate of the Maryland county",
+            "(or Baltimore City) where you are employed. Enter this amount on Form 515, Line 39.",
+            "If Line 13 is 0 or less, enter 0 . . . . . . . . . . . . . . . . . . 18."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_26",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "primary",
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_27",
+          "line_id": null,
+          "label": "Spouse's First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse's First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_28",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_29",
+          "line_id": null,
+          "label": "Spouse's Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse's Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_30",
+          "line_id": null,
+          "label": "Spouse's Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "digits_only",
+          "evidence": [
+            "Spouse's Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_505nr.page_1.field_31",
+          "line_id": "17",
+          "label": "17. Special nonresident tax. Multiply Line 13 of this form by 0. 0225. Enter this amount on Form 505, Line 32b. If Line 13 is 0 or less, enter 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_nonresident_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17. Special nonresident tax. Multiply Line 13 of this form by 0. 0225. Enter this amount",
+            "on Form 505, Line 32b. If Line 13 is 0 or less, enter 0. . . . . . . . . . . . . . . . 17."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_14\",\"line_id\":\"9\",\"label\":\"9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and Line 3 is 0 or less, the factor is 1. 000000\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_income_factor\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"integer_part\",\"evidence\":[\"9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and\",\"cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and\",\"Line 3 is 0 or less, the factor is 1. 000000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'maryland_income_factor'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_15",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_15\",\"line_id\":\"9\",\"label\":\"9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and Line 3 is 0 or less, the factor is 1. 000000\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_income_factor\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal_part\",\"evidence\":[\"9. Maryland Income Factor. Divide Line 8 by Line 3. The factor cannot exceed 1. 000000 and\",\"cannot be less than 0. If Line 8 is 0 or less, the factor is 0. If Line 8 is greater than 0 and\",\"Line 3 is 0 or less, the factor is 1. 000000\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'maryland_income_factor'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_22",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_22\",\"line_id\":\"15\",\"label\":\"15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1. If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0.\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_nonresident_factor\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"integer_part\",\"evidence\":[\"15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1.\",\"If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0. . . . . . . . . . . 15.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'maryland_nonresident_factor'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_23",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_23\",\"line_id\":\"15\",\"label\":\"15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1. If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0.\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_nonresident_factor\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"decimal_part\",\"evidence\":[\"15. Maryland Nonresident factor: Divide the amount on Line 13 on this form by Line 1.\",\"If more than 1. 000000, enter 1. 000000. If 0 or less, the factor is 0. . . . . . . . . . . 15.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'maryland_nonresident_factor'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_13",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_13\",\"line_id\":\"8\",\"label\":\"8. Maryland Adjusted Gross Income. Subtract Line 7 from Line 4.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_adjusted_gross_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"8. Maryland Adjusted Gross Income. Subtract Line 7 from Line 4.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'maryland_adjusted_gross_income'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_16",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_16\",\"line_id\":\"10a\",\"label\":\"10. Deduction amount. If you are using the standard deduction, multiply the standard deduction on Form 505, Line 26a, by Line 9 of this form and enter on Line 10a.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"standard_deduction_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"10. Deduction amount.\",\"If you are using the standard deduction, multiply the standard\",\"deduction on Form 505, Line 26a, by Line 9 of this form and enter on Line 10a.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'standard_deduction_amount'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_18",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_18\",\"line_id\":\"11\",\"label\":\"11. Net income (Subtract Line 10a or 10b from Line 8. ).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"net_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11. Net income (Subtract Line 10a or 10b from Line 8. ).\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'net_income'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_19",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_19\",\"line_id\":\"12\",\"label\":\"12. Exemption amount. Multiply the total exemption amount on Form 505, Line 28 (or Form 515, Line 29) by Line 9.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowable_exemption_amount\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"12. Exemption amount. Multiply the total exemption amount on Form 505, Line 28\",\"(or Form 515, Line 29) by Line 9.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'allowable_exemption_amount'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_24",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_24\",\"line_id\":\"16\",\"label\":\"16. Maryland Tax. Multiply Line 14 by Line 15. Enter this amount on Form 505, Line 32a (Form 515, Line 33).\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"maryland_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16. Maryland Tax. Multiply Line 14 by Line 15. Enter this amount on Form 505, Line 32a\",\"(Form 515, Line 33). . . . . . . . . . . . . . . . . . . . . . . 16.\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'maryland_tax'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_6\",\"line_id\":\"3\",\"label\":\"Enter your federal adjusted gross income from Form 505 (or Form 515), Line 17 (Column 1).\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"federal_adjusted_gross_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3. Enter your federal adjusted gross income from Form 505\",\"(or Form 515), Line 17 (Column 1).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 505NR Line 3 (field_6) prints 'Enter your federal adjusted gross income from Form 505 (or Form 515), Line 17 (Column 1).' Form 505 Line 17 Column 1 publishes 'adjusted_gross_income_federal' and Form 515 Line 17 Column 1 publishes 'adjusted_gross_income_federal_form_515', but field_6 is mapped to 'federal_adjusted_gross_income' (which neither form publishes) and its rule asks the taxpayer via fact() instead of reading the published values from Form 505 or Form 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_8\",\"line_id\":\"4\",\"label\":\"Enter your federal adjusted gross income plus additions from Form 505 (or 515) Line 21.\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"fagi_plus_additions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4. Enter your federal adjusted gross income plus additions from Form 505 (or 515) Line 21.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 505NR Line 4 (field_8) instructs the taxpayer to enter federal adjusted gross income plus additions from Form 505 (or 515) Line 21. Form 505 Line 21 publishes this value as 'total_federal_agi_and_maryland_additions' (and Form 515 Line 21 publishes 'form_515_total_federal_agi_and_maryland_additions'), whereas field_8 is currently mapped to the unprovided semantic_id 'fagi_plus_additions' and its rule asks the taxpayer via fact() instead of reading the published semantic value."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_10\",\"line_id\":\"6a\",\"label\":\"Enter your subtractions from Line 23 of Form 505 or Form 515.\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"subtractions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6a. Enter your subtractions from Line 23 of Form 505 or Form 515.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Line 6a of Form 505NR says 'Enter your subtractions from Line 23 of Form 505 or Form 515.' Neither md.form505 nor md.form515 publishes Line 23 (they only publish Line 24 total subtractions), and no form publishes 'subtractions', so the rule currently only asks the taxpayer. However, md.form505su Line 4 ('enter the amount here and on line 23 of Form 505') publishes 'subtractions.total_subtractions'. Line 6a should map to 'subtractions.total_subtractions' and read that published semantic value first, falling back to asking the taxpayer when Form 505SU is not filed (e.g., Form 515 filers)."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_505nr.page_1.field_4",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_505nr.page_1.field_4\",\"line_id\":\"1\",\"label\":\"Enter Taxable net income from Form 505, Line 31 (or Form 515, Line 32).\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"taxable_net_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1. Enter Taxable net income from Form 505, Line 31 (or Form 515, Line 32).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Both the field map (semantic_id 'taxable_net_income') and rule for Line 1 read semantic_value(context, 'taxable_net_income'), which is published by Form 502 Line 20 (the resident return) rather than Form 505 Line 31 ('nonresident_taxable_net_income') or Form 515 Line 32 ('local_nonresident_taxable_net_income'). On standalone Form 505 and Form 515 returns, Line 1 evaluates to blank, breaking Lines 2, 14, 15, and 16 (Maryland tax); on dual Form 502 and Form 505 returns, it copies the wrong return's taxable net income."
+    }
+  ]
+}

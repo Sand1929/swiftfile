@@ -1,0 +1,758 @@
+{
+  "form_id": "ny.formit249",
+  "document_id": "ny.source_documents.it249_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_identifying_number",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_3",
+          "line_id": "1",
+          "label": "Qualified long-term care insurance premiums paid for the current tax year (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_long_term_care_premiums_paid",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Qualified long-term care insurance premiums paid for the current tax year (see instructions).......",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_4",
+          "line_id": "3",
+          "label": "Credit for qualified long-term care insurance (multiply line 1 by line 2)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_for_qualified_long_term_care_insurance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Credit for qualified long-term care insurance (multiply line 1 by line 2)",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_1",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_1",
+          "format": "default",
+          "evidence": [
+            "Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Employer ID number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.entity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_1",
+          "format": "digits_only",
+          "evidence": [
+            "Employer ID number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_name.entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_2",
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_type.entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_2",
+          "format": "default",
+          "evidence": [
+            "Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Employer ID number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_ein.entity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "entity_2",
+          "format": "digits_only",
+          "evidence": [
+            "Employer ID number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_11",
+          "line_id": "4",
+          "label": "Partner: Enter your share of the credit from your partnership",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "partner_share_of_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Partner",
+            "4 Enter your share of the credit from your partnership",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_12",
+          "line_id": "5",
+          "label": "S corporation shareholder: Enter your share of the credit from your S corporation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "s_corporation_shareholder_share_of_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "S corporation",
+            "shareholder",
+            "5 Enter your share of the credit from your S corporation",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_13",
+          "line_id": "6",
+          "label": "Beneficiary: Enter your share of the credit from the fiduciary’s Form IT-249, Schedule D, column C",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_share_of_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Beneficiary",
+            "6 Enter your share of the credit from the fiduciary’s Form IT-249, Schedule D,",
+            "column C",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_14",
+          "line_id": "7",
+          "label": "Total (add lines 4, 5, and 6)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_partner_shareholder_beneficiary_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Total (add lines 4, 5, and 6)",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "Total (enter the amount from Schedule A, line 3, plus the amount from Schedule C, line 7)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_d_total_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total (enter the amount from Schedule A, line 3, plus the",
+            "amount from Schedule C, line 7)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Beneficiary’s name (same as on Form IT-205, Schedule C)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "default",
+          "evidence": [
+            "Beneficiary’s name (same as on",
+            "Form IT-205, Schedule C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_17",
+          "line_id": null,
+          "label": "Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_identifying_number.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_18",
+          "line_id": null,
+          "label": "Share of qualified long-term care insurance credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_credit_share.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Share of qualified long-term",
+            "care insurance credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_19",
+          "line_id": null,
+          "label": "Beneficiary’s name (same as on Form IT-205, Schedule C)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "default",
+          "evidence": [
+            "Beneficiary’s name (same as on",
+            "Form IT-205, Schedule C)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_identifying_number.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_21",
+          "line_id": null,
+          "label": "Share of qualified long-term care insurance credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_credit_share.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Share of qualified long-term",
+            "care insurance credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_22",
+          "line_id": null,
+          "label": "Identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_identifying_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Fiduciary",
+            "Identifying number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "Share of qualified long-term care insurance credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_credit_share",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Fiduciary",
+            "Share of qualified long-term",
+            "care insurance credit"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_1",
+          "line_id": "8",
+          "label": "Individual and partnership: Enter the amount from Schedule A, line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "credit_for_qualified_long_term_care_insurance",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Individual and partnership",
+            "8 Enter the amount from Schedule A, line 3",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_2",
+          "line_id": "9",
+          "label": "Partner, S corporation shareholder, beneficiary: Enter the amount from Schedule C, line 7",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_partner_shareholder_beneficiary_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Partner, S corporation",
+            "shareholder, beneficiary",
+            "9 Enter the amount from Schedule C, line 7",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_3",
+          "line_id": "10",
+          "label": "Fiduciary: Enter the amount from Schedule D, Fiduciary line, column C",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "fiduciary_credit_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Fiduciary",
+            "10 Enter the amount from Schedule D, Fiduciary line, column C 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_4",
+          "line_id": "11",
+          "label": "Total credit available for the current year (add lines 8, 9, and 10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_credit_available_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Total credit available for the current year (add lines 8, 9, and 10)  11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_5",
+          "line_id": "12a",
+          "label": "If your NYAGI is less than $250,000, enter the amount from line 11, otherwise enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "resident_credit_before_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12a If your NYAGI is less than $250,000, enter the amount from line 11, otherwise enter 0............. 12a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_6",
+          "line_id": "12b",
+          "label": "Enter the amount from line 12a or $1,500, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "resident_current_year_credit_limited",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12b Enter the amount from line 12a or $1,500, whichever is less...................................................... 12b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_7",
+          "line_id": "13",
+          "label": "Enter the carryover credit from last year’s Form IT-249",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "resident_carryover_credit_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Enter the carryover credit from last year’s Form IT-249  ............................................................. 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_8",
+          "line_id": "14",
+          "label": "Total credit (add lines 12b and 13; complete Schedule H)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "resident_total_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Total credit (add lines 12b and 13; complete Schedule H) .................................................................. 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_9",
+          "line_id": "15",
+          "label": "If your NYAGI is less than $250,000, enter the amount from line 11, otherwise enter 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonresident_credit_before_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 If your NYAGI is less than $250,000, enter the amount from line 11, otherwise enter 0............. 15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_10",
+          "line_id": "16",
+          "label": "Income percentage from this year’s Form IT-203, line 45, or Form IT-205-A, line 12 (if the income percentage is more than 100% (1.0000), enter 1.0000)",
+          "value_type": "rate",
+          "mode": "copied",
+          "semantic_id": "income_percentage",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "16 Income percentage from this year’s Form IT-203, line 45, or Form IT-205-A, line 12 (if the income",
+            "percentage is more than 100% (1.0000), enter 1.0000).................................................................... 16"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_11",
+          "line_id": "17a",
+          "label": "Nonresident and part-year resident credit (multiply line 15 by line 16)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonresident_part_year_resident_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17a Nonresident and part-year resident credit (multiply line 15 by line 16) ............................................ 17a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_12",
+          "line_id": "17b",
+          "label": "Enter the amount from line 17a or $1,500, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonresident_current_year_credit_limited",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17b Enter the amount from line 17a or $1,500, whichever is less ..................................................... 17b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_13",
+          "line_id": "18",
+          "label": "Enter the carryover credit from last year’s Form IT-249",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonresident_carryover_credit_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18 Enter the carryover credit from last year’s Form IT-249 ............................................................. 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_14",
+          "line_id": "19",
+          "label": "Total credit (add lines 17b and 18; complete Schedule H)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonresident_total_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19 Total credit (add lines 17b and 18; complete Schedule H).................................................................. 19"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_15",
+          "line_id": "20",
+          "label": "Tax due before credits (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_due_before_credits",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20 Tax due before credits (see instructions)........................................................................................ 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_16",
+          "line_id": "21",
+          "label": "Credits applied against the tax before this credit (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "credits_applied_against_tax_before_this_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21 Credits applied against the tax before this credit (see instructions) .............................................. 21"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_17",
+          "line_id": "22",
+          "label": "Net tax (subtract line 21 from line 20)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "22 Net tax (subtract line 21 from line 20) .............................................................................................. 22"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_18",
+          "line_id": "23",
+          "label": "Credit used for the current tax year (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_used_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "23 Credit used for the current tax year (see instructions).................................................................... 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it249_2025_fill_in.page_2.field_19",
+          "line_id": "24",
+          "label": "Amount of credit available for carryover to next year. Full-year residents: Subtract line 23 from line 14. Nonresidents and part-year residents: Subtract line 23 from line 19",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "24 Amount of credit available for carryover to next year. Full-year residents: Subtract line 23",
+            "from line 14. Nonresidents and part-year residents: Subtract line 23 from line 19.............. 24"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

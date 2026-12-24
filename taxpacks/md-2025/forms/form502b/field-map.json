@@ -1,0 +1,2275 @@
+{
+  "form_id": "md.form502b",
+  "document_id": "md.source_documents.2025_form_502b",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_1",
+          "line_id": null,
+          "label": "Your Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_2",
+          "line_id": null,
+          "label": "Spouse's Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse's Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_3",
+          "line_id": null,
+          "label": "Your First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_4",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_5",
+          "line_id": null,
+          "label": "Your Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_6",
+          "line_id": null,
+          "label": "Spouse's First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse's First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_7",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse's Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse's Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_9",
+          "line_id": "1",
+          "label": "Enter the total number checked below for Regular dependents (4).",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "regular_dependents_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1. Enter the total number checked below for Regular dependents (4). . . . . . . . . . . . . . .",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_10",
+          "line_id": "2",
+          "label": "Enter the total number checked below for dependents 65 or over (5)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "dependents_age_65_or_over_count",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2. Enter the total number checked below for dependents 65 or over (5) . . . . . . . . . . . . . .",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_11",
+          "line_id": "3",
+          "label": "Total dependent exemptions (Add Lines 1 and 2 and enter the total here and on Line (C) of the Exemptions area of Form 502, 505 or 515.)",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "total_dependent_exemptions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3. Total dependent exemptions (Add Lines 1 and 2 and enter the total here and on Line (C) of the",
+            "Exemptions area of Form 502, 505 or 515.) . . . . . . . . . . . . . . . . . . . . . . . . 3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_12",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_13",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_14",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_15",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_16",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_17",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_18",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_19",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_20",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)",
+            "Date of birth is REQUIRED."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_21",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_22",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_23",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_24",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_25",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_26",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_27",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_28",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_29",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_30",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_31",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_32",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_33",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_34",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_35",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_36",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_37",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_38",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_39",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "First Name",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_40",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "MI",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_41",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "Last Name",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_42",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_43",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "Relationship",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_44",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_45",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "65 or over",
+            "5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_46",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_47",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)",
+            "Date of birth is REQUIRED."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_48",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_49",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_50",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_51",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_52",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_53",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_54",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_55",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_1.field_56",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_1",
+          "line_id": null,
+          "label": "Name",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "form_502b_page_2_taxpayer_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_2",
+          "line_id": null,
+          "label": "SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_3",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_4",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_5",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_6",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_7",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_8",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_9",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_10",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_11",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_6",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_12",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_13",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_14",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_15",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_16",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_17",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_18",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_19",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_20",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_7",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_21",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_22",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_23",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_24",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_25",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_26",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_8",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_27",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_28",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_29",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_8",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_30",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_31",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_32",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_33",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_34",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_35",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_9",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_36",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_37",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_38",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_9",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_39",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_40",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_41",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_42",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_43",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_44",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_10",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_45",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_46",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_47",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_10",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_48",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_49",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_50",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_51",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_52",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_53",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_11",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_54",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_55",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_56",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_11",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_57",
+          "line_id": "1",
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_first_name.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_58",
+          "line_id": "1",
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_middle_initial.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_59",
+          "line_id": "1",
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_last_name.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_60",
+          "line_id": "2",
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_ssn.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_61",
+          "line_id": "3",
+          "label": "Relationship",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "dependent_relationship.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Relationship"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_62",
+          "line_id": "4",
+          "label": "Regular",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "dependent_regular_checked.dependent_12",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Regular"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_63",
+          "line_id": "5",
+          "label": "65 or over",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_is_age_65_or_over.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "65 or over"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_64",
+          "line_id": null,
+          "label": "Check here if this dependent does not have health care coverage",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "dependent_no_health_care_coverage.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "default",
+          "evidence": [
+            "Check here",
+            "if this dependent does",
+            "not have health care coverage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502b.page_2.field_65",
+          "line_id": null,
+          "label": "DOB (MM/DD/YYYY)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "dependent_date_of_birth.dependent_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dependent_12",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "DOB (MM/DD/YYYY)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_1.field_17",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_1.field_17\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_1\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_1.field_26\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_2\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_1.field_35",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_1.field_35\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_3\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_1.field_44",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_1.field_44\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_4\",\"evidence\":[\"Regular\",\"4.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_1.field_53",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_1.field_53\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_5\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_5\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_8",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_8\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_6\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_6\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_17",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_17\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_7\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_7\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_26",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_26\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_8\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_8\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_35",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_35\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_9\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_9\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_44",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_44\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_10\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_10\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_53",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_53\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_11\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_11\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_62",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_62\",\"line_id\":\"4\",\"label\":\"Regular\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"dependent_is_regular.dependent_12\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dependent_12\",\"evidence\":[\"4.\",\"Regular\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502B instructs that if a dependent is age 65 or over, both boxes 4 ('Regular') and 5 ('65 or over') must be checked so the dependent is counted on both Line 1 and Line 2 for two exemptions on Line 3 (an additional exemption of up to $3,200). Currently, all 12 Box 4 checkboxes and Box 5 checkboxes are independent user_entry booleans, and Line 1 (page_1.field_9, regular_dependents_count) counts only fact('dependent_is_regular.dependent_N'). If a taxpayer checks Box 5 ('65 or over') for a dependent without also checking Box 4 ('Regular'), Box 4 stays unchecked, Line 1 omits that dependent, and Line 3 reports only 1 exemption instead of 2, losing up to $3,200 of exemption on Form 502, 505, or 515."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502b.page_2.field_1",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502b.page_2.field_1\",\"line_id\":null,\"label\":\"Name\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"primary_name\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Page 2's header 'Name' field (page_2.field_1) is mapped as input/user_entry asking an unshared fact 'primary_name', even though Page 1 of Form 502B (and Forms 502, 505, and 515) already collects 'taxpayer_first_name' (page_1.field_3), 'taxpayer_middle_initial' (page_1.field_4), and 'taxpayer_last_name' (page_1.field_5). This asks the taxpayer a duplicate question that can disagree with Page 1 or remain blank on Page 2 when Page 1 is completed."
+    }
+  ]
+}

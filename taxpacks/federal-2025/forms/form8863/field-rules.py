@@ -350,9 +350,9 @@ def american_opportunity_credit_tentative_amount(context):
         return value(dollars(0), evidence=[src])
     claimed_as_dep = fact(
         context,
-        "taxpayer_can_be_claimed_as_dependent",
+        "taxpayer_actually_claimed_as_dependent_by_another",
         type="boolean",
-        label="Can someone claim you as a dependent?",
+        label="Are you actually claimed as a dependent on another person's tax return?",
     )
     if claimed_as_dep:
         return value(dollars(0), evidence=[src])
@@ -503,9 +503,9 @@ def lifetime_learning_credit_tentative_amount(context):
         return value(dollars(0), evidence=[src])
     claimed_as_dep = fact(
         context,
-        "taxpayer_can_be_claimed_as_dependent",
+        "taxpayer_actually_claimed_as_dependent_by_another",
         type="boolean",
-        label="Can someone claim you as a dependent?",
+        label="Are you actually claimed as a dependent on another person's tax return?",
     )
     if claimed_as_dep:
         return value(dollars(0), evidence=[src])

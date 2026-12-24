@@ -612,5 +612,5 @@ def test_golden_9_1099g_1099nec_1099b_1099r_and_pdf_checkboxes(tmp_path: Path) -
             and w.field_value not in (None, "", "Off")
         ]
     assert len(checked) == 2
-    assert ("topmostSubform[0].Page1[0].Checkbox_ReadOrder[0].c1_8[0]", "1") in checked
-    assert ("topmostSubform[0].Page1[0].c1_10[1]", "2") in checked
+    assert ("federal.source_documents.f1040.page_1.field_35", "Yes") in checked
+    assert ("federal.source_documents.f1040.page_1.field_45", "Yes") in checked

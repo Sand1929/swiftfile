@@ -122,7 +122,7 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
       box2_federal_income_tax_withheld: 0,
       box3_social_security_wages: 0,
       box4_social_security_tax_withheld: 0,
-      box5_medicare_wages: 0,
+      box5_medicare_wages: null,
       box6_medicare_tax_withheld: 0,
       box10_dependent_care_benefits: 0,
       box12_codes: [],

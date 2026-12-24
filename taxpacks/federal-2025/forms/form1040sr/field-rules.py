@@ -66,7 +66,7 @@ def filed_pursuant_to_section_301_9100_2(context):
 def combat_zone(context):
     val = fact(
         context,
-        "combat_zone",
+        "combat_zone_indicator",
         type="boolean",
         label="Combat zone"
     )
@@ -199,7 +199,7 @@ def date_of_death_year_spouse(context):
 def other_special_condition(context):
     val = fact(
         context,
-        "other_special_condition",
+        "other_special_condition_indicator",
         type="boolean",
         label="Other"
     )
@@ -556,16 +556,21 @@ def filing_status_single(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'single':
+        return value('single', evidence=[
             embedded("Single"),
             instruction(
                 "federal.source_documents.i1040gi.section_0025",
                 "You can check the “Single” box in the\nFiling Status section on page 1 of Form\n1040 or 1040-SR if any of the following\nwas true on December 31, 2025."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Single"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0025",
+                "You can check the “Single” box in the\nFiling Status section on page 1 of Form\n1040 or 1040-SR if any of the following\nwas true on December 31, 2025."
+            )
+        ])
 
 
 @field_rule(
@@ -586,16 +591,21 @@ def filing_status_married_filing_jointly(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'married_filing_jointly':
+        return value('married_filing_jointly', evidence=[
             embedded("Married filing jointly (even if only one had income)"),
             instruction(
                 "federal.source_documents.i1040gi.section_0025",
                 "You can check the “Married filing joint-\nly” box in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if any\nof the following apply."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Married filing jointly (even if only one had income)"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0025",
+                "You can check the “Married filing joint-\nly” box in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if any\nof the following apply."
+            )
+        ])
 
 
 @field_rule(
@@ -616,16 +626,21 @@ def filing_status_married_filing_separately(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'married_filing_separately':
+        return value('married_filing_separately', evidence=[
             embedded("Married filing separately (MFS). Enter spouse’s"),
             instruction(
                 "federal.source_documents.i1040gi.section_0025",
                 "Check the “Married filing separately”\nbox in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if you\nare married at the end of 2025 and file a\nseparate return."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Married filing separately (MFS). Enter spouse’s"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0025",
+                "Check the “Married filing separately”\nbox in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if you\nare married at the end of 2025 and file a\nseparate return."
+            )
+        ])
 
 
 @field_rule(
@@ -670,16 +685,21 @@ def filing_status_head_of_household(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'head_of_household':
+        return value('head_of_household', evidence=[
             embedded("Head of household (HOH)"),
             instruction(
                 "federal.source_documents.i1040gi.section_0025",
                 "You can check the “Head of household”\nbox in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if you\nare unmarried and provide a home for\ncertain other persons."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Head of household (HOH)"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0025",
+                "You can check the “Head of household”\nbox in the Filing Status section on\npage 1 of Form 1040 or 1040-SR if you\nare unmarried and provide a home for\ncertain other persons."
+            )
+        ])
 
 
 @field_rule(
@@ -700,16 +720,21 @@ def filing_status_qualifying_surviving_spouse(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'qualifying_surviving_spouse':
+        return value('qualifying_surviving_spouse', evidence=[
             embedded("Qualifying surviving spouse (QSS)"),
             instruction(
                 "federal.source_documents.i1040gi.section_0025",
                 "You can check the “Qualifying surviving\nspouse” box in the Filing Status section\non page 1 of Form 1040 or 1040-SR and\nuse joint return tax rates for 2025 if all\nof the following apply."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Qualifying surviving spouse (QSS)"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0025",
+                "You can check the “Qualifying surviving\nspouse” box in the Filing Status section\non page 1 of Form 1040 or 1040-SR and\nuse joint return tax rates for 2025 if all\nof the following apply."
+            )
+        ])
 
 
 @field_rule(
@@ -746,7 +771,7 @@ def hoh_or_qss_qualifying_child_name(context):
 def treat_nonresident_alien_spouse_as_us_resident(context):
     val = fact(
         context,
-        "treat_nonresident_alien_spouse_as_us_resident",
+        "treat_nonresident_alien_spouse_as_us_resident_indicator",
         type="boolean",
         label="If treating a nonresident alien or dual-status alien spouse as a U.S. resident for the entire tax year, check the box and enter their name (see instructions and attach statement if required):"
     )
@@ -795,23 +820,28 @@ def treat_nonresident_alien_spouse_as_us_resident_spouse_name(context):
 def digital_assets_yes(context):
     selected = choice(
         context,
-        "digital_assets",
+        "digital_assets_indicator",
         label="Digital Assets: At any time during 2025, did you: (a) receive (as a reward, award, or payment for property or services); or (b) sell, exchange, or otherwise dispose of a digital asset (or a financial interest in a digital asset)? (See instructions.) Yes",
         options={
             "no": "No",
             "yes": "Yes",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'yes':
+        return value('yes', evidence=[
             embedded("Yes"),
             instruction(
                 "federal.source_documents.i1040gi.section_0026",
                 "Check the “Yes” box next to the\nquestion on digital assets on page 1 of\nForm 1040 or 1040-SR if at any time\nduring 2025, you (a) received (as a re-\nward, award, or payment for property or\nservices); or (b) sold, exchanged, or oth-\nerwise disposed of a digital asset (or any\nfinancial interest in any digital asset)."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Yes"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0026",
+                "Check the “Yes” box next to the\nquestion on digital assets on page 1 of\nForm 1040 or 1040-SR if at any time\nduring 2025, you (a) received (as a re-\nward, award, or payment for property or\nservices); or (b) sold, exchanged, or oth-\nerwise disposed of a digital asset (or any\nfinancial interest in any digital asset)."
+            )
+        ])
 
 
 @field_rule(
@@ -822,23 +852,28 @@ def digital_assets_yes(context):
 def digital_assets_no(context):
     selected = choice(
         context,
-        "digital_assets",
+        "digital_assets_indicator",
         label="Digital Assets: At any time during 2025, did you: (a) receive (as a reward, award, or payment for property or services); or (b) sell, exchange, or otherwise dispose of a digital asset (or a financial interest in a digital asset)? (See instructions.) No",
         options={
             "no": "No",
             "yes": "Yes",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'no':
+        return value('no', evidence=[
             embedded("No"),
             instruction(
                 "federal.source_documents.i1040gi.section_0026",
                 "You must answer\n“Yes” or “No” by checking the\nappropriate box."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("No"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0026",
+                "You must answer\n“Yes” or “No” by checking the\nappropriate box."
+            )
+        ])
 
 
 @field_rule(
@@ -849,7 +884,7 @@ def digital_assets_no(context):
 def more_than_four_dependents(context):
     val = fact(
         context,
-        "more_than_four_dependents",
+        "more_than_four_dependents_indicator",
         type="boolean",
         label="If more than four dependents, see instructions and check here"
     )
@@ -1607,16 +1642,21 @@ def dependent_1_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
+            )
+        ])
 
 
 @field_rule(
@@ -1634,16 +1674,21 @@ def dependent_1_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
+            )
+        ])
 
 
 @field_rule(
@@ -1661,16 +1706,21 @@ def dependent_2_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
+            )
+        ])
 
 
 @field_rule(
@@ -1688,16 +1738,21 @@ def dependent_2_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
+            )
+        ])
 
 
 @field_rule(
@@ -1715,16 +1770,21 @@ def dependent_3_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
+            )
+        ])
 
 
 @field_rule(
@@ -1742,16 +1802,21 @@ def dependent_3_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
+            )
+        ])
 
 
 @field_rule(
@@ -1769,16 +1834,21 @@ def dependent_4_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson."
+            )
+        ])
 
 
 @field_rule(
@@ -1796,16 +1866,21 @@ def dependent_4_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0028",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0028",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person."
+            )
+        ])
 
 @field_rule(
     target="federal.source_documents.f1040s.page_1.field_87",
@@ -2102,7 +2177,7 @@ def ordinary_dividends_line_3b(context):
 def child_dividends_included_in_line_3a(context):
     val = fact(
         context,
-        "child_dividends_included_in_line_3a",
+        "child_dividends_included_in_line_3a_indicator",
         type="boolean",
         label="Are your child’s qualified dividends included on line 3a?"
     )
@@ -2126,7 +2201,7 @@ def child_dividends_included_in_line_3a(context):
 def child_dividends_included_in_line_3b(context):
     val = fact(
         context,
-        "child_dividends_included_in_line_3b",
+        "child_dividends_included_in_line_3b_indicator",
         type="boolean",
         label="Are your child’s ordinary dividends included on line 3b?"
     )
@@ -2208,7 +2283,7 @@ def line_4b_ira_distributions_taxable_amount(context):
 def line_4c_ira_rollover(context):
     val = fact(
         context,
-        "ira_distributions_rollover",
+        "ira_distributions_rollover_indicator",
         type="boolean",
         label="Did you roll over part or all of an IRA distribution?",
     )
@@ -2222,7 +2297,7 @@ def line_4c_ira_rollover(context):
 def line_4c_ira_qcd(context):
     val = fact(
         context,
-        "ira_distributions_qcd",
+        "ira_distributions_qcd_indicator",
         type="boolean",
         label="Was any IRA distribution a qualified charitable distribution (QCD)?",
     )
@@ -2236,7 +2311,7 @@ def line_4c_ira_qcd(context):
 def line_4c_ira_other(context):
     val = fact(
         context,
-        "ira_distributions_other",
+        "ira_distributions_other_indicator",
         type="boolean",
         label="Check box 3 on line 4c (HFD or other word/code)?",
         description="Check if any IRA distribution was an HSA funding distribution (HFD) or another instruction tells you to write a word or code next to line 4b.",
@@ -2413,14 +2488,16 @@ def pensions_and_annuities_taxable_amount_line_5b(context):
         )
         if months_paid is None:
             return no_value(evidence=[src_53])
-        monthly_exclusion = truncate_cents(plan_cost / num_payments)
-        annual_exclusion = monthly_exclusion * months_paid
+        annual_exclusion = round_cents((plan_cost * months_paid) / num_payments)
 
-        before_1987 = election(
-            context,
-            "pension_starting_date_before_1987",
-            label="Was your annuity starting date before 1987?"
-        )
+        if method == "simplified_method_table_1" and starting_period == "before_1996_11_19":
+            before_1987 = election(
+                context,
+                "pension_starting_date_before_1987",
+                label="Was your annuity starting date before 1987?"
+            )
+        else:
+            before_1987 = False
         if before_1987 is True:
             allowable_exclusion = annual_exclusion
         else:
@@ -2435,7 +2512,7 @@ def pensions_and_annuities_taxable_amount_line_5b(context):
             allowable_exclusion = min(annual_exclusion, remaining_cost)
 
         taxable_part = max(dollars(0), line_5a - allowable_exclusion - pso_deduction)
-        return value(taxable_part, evidence=[src_53, src_52])
+        return value(round_cents(taxable_part), evidence=[src_53, src_52])
 
     rec_taxable = record(
         context,
@@ -2456,7 +2533,7 @@ def pensions_and_annuities_taxable_amount_line_5b(context):
 def pensions_and_annuities_rollover_line_5c(context):
     val = fact(
         context,
-        "pensions_and_annuities_rollover",
+        "pensions_and_annuities_rollover_indicator",
         type="boolean",
         label="Pensions and annuities: Check if (see instructions): 1 Rollover"
     )
@@ -2480,7 +2557,7 @@ def pensions_and_annuities_rollover_line_5c(context):
 def pensions_and_annuities_pso_line_5c(context):
     val = fact(
         context,
-        "pensions_and_annuities_pso",
+        "pensions_and_annuities_pso_indicator",
         type="boolean",
         label="Pensions and annuities: Check if (see instructions): 2 PSO"
     )
@@ -2504,7 +2581,7 @@ def pensions_and_annuities_pso_line_5c(context):
 def pensions_and_annuities_other_line_5c(context):
     val = fact(
         context,
-        "pensions_and_annuities_other",
+        "pensions_and_annuities_other_indicator",
         type="boolean",
         label="Pensions and annuities: Check if (see instructions): 3"
     )
@@ -2796,7 +2873,7 @@ def capital_gain_or_loss_line_7a(context):
 def schedule_d_not_required(context):
     val = fact(
         context,
-        "schedule_d_not_required",
+        "schedule_d_not_required_indicator",
         type="boolean",
         label="Schedule D not required (Exception 1 applies)",
         description="Check if you have no capital losses, your only capital gains are capital gain distributions from Form(s) 1099-DIV box 2a, and none of the Forms 1099-DIV show amounts in boxes 2b, 2c, or 2d."
@@ -2821,7 +2898,7 @@ def schedule_d_not_required(context):
 def includes_child_capital_gain_or_loss(context):
     val = fact(
         context,
-        "includes_child_capital_gain_or_loss",
+        "includes_child_capital_gain_or_loss_indicator",
         type="boolean",
         label="Does line 7a include your child’s capital gain or (loss)?"
     )
@@ -3132,6 +3209,20 @@ def spouse_born_before_cutoff(context):
     mode="user_entry"
 )
 def spouse_is_blind(context):
+    fs = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+            "qualifying_surviving_spouse": "Qualifying surviving spouse",
+        },
+    )
+    if fs not in ("married_filing_jointly", "married_filing_separately"):
+        return no_value(evidence=[embedded("Is blind")])
     val = fact(
         context,
         "spouse_is_blind",
@@ -3406,9 +3497,9 @@ def line_13a_qualified_business_income_deduction(context):
         "To figure your Qualified Business In-\ncome Deduction, use Form 8995 or\nForm 8995-A as applicable."
     )
     qbi = semantic_value(context, "qualified_business_income_deduction", type="money")
-    if qbi is not None:
-        return value(qbi, evidence=[src_line, src_inst])
     qbi_a = semantic_value(context, "total_qualified_business_income_deduction", type="money")
+    if qbi is not None and (qbi > dollars(0) or qbi_a is None or qbi_a <= dollars(0)):
+        return value(qbi, evidence=[src_line, src_inst])
     if qbi_a is not None:
         return value(qbi_a, evidence=[src_line, src_inst])
     return value(dollars(0), evidence=[src_line, src_inst])
@@ -3454,7 +3545,7 @@ def line_15_taxable_income(context):
 def tax_includes_form_8814(context):
     val = fact(
         context,
-        "tax_includes_form_8814",
+        "tax_includes_form_8814_indicator",
         type="boolean",
         label="Tax: Check if any from: 1 Form(s) 8814"
     )
@@ -3478,7 +3569,7 @@ def tax_includes_form_8814(context):
 def tax_includes_form_4972(context):
     val = fact(
         context,
-        "tax_includes_form_4972",
+        "tax_includes_form_4972_indicator",
         type="boolean",
         label="Tax: Check if any from: 2 Form(s) 4972"
     )
@@ -3502,7 +3593,7 @@ def tax_includes_form_4972(context):
 def tax_includes_other_form(context):
     val = fact(
         context,
-        "tax_includes_other_form",
+        "tax_includes_other_form_indicator",
         type="boolean",
         label="Tax: Check if any from: 3"
     )
@@ -3617,13 +3708,9 @@ def tax_amount(context):
         }
     )
 
-    use_sched_j = election(context, "use_schedule_j_tax", label="Elect to figure tax using Schedule J")
-    if use_sched_j:
-        sched_j_tax = semantic_value(context, "schedulej.tax", type="money")
-        if sched_j_tax is not None:
-            base_tax = sched_j_tax
-        else:
-            base_tax = dollars(0)
+    sched_j_tax = semantic_value(context, "schedulej.tax", type="money")
+    if sched_j_tax is not None:
+        base_tax = sched_j_tax
     else:
         file_8615 = fact(context, "file_form_8615", type="boolean", label="Required to file Form 8615")
         if file_8615:
@@ -4491,11 +4578,18 @@ def earned_income_credit_line_27a(context):
     line4 = field(context, "federal.source_documents.f1040s.page_1.field_97", type="money", blank="zero")
     earned = line3 + line4
 
-    self_emp = fact(context, "self_employed_any_time_in_year_indicator", type="boolean",
-                    label="Were you self-employed at any time in 2025?")
+    se_tax = semantic_value(context, "self_employment_tax", type="money")
+    sched_c_val = semantic_value(context, "net_profit_or_loss", type="money")
+    sched_f_val = semantic_value(context, "net_farm_profit_or_loss", type="money")
+    has_se_schedule = se_tax is not None or sched_c_val is not None or sched_f_val is not None
     statutory = fact(context, "statutory_employee", type="boolean",
                      label="Are you filing Schedule C as a statutory employee?")
-    use_b = self_emp or clergy or church_se > dollars(0) or statutory
+    if has_se_schedule or clergy or church_se > dollars(0) or statutory:
+        use_b = True
+    else:
+        self_emp = fact(context, "self_employed_any_time_in_year_indicator", type="boolean",
+                        label="Were you self-employed at any time in 2025?")
+        use_b = bool(self_emp)
 
     if not use_b:
         # Worksheet A
@@ -4741,7 +4835,7 @@ def overpaid_amount(context):
 def form_8888_attached(context):
     val = fact(
         context,
-        "form_8888_attached",
+        "form_8888_attached_indicator",
         type="boolean",
         label="Amount of line 34 you want refunded to you. If Form 8888 is attached, check here"
     )
@@ -4820,17 +4914,23 @@ def direct_deposit_account_type_checking(context):
             "savings": "Savings",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'checking':
+        return value('checking', evidence=[
             embedded("Checking"),
             embedded("c Type:"),
             instruction(
                 "federal.source_documents.i1040gi.section_0079",
                 "Check the appropriate box for the type\nof account."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Checking"),
+            embedded("c Type:"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0079",
+                "Check the appropriate box for the type\nof account."
+            )
+        ])
 
 
 @field_rule(
@@ -4848,17 +4948,23 @@ def direct_deposit_account_type_savings(context):
             "savings": "Savings",
         }
     )
-    return value(
-        selected,
-        evidence=[
+    if selected == 'savings':
+        return value('savings', evidence=[
             embedded("Savings"),
             embedded("c Type:"),
             instruction(
                 "federal.source_documents.i1040gi.section_0079",
                 "Check the appropriate box for the type\nof account."
             )
-        ]
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Savings"),
+            embedded("c Type:"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0079",
+                "Check the appropriate box for the type\nof account."
+            )
+        ])
 
 
 @field_rule(
@@ -4886,8 +4992,14 @@ def direct_deposit_account_number(context):
 
 @field_rule(target='federal.source_documents.f1040s.page_3.field_24', type='money', mode='user_entry')
 def amount_applied_to_estimated_tax(context):
+    ev = [embedded('Amount of line 34 you want applied to your 2026'), embedded('estimated tax'), instruction('federal.source_documents.i1040gi.section_0079', 'Enter on line 36 the amount, if any, of\nthe overpayment on line 34 you want\napplied to your 2026 estimated tax.')]
     val = fact(context, 'amount_applied_to_estimated_tax', type='money', label='Amount of line 34 you want applied to your 2026 estimated tax')
-    return value(val, evidence=[embedded('Amount of line 34 you want applied to your 2026'), embedded('estimated tax'), instruction('federal.source_documents.i1040gi.section_0079', 'Enter on line 36 the amount, if any, of\nthe overpayment on line 34 you want\napplied to your 2026 estimated tax.')])
+    if val is None:
+        return no_value(evidence=ev)
+    line_34 = field(context, 'federal.source_documents.f1040s.page_3.field_17', type='money', blank='zero')
+    line_38 = field(context, 'federal.source_documents.f1040s.page_3.field_26', type='money', blank='zero')
+    avail = max(dollars(0), line_34 - line_38)
+    return value(min(max(dollars(0), val), avail), evidence=ev)
 
 @field_rule(target='federal.source_documents.f1040s.page_3.field_25', type='money', mode='calculated', provides='amount_you_owe')
 def amount_you_owe(context):
@@ -4919,12 +5031,16 @@ def estimated_tax_penalty(context):
 @field_rule(target='federal.source_documents.f1040s.page_3.field_27', type='choice', mode='choice')
 def third_party_designee_yes(context):
     selected = choice(context, 'third_party_designee', label='Third Party Designee: Do you want to allow another person to discuss this return with the IRS? See instructions. Yes. Complete below.', options={'no': 'No', 'yes': 'Yes. Complete below.'})
-    return value(selected, evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('Yes. Complete below.'), instruction('federal.source_documents.i1040gi.section_0081', 'check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
+    if selected == 'yes':
+        return value('yes', evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('Yes. Complete below.'), instruction('federal.source_documents.i1040gi.section_0081', 'check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
+    return no_value(evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('Yes. Complete below.'), instruction('federal.source_documents.i1040gi.section_0081', 'check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
 
 @field_rule(target='federal.source_documents.f1040s.page_3.field_28', type='choice', mode='choice')
 def third_party_designee_no(context):
     selected = choice(context, 'third_party_designee', label='Third Party Designee: Do you want to allow another person to discuss this return with the IRS? See instructions. No', options={'no': 'No', 'yes': 'Yes. Complete below.'})
-    return value(selected, evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('No'), instruction('federal.source_documents.i1040gi.section_0081', 'If you want to allow your preparer, a\nfriend, a family member, or any other\nperson you choose to discuss your 2025\ntax return with the IRS, check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
+    if selected == 'no':
+        return value('no', evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('No'), instruction('federal.source_documents.i1040gi.section_0081', 'If you want to allow your preparer, a\nfriend, a family member, or any other\nperson you choose to discuss your 2025\ntax return with the IRS, check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
+    return no_value(evidence=[embedded('Do you want to allow another person to discuss this return with the IRS? See instructions.'), embedded('No'), instruction('federal.source_documents.i1040gi.section_0081', 'If you want to allow your preparer, a\nfriend, a family member, or any other\nperson you choose to discuss your 2025\ntax return with the IRS, check the “Yes”\nbox in the “Third Party Designee” area\nof your return.')])
 
 @field_rule(
     target="federal.source_documents.f1040s.page_3.field_29",

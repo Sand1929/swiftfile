@@ -44,7 +44,7 @@ def evaluate_return(
     *,
     preferred_returns: dict[str, str] | None = None,
 ) -> ReturnEvaluationResult:
-    """Execute Federal then any installed State TaxPacks (using each TaxPack's `intake-rules.py`)."""
+    """Execute Federal then any installed State TaxPacks (using each TaxPack's `intake-bindings.json`)."""
     prefs = preferred_returns or {}
 
     # 1. Federal always evaluates first

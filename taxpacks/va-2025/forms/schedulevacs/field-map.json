@@ -1,0 +1,561 @@
+{
+  "form_id": "va.schedulevacs",
+  "document_id": "va.source_documents.2025_schedule_vacs",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "schedule_vacs_taxpayer_name",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_3",
+          "line_id": "1",
+          "label": "1. Program Type",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contribution.program_type.contribution_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_4",
+          "line_id": "1",
+          "label": "1. Beneficiary\u2019s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.beneficiary_last_name.contribution_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Beneficiary\u2019s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_5",
+          "line_id": "1",
+          "label": "1. Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.account_number.contribution_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_6",
+          "line_id": "1",
+          "label": "1. Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.routing_number.contribution_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_1",
+          "format": "digits_only",
+          "evidence": [
+            "1.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_7",
+          "line_id": "1",
+          "label": "1. Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.amount.contribution_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_8",
+          "line_id": "2",
+          "label": "2. Program Type",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contribution.program_type_code.contribution_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_9",
+          "line_id": "2",
+          "label": "2. Beneficiary\u2019s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.beneficiary_last_name.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Beneficiary\u2019s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_10",
+          "line_id": "2",
+          "label": "2. Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.account_number.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_11",
+          "line_id": "2",
+          "label": "2. Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.routing_number.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_12",
+          "line_id": "2",
+          "label": "2. Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.amount.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_13",
+          "line_id": "3",
+          "label": "3. Program Type",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contribution.program_type.contribution_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_14",
+          "line_id": "3",
+          "label": "3. Beneficiary\u2019s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.beneficiary_last_name.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Beneficiary\u2019s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_15",
+          "line_id": "3",
+          "label": "3. Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.account_number.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_16",
+          "line_id": "3",
+          "label": "3. Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.routing_number.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "digits_only",
+          "evidence": [
+            "3.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_17",
+          "line_id": "3",
+          "label": "3. Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.amount.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_18",
+          "line_id": "4",
+          "label": "4. Program Type",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contribution.program_type.contribution_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_19",
+          "line_id": "4",
+          "label": "4. Beneficiary\u2019s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.beneficiary_last_name.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Beneficiary\u2019s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_20",
+          "line_id": "4",
+          "label": "4. Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.account_number.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_21",
+          "line_id": "4",
+          "label": "4. Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.routing_number.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "digits_only",
+          "evidence": [
+            "4.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_22",
+          "line_id": "4",
+          "label": "4. Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.amount.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_23",
+          "line_id": "5",
+          "label": "5. Program Type",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contribution.program_type_code.contribution_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Program Type",
+            "Program Type Codes:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_24",
+          "line_id": "5",
+          "label": "5. Beneficiary\u2019s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.beneficiary_last_name.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Beneficiary\u2019s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_25",
+          "line_id": "5",
+          "label": "5. Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.account_number.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_26",
+          "line_id": "5",
+          "label": "5. Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.routing_number.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "digits_only",
+          "evidence": [
+            "5.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_27",
+          "line_id": "5",
+          "label": "5. Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "savings_program_contribution.amount.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_28",
+          "line_id": "6",
+          "label": "6. Total Amount. Add the Contribution Amount from Lines 1 through 5 and enter the total here. Include this amount in the total reported on Schedule VAC.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "savings_program_contributions.total_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6.",
+            "Total Amount. Add the Contribution Amount from Lines 1 through 5 and enter the\ntotal here. Include this amount in the total reported on Schedule VAC."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_2",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vacs.page_1.field_2\",\"line_id\":null,\"label\":\"Social Security Number\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer.ssn\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Social Security Number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Field va.source_documents.2025_schedule_vacs.page_1.field_2 ('Social Security Number') is mapped as binding 'copy' / mode 'copied' with semantic_id 'taxpayer.ssn', but no compatible package form publishes 'taxpayer.ssn' (or any SSN semantic value). Consequently, the rule cannot read 'taxpayer.ssn' and instead reads taxpayer facts while still declaring mode='copied'. The field should be mapped as a user input (binding 'input', mode 'user_entry', semantic_id null) and its rule updated to mode='user_entry'."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vacs.page_1.field_8\",\"line_id\":\"2\",\"label\":\"2. Program Type\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"savings_program_contribution.program_type.contribution_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"contribution_2\",\"evidence\":[\"2.\",\"Program Type\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): On 2025 Schedule VACS, page 1, Line 2 Program Type (va.source_documents.2025_schedule_vacs.page_1.field_8) requires a 1-digit Program Type Code (1 = Invest529, 2 = Prepaid529, 3 = CollegeWealth, 4 = CollegeAmerica or ABLEAmerica, 5 = ABLEnow). The field map maps field_8 as binding 'input', mode 'user_entry', value_type 'text' with semantic_id 'savings_program_contribution.program_type.contribution_2', which declares it as a text fact, while field-rules.py declares 'savings_program_contribution.program_type.contribution_2' as a choice with those 5 options and looks up the 1-digit code in va.schedulevacs.program_type_codes. Because field_8 outputs the looked-up 1-digit code derived from the program type choice, it should be mapped as a calculated output with its own semantic_id ('savings_program_contribution.program_type_code.contribution_2') so that 'savings_program_contribution.program_type.contribution_2' is declared solely as the choice input in the rule."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vacs.page_1.field_13\",\"line_id\":\"3\",\"label\":\"3. Program Type\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"savings_program_contribution.program_type.contribution_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"contribution_3\",\"evidence\":[\"3.\",\"Program Type\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): In va.schedulevacs field-map.json, field_13 (Line 3, Program Type) is mapped as a text input (binding 'input', mode 'user_entry', value_type 'text') with semantic_id 'savings_program_contribution.program_type.contribution_3', which declares that semantic_id as a text fact. However, the rule in field-rules.py declares 'savings_program_contribution.program_type.contribution_3' as a choice with options ['ablenow', 'collegeamerica_or_ableamerica', 'collegewealth', 'invest529', 'prepaid529'] and computes the single-digit program type code (1-5) via lookup table va.schedulevacs.program_type_codes. Because the form prints five discrete Program Type Codes (1-5) and the rule computes the printed code from the taxpayer's choice, field_13 should be mapped as a calculated output rather than a raw text input."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vacs.page_1.field_23\",\"line_id\":\"5\",\"label\":\"5. Program Type\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"savings_program_contribution.program_type.contribution_5\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"contribution_5\",\"evidence\":[\"5.\",\"Program Type\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): On 2025 Schedule VACS, Line 5 Program Type (va.source_documents.2025_schedule_vacs.page_1.field_23) is a text field that holds a 1-digit Program Type Code (1 = Invest529, 2 = Prepaid529, 3 = CollegeWealth, 4 = CollegeAmerica or ABLEAmerica, 5 = ABLEnow). The field map declares field_23 as a text input with semantic_id 'savings_program_contribution.program_type.contribution_5', whereas the rule declares 'savings_program_contribution.program_type.contribution_5' as a 5-option choice and looks up the corresponding 1-digit code to populate the text field. Because the field displays the derived 1-digit code from the taxpayer's choice, field_23 should be mapped as a calculated text output with a distinct semantic_id so it does not conflict with the choice input."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_vacs.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vacs.page_1.field_1\",\"line_id\":null,\"label\":\"Name(s) as shown on Virginia return\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"taxpayer.name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Name(s) as shown on Virginia return\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule VACS is a shared supplemental schedule used with Form 760 (resident), Form 760PY (part-year resident), and Form 763 (nonresident), and its header requires 'Name(s) as shown on Virginia return'. Currently, field_1 is mapped as a copy of 'taxpayer.name' and its rule only calls semantic_value(context, 'taxpayer.name', type='text'). In this package, 'taxpayer.name' is published solely by va.form760pyincome ('Your Name'), which is only filed with Form 760PY and contains only the primary taxpayer's name. Consequently, field_1 is always blank on Form 760 and Form 763 returns and omits the spouse's name on joint/combined Form 760PY returns."
+    }
+  ]
+}

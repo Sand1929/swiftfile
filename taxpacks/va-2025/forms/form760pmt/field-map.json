@@ -1,0 +1,174 @@
+{
+  "form_id": "va.form760pmt",
+  "document_id": "va.source_documents.2025_form_760_pmt",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_1",
+          "line_id": null,
+          "label": "Your Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_2",
+          "line_id": null,
+          "label": "Spouse’s Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse’s Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_3",
+          "line_id": null,
+          "label": "Name(s)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_4",
+          "line_id": null,
+          "label": "Address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_5",
+          "line_id": null,
+          "label": "City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_6",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_7",
+          "line_id": null,
+          "label": "ZIP Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "ZIP Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_8",
+          "line_id": null,
+          "label": "Daytime Phone Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "daytime_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Daytime Phone Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_9",
+          "line_id": null,
+          "label": "Amount of Payment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "payment_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount of",
+            "Payment"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_form_760_pmt.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760_pmt.page_1.field_1\",\"line_id\":null,\"label\":\"Your Social Security Number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"primary_ssn\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your Social Security Number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 760-PMT states that Your Social Security Number must match the information on the return. However, field_1 is mapped to semantic_id 'primary_ssn', which matches none of the three Virginia return forms, whereas Forms 760 and 763 (as well as Form 760-IP) use 'taxpayer_ssn'. As a result, Form 760 and Form 763 filers are asked a second time for their SSN and could enter a value that does not match their return."
+    }
+  ]
+}

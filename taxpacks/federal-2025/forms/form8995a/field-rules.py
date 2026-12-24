@@ -253,18 +253,26 @@ def trade_c_is_patron(context):
     mode="user_entry",
 )
 def trade_a_qualified_business_income(context):
+    _sstb_pct = 1
     if field(context, "federal.source_documents.f8995a.page_1.field_4", type="boolean") is True:
         _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
         _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
-        _top = dollars(494600) if _st == "married_filing_jointly" else dollars(247300)
-        if _ti >= _top:
+        _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+        _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
+        if _ti >= _thr + _rng:
             return value(dollars(0), evidence=[embedded('Qualified business income from the trade, business, or aggregation.')])
+        if _ti > _thr:
+            _sstb_pct = 1 - ((_ti - _thr) / _rng)
     val = fact(
         context,
         "qualified_business_income.trade_or_business_a",
         type="money",
         label="Qualified business income from the trade, business, or aggregation. See instructions",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Qualified business income from the trade, business, or aggregation.")])
+    if _sstb_pct < 1:
+        val = round_cents(val * _sstb_pct)
     return value(
         val,
         evidence=[
@@ -281,18 +289,26 @@ def trade_a_qualified_business_income(context):
     mode="user_entry",
 )
 def trade_b_qualified_business_income(context):
+    _sstb_pct = 1
     if field(context, "federal.source_documents.f8995a.page_1.field_9", type="boolean") is True:
         _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
         _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
-        _top = dollars(494600) if _st == "married_filing_jointly" else dollars(247300)
-        if _ti >= _top:
+        _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+        _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
+        if _ti >= _thr + _rng:
             return value(dollars(0), evidence=[embedded('Qualified business income from the trade, business, or aggregation.')])
+        if _ti > _thr:
+            _sstb_pct = 1 - ((_ti - _thr) / _rng)
     val = fact(
         context,
         "qualified_business_income.trade_or_business_b",
         type="money",
         label="Qualified business income from the trade, business, or aggregation. See instructions",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Qualified business income from the trade, business, or aggregation.")])
+    if _sstb_pct < 1:
+        val = round_cents(val * _sstb_pct)
     return value(
         val,
         evidence=[
@@ -309,18 +325,26 @@ def trade_b_qualified_business_income(context):
     mode="user_entry",
 )
 def trade_c_qualified_business_income(context):
+    _sstb_pct = 1
     if field(context, "federal.source_documents.f8995a.page_1.field_14", type="boolean") is True:
         _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
         _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
-        _top = dollars(494600) if _st == "married_filing_jointly" else dollars(247300)
-        if _ti >= _top:
+        _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+        _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
+        if _ti >= _thr + _rng:
             return value(dollars(0), evidence=[embedded('Qualified business income from the trade, business, or aggregation.')])
+        if _ti > _thr:
+            _sstb_pct = 1 - ((_ti - _thr) / _rng)
     val = fact(
         context,
         "qualified_business_income.trade_or_business_c",
         type="money",
         label="Qualified business income from the trade, business, or aggregation. See instructions",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Qualified business income from the trade, business, or aggregation.")])
+    if _sstb_pct < 1:
+        val = round_cents(val * _sstb_pct)
     return value(
         val,
         evidence=[
@@ -389,6 +413,7 @@ def trade_a_allocable_share_w2_wages(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('Allocable share of W-2 wages from the trade, business, or')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_18", type="money")
@@ -402,6 +427,10 @@ def trade_a_allocable_share_w2_wages(context):
         type="money",
         label="Allocable share of W-2 wages from the trade, business, or aggregation",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Allocable share of W-2 wages from the trade, business, or")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_4", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[
@@ -419,6 +448,7 @@ def trade_b_allocable_share_w2_wages(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('Allocable share of W-2 wages from the trade, business, or')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_19", type="money")
@@ -432,6 +462,10 @@ def trade_b_allocable_share_w2_wages(context):
         type="money",
         label="Allocable share of W-2 wages from the trade, business, or aggregation",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Allocable share of W-2 wages from the trade, business, or")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_9", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[
@@ -449,6 +483,7 @@ def trade_c_allocable_share_w2_wages(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('Allocable share of W-2 wages from the trade, business, or')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_20", type="money")
@@ -462,6 +497,10 @@ def trade_c_allocable_share_w2_wages(context):
         type="money",
         label="Allocable share of W-2 wages from the trade, business, or aggregation",
     )
+    if val is None:
+        return no_value(evidence=[embedded("Allocable share of W-2 wages from the trade, business, or")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_14", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[
@@ -608,6 +647,7 @@ def trade_a_allocable_share_ubia(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('acquisition (UBIA) of all qualified property')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_18", type="money")
@@ -621,6 +661,10 @@ def trade_a_allocable_share_ubia(context):
         type="money",
         label="Allocable share of the unadjusted basis immediately after acquisition (UBIA) of all qualified property",
     )
+    if val is None:
+        return no_value(evidence=[embedded("acquisition (UBIA) of all qualified property")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_4", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[
@@ -638,6 +682,7 @@ def trade_b_allocable_share_ubia(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('acquisition (UBIA) of all qualified property')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_19", type="money")
@@ -651,6 +696,10 @@ def trade_b_allocable_share_ubia(context):
         type="money",
         label="Allocable share of the unadjusted basis immediately after acquisition (UBIA) of all qualified property",
     )
+    if val is None:
+        return no_value(evidence=[embedded("acquisition (UBIA) of all qualified property")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_9", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[
@@ -668,6 +717,7 @@ def trade_c_allocable_share_ubia(context):
     _ti = field(context, "federal.source_documents.f8995a.page_2.field_42", type="money", blank="zero")
     _st = choice(context, "filing_status", label="Filing status", options={"head_of_household": "Head of household", "married_filing_jointly": "Married filing jointly", "married_filing_separately": "Married filing separately", "qualifying_surviving_spouse": "Qualifying surviving spouse", "single": "Single"})
     _thr = dollars(394600) if _st == "married_filing_jointly" else dollars(197300)
+    _rng = dollars(100000) if _st == "married_filing_jointly" else dollars(50000)
     if _ti <= _thr:
         return no_value(evidence=[embedded('acquisition (UBIA) of all qualified property')])
     _l2 = field(context, "federal.source_documents.f8995a.page_1.field_20", type="money")
@@ -681,6 +731,10 @@ def trade_c_allocable_share_ubia(context):
         type="money",
         label="Allocable share of the unadjusted basis immediately after acquisition (UBIA) of all qualified property",
     )
+    if val is None:
+        return no_value(evidence=[embedded("acquisition (UBIA) of all qualified property")])
+    if field(context, "federal.source_documents.f8995a.page_1.field_14", type="boolean") is True and _ti < _thr + _rng:
+        val = round_cents(val * (1 - ((_ti - _thr) / _rng)))
     return value(
         val,
         evidence=[

@@ -7,9 +7,9 @@ def taxpayer_name_on_form_540nr(context):
     filing_status = choice(context, 'filing_status', label='Filing status', options={'single': 'Single', 'married_filing_jointly': 'Married/RDP filing jointly', 'married_filing_separately': 'Married/RDP filing separately', 'head_of_household': 'Head of household', 'qualifying_surviving_spouse': 'Qualifying surviving spouse/RDP'})
     if filing_status == 'married_filing_jointly':
         spouse_first = fact(context, 'spouse_first_name', type='text', label="Spouse's/RDP's first name")
-        spouse_initial = fact(context, 'ca.form540nr.spouse.middle_initial', type='text', label="Spouse's/RDP's middle initial")
+        spouse_initial = fact(context, 'spouse.middle_initial', type='text', label="Spouse's/RDP's middle initial")
         spouse_last = fact(context, 'spouse_last_name', type='text', label="Spouse's/RDP's last name")
-        spouse_suffix = fact(context, 'ca.form540nr.spouse.suffix', type='text', label="Spouse's/RDP's suffix")
+        spouse_suffix = fact(context, 'spouse.suffix', type='text', label="Spouse's/RDP's suffix")
         spouse_name = text('')
         if spouse_first is not None and spouse_first != text(''):
             spouse_name = spouse_first
@@ -88,9 +88,9 @@ def personal_and_real_property_taxes_adjustment(context):
         return no_value(evidence=[embedded('1 If you itemized deductions, go to line 2. If you did not itemize deductions, enter your standard'), embedded('deduction from Form 540NR, line 18, and go to line 6')])
     taxes = fact(context, 'ca.schedulep540nr.personal_and_real_property_taxes', type='money', label='Personal property taxes and real property taxes', description='State and local personal property taxes and state, local, or foreign real property taxes from Schedule CA (540NR), Part III, lines 5b and 5c, column A, and line 6 (column A minus column B).')
     if taxes is None:
-        re_tax = fact(context, 'state_and_local_real_estate_taxes_federal_amount', type='money', label='State and local real estate taxes (federal)')
-        pp_tax = fact(context, 'state_and_local_personal_property_taxes_federal_amount', type='money', label='State and local personal property taxes (federal)')
-        oth_fed = fact(context, 'other_taxes_federal_amount', type='money', label='Other taxes (federal)')
+        re_tax = fact(context, 'state_and_local_real_estate_taxes_federal', type='money', label='State and local real estate taxes (federal)')
+        pp_tax = fact(context, 'state_and_local_personal_property_taxes_federal', type='money', label='State and local personal property taxes (federal)')
+        oth_fed = fact(context, 'other_taxes_federal', type='money', label='Other taxes (federal)')
         oth_sub = fact(context, 'other_taxes_subtractions', type='money', label='Other taxes (subtractions)')
         oth_add = fact(context, 'other_taxes_additions', type='money', label='Other taxes (additions)')
         derived = (
@@ -309,7 +309,7 @@ def incentive_and_cqso_stock_options(context):
 def passive_activities_adjustment(context):
     val = fact(
         context,
-        "ca.schedulep540nr.passive_activities_adjustment",
+        "passive_activities_adjustment",
         type="money",
         label="Passive activities adjustment. See instructions",
     )
@@ -344,7 +344,7 @@ def circulation_expenditures(context):
 def depletion(context):
     val = fact(
         context,
-        "ca.schedulep540nr.depletion",
+        "depletion",
         type="money",
         label="Depletion",
     )
@@ -404,7 +404,7 @@ def mining_costs(context):
 def patrons_adjustment(context):
     val = fact(
         context,
-        "ca.schedulep540nr.patrons_adjustment",
+        "patrons_adjustment",
         type="money",
         label="Patron’s adjustment",
     )
@@ -695,7 +695,7 @@ def amti_exclusion(context):
     )
     exclusion = fact(
         context,
-        "ca.schedulep540nr.amti_exclusion",
+        "amti_exclusion",
         type="money",
         label="AMTI exclusion",
         description="If you are a qualified taxpayer (own or have an ownership interest in a trade or business with aggregate gross receipts less returns and allowances of less than $1,000,000), enter all taxable income attributable to any trade or business. If zero or less, enter 0.",
@@ -855,11 +855,11 @@ def alternative_minimum_tax_nol_deduction(context):
     # FTB 3805V suspension test: federal AGI before NOL and California-law
     # Section B lines 3, 4 and 6, plus Schedule E and section 1231 income.
     fed_agi = fact(context, "federal_adjusted_gross_income", type="money", label="Federal adjusted gross income")
-    fed_nol = fact(context, "federal_net_operating_loss_federal_amount", type="money", label="Federal net operating loss federal amount")
+    fed_nol = fact(context, "federal_net_operating_loss_federal", type="money", label="Federal net operating loss federal amount")
     agi_nr_20 = (fed_agi if fed_agi is not None else dollars(0)) + (abs(fed_nol) if fed_nol is not None else dollars(0))
     business = semantic_value(context, "business_income_or_loss_ca_law_amount", type="money")
     if business is None:
-        business_fed = fact(context, "business_income_or_loss_federal_amount", type="money", label="Business income or loss federal amount")
+        business_fed = fact(context, "business_income_or_loss_federal", type="money", label="Business income or loss federal amount")
         business_subtraction = fact(context, "business_income_or_loss_subtractions", type="money", label="Business income or loss subtractions")
         business_addition = fact(context, "business_income_or_loss_additions", type="money", label="Business income or loss additions")
         business = (
@@ -869,7 +869,7 @@ def alternative_minimum_tax_nol_deduction(context):
         )
     other = semantic_value(context, "other_gains_or_losses_ca_law_amount", type="money")
     if other is None:
-        other_fed = fact(context, "other_gains_or_losses_federal_amount", type="money", label="Other gains or losses federal amount")
+        other_fed = fact(context, "other_gains_or_losses_federal", type="money", label="Other gains or losses federal amount")
         other_subtraction = semantic_value(context, "ordinary_gain_or_loss_adjustment_subtraction", type="money", blank="zero")
         other_addition = semantic_value(context, "ordinary_gain_or_loss_adjustment_addition", type="money", blank="zero")
         other = (
@@ -879,7 +879,7 @@ def alternative_minimum_tax_nol_deduction(context):
         )
     farm = semantic_value(context, "farm_income_or_loss_ca_law_amount", type="money")
     if farm is None:
-        farm_fed = fact(context, "farm_income_or_loss_federal_amount", type="money", label="Farm income or loss federal amount")
+        farm_fed = fact(context, "farm_income_or_loss_federal", type="money", label="Farm income or loss federal amount")
         farm_subtraction = fact(context, "farm_income_or_loss_subtractions", type="money", label="Farm income or loss subtractions")
         farm_addition = fact(context, "farm_income_or_loss_additions", type="money", label="Farm income or loss additions")
         farm = (
@@ -2136,11 +2136,11 @@ def california_alternative_minimum_tax_nol_deduction(context):
     # FTB 3805V suspension test: federal AGI before NOL and California-law
     # Section B lines 3, 4 and 6, plus Schedule E and section 1231 income.
     fed_agi = fact(context, "federal_adjusted_gross_income", type="money", label="Federal adjusted gross income")
-    fed_nol = fact(context, "federal_net_operating_loss_federal_amount", type="money", label="Federal net operating loss federal amount")
+    fed_nol = fact(context, "federal_net_operating_loss_federal", type="money", label="Federal net operating loss federal amount")
     agi_nr_31 = (fed_agi if fed_agi is not None else dollars(0)) + (abs(fed_nol) if fed_nol is not None else dollars(0))
     business = semantic_value(context, "business_income_or_loss_ca_law_amount", type="money")
     if business is None:
-        business_fed = fact(context, "business_income_or_loss_federal_amount", type="money", label="Business income or loss federal amount")
+        business_fed = fact(context, "business_income_or_loss_federal", type="money", label="Business income or loss federal amount")
         business_subtraction = fact(context, "business_income_or_loss_subtractions", type="money", label="Business income or loss subtractions")
         business_addition = fact(context, "business_income_or_loss_additions", type="money", label="Business income or loss additions")
         business = (
@@ -2150,7 +2150,7 @@ def california_alternative_minimum_tax_nol_deduction(context):
         )
     other = semantic_value(context, "other_gains_or_losses_ca_law_amount", type="money")
     if other is None:
-        other_fed = fact(context, "other_gains_or_losses_federal_amount", type="money", label="Other gains or losses federal amount")
+        other_fed = fact(context, "other_gains_or_losses_federal", type="money", label="Other gains or losses federal amount")
         other_subtraction = semantic_value(context, "ordinary_gain_or_loss_adjustment_subtraction", type="money", blank="zero")
         other_addition = semantic_value(context, "ordinary_gain_or_loss_adjustment_addition", type="money", blank="zero")
         other = (
@@ -2160,7 +2160,7 @@ def california_alternative_minimum_tax_nol_deduction(context):
         )
     farm = semantic_value(context, "farm_income_or_loss_ca_law_amount", type="money")
     if farm is None:
-        farm_fed = fact(context, "farm_income_or_loss_federal_amount", type="money", label="Farm income or loss federal amount")
+        farm_fed = fact(context, "farm_income_or_loss_federal", type="money", label="Farm income or loss federal amount")
         farm_subtraction = fact(context, "farm_income_or_loss_subtractions", type="money", label="Farm income or loss subtractions")
         farm_addition = fact(context, "farm_income_or_loss_additions", type="money", label="Farm income or loss additions")
         farm = (
@@ -3189,7 +3189,7 @@ def prison_inmate_labor_credit_amount(context):
     )
     credit_amount = fact(
         context,
-        "ca.schedulep540nr.prison_inmate_labor_credit_amount",
+        "prison_inmate_labor_credit",
         type="money",
         label="Prison inmate labor credit (FTB 3507)",
         description="Prison inmate labor credit amount available to offset tax from form FTB 3507 (Code 162).",

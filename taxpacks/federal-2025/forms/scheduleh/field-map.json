@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name of employer"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Social security number"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Employer identification number (EIN)"
           ],
@@ -64,6 +67,7 @@
           "group_id": "paid_household_employee_cash_wages_threshold",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "A",
             "Did you pay any one household employee cash wages of $2,800 or more in 2025? (If any household employee was your spouse,",
@@ -82,6 +86,7 @@
           "group_id": "paid_household_employee_cash_wages_threshold",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "A",
             "Did you pay any one household employee cash wages of $2,800 or more in 2025? (If any household employee was your spouse,",
@@ -100,6 +105,7 @@
           "group_id": "withheld_federal_income_tax_household_employee",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "B",
             "Did you withhold federal income tax during 2025 for any household employee?",
@@ -118,6 +124,7 @@
           "group_id": "withheld_federal_income_tax_household_employee",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "B",
             "Did you withhold federal income tax during 2025 for any household employee?",
@@ -136,6 +143,7 @@
           "group_id": "paid_household_employee_quarterly_wages_1000_or_more",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "C",
             "Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?",
@@ -154,6 +162,7 @@
           "group_id": "paid_household_employee_quarterly_wages_1000_or_more",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "C",
             "Did you pay total cash wages of $1,000 or more in any calendar quarter of 2024 or 2025 to all household employees?",
@@ -172,6 +181,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "1",
             "Total cash wages subject to social security tax"
@@ -189,6 +199,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "2",
             "Social security tax. Multiply line 1 by 12.4% (0.124) ."
@@ -206,6 +217,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3",
             "Total cash wages subject to Medicare tax ."
@@ -223,6 +235,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4",
             "Medicare tax. Multiply line 3 by 2.9% (0.029)"
@@ -240,6 +253,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5",
             "Total cash wages subject to Additional Medicare Tax withholding ."
@@ -257,6 +271,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "6",
             "Additional Medicare Tax withholding. Multiply line 5 by 0.9% (0.009)"
@@ -274,6 +289,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "7",
             "Federal income tax withheld, if any"
@@ -291,6 +307,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "8",
             "Total social security, Medicare, and federal income taxes. Add lines 2, 4, 6, and 7 ."
@@ -308,6 +325,7 @@
           "group_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Yes. Go to line 10."
           ],
@@ -324,6 +342,7 @@
           "group_id": "paid_household_employee_quarterly_wages_1000_or_more_line_9",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "No. Stop. Include the amount from line 8 above on Schedule 2 (Form 1040), line 9. If you’re not required to file Form 1040,",
             "see the line 9 instructions."
@@ -346,6 +365,7 @@
           "group_id": "paid_unemployment_contributions_one_state",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "10",
             "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction",
@@ -364,6 +384,7 @@
           "group_id": "paid_unemployment_contributions_one_state",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "10",
             "Did you pay unemployment contributions to only one state? If you paid contributions to a credit reduction",
@@ -382,6 +403,7 @@
           "group_id": "paid_all_state_unemployment_contributions_by_deadline",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "11",
             "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions",
@@ -400,6 +422,7 @@
           "group_id": "paid_all_state_unemployment_contributions_by_deadline",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "11",
             "Did you pay all state unemployment contributions for 2025 by April 15, 2026? Fiscal year filers, see instructions",
@@ -418,6 +441,7 @@
           "group_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "12",
             "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax?",
@@ -436,6 +460,7 @@
           "group_id": "all_wages_taxable_futa_taxable_state_unemployment_tax",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "12",
             "Were all wages that are taxable for FUTA tax also taxable for your state’s unemployment tax?",
@@ -454,6 +479,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "13",
             "Name of the state where you paid unemployment contributions"
@@ -471,6 +497,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "14",
             "Contributions paid to your state unemployment fund"
@@ -488,6 +515,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "15",
             "Total cash wages subject to FUTA tax"
@@ -505,6 +533,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "FUTA tax. Multiply line 15 by 0.6% (0.006). Enter the result here, skip Section B, and go to line 25"
@@ -522,6 +551,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "17",
             "(a)",
@@ -540,6 +570,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(b)",
             "Taxable wages",
@@ -559,6 +590,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "(c)",
             "State experience",
@@ -578,6 +610,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "(c)",
             "State experience",
@@ -597,6 +630,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(d)",
             "State",
@@ -616,6 +650,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(e)",
             "Multiply col. (b)",
@@ -634,6 +669,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(f)",
             "Multiply col. (b)",
@@ -652,6 +688,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(g)",
             "Subtract col. (f)",
@@ -672,6 +709,7 @@
           "group_id": null,
           "option": null,
           "component": "row_1",
+          "format": "default",
           "evidence": [
             "(h)",
             "Contributions",
@@ -691,6 +729,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(a)",
@@ -709,6 +748,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(b)",
@@ -729,6 +769,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "17",
             "(c)",
@@ -749,6 +790,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "17",
             "(c)",
@@ -769,6 +811,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(d)",
@@ -789,6 +832,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(e)",
@@ -808,6 +852,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(f)",
@@ -827,6 +872,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(g)",
@@ -848,6 +894,7 @@
           "group_id": null,
           "option": null,
           "component": "row_2",
+          "format": "default",
           "evidence": [
             "17",
             "(h)",
@@ -868,6 +915,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "18",
             "Totals",
@@ -890,6 +938,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "18",
             "Totals",
@@ -911,6 +960,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "19",
             "Add columns (g) and (h) of line 18"
@@ -928,6 +978,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Total cash wages subject to FUTA tax (see the line 15 instructions)"
           ],
@@ -944,6 +995,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21",
             "Multiply line 20 by 6.0% (0.06)"
@@ -961,6 +1013,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "22",
             "Multiply line 20 by 5.4% (0.054)"
@@ -978,6 +1031,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "(If you paid state unemployment contributions late or you’re in a credit reduction state, see instructions and check here)"
           ],
@@ -994,6 +1048,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23",
             "Enter the smaller of line 19 or line 22."
@@ -1011,6 +1066,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24",
             "FUTA tax. Subtract line 23 from line 21. Enter the result here and go to line 25"
@@ -1028,6 +1084,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "25",
             "Enter the amount from line 8. If you checked the “Yes” box on line C of page 1, enter -0-"
@@ -1045,6 +1102,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "26",
             "Add line 16 (or line 24) and line 25"
@@ -1062,6 +1120,7 @@
           "group_id": "required_to_file_form_1040",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "27",
             "Are you required to file Form 1040?",
@@ -1080,6 +1139,7 @@
           "group_id": "required_to_file_form_1040",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "27",
             "Are you required to file Form 1040?",
@@ -1098,6 +1158,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Address (number and street) or P.O. box if mail isn’t delivered to street address"
           ],
@@ -1114,6 +1175,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Apt., room, or suite no."
           ],
@@ -1130,6 +1192,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City, town, or post office"
           ],
@@ -1146,6 +1209,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -1162,6 +1226,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "ZIP code"
           ],
@@ -1178,6 +1243,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Paid",
             "Preparer’s name"
@@ -1195,6 +1261,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if",
             "self-employed"
@@ -1212,6 +1279,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "PTIN"
           ],
@@ -1228,6 +1296,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Firm’s name"
           ],
@@ -1244,6 +1313,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Firm’s address"
           ],
@@ -1260,6 +1330,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Firm’s EIN"
           ],
@@ -1276,6 +1347,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Phone no."
           ],

@@ -1,0 +1,1300 @@
+{
+  "form_id": "ma.form1es",
+  "document_id": "ma.source_documents.2025_form_1_es",
+  "pages": [
+    {
+      "page": 4,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_1",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_2",
+          "line_id": null,
+          "label": "Due date",
+          "value_type": "date",
+          "mode": "calculated",
+          "semantic_id": "due_date.voucher_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Due date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_3",
+          "line_id": null,
+          "label": "Last name (print)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Last name (print)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_4",
+          "line_id": null,
+          "label": "First name and initial (and spouse’s, if joint return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "First name and initial (and spouse’s, if joint return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_5",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_6",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_7",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_8",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_9",
+          "line_id": null,
+          "label": "E-mail address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "E-mail address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_10",
+          "line_id": null,
+          "label": "Phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_11",
+          "line_id": "1",
+          "label": "Amount due with this installment (from line 12 of worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_amount_due_voucher_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "1. Amount due",
+            "with this installment (from line",
+            "12 of worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_12",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1, Full-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_1_form_planned_to_file",
+          "option": "form_1",
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Form you plan\tto ﬁ le:",
+            "Form 1, Full-Year\tResident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_4.field_13",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_1_form_planned_to_file",
+          "option": "form_1_nr_py",
+          "component": "voucher_1",
+          "format": "default",
+          "evidence": [
+            "Form you plan\tto ﬁ le:",
+            "Form\t1-NR/PY, Nonresident/Part-Year\tResident"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_1",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_2",
+          "line_id": null,
+          "label": "Due date",
+          "value_type": "date",
+          "mode": "calculated",
+          "semantic_id": "due_date.voucher_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Due date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_3",
+          "line_id": null,
+          "label": "Last name (print)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Last name (print)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_4",
+          "line_id": null,
+          "label": "First name and initial (and spouse’s, if joint return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "First name and initial (and spouse’s, if joint return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_5",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_6",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_7",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_8",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_9",
+          "line_id": null,
+          "label": "E-mail address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "E-mail address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_10",
+          "line_id": null,
+          "label": "Phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_11",
+          "line_id": "1",
+          "label": "Amount due with this installment (from line 12 of worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_amount_due_voucher_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "1. Amount due",
+            "with this installment (from line",
+            "12 of worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_12",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1, Full-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_2_form_planned_to_file",
+          "option": "form_1",
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Form you plan",
+            "to ﬁ le:",
+            "Form 1, Full-Year",
+            "Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_5.field_13",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_2_form_planned_to_file",
+          "option": "form_1_nr_py",
+          "component": "voucher_2",
+          "format": "default",
+          "evidence": [
+            "Form you plan",
+            "to ﬁ le:",
+            "Form",
+            "1-NR/PY, Nonresident/Part-Year",
+            "Resident"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_1",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_2",
+          "line_id": null,
+          "label": "Due date",
+          "value_type": "date",
+          "mode": "calculated",
+          "semantic_id": "due_date.voucher_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Due date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_3",
+          "line_id": null,
+          "label": "Last name (print)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Last name (print)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_4",
+          "line_id": null,
+          "label": "First name and initial (and spouse’s, if joint return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "First name and initial (and spouse’s, if joint return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_5",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_6",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_7",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_8",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_9",
+          "line_id": null,
+          "label": "E-mail address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "E-mail address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_10",
+          "line_id": null,
+          "label": "Phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_11",
+          "line_id": "1",
+          "label": "Amount due with this installment (from line 12 of worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_amount_due_voucher_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "1. Amount due\twith this installment (from line\t12 of worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_12",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1, Full-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_3_form_planned_to_file",
+          "option": "form_1",
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Form you plan\tto ﬁ le:",
+            "Form 1, Full-Year\tResident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_6.field_13",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_3_form_planned_to_file",
+          "option": "form_1_nr_py",
+          "component": "voucher_3",
+          "format": "default",
+          "evidence": [
+            "Form you plan\tto ﬁ le:",
+            "Form\t1-NR/PY, Nonresident/Part-Year\tResident"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_1",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_2",
+          "line_id": null,
+          "label": "Due date",
+          "value_type": "date",
+          "mode": "calculated",
+          "semantic_id": "due_date.voucher_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Due date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_3",
+          "line_id": null,
+          "label": "Last name (print)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Last name (print)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_4",
+          "line_id": null,
+          "label": "First name and initial (and spouse’s, if joint return)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "First name and initial (and spouse’s, if joint return)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_5",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_6",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_7",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_8",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_9",
+          "line_id": null,
+          "label": "E-mail address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "E-mail address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_10",
+          "line_id": null,
+          "label": "Phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_11",
+          "line_id": "1",
+          "label": "Amount due with this installment (from line 12 of worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "installment_amount_due_voucher_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "1. Amount due",
+            "with this installment (from line",
+            "12 of worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_12",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1, Full-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_4_form_planned_to_file",
+          "option": "form_1",
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Form you plan",
+            "to ﬁ le:",
+            "Form 1, Full-Year",
+            "Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_1_es.page_7.field_13",
+          "line_id": null,
+          "label": "Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "voucher_4_form_planned_to_file",
+          "option": "form_1_nr_py",
+          "component": "voucher_4",
+          "format": "default",
+          "evidence": [
+            "Form you plan",
+            "to ﬁ le:",
+            "Form",
+            "1-NR/PY, Nonresident/Part-Year",
+            "Resident"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_12",
+      "page": 4,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_12\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1, Full-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1\",\"component\":\"voucher_1\",\"evidence\":[\"Form you plan\\tto ﬁ le:\",\"Form 1, Full-Year\\tResident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_13",
+      "page": 4,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_13\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1_nr_py\",\"component\":\"voucher_1\",\"evidence\":[\"Form you plan\\tto ﬁ le:\",\"Form\\t1-NR/PY, Nonresident/Part-Year\\tResident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_12",
+      "page": 5,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_12\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1, Full-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1\",\"component\":\"voucher_2\",\"evidence\":[\"Form you plan\",\"to ﬁ le:\",\"Form 1, Full-Year\",\"Resident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_13",
+      "page": 5,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_13\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1_nr_py\",\"component\":\"voucher_2\",\"evidence\":[\"Form you plan\",\"to ﬁ le:\",\"Form\",\"1-NR/PY, Nonresident/Part-Year\",\"Resident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_12",
+      "page": 6,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_12\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1, Full-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1\",\"component\":\"voucher_3\",\"evidence\":[\"Form you plan\\tto ﬁ le:\",\"Form 1, Full-Year\\tResident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_13",
+      "page": 6,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_13\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1_nr_py\",\"component\":\"voucher_3\",\"evidence\":[\"Form you plan\\tto ﬁ le:\",\"Form\\t1-NR/PY, Nonresident/Part-Year\\tResident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_12",
+      "page": 7,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_12\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1, Full-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1\",\"component\":\"voucher_4\",\"evidence\":[\"Form you plan\",\"to ﬁ le:\",\"Form 1, Full-Year\",\"Resident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_13",
+      "page": 7,
+      "code": "choice_group_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_13\",\"line_id\":null,\"label\":\"Form you plan to file: Form 1-NR/PY, Nonresident/Part-Year Resident\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"form_planned_to_file\",\"binding\":\"choice_option\",\"group_id\":\"form_planned_to_file\",\"option\":\"form_1_nr_py\",\"component\":\"voucher_4\",\"evidence\":[\"Form you plan\",\"to ﬁ le:\",\"Form\",\"1-NR/PY, Nonresident/Part-Year\",\"Resident\"],\"reason\":null}",
+      "message": "Gemini corrected an invalid choice-group mapping"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_11",
+      "page": 4,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_11\",\"line_id\":\"1\",\"label\":\"Amount due with this installment (from line 12 of worksheet)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"installment_amount_due\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"1. Amount due\",\"with this installment (from line\",\"12 of worksheet)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'installment_amount_due'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_11",
+      "page": 5,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_11\",\"line_id\":\"1\",\"label\":\"Amount due with this installment (from line 12 of worksheet)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"installment_amount_due\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"1. Amount due\",\"with this installment (from line\",\"12 of worksheet)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'installment_amount_due'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_11",
+      "page": 6,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_11\",\"line_id\":\"1\",\"label\":\"Amount due with this installment (from line 12 of worksheet)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"installment_amount_due\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"1. Amount due\\twith this installment (from line\\t12 of worksheet)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'installment_amount_due'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_11",
+      "page": 7,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_11\",\"line_id\":\"1\",\"label\":\"Amount due with this installment (from line 12 of worksheet)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"installment_amount_due\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"1. Amount due\",\"with this installment (from line\",\"12 of worksheet)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'installment_amount_due'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_1",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_1\",\"line_id\":null,\"label\":\"Social Security number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Social Security number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_3",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_3\",\"line_id\":null,\"label\":\"Last name (print)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Last name (print)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_4",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_4\",\"line_id\":null,\"label\":\"First name and initial (and spouse’s, if joint return)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name_initial.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"First name and initial (and spouse’s, if joint return)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_5",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_5\",\"line_id\":null,\"label\":\"Street address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"street_address.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Street address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_6",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_6\",\"line_id\":null,\"label\":\"City/Town\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"city.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"City/Town\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_7",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_7\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"state.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_8",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_8\",\"line_id\":null,\"label\":\"Zip\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"zip_code.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Zip\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_9",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_9\",\"line_id\":null,\"label\":\"E-mail address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_email.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"E-mail address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_10",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_10\",\"line_id\":null,\"label\":\"Phone number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_phone_number.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Phone number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_1",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_1\",\"line_id\":null,\"label\":\"Social Security number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Social Security number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_3",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_3\",\"line_id\":null,\"label\":\"Last name (print)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Last name (print)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_4",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_4\",\"line_id\":null,\"label\":\"First name and initial (and spouse’s, if joint return)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name_initial.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"First name and initial (and spouse’s, if joint return)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_5",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_5\",\"line_id\":null,\"label\":\"Street address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"street_address.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Street address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_6",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_6\",\"line_id\":null,\"label\":\"City/Town\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"city.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"City/Town\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_7",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_7\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"state.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_8",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_8\",\"line_id\":null,\"label\":\"Zip\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"zip_code.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Zip\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_9",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_9\",\"line_id\":null,\"label\":\"E-mail address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_email.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"E-mail address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_10",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_10\",\"line_id\":null,\"label\":\"Phone number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_phone_number.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Phone number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_1",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_1\",\"line_id\":null,\"label\":\"Social Security number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Social Security number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_3",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_3\",\"line_id\":null,\"label\":\"Last name (print)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Last name (print)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_4",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_4\",\"line_id\":null,\"label\":\"First name and initial (and spouse’s, if joint return)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name_initial.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"First name and initial (and spouse’s, if joint return)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_5",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_5\",\"line_id\":null,\"label\":\"Street address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"street_address.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Street address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_6",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_6\",\"line_id\":null,\"label\":\"City/Town\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"city.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"City/Town\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_7",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_7\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"state.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_8",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_8\",\"line_id\":null,\"label\":\"Zip\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"zip_code.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Zip\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_9",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_9\",\"line_id\":null,\"label\":\"E-mail address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_email.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"E-mail address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_10",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_10\",\"line_id\":null,\"label\":\"Phone number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_phone_number.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Phone number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_1",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_1\",\"line_id\":null,\"label\":\"Social Security number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Social Security number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_3",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_3\",\"line_id\":null,\"label\":\"Last name (print)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Last name (print)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_4",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_4\",\"line_id\":null,\"label\":\"First name and initial (and spouse’s, if joint return)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name_initial.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"First name and initial (and spouse’s, if joint return)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_5",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_5\",\"line_id\":null,\"label\":\"Street address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"street_address.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Street address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_6",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_6\",\"line_id\":null,\"label\":\"City/Town\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"city.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"City/Town\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_7",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_7\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"state.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_8",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_8\",\"line_id\":null,\"label\":\"Zip\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"zip_code.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Zip\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_9",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_9\",\"line_id\":null,\"label\":\"E-mail address\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_email.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"E-mail address\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_10",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_10\",\"line_id\":null,\"label\":\"Phone number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_phone_number.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Phone number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Form 1-ES payment vouchers (pages 4 through 7) belong to the same taxpayer for the 2025 tax year, and the 'Form you plan to file' choice already shares one semantic_id ('form_planned_to_file') across all four vouchers. However, the nine taxpayer identifying and contact fields (Social Security number, last name, first name and initial, street address, city/town, state, zip, e-mail address, and phone number) are mapped to distinct per-voucher semantic IDs (.voucher_1 through .voucher_4), causing the software to ask the taxpayer for the same personal details 36 times instead of 9."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_4.field_2",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_4.field_2\",\"line_id\":null,\"label\":\"Due date\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"due_date.voucher_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_1\",\"evidence\":[\"Due date\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The voucher due-date fields on pages 4 through 7 (field_2) are mapped as separate user_entry inputs (due_date.voucher_1 through due_date.voucher_4) even though page_4.field_11 already asks the taxpayer to select estimated_tax.first_voucher_due_date (April 15, 2025; June 15, 2025; September 15, 2025; or January 15, 2026). As a result, a calendar-year taxpayer is asked five separate due-date questions, can enter dates that contradict the chosen installment schedule, and is still asked to enter due dates for unused vouchers (such as Vouchers 2–4 when only the January 15, 2026 installment applies) even though their line 1 amounts are blank. For calendar-year filers (matching the pre-printed 12/31/2025 filing period), active voucher due dates follow directly from estimated_tax.first_voucher_due_date and unused vouchers should remain blank; only fiscal-year filers need custom voucher due dates."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_5.field_2",
+      "page": 5,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_5.field_2\",\"line_id\":null,\"label\":\"Due date\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"due_date.voucher_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_2\",\"evidence\":[\"Due date\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The voucher due-date fields on pages 4 through 7 (field_2) are mapped as separate user_entry inputs (due_date.voucher_1 through due_date.voucher_4) even though page_4.field_11 already asks the taxpayer to select estimated_tax.first_voucher_due_date (April 15, 2025; June 15, 2025; September 15, 2025; or January 15, 2026). As a result, a calendar-year taxpayer is asked five separate due-date questions, can enter dates that contradict the chosen installment schedule, and is still asked to enter due dates for unused vouchers (such as Vouchers 2–4 when only the January 15, 2026 installment applies) even though their line 1 amounts are blank. For calendar-year filers (matching the pre-printed 12/31/2025 filing period), active voucher due dates follow directly from estimated_tax.first_voucher_due_date and unused vouchers should remain blank; only fiscal-year filers need custom voucher due dates."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_6.field_2",
+      "page": 6,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_6.field_2\",\"line_id\":null,\"label\":\"Due date\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"due_date.voucher_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_3\",\"evidence\":[\"Due date\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The voucher due-date fields on pages 4 through 7 (field_2) are mapped as separate user_entry inputs (due_date.voucher_1 through due_date.voucher_4) even though page_4.field_11 already asks the taxpayer to select estimated_tax.first_voucher_due_date (April 15, 2025; June 15, 2025; September 15, 2025; or January 15, 2026). As a result, a calendar-year taxpayer is asked five separate due-date questions, can enter dates that contradict the chosen installment schedule, and is still asked to enter due dates for unused vouchers (such as Vouchers 2–4 when only the January 15, 2026 installment applies) even though their line 1 amounts are blank. For calendar-year filers (matching the pre-printed 12/31/2025 filing period), active voucher due dates follow directly from estimated_tax.first_voucher_due_date and unused vouchers should remain blank; only fiscal-year filers need custom voucher due dates."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_1_es.page_7.field_2",
+      "page": 7,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_1_es.page_7.field_2\",\"line_id\":null,\"label\":\"Due date\",\"value_type\":\"date\",\"mode\":\"user_entry\",\"semantic_id\":\"due_date.voucher_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"voucher_4\",\"evidence\":[\"Due date\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The voucher due-date fields on pages 4 through 7 (field_2) are mapped as separate user_entry inputs (due_date.voucher_1 through due_date.voucher_4) even though page_4.field_11 already asks the taxpayer to select estimated_tax.first_voucher_due_date (April 15, 2025; June 15, 2025; September 15, 2025; or January 15, 2026). As a result, a calendar-year taxpayer is asked five separate due-date questions, can enter dates that contradict the chosen installment schedule, and is still asked to enter due dates for unused vouchers (such as Vouchers 2–4 when only the January 15, 2026 installment applies) even though their line 1 amounts are blank. For calendar-year filers (matching the pre-printed 12/31/2025 filing period), active voucher due dates follow directly from estimated_tax.first_voucher_due_date and unused vouchers should remain blank; only fiscal-year filers need custom voucher due dates."
+    }
+  ]
+}

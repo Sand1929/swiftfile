@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on return"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "SSN, ITIN, or FEIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": "ca.form5805.penalty_waiver_requested",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 Are you requesting a waiver of the penalty?",
             "Yes"
@@ -65,6 +68,7 @@
           "group_id": "ca.form5805.penalty_waiver_requested",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 Are you requesting a waiver of the penalty?",
             "No"
@@ -77,11 +81,12 @@
           "label": "Explanation of penalty waiver request (line 1)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form5805.penalty_waiver_explanation.line_1",
+          "semantic_id": "penalty_waiver_explanation.line_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "line_1",
+          "format": "default",
           "evidence": [
             "provide an explanation below"
           ],
@@ -93,11 +98,12 @@
           "label": "Explanation of penalty waiver request (line 2)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form5805.penalty_waiver_explanation.line_2",
+          "semantic_id": "penalty_waiver_explanation.line_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "line_2",
+          "format": "default",
           "evidence": [
             "provide an explanation below"
           ],
@@ -114,6 +120,7 @@
           "group_id": "ca.form5805.annualized_income_installment_method_used",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "2 Did you use the annualized income installment method?",
             "Yes"
@@ -131,6 +138,7 @@
           "group_id": "ca.form5805.annualized_income_installment_method_used",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "2 Did you use the annualized income installment method?",
             "No"
@@ -148,6 +156,7 @@
           "group_id": "ca.form5805.withholding_not_equal_installments",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Was your California withholding not withheld in equal installments and are you able to show the",
             "actual amounts withheld per period and the actual dates withheld? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3",
@@ -166,6 +175,7 @@
           "group_id": "ca.form5805.withholding_not_equal_installments",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Was your California withholding not withheld in equal installments and are you able to show the",
             "actual amounts withheld per period and the actual dates withheld? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3",
@@ -184,6 +194,7 @@
           "group_id": "ca.form5805.withholding_not_equal_installments",
           "option": "na",
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Was your California withholding not withheld in equal installments and are you able to show the",
             "N/A"
@@ -201,6 +212,7 @@
           "group_id": null,
           "option": null,
           "component": "installment_1",
+          "format": "default",
           "evidence": [
             "4/15/25",
             "$"
@@ -218,6 +230,7 @@
           "group_id": null,
           "option": null,
           "component": "installment_2",
+          "format": "default",
           "evidence": [
             "; 6/15/25",
             "$"
@@ -235,6 +248,7 @@
           "group_id": null,
           "option": null,
           "component": "installment_3",
+          "format": "default",
           "evidence": [
             "9/15/25",
             "$"
@@ -252,6 +266,7 @@
           "group_id": null,
           "option": null,
           "component": "installment_4",
+          "format": "default",
           "evidence": [
             "; 1/15/26",
             "$"
@@ -269,6 +284,7 @@
           "group_id": "ca.form5805.date_of_death_less_than_two_years",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "4 For estates and trusts: Was the date of death less than two years from the end of the taxable year?",
             "See General Information E . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4",
@@ -287,6 +303,7 @@
           "group_id": "ca.form5805.date_of_death_less_than_two_years",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "4 For estates and trusts: Was the date of death less than two years from the end of the taxable year?",
             "See General Information E . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4",
@@ -310,6 +327,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Current year tax. Enter your 2025 tax after credits. See instructions"
           ],
@@ -326,6 +344,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Multiply line 1 by 90% (.90) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2"
           ],
@@ -342,6 +361,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "3 Withholding taxes. Do not include any estimated tax payments on this line. See instructions"
           ],
@@ -358,6 +378,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Subtract line 3 from line 1. If less than $500 (or less than $250 if married/RDP filing a separate",
             "return), stop here. You do not owe the penalty. Do not file form FTB 5805 . . . . . . . . . . . . . . . . . . . . 4"
@@ -375,6 +396,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "5 Enter the tax shown on your 2024 tax return. See instructions. (110% (1.10) of that amount if the",
             "California AGI shown on that return is more than $150,000, or if married/RDP filing a",
@@ -393,6 +415,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Required annual payment. Enter the smaller of line 2 or line 5. (If your California AGI is equal to or",
             "greater than $1,000,000/$500,000 for married/RDP filing a separate return, use line 2) . . . . . . . . . . . . 6"
@@ -410,6 +433,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7 Enter the amount, if any, from Part II, line 3 above . . . . . . . . . . . . 7"
           ],
@@ -426,6 +450,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8 Enter the total amount, if any, of estimated tax",
             "payments you made"
@@ -443,6 +468,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9 Add line 7 and line 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9"
           ],
@@ -459,6 +485,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Total underpayment for the year. Subtract line 9 from line 6. If zero or less, stop here.",
             "You do not owe the penalty. Do not file form FTB 5805 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10"
@@ -476,6 +503,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "11 Multiply line 10 by .05028767 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11"
           ],
@@ -492,6 +520,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12 • If the amount on line 10 was paid on or after 4/15/26, enter -0-.",
             "• If the amount on line 10 was paid before 4/15/26, enter the result of the following computation:",
@@ -516,6 +545,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13 PENALTY. Subtract line 12 from line 11. Enter the result here and on Form 540, line 113;",
             "Form 540NR, line 123; or Form 541, line 45. Also, check the box for “FTB 5805.’’ ▶ . . . . . . . . . . . .",
@@ -539,6 +569,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "1 Enter your California AGI for each period.",
             "Form 540NR filers, see instructions.",
@@ -560,6 +591,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "1 Enter your California AGI for each period.",
             "Form 540NR filers, see instructions.",
@@ -581,6 +613,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "1 Enter your California AGI for each period.",
             "Form 540NR filers, see instructions.",
@@ -602,6 +635,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "1 Enter your California AGI for each period.",
             "Form 540NR filers, see instructions.",
@@ -623,6 +657,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "2 Annualization amounts. Estates or Trusts,",
             "see instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2",
@@ -641,6 +676,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "2 Annualization amounts. Estates or Trusts,",
             "see instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2",
@@ -659,6 +695,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "2 Annualization amounts. Estates or Trusts,",
             "see instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2",
@@ -677,6 +714,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "2 Annualization amounts. Estates or Trusts,",
             "see instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2",
@@ -695,6 +733,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "3 Annualized income. Multiply line 1 by line 2 . . . . . . . . . . 3",
             "(a)",
@@ -713,6 +752,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "3 Annualized income. Multiply line 1 by line 2 . . . . . . . . . . 3",
             "(b)",
@@ -731,6 +771,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "3 Annualized income. Multiply line 1 by line 2 . . . . . . . . . . 3",
             "(c)",
@@ -749,6 +790,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "3 Annualized income. Multiply line 1 by line 2 . . . . . . . . . . 3",
             "(d)",
@@ -767,6 +809,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "4 Enter your itemized deductions for the period shown in each",
             "1/1/25 to 3/31/25"
@@ -784,6 +827,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "4 Enter your itemized deductions for the period shown in each",
             "1/1/25 to 5/31/25"
@@ -801,6 +845,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "4 Enter your itemized deductions for the period shown in each",
             "1/1/25 to 8/31/25"
@@ -818,6 +863,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "4 Enter your itemized deductions for the period shown in each",
             "1/1/25 to 12/31/25"
@@ -835,6 +881,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "5 Annualization amounts. . . . . . . . . . . . . . . . . . . . . . . . . . . 5",
             "4"
@@ -852,6 +899,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "5 Annualization amounts. . . . . . . . . . . . . . . . . . . . . . . . . . . 5",
             "2.4"
@@ -869,6 +917,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "5 Annualization amounts. . . . . . . . . . . . . . . . . . . . . . . . . . . 5",
             "1.5"
@@ -886,6 +935,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "5 Annualization amounts. . . . . . . . . . . . . . . . . . . . . . . . . . . 5",
             "1"
@@ -903,6 +953,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "6 Annualized itemized deductions. Multiply line 4 by line 5.",
             "See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
@@ -920,6 +971,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "6 Annualized itemized deductions. Multiply line 4 by line 5.",
             "See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
@@ -937,6 +989,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "6 Annualized itemized deductions. Multiply line 4 by line 5.",
             "See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
@@ -954,6 +1007,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "6 Annualized itemized deductions. Multiply line 4 by line 5.",
             "See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
@@ -971,6 +1025,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "7 Enter your standard deduction from your 2025 Form 540",
             "or Form 540NR, line 18. Enter the total standard",
@@ -989,6 +1044,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "7 Enter your standard deduction from your 2025 Form 540",
             "or Form 540NR, line 18. Enter the total standard",
@@ -1007,6 +1063,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "7 Enter your standard deduction from your 2025 Form 540",
             "or Form 540NR, line 18. Enter the total standard",
@@ -1025,6 +1082,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "7 Enter your standard deduction from your 2025 Form 540",
             "or Form 540NR, line 18. Enter the total standard",
@@ -1043,6 +1101,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "8 Enter line 6 or line 7, whichever is larger . . . . . . . . . . . . 8"
           ],
@@ -1059,6 +1118,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "8 Enter line 6 or line 7, whichever is larger . . . . . . . . . . . . 8"
           ],
@@ -1075,6 +1135,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "8 Enter line 6 or line 7, whichever is larger . . . . . . . . . . . . 8"
           ],
@@ -1091,6 +1152,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "8 Enter line 6 or line 7, whichever is larger . . . . . . . . . . . . 8"
           ],
@@ -1107,6 +1169,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "9 Subtract line 8 from line 3 . . . . . . . . . . . . . . . . . . . . . . . . 9",
             "(a)",
@@ -1125,6 +1188,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "9 Subtract line 8 from line 3 . . . . . . . . . . . . . . . . . . . . . . . . 9",
             "(b)",
@@ -1143,6 +1207,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "9 Subtract line 8 from line 3 . . . . . . . . . . . . . . . . . . . . . . . . 9",
             "(c)",
@@ -1161,6 +1226,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "9 Subtract line 8 from line 3 . . . . . . . . . . . . . . . . . . . . . . . . 9",
             "(d)",
@@ -1179,6 +1245,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "10 Figure the tax on the amount in each column of line 9 using",
             "the tax table or the tax rate schedule in the instructions for",
@@ -1200,6 +1267,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "10 Figure the tax on the amount in each column of line 9 using",
             "the tax table or the tax rate schedule in the instructions for",
@@ -1221,6 +1289,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "10 Figure the tax on the amount in each column of line 9 using",
             "the tax table or the tax rate schedule in the instructions for",
@@ -1242,6 +1311,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "10 Figure the tax on the amount in each column of line 9 using",
             "the tax table or the tax rate schedule in the instructions for",
@@ -1263,6 +1333,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "11 Enter the total amount of exemption credits from your",
             "2025 Form 540, line 32 or Form 541, line 22. If you filed",
@@ -1281,6 +1352,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "11 Enter the total amount of exemption credits from your",
             "2025 Form 540, line 32 or Form 541, line 22. If you filed",
@@ -1299,6 +1371,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "11 Enter the total amount of exemption credits from your",
             "2025 Form 540, line 32 or Form 541, line 22. If you filed",
@@ -1317,6 +1390,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "11 Enter the total amount of exemption credits from your",
             "2025 Form 540, line 32 or Form 541, line 22. If you filed",
@@ -1335,6 +1409,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "12 Subtract line 11 from line 10. Form 540NR filers,",
             "complete Worksheet I on page 3 of the instructions . . . . 12",
@@ -1354,6 +1429,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "12 Subtract line 11 from line 10. Form 540NR filers,",
             "complete Worksheet I on page 3 of the instructions . . . . 12",
@@ -1373,6 +1449,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "12 Subtract line 11 from line 10. Form 540NR filers,",
             "complete Worksheet I on page 3 of the instructions . . . . 12",
@@ -1392,6 +1469,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "12 Subtract line 11 from line 10. Form 540NR filers,",
             "complete Worksheet I on page 3 of the instructions . . . . 12",
@@ -1411,6 +1489,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "13 Enter the total credit amount from your 2025 Form 540,",
             "line 47; or Form 541, line 23. Form 540NR filers,",
@@ -1431,6 +1510,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "13 Enter the total credit amount from your 2025 Form 540,",
             "line 47; or Form 541, line 23. Form 540NR filers,",
@@ -1451,6 +1531,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "13 Enter the total credit amount from your 2025 Form 540,",
             "see instructions",
@@ -1469,6 +1550,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "13 Enter the total credit amount from your 2025 Form 540,",
             "line 47; or Form 541, line 23. Form 540NR filers,",
@@ -1492,6 +1574,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "Subtract line 13 from line 12.",
             "If zero or less, enter -0- . . . . . . . . . . . . . . . . . . . . . . 14a"
@@ -1509,6 +1592,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "Subtract line 13 from line 12.",
             "If zero or less, enter -0- . . . . . . . . . . . . . . . . . . . . . . 14a"
@@ -1526,6 +1610,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "Subtract line 13 from line 12.",
             "If zero or less, enter -0- . . . . . . . . . . . . . . . . . . . . . . 14a"
@@ -1543,6 +1628,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "Subtract line 13 from line 12.",
             "If zero or less, enter -0- . . . . . . . . . . . . . . . . . . . . . . 14a"
@@ -1560,6 +1646,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "Enter the alternative minimum tax and",
             "behavioral health tax. See instructions . . . . . . . . . . . . 14b"
@@ -1577,6 +1664,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "Enter the alternative minimum tax and",
             "behavioral health tax. See instructions . . . . . . . . . . . . 14b"
@@ -1594,6 +1682,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "Enter the alternative minimum tax and",
             "behavioral health tax. See instructions . . . . . . . . . . . . 14b"
@@ -1611,6 +1700,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "behavioral health tax. See instructions"
           ],
@@ -1627,6 +1717,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "c",
             "Add line 14a and line 14b . . . . . . . . . . . . . . . . . . . . . 14c"
@@ -1644,6 +1735,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "c",
             "Add line 14a and line 14b . . . . . . . . . . . . . . . . . . . . . 14c"
@@ -1661,6 +1753,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "c",
             "Add line 14a and line 14b . . . . . . . . . . . . . . . . . . . . . 14c"
@@ -1678,6 +1771,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "c",
             "Add line 14a and line 14b . . . . . . . . . . . . . . . . . . . . . 14c"
@@ -1695,6 +1789,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "15 Applicable percentage . . . . . . . . . . . . . . . . . . . . . 15",
             "27%"
@@ -1712,6 +1807,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "15 Applicable percentage . . . . . . . . . . . . . . . . . . . . . 15",
             "63%"
@@ -1729,6 +1825,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "15 Applicable percentage . . . . . . . . . . . . . . . . . . . . . 15",
             "63%"
@@ -1746,6 +1843,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "15 Applicable percentage . . . . . . . . . . . . . . . . . . . . . 15",
             "90%"
@@ -1763,6 +1861,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "16 Multiply line 14c by line 15 . . . . . . . . . . . . . . . . . . . . . . . 16",
             "(a)",
@@ -1781,6 +1880,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "16 Multiply line 14c by line 15 . . . . . . . . . . . . . . . . . . . . . . . 16",
             "(b)",
@@ -1799,6 +1899,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "16 Multiply line 14c by line 15 . . . . . . . . . . . . . . . . . . . . . . . 16",
             "(c)",
@@ -1817,6 +1918,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "16 Multiply line 14c by line 15 . . . . . . . . . . . . . . . . . . . . . . . 16",
             "(d)",
@@ -1835,6 +1937,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "17 Enter the combined amounts shown on line 23",
             "from all preceding columns . . . . . . . . . . . . . . . . . . . . . . . 17",
@@ -1854,6 +1957,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "17 Enter the combined amounts shown on line 23",
             "from all preceding columns . . . . . . . . . . . . . . . . . . . . . . . 17",
@@ -1873,6 +1977,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "17 Enter the combined amounts shown on line 23",
             "from all preceding columns . . . . . . . . . . . . . . . . . . . . . . . 17",
@@ -1892,6 +1997,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "18 Subtract line 17 from line 16. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18"
@@ -1909,6 +2015,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "18 Subtract line 17 from line 16. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18"
@@ -1926,6 +2033,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "18 Subtract line 17 from line 16. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18"
@@ -1943,6 +2051,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "18 Subtract line 17 from line 16. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18"
@@ -1960,6 +2069,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "19 Enter 30% of the amount shown on form FTB 5805,",
             "Part ll, line 6 in columns (a & d), enter 40% of the",
@@ -1978,6 +2088,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "19 Enter 30% of the amount shown on form FTB 5805,",
             "Part ll, line 6 in columns (a & d), enter 40% of the",
@@ -1996,6 +2107,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "19 Enter 30% of the amount shown on form FTB 5805,",
             "Part ll, line 6 in columns (a & d), enter 40% of the",
@@ -2014,6 +2126,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "19 Enter 30% of the amount shown on form FTB 5805,",
             "Part ll, line 6 in columns (a & d), enter 40% of the",
@@ -2032,6 +2145,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "20 Enter the amount from line 22 from",
             "the preceding column . . . . . . . . . . . . . . . . . . . . . . . . . . . 20",
@@ -2051,6 +2165,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "20 Enter the amount from line 22 from",
             "the preceding column . . . . . . . . . . . . . . . . . . . . . . . . . . . 20",
@@ -2070,6 +2185,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "20 Enter the amount from line 22 from",
             "the preceding column . . . . . . . . . . . . . . . . . . . . . . . . . . . 20",
@@ -2089,6 +2205,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "21 Add line 19 and line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . 21",
             "(a)",
@@ -2107,6 +2224,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "21 Add line 19 and line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . 21",
             "(b)",
@@ -2125,6 +2243,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "21 Add line 19 and line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . 21",
             "(c)",
@@ -2143,6 +2262,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "21 Add line 19 and line 20 . . . . . . . . . . . . . . . . . . . . . . . . . . 21",
             "(d)",
@@ -2161,6 +2281,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "22 Subtract line 18 from line 21. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22"
@@ -2178,6 +2299,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "22 Subtract line 18 from line 21. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22"
@@ -2195,6 +2317,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "22 Subtract line 18 from line 21. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22"
@@ -2212,6 +2335,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "22 Subtract line 18 from line 21. If zero or less,",
             "enter -0-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22"
@@ -2229,6 +2353,7 @@
           "group_id": null,
           "option": null,
           "component": "col_a",
+          "format": "default",
           "evidence": [
             "23 Enter line 18 or line 21, whichever is less, for each column. Transfer these amounts to Worksheet II, line 1, on page 4 of the instructions."
           ],
@@ -2245,6 +2370,7 @@
           "group_id": null,
           "option": null,
           "component": "col_b",
+          "format": "default",
           "evidence": [
             "23 Enter line 18 or line 21, whichever is less, for each column. Transfer these amounts to Worksheet II, line 1, on page 4 of the instructions."
           ],
@@ -2261,6 +2387,7 @@
           "group_id": null,
           "option": null,
           "component": "col_c",
+          "format": "default",
           "evidence": [
             "23 Enter line 18 or line 21, whichever is less, for each column. Transfer these amounts to Worksheet II, line 1, on page 4 of the instructions."
           ],
@@ -2277,6 +2404,7 @@
           "group_id": null,
           "option": null,
           "component": "col_d",
+          "format": "default",
           "evidence": [
             "23 Enter line 18 or line 21, whichever is less, for each column. Transfer these amounts to Worksheet II, line 1, on page 4 of the instructions."
           ],

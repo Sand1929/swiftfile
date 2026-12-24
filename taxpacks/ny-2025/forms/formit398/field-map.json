@@ -1,0 +1,1134 @@
+{
+  "form_id": "ny.formit398",
+  "document_id": "ny.source_documents.it398_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "IT-201, Resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_type_filed",
+          "binding": "choice_option",
+          "group_id": "return_type_filed",
+          "option": "it_201",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in one box to show the income tax return you are filing and submit this form with that return.",
+            "IT-201, Resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "IT-203, Nonresident and part-year resident",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_type_filed",
+          "binding": "choice_option",
+          "group_id": "return_type_filed",
+          "option": "it_203",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in one box to show the income tax return you are filing and submit this form with that return.",
+            "IT-203, Nonresident and part-year resident"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "IT-204, Partnership",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_type_filed",
+          "binding": "choice_option",
+          "group_id": "return_type_filed",
+          "option": "it_204",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in one box to show the income tax return you are filing and submit this form with that return.",
+            "IT-204, Partnership"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "IT-205, Fiduciary",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "return_type_filed",
+          "binding": "choice_option",
+          "group_id": "return_type_filed",
+          "option": "it_205",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in one box to show the income tax return you are filing and submit this form with that return.",
+            "IT-205, Fiduciary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Date placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date placed",
+            "in service",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Depreciable basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciable_basis.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Depreciable",
+            "basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Conv.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_convention.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "default",
+          "evidence": [
+            "Conv."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_11",
+          "line_id": null,
+          "label": "Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "default",
+          "evidence": [
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ny_depreciation_deduction.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "Federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_depreciation_deduction.property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Federal depreciation",
+            "deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_14",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "Date placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date placed",
+            "in service",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Depreciable basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciable_basis.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Depreciable",
+            "basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_17",
+          "line_id": null,
+          "label": "Conv.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_convention.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "default",
+          "evidence": [
+            "Conv."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_18",
+          "line_id": null,
+          "label": "Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "default",
+          "evidence": [
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_19",
+          "line_id": null,
+          "label": "New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ny_depreciation_deduction.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "Federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_depreciation_deduction.property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Federal depreciation",
+            "deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_21",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_22",
+          "line_id": null,
+          "label": "Date placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date placed",
+            "in service",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "Depreciable basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciable_basis.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Depreciable",
+            "basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_24",
+          "line_id": null,
+          "label": "Conv.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_convention.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "default",
+          "evidence": [
+            "Conv."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_25",
+          "line_id": null,
+          "label": "Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "default",
+          "evidence": [
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_26",
+          "line_id": null,
+          "label": "New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ny_depreciation_deduction.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_27",
+          "line_id": null,
+          "label": "Federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_depreciation_deduction.property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Federal depreciation",
+            "deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_28",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_29",
+          "line_id": null,
+          "label": "Date placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "date_placed_in_service.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date placed",
+            "in service",
+            "(mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_30",
+          "line_id": null,
+          "label": "Depreciable basis",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "depreciable_basis.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Depreciable",
+            "basis"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_31",
+          "line_id": null,
+          "label": "Conv.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_convention.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "default",
+          "evidence": [
+            "Conv."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_32",
+          "line_id": null,
+          "label": "Method",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "depreciation_method.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "default",
+          "evidence": [
+            "Method"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_33",
+          "line_id": null,
+          "label": "New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "ny_depreciation_deduction.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_34",
+          "line_id": null,
+          "label": "Federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_depreciation_deduction.property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "property_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Federal depreciation",
+            "deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_35",
+          "line_id": "1",
+          "label": "Enter column F and column G totals (column F)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "ny_depreciation_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Enter column F and column G totals................................................................",
+            "1",
+            "F",
+            "New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_36",
+          "line_id": "1",
+          "label": "Enter column F and column G totals (column G)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal_depreciation_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Enter column F and column G totals................................................................",
+            "1",
+            "G",
+            "Federal depreciation",
+            "deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_37",
+          "line_id": null,
+          "label": "Mark an X in the box if you claimed an investment credit on Form IT-212, Investment Credit, for any property listed below (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "claimed_investment_credit_flag",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mark an X in the box if you claimed an investment credit on Form IT-212, Investment Credit, for any property listed",
+            "below (see instructions).........................................................................................................................................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_38",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_property_description.disposition_property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_1",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_39",
+          "line_id": null,
+          "label": "Date of disposition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "disposition_date.disposition_property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_40",
+          "line_id": null,
+          "label": "Method of disposition",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_method.disposition_property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_1",
+          "format": "default",
+          "evidence": [
+            "Method of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_41",
+          "line_id": null,
+          "label": "Total New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_ny_depreciation_deduction.disposition_property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_42",
+          "line_id": null,
+          "label": "Total federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_federal_depreciation_deduction.disposition_property_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total federal",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_43",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_property_description.disposition_property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_2",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_44",
+          "line_id": null,
+          "label": "Date of disposition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "disposition_date.disposition_property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_45",
+          "line_id": null,
+          "label": "Method of disposition",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_method.disposition_property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_2",
+          "format": "default",
+          "evidence": [
+            "Method of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_46",
+          "line_id": null,
+          "label": "Total New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_ny_depreciation_deduction.disposition_property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_47",
+          "line_id": null,
+          "label": "Total federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_federal_depreciation_deduction.disposition_property_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total federal",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_48",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_property_description.disposition_property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_3",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_49",
+          "line_id": null,
+          "label": "Date of disposition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "disposition_date.disposition_property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_50",
+          "line_id": null,
+          "label": "Method of disposition",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_method.disposition_property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_3",
+          "format": "default",
+          "evidence": [
+            "Method of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_51",
+          "line_id": null,
+          "label": "Total New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_ny_depreciation_deduction.disposition_property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_52",
+          "line_id": null,
+          "label": "Total federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_federal_depreciation_deduction.disposition_property_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total federal",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_53",
+          "line_id": null,
+          "label": "Description of property (use additional sheet if needed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_property_description.disposition_property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_4",
+          "format": "default",
+          "evidence": [
+            "Description of property",
+            "(use additional sheet if needed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_54",
+          "line_id": null,
+          "label": "Date of disposition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "disposition_date.disposition_property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_55",
+          "line_id": null,
+          "label": "Method of disposition",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "disposition_method.disposition_property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_4",
+          "format": "default",
+          "evidence": [
+            "Method of",
+            "disposition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_56",
+          "line_id": null,
+          "label": "Total New York depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_ny_depreciation_deduction.disposition_property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_57",
+          "line_id": null,
+          "label": "Total federal depreciation deduction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "disposition_total_federal_depreciation_deduction.disposition_property_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "disposition_property_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total federal",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_58",
+          "line_id": "2",
+          "label": "Enter column D and column E totals (column D)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disposition_ny_depreciation_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter column D and column E totals................................................................",
+            "2",
+            "D",
+            "Total New York",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_59",
+          "line_id": "2",
+          "label": "Enter column D and column E totals (column E)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disposition_federal_depreciation_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter column D and column E totals................................................................",
+            "2",
+            "E",
+            "Total federal",
+            "depreciation deduction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_60",
+          "line_id": "3",
+          "label": "Enter amount from line 2, column E",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "disposition_federal_depreciation_deduction_total",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Enter amount from line 2, column E........................................................................................................",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_61",
+          "line_id": "4",
+          "label": "Enter amount from line 2, column D",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "disposition_ny_depreciation_deduction_total",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Enter amount from line 2, column D........................................................................................................",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it398_2025_fill_in.page_1.field_62",
+          "line_id": "5",
+          "label": "Subtract line 4 from line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "disposition_adjustment_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Subtract line 4 from line 3........................................................................................................................",
+            "5"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

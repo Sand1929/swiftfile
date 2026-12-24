@@ -1,0 +1,675 @@
+{
+  "form_id": "ma.schedulefaf",
+  "document_id": "ma.source_documents.2025_schedule_faf",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_1",
+          "line_id": null,
+          "label": "Name as shown on Massachusetts tax return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name as shown on Massachusetts tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number(s)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_3",
+          "line_id": null,
+          "label": "Address (do not enter PO box)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_address_street",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address (do not enter PO box)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_4",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_address_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_5",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_address_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_6",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "business_address_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "zip_5",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_7",
+          "line_id": null,
+          "label": "Type of business. Agricultural/farming",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "type_of_business",
+          "binding": "choice_option",
+          "group_id": "type_of_business",
+          "option": "agricultural_farming",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of business. (Fill in one oval only. Complete a separate schedule for each type of business.)",
+            "●Agricultural/farming"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_8",
+          "line_id": null,
+          "label": "Type of business. Commercial fishing",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "type_of_business",
+          "binding": "choice_option",
+          "group_id": "type_of_business",
+          "option": "commercial_fishing",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of business. (Fill in one oval only. Complete a separate schedule for each type of business.)",
+            "●Commercial fishing"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_9",
+          "line_id": null,
+          "label": "If lessor or lessee, fill in applicable oval: Lessor",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "lessor_or_lessee",
+          "binding": "choice_option",
+          "group_id": "lessor_or_lessee",
+          "option": "lessor",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If lessor or lessee, fill in applicable oval, skip Part 1 and complete Part 2. (If lessor, see instructions.)",
+            "●Lessor"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_10",
+          "line_id": null,
+          "label": "If lessor or lessee, fill in applicable oval: Lessee",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "lessor_or_lessee",
+          "binding": "choice_option",
+          "group_id": "lessor_or_lessee",
+          "option": "lessee",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If lessor or lessee, fill in applicable oval, skip Part 1 and complete Part 2. (If lessor, see instructions.)",
+            "●Lessee"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_11",
+          "line_id": null,
+          "label": "Description of property, or address if real property",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_description_or_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Description of property, or address if real property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_12",
+          "line_id": "1",
+          "label": "1 Amount of qualifying property acquired, constructed or erected during 2025 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_1_qualifying_property_cost",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Amount of qualifying property acquired, constructed or erected during 2025 (see instructions). . . . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_13",
+          "line_id": "2",
+          "label": "2 Farming and fisheries credit available for 2025. Multiply line 1 by 0.03 (3%). Note: Be sure to complete Part 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_1_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Farming and fisheries credit available for 2025. Multiply line 1 by 0.03 (3%). Note: Be sure to complete Part 3. . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_14",
+          "line_id": "1",
+          "label": "1 Adjusted basis of qualifying property acquired, constructed or erected during 2025 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_2_adjusted_basis_qualifying_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Adjusted basis of qualifying property acquired, constructed or erected during 2025 (see instructions). . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_15",
+          "line_id": "2",
+          "label": "2 Multiply line 1 by 0.03 (3%)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_2_tentative_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Multiply line 1 by 0.03 (3%). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_16",
+          "line_id": "3",
+          "label": "3 Number of days in the tax year during which the lessee leases the qualifying property",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "part_2_days_leased_tax_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3 Number of days in the tax year during which the lessee leases the qualifying property. . . . . . . . . . . . . . . . . . . . . . . . . . . . 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_17",
+          "line_id": "4",
+          "label": "4 Number of days in the useful life of property",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "part_2_days_useful_life",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Number of days in the useful life of property . . . . . . . . . . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_18",
+          "line_id": "5",
+          "label": "5 Divide line 3 by line 4. Be sure to carry out division to six places",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "part_2_lease_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Divide line 3 by line 4. Be sure to carry out division to six places. . . . . . . . . . . . . . . . . 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_19",
+          "line_id": "6",
+          "label": "6 Farming and fisheries credit available for 2025. Multiply line 2 by line 5. Note: Be sure to complete Part 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_2_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Farming and fisheries credit available for 2025. Multiply line 2 by line 5. Note: Be sure to complete Part 3 . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_20",
+          "line_id": "1",
+          "label": "1 Total farming and fisheries credit available for this year. Add Part 1, line 2 and Part 2, line 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_3_total_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Total farming and fisheries credit available for this year. Add Part 1, line 2 and Part 2, line 6 . . . . . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_21",
+          "line_id": "2",
+          "label": "2 Unused credit from prior years (from 2024 Schedule FAF, line 7, col. c; see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "part_3_unused_credit_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Unused credit from prior years (from 2024 Schedule FAF, line 7, col. c; see instructions). . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_22",
+          "line_id": "3",
+          "label": "3 Massachusetts farming and fisheries credit available this year. Add lines 1 and 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_3_credit_available_this_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Massachusetts farming and fisheries credit available this year. Add lines 1 and 2. . . . . . . . . . . . . . . . . 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_23",
+          "line_id": "4",
+          "label": "4 Total tax from return (from Form 1, line 28; Form 1-NR/PY, line 32; or Form 2, line 41) less limited income credit, and/or credit for taxes due to other jurisdictions, and/or certain other credits, if any. Not less than 0 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_3_tax_less_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Total tax from return (from Form 1, line 28; Form 1-NR/PY, line 32; or Form 2, line 41) less limited income credit, and/or",
+            "credit for taxes due to other jurisdictions, and/or certain other credits, if any. Not less than 0 (see instructions) . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_24",
+          "line_id": "5",
+          "label": "5 Massachusetts farming and fisheries credit allowable this year (smaller of lines 3 or 4). Enter here and on Schedule CMS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "part_3_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Massachusetts farming and fisheries credit allowable this year (smaller of lines 3 or 4). Enter here and on Schedule CMS."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_25",
+          "line_id": "6",
+          "label": "2023 Unused credits from prior years and current year credit (2024 Sch. FAF, line 6, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "carryover_credit_available_prior_year_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2023\t(2024 Sch. FAF, line 6, col. c) _______________\t________________\t________________\t2026",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_26",
+          "line_id": "6",
+          "label": "2023 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_used_prior_year_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_27",
+          "line_id": "6",
+          "label": "2023 Unused credit available (Subtract col. b from col. a) Amount for 2026",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_remaining_prior_year_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Unused credit\tavailable",
+            "Subtract col.\tb from col. a",
+            "2023\t(2024 Sch. FAF, line 6, col. c) _______________\t________________\t________________\t2026"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_28",
+          "line_id": "6",
+          "label": "2024 Unused credits from prior years and current year credit (2024 Sch. FAF, line 6, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "carryover_credit_available_prior_year_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2024\t(2024 Sch. FAF, line 6, col. c) _______________\t________________\t________________\t2026-2027",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_29",
+          "line_id": "6",
+          "label": "2024 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_used_prior_year_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_30",
+          "line_id": "6",
+          "label": "2024 Unused credit available (Subtract col. b from col. a) Amount for 2026-2027",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_remaining_prior_year_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Unused credit\tavailable",
+            "Subtract col.\tb from col. a",
+            "2024\t(2024 Sch. FAF, line 6, col. c) _______________\t________________\t________________\t2026-2027"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_31",
+          "line_id": "6",
+          "label": "2025 Unused credits from prior years and current year credit (2025 Sch. FAF, Part 3, line 1)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "part_3_total_credit_available",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2025",
+            "(2025 Sch. FAF, Part 3, line 1)",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_32",
+          "line_id": "6",
+          "label": "2025 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_used_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_33",
+          "line_id": "6",
+          "label": "2025 Unused credit available (Subtract col. b from col. a) Amount for 2026-2028",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_remaining_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2025",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a",
+            "2026-2028"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_34",
+          "line_id": "7",
+          "label": "7 Totals a. Unused credits from prior years and current year credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_available_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Totals",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_35",
+          "line_id": "7",
+          "label": "7 Totals b. Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_used_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Totals",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_36",
+          "line_id": "7",
+          "label": "7 Totals c. Unused credit available Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "carryover_credit_remaining_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Totals",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_26",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_faf.page_1.field_26\",\"line_id\":\"6\",\"label\":\"2023 Portion used this year\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"carryover_credit_used_prior_year_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"b. Portion used\",\"this year\",\"2023\\t(2024 Sch. FAF, line 6, col. c) _______________\\t________________\\t________________\\t2026\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2023, 2024 and 2025 rows of line 6 col. b (field_26, field_29, field_32) are mapped as user entries. The portion of credit used this year is the allowable credit the schedule already computes on Part 3 line 5 (field_24). It must be applied across the vintages, oldest first, because older credits expire sooner. Asking for these amounts separately lets the taxpayer enter figures whose total (line 7 col. b) differs from line 5. That gives wrong col. c carryovers to 2026–2028."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_29",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_faf.page_1.field_29\",\"line_id\":\"6\",\"label\":\"2024 Portion used this year\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"carryover_credit_used_prior_year_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"b. Portion used\",\"this year\",\"2024\\t(2024 Sch. FAF, line 6, col. c) _______________\\t________________\\t________________\\t2026-2027\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2023, 2024 and 2025 rows of line 6 col. b (field_26, field_29, field_32) are mapped as user entries. The portion of credit used this year is the allowable credit the schedule already computes on Part 3 line 5 (field_24). It must be applied across the vintages, oldest first, because older credits expire sooner. Asking for these amounts separately lets the taxpayer enter figures whose total (line 7 col. b) differs from line 5. That gives wrong col. c carryovers to 2026–2028."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_faf.page_1.field_32",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_faf.page_1.field_32\",\"line_id\":\"6\",\"label\":\"2025 Portion used this year\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"carryover_credit_used_current_year\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"2025\",\"b. Portion used\",\"this year\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The 2023, 2024 and 2025 rows of line 6 col. b (field_26, field_29, field_32) are mapped as user entries. The portion of credit used this year is the allowable credit the schedule already computes on Part 3 line 5 (field_24). It must be applied across the vintages, oldest first, because older credits expire sooner. Asking for these amounts separately lets the taxpayer enter figures whose total (line 7 col. b) differs from line 5. That gives wrong col. c carryovers to 2026–2028."
+    }
+  ]
+}

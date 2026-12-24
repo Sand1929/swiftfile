@@ -422,6 +422,46 @@ class TaxPackEvaluator:
             "Decimal": Decimal,
         }
 
+    def _probe_return_decisions(
+        self,
+        candidates: Sequence[LoadedForm],
+        *,
+        norm_facts: Mapping[str, Any],
+        norm_choices: Mapping[str, Any],
+        norm_elections: Mapping[str, bool],
+    ) -> list[str]:
+        """Evaluate each candidate return form's `filing-requirements.py` and return active IDs."""
+        active_outcomes = frozenset(
+            {"must_file", "required", "should_file", "should_file_for_refund"}
+        )
+        aliases = self.taxpack.registry.aliases
+        matched: list[str] = []
+        for form in candidates:
+            dec = self.decisions_by_form.get(form.form_id)
+            if dec is None:
+                continue
+            compat_ids = frozenset(
+                fid
+                for fid, other in self.taxpack.forms.items()
+                if forms_compatible(other.manifest, form.manifest)
+            )
+            probe_ctx = _EvaluationContext(
+                evaluator=self,
+                compatible_form_ids=compat_ids,
+                aliases=aliases,
+                facts=norm_facts,
+                choices=norm_choices,
+                elections=norm_elections,
+                row_inputs={},
+                semantics_override={},
+                contributions={},
+                check_cycles=False,
+            )
+            res = probe_ctx.eval_decision(dec, record_prompts=False)
+            if res.outcome in active_outcomes:
+                matched.append(form.form_id)
+        return matched
+
     def select_return_form(
         self,
         *,
@@ -430,10 +470,10 @@ class TaxPackEvaluator:
         choices: Mapping[str, Any] | None = None,
         elections: Mapping[str, bool] | None = None,
     ) -> str:
-        """Select the primary return form ID for this jurisdiction."""
+        """Select the primary return form ID generically via each TaxPack's `filing-requirements.py`."""
         facts_map = facts or {}
         choices_map = choices or {}
-        _ = elections
+        elections_map = elections or {}
         if preferred_return_form_id is not None:
             if preferred_return_form_id not in self.taxpack.forms:
                 raise KeyError(
@@ -442,35 +482,71 @@ class TaxPackEvaluator:
                 )
             return preferred_return_form_id
 
-        return_forms = [
-            form for form in self.taxpack.forms.values() if form.manifest.kind == FormKind.RETURN
-        ]
-        alt_forms = [
-            form
-            for form in self.taxpack.forms.values()
-            if form.manifest.kind == FormKind.ALTERNATE_RETURN
-        ]
+        # Explicit user selection of California 540 2EZ
+        if (
+            choices_map.get("california_filing_form") == "form_540_2ez"
+            and "ca.form5402ez" in self.taxpack.forms
+        ):
+            return "ca.form5402ez"
 
-        # California residency routing: non-full-year residents use Form 540NR when available
-        if self.taxpack.jurisdiction == "ca":
-            full_yr = facts_map.get("state_full_year_resident", facts_map.get("full_year_resident"))
-            if full_yr is False and "ca.form540nr" in self.taxpack.forms:
-                return "ca.form540nr"
-            if (
-                choices_map.get("california_filing_form") == "form_540_2ez"
-                and "ca.form5402ez" in self.taxpack.forms
-            ):
-                return "ca.form5402ez"
-            if "ca.form540" in self.taxpack.forms:
-                return "ca.form540"
+        return_forms = sorted(
+            (
+                form
+                for form in self.taxpack.forms.values()
+                if form.manifest.kind == FormKind.RETURN
+            ),
+            key=lambda f: f.form_id,
+        )
+        alt_forms = sorted(
+            (
+                form
+                for form in self.taxpack.forms.values()
+                if form.manifest.kind == FormKind.ALTERNATE_RETURN
+            ),
+            key=lambda f: f.form_id,
+        )
 
-        if self.taxpack.jurisdiction == "federal" and "federal.form1040" in self.taxpack.forms:
-            return "federal.form1040"
+        # Exclude amended return forms unless explicitly requested via preferred_return_form_id
+        primary_candidates = [
+            f
+            for f in return_forms
+            if not f.manifest.amends and not f.form_id.lower().endswith("x")
+        ] or return_forms
 
-        if return_forms:
-            return min(f.form_id for f in return_forms)
+        if len(primary_candidates) > 1:
+            aliases = self.taxpack.registry.aliases
+            norm_facts = {aliases.get(k, k): v for k, v in facts_map.items()}
+            norm_choices = {aliases.get(k, k): v for k, v in choices_map.items()}
+            norm_elections = {aliases.get(k, k): bool(v) for k, v in elections_map.items()}
+
+            matched = self._probe_return_decisions(
+                primary_candidates,
+                norm_facts=norm_facts,
+                norm_choices=norm_choices,
+                norm_elections=norm_elections,
+            )
+            if matched:
+                return min(matched)
+
+            # Below filing threshold (e.g. low-income part-year/nonresident filing for refund):
+            # probe with high income so each form's residency/eligibility rules select the right form.
+            probe_money = Money(500_000_00)
+            boosted_facts = {
+                k: (probe_money if isinstance(v, Money) else v) for k, v in norm_facts.items()
+            }
+            matched_probe = self._probe_return_decisions(
+                primary_candidates,
+                norm_facts=boosted_facts,
+                norm_choices=norm_choices,
+                norm_elections=norm_elections,
+            )
+            if matched_probe:
+                return min(matched_probe)
+
+        if primary_candidates:
+            return primary_candidates[0].form_id
         if alt_forms:
-            return min(f.form_id for f in alt_forms)
+            return alt_forms[0].form_id
         return min(self.taxpack.forms)
 
     def evaluate(

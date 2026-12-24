@@ -1,0 +1,1073 @@
+{
+  "form_id": "ny.formit272",
+  "document_id": "ny.source_documents.it272_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Your name as shown on return (first name first)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your name as shown on return (first name first)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Spouse’s name (first name first)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "spouse_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse’s name (first name first)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Spouse’s Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "spouse_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse’s Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_5",
+          "line_id": "1",
+          "label": "Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_as_dependent_nys",
+          "binding": "choice_option",
+          "group_id": "claimed_as_dependent_nys",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year?............",
+            "1",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_6",
+          "line_id": "1",
+          "label": "Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "claimed_as_dependent_nys",
+          "binding": "choice_option",
+          "group_id": "claimed_as_dependent_nys",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Are you claimed as a dependent on another taxpayer’s New York State tax return for this tax year?............",
+            "1",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_7",
+          "line_id": "2",
+          "label": "Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "full_year_nys_resident",
+          "binding": "choice_option",
+          "group_id": "full_year_nys_resident",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year?........",
+            "2",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_8",
+          "line_id": "2",
+          "label": "Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "full_year_nys_resident",
+          "binding": "choice_option",
+          "group_id": "full_year_nys_resident",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year?........",
+            "2",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_9",
+          "line_id": "A",
+          "label": "Eligible student 1 - A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_first_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_10",
+          "line_id": "A",
+          "label": "Eligible student 1 - A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_middle_initial.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_11",
+          "line_id": "A",
+          "label": "Eligible student 1 - A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_last_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_12",
+          "line_id": "A",
+          "label": "Eligible student 1 - A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_suffix.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_13",
+          "line_id": "B",
+          "label": "Eligible student 1 - B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "B  Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_14",
+          "line_id": "C",
+          "label": "Eligible student 1 - C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "student_dob.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Eligible",
+            "student",
+            "1",
+            "C Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_15",
+          "line_id": "D",
+          "label": "Eligible student 1 - D Is the student claimed as a dependent on your NYS return? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_claimed_as_dependent",
+          "option": "yes",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_16",
+          "line_id": "D",
+          "label": "Eligible student 1 - D Is the student claimed as a dependent on your NYS return? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_claimed_as_dependent",
+          "option": "no",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_17",
+          "line_id": "E",
+          "label": "Eligible student 1 - E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_ein.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "digits_only",
+          "evidence": [
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_18",
+          "line_id": "F",
+          "label": "Eligible student 1 - F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_name.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_19",
+          "line_id": "G",
+          "label": "Eligible student 1 - G Were expenses for undergraduate tuition? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_expenses_undergraduate_tuition",
+          "option": "yes",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions)................................................. Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_20",
+          "line_id": "G",
+          "label": "Eligible student 1 - G Were expenses for undergraduate tuition? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_expenses_undergraduate_tuition",
+          "option": "no",
+          "component": "student_1",
+          "format": "default",
+          "evidence": [
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_21",
+          "line_id": "H",
+          "label": "Eligible student 1 - H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "student_qualified_tuition_expenses.student_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "H Amount of qualified college tuition",
+            "expenses (see instructions) ..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_22",
+          "line_id": "I",
+          "label": "Eligible student 1 - I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_1_limited_tuition_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "I Enter the lesser",
+            "of line H or 10,000 ....."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_23",
+          "line_id": "A",
+          "label": "Eligible student 2 - A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_first_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "2",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_24",
+          "line_id": "A",
+          "label": "Eligible student 2 - A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_middle_initial.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_25",
+          "line_id": "A",
+          "label": "Eligible student 2 - A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_last_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_26",
+          "line_id": "A",
+          "label": "Eligible student 2 - A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_suffix.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_27",
+          "line_id": "B",
+          "label": "Eligible student 2 - B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "digits_only",
+          "evidence": [
+            "B  Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_28",
+          "line_id": "C",
+          "label": "Eligible student 2 - C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "student_dob.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "C Date of birth mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_29",
+          "line_id": "D",
+          "label": "Eligible student 2 - D Is the student claimed as a dependent on your NYS return? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_2_claimed_as_dependent",
+          "option": "yes",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions) ......................",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_30",
+          "line_id": "D",
+          "label": "Eligible student 2 - D Is the student claimed as a dependent on your NYS return? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_2_claimed_as_dependent",
+          "option": "no",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "D Is the student claimed as a dependent on your NYS return? (see instructions) ......................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_31",
+          "line_id": "E",
+          "label": "Eligible student 2 - E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_ein.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "digits_only",
+          "evidence": [
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_32",
+          "line_id": "F",
+          "label": "Eligible student 2 - F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_name.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_33",
+          "line_id": "G",
+          "label": "Eligible student 2 - G Were expenses for undergraduate tuition? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_2_expenses_undergraduate_tuition",
+          "option": "yes",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions).................................................",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_34",
+          "line_id": "G",
+          "label": "Eligible student 2 - G Were expenses for undergraduate tuition? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_2_expenses_undergraduate_tuition",
+          "option": "no",
+          "component": "student_2",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions).................................................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_35",
+          "line_id": "H",
+          "label": "Eligible student 2 - H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "student_qualified_tuition_expenses.student_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "H Amount of qualified college tuition",
+            "expenses (see instructions) ..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_36",
+          "line_id": "I",
+          "label": "Eligible student 2 - I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_2_limited_tuition_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "I Enter the lesser",
+            "of line H or 10,000 ....."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_37",
+          "line_id": "A",
+          "label": "Eligible student 3 - A First name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_first_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "A",
+            "First name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_38",
+          "line_id": "A",
+          "label": "Eligible student 3 - A MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_middle_initial.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "A",
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_39",
+          "line_id": "A",
+          "label": "Eligible student 3 - A Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_last_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "A",
+            "Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_40",
+          "line_id": "A",
+          "label": "Eligible student 3 - A Suffix",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_suffix.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "A",
+            "Suffix"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_41",
+          "line_id": "B",
+          "label": "Eligible student 3 - B Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "student_ssn.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "B  Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_42",
+          "line_id": "C",
+          "label": "Eligible student 3 - C Date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "student_dob.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "C Date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_43",
+          "line_id": "D",
+          "label": "Eligible student 3 - D Is the student claimed as a dependent on your NYS return? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_claimed_as_dependent_student_3",
+          "option": "yes",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_44",
+          "line_id": "D",
+          "label": "Eligible student 3 - D Is the student claimed as a dependent on your NYS return? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "student_claimed_as_dependent_student_3",
+          "option": "no",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "D Is the student claimed as a dependent on your NYS return? (see instructions)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_45",
+          "line_id": "E",
+          "label": "Eligible student 3 - E EIN of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_ein.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "digits_only",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "E",
+            "EIN of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_46",
+          "line_id": "F",
+          "label": "Eligible student 3 - F Name of college or university (see instructions)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "college_name.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "Eligible",
+            "student",
+            "3",
+            "F",
+            "Name of college or university (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_47",
+          "line_id": "G",
+          "label": "Eligible student 3 - G Were expenses for undergraduate tuition? (see instructions) - Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_3_expenses_undergraduate_tuition",
+          "option": "yes",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions).................................................",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_48",
+          "line_id": "G",
+          "label": "Eligible student 3 - G Were expenses for undergraduate tuition? (see instructions) - No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "student_expenses_undergraduate_tuition",
+          "binding": "choice_option",
+          "group_id": "student_3_expenses_undergraduate_tuition",
+          "option": "no",
+          "component": "student_3",
+          "format": "default",
+          "evidence": [
+            "G Were expenses for undergraduate tuition? (see instructions).................................................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_49",
+          "line_id": "H",
+          "label": "Eligible student 3 - H Amount of qualified college tuition expenses (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "student_qualified_tuition_expenses.student_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "H Amount of qualified college tuition",
+            "expenses (see instructions) ..............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_50",
+          "line_id": "I",
+          "label": "Eligible student 3 - I Enter the lesser of line H or 10,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_3_limited_tuition_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "student_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "I Enter the lesser",
+            "of line H or 10,000 ....."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_51",
+          "line_id": "3",
+          "label": "Total qualified college tuition expenses (total the line I amounts for all eligible students, including amounts from additional forms, then complete Part 2 or Part 3)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualified_college_tuition_expenses",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Total qualified college tuition expenses (total the line I amounts for all eligible students, including amounts from",
+            "3"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_2.field_1",
+          "line_id": "5",
+          "label": "Enter the lesser of line 3 or line 4. This is your college tuition credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_credit_part_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Enter the lesser of line 3 or line 4. This is your college tuition credit",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_2.field_2",
+          "line_id": "6",
+          "label": "Enter the amount from line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_qualified_college_tuition_expenses",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Enter the amount from line 3",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_2.field_3",
+          "line_id": "7",
+          "label": "Multiply line 6 by 4% (0.04). This is your college tuition credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_credit_part_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Multiply line 6 by 4% (0.04). This is your college tuition credit",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it272_2025_fill_in.page_2.field_4",
+          "line_id": "8",
+          "label": "Mark an X in this box only if you elect to claim the college tuition itemized deduction",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "elect_college_tuition_itemized_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8 Mark an X in this box only if you elect to claim the college tuition itemized deduction",
+            "8"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_22",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it272_2025_fill_in.page_1.field_22\",\"line_id\":\"I\",\"label\":\"Eligible student 1 - I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"student_limited_tuition_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_1\",\"evidence\":[\"I Enter the lesser\",\"of line H or 10,000 .....\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'student_limited_tuition_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_36",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it272_2025_fill_in.page_1.field_36\",\"line_id\":\"I\",\"label\":\"Eligible student 2 - I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"student_limited_tuition_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_2\",\"evidence\":[\"I Enter the lesser\",\"of line H or 10,000 .....\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'student_limited_tuition_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it272_2025_fill_in.page_1.field_50",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it272_2025_fill_in.page_1.field_50\",\"line_id\":\"I\",\"label\":\"Eligible student 3 - I Enter the lesser of line H or 10,000\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"student_limited_tuition_expenses\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"student_3\",\"evidence\":[\"I Enter the lesser\",\"of line H or 10,000 .....\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'student_limited_tuition_expenses'"
+    },
+    {
+      "field_id": "ny.source_documents.it272_2025_fill_in.page_2.field_4",
+      "page": 2,
+      "code": "table_line_input",
+      "evidence": "line 8",
+      "message": "line 8 is mapped as a user-entered input, but lookup table ny.formit272.worksheet_1 (Worksheet 1) produces it; confirm it is not computed from the table"
+    }
+  ]
+}

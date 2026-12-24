@@ -1,0 +1,475 @@
+{
+  "form_id": "md.formpv",
+  "document_id": "md.source_documents.2025_form_pv",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_1",
+          "line_id": null,
+          "label": "Your Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_2",
+          "line_id": null,
+          "label": "If Joint Return, Spouse's Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "If Joint Return, Spouse's Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_3",
+          "line_id": null,
+          "label": "Your First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_4",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_5",
+          "line_id": null,
+          "label": "Your Last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your Last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_6",
+          "line_id": null,
+          "label": "If Joint Return, Spouse's First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If Joint Return, Spouse's First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_7",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse's Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse's Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_9",
+          "line_id": null,
+          "label": "Current Mailing Address - Line 1 (Street No. and Street Name or PO Box)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "mailing_address_line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Current Mailing Address - Line 1 (Street No. and Street Name or PO Box)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_10",
+          "line_id": null,
+          "label": "Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "pv_mailing_address_line_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_11",
+          "line_id": null,
+          "label": "City or Town",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "pv_mailing_address_city",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City or Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_12",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "pv_mailing_address_state",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_13",
+          "line_id": null,
+          "label": "ZIP Code +4",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "pv_mailing_address_zip",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "ZIP Code +4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_14",
+          "line_id": "1",
+          "label": "Estimated Payment/Quarterly (502D)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "payment_type",
+          "binding": "choice_option",
+          "group_id": "payment_type",
+          "option": "estimated_payment_502d",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Estimated Payment/Quarterly (502D)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_15",
+          "line_id": "1",
+          "label": "Estimated Payment/Quarterly (502D) Tax Year:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estimated_payment_tax_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_yyyy",
+          "evidence": [
+            "Estimated Payment/Quarterly (502D)",
+            "Tax Year:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_16",
+          "line_id": "1a",
+          "label": "First time filer or change in filing status",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "estimated_payment_first_time_filer_or_status_change",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1a.",
+            "First time filer or change in filing status"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_17",
+          "line_id": "2",
+          "label": "Extension Payment (502E)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "payment_type",
+          "binding": "choice_option",
+          "group_id": "payment_type",
+          "option": "extension_payment_502e",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Extension Payment (502E)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_18",
+          "line_id": "2",
+          "label": "Extension Payment (502E) Tax Year:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "extension_payment_tax_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_yyyy",
+          "evidence": [
+            "Extension Payment (502E)",
+            "Tax Year:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_19",
+          "line_id": "3",
+          "label": "Payment with resident return (502)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "payment_type",
+          "binding": "choice_option",
+          "group_id": "payment_type",
+          "option": "resident_return_502",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Payment with resident return (502)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_20",
+          "line_id": "3",
+          "label": "Payment with resident return (502) Tax Year:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "resident_return_payment_tax_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_yyyy",
+          "evidence": [
+            "Payment with resident return (502)",
+            "Tax Year:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_21",
+          "line_id": "4",
+          "label": "Payment with nonresident return (505)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "payment_type",
+          "binding": "choice_option",
+          "group_id": "payment_type",
+          "option": "nonresident_return_505",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Payment with nonresident return (505) Tax Year:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_22",
+          "line_id": "4",
+          "label": "Payment with nonresident return (505) Tax Year:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nonresident_return_payment_tax_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_yyyy",
+          "evidence": [
+            "Payment with nonresident return (505) Tax Year:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_23",
+          "line_id": null,
+          "label": "Amount you are paying by check or money order - Dollars",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "pv_payment_amount_dollars",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "PAYMENT AMOUNT",
+            "Amount you are paying by check or money order.",
+            "Dollars"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_pv.page_1.field_24",
+          "line_id": null,
+          "label": "Amount you are paying by check or money order - Cents",
+          "value_type": "whole_number",
+          "mode": "calculated",
+          "semantic_id": "pv_payment_amount_cents",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "PAYMENT AMOUNT",
+            "Amount you are paying by check or money order.",
+            "Cents"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_23\",\"line_id\":null,\"label\":\"Amount you are paying by check or money order - Dollars\",\"value_type\":\"whole_number\",\"mode\":\"user_entry\",\"semantic_id\":\"payment_amount.dollars\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dollars\",\"evidence\":[\"PAYMENT AMOUNT\",\"Amount you are paying by check or money order.\",\"Dollars\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 23 (Dollars) and 24 (Cents) are mapped as input/user_entry and unconditionally ask the taxpayer for `payment_amount.dollars` and `payment_amount.cents` via `fact(...)`. Form PV instructions state that the voucher accompanies a check or money order for the balance due in the 'Total Amount Due' line of Forms 502 and 505 (and Form 515 instructions require Form PV for Form 515 payments), which are already computed and published by `md.form502` (`total_amount_due`, Line 52), `md.form505` (`nonresident_total_amount_due` and `total_amount_due_cents`, Line 55), and `md.form515` (`form_515_total_amount_due`, Line 59). Re-asking the taxpayer for return payments forces manual re-entry of an already-calculated amount and allows the payment voucher to disagree with the return."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_24\",\"line_id\":null,\"label\":\"Amount you are paying by check or money order - Cents\",\"value_type\":\"whole_number\",\"mode\":\"user_entry\",\"semantic_id\":\"payment_amount.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"PAYMENT AMOUNT\",\"Amount you are paying by check or money order.\",\"Cents\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Fields 23 (Dollars) and 24 (Cents) are mapped as input/user_entry and unconditionally ask the taxpayer for `payment_amount.dollars` and `payment_amount.cents` via `fact(...)`. Form PV instructions state that the voucher accompanies a check or money order for the balance due in the 'Total Amount Due' line of Forms 502 and 505 (and Form 515 instructions require Form PV for Form 515 payments), which are already computed and published by `md.form502` (`total_amount_due`, Line 52), `md.form505` (`nonresident_total_amount_due` and `total_amount_due_cents`, Line 55), and `md.form515` (`form_515_total_amount_due`, Line 59). Re-asking the taxpayer for return payments forces manual re-entry of an already-calculated amount and allows the payment voucher to disagree with the return."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_10\",\"line_id\":null,\"label\":\"Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"mailing_address_line_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Because Form PV has no dedicated foreign address boxes, its Specific Instructions require taxpayers with a foreign address to enter city/town, state/province, and postal code on 'Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)' (field_10), enter the country name on 'City or Town' (field_11), and leave 'State' (field_12) and 'ZIP Code +4' (field_13) blank. Forms 502 and 505 collect foreign address components in `mailing_address_foreign_country`, `mailing_address_foreign_province`, and `mailing_address_foreign_postal_code`, but fields 10 through 13 on Form PV are plain pass-through inputs that ignore those facts, causing foreign addresses to print without country, province, or postal code and on the wrong lines."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_11\",\"line_id\":null,\"label\":\"City or Town\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"mailing_address_city\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"City or Town\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Because Form PV has no dedicated foreign address boxes, its Specific Instructions require taxpayers with a foreign address to enter city/town, state/province, and postal code on 'Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)' (field_10), enter the country name on 'City or Town' (field_11), and leave 'State' (field_12) and 'ZIP Code +4' (field_13) blank. Forms 502 and 505 collect foreign address components in `mailing_address_foreign_country`, `mailing_address_foreign_province`, and `mailing_address_foreign_postal_code`, but fields 10 through 13 on Form PV are plain pass-through inputs that ignore those facts, causing foreign addresses to print without country, province, or postal code and on the wrong lines."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_12\",\"line_id\":null,\"label\":\"State\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"mailing_address_state\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"State\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Because Form PV has no dedicated foreign address boxes, its Specific Instructions require taxpayers with a foreign address to enter city/town, state/province, and postal code on 'Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)' (field_10), enter the country name on 'City or Town' (field_11), and leave 'State' (field_12) and 'ZIP Code +4' (field_13) blank. Forms 502 and 505 collect foreign address components in `mailing_address_foreign_country`, `mailing_address_foreign_province`, and `mailing_address_foreign_postal_code`, but fields 10 through 13 on Form PV are plain pass-through inputs that ignore those facts, causing foreign addresses to print without country, province, or postal code and on the wrong lines."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_pv.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_pv.page_1.field_13\",\"line_id\":null,\"label\":\"ZIP Code +4\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"mailing_address_zip\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"ZIP Code +4\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Because Form PV has no dedicated foreign address boxes, its Specific Instructions require taxpayers with a foreign address to enter city/town, state/province, and postal code on 'Current Mailing Address - Line 2 (Apt. No., Suite No., Floor No.)' (field_10), enter the country name on 'City or Town' (field_11), and leave 'State' (field_12) and 'ZIP Code +4' (field_13) blank. Forms 502 and 505 collect foreign address components in `mailing_address_foreign_country`, `mailing_address_foreign_province`, and `mailing_address_foreign_postal_code`, but fields 10 through 13 on Form PV are plain pass-through inputs that ignore those facts, causing foreign addresses to print without country, province, or postal code and on the wrong lines."
+    }
+  ]
+}

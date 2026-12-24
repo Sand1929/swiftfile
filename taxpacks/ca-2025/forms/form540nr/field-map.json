@@ -11,11 +11,12 @@
           "label": "Check here if this is an AMENDED return.",
           "value_type": "boolean",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.is_amended_return",
+          "semantic_id": "is_amended_return",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check here if this is an AMENDED return."
           ],
@@ -27,11 +28,12 @@
           "label": "Fiscal year filers only: Enter month of year end: month",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.fiscal_year_end_month",
+          "semantic_id": "fiscal_year_end_month",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm",
           "evidence": [
             "Fiscal year filers only: Enter month of year end: month________ year 2026."
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your first name"
           ],
@@ -59,11 +62,12 @@
           "label": "Initial",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.middle_initial",
+          "semantic_id": "taxpayer.middle_initial",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Initial"
           ],
@@ -80,6 +84,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -91,11 +96,12 @@
           "label": "Suffix",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.suffix",
+          "semantic_id": "taxpayer.suffix",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Suffix"
           ],
@@ -112,6 +118,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN"
           ],
@@ -120,7 +127,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_1.field_8",
           "line_id": null,
-          "label": "If joint tax return, spouse\u2019s/RDP\u2019s first name",
+          "label": "If joint tax return, spouse’s/RDP’s first name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "spouse_first_name",
@@ -128,8 +135,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "If joint tax return, spouse\u2019s/RDP\u2019s first name"
+            "If joint tax return, spouse’s/RDP’s first name"
           ],
           "reason": null
         },
@@ -139,11 +147,12 @@
           "label": "Initial",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.spouse.middle_initial",
+          "semantic_id": "spouse.middle_initial",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Initial"
           ],
@@ -160,6 +169,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -171,11 +181,12 @@
           "label": "Suffix",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.spouse.suffix",
+          "semantic_id": "spouse.suffix",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Suffix"
           ],
@@ -184,7 +195,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_1.field_12",
           "line_id": null,
-          "label": "Spouse\u2019s/RDP\u2019s SSN or ITIN",
+          "label": "Spouse’s/RDP’s SSN or ITIN",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "spouse_ssn",
@@ -192,8 +203,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Spouse\u2019s/RDP\u2019s SSN or ITIN"
+            "Spouse’s/RDP’s SSN or ITIN"
           ],
           "reason": null
         },
@@ -203,11 +215,12 @@
           "label": "Additional information (see instructions)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.additional_information",
+          "semantic_id": "additional_information",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Additional information (see instructions)"
           ],
@@ -219,11 +232,12 @@
           "label": "PBA code",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.pba_code",
+          "semantic_id": "pba_code",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "PBA code"
           ],
@@ -240,6 +254,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Street address (number and street) or PO box"
           ],
@@ -256,6 +271,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Apt. no/ste. no."
           ],
@@ -272,6 +288,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "PMB/private mailbox"
           ],
@@ -288,6 +305,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City (If you have a foreign address, see instructions)"
           ],
@@ -304,6 +322,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -320,6 +339,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "ZIP code"
           ],
@@ -336,6 +356,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign country name"
           ],
@@ -352,6 +373,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign province/state/county"
           ],
@@ -368,6 +390,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign postal code"
           ],
@@ -384,6 +407,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Date of",
             "Birth",
@@ -402,6 +426,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Date of",
             "Birth",
@@ -415,11 +440,12 @@
           "label": "Your prior name (see instructions)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.prior_name",
+          "semantic_id": "taxpayer.prior_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Prior",
             "Name",
@@ -430,18 +456,19 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_1.field_27",
           "line_id": null,
-          "label": "Spouse\u2019s/RDP\u2019s prior name (see instructions)",
+          "label": "Spouse’s/RDP’s prior name (see instructions)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.spouse.prior_name",
+          "semantic_id": "spouse.prior_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Prior",
             "Name",
-            "Spouse\u2019s/RDP\u2019s prior name (see instructions)"
+            "Spouse’s/RDP’s prior name (see instructions)"
           ],
           "reason": null
         },
@@ -451,11 +478,12 @@
           "label": "If your California filing status is different from your federal filing status, check the box here",
           "value_type": "boolean",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.ca_filing_status_different_from_federal",
+          "semantic_id": "is_ca_filing_status_different_from_federal",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If your California filing status is different from your federal filing status, check the box here"
           ],
@@ -472,6 +500,7 @@
           "group_id": "filing_status",
           "option": "single",
           "component": null,
+          "format": "default",
           "evidence": [
             "1",
             "Single"
@@ -489,6 +518,7 @@
           "group_id": "filing_status",
           "option": "married_filing_jointly",
           "component": null,
+          "format": "default",
           "evidence": [
             "2",
             "Married/RDP filing jointly (even if",
@@ -508,6 +538,7 @@
           "group_id": "filing_status",
           "option": "married_filing_separately",
           "component": null,
+          "format": "default",
           "evidence": [
             "3",
             "Married/RDP filing separately."
@@ -517,16 +548,17 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_1.field_32",
           "line_id": "3",
-          "label": "Enter spouse\u2019s/RDP\u2019s SSN or ITIN above and full name here.",
+          "label": "Enter spouse’s/RDP’s SSN or ITIN above and full name here.",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.spouse.full_name",
+          "semantic_id": "spouse.full_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Enter spouse\u2019s/RDP\u2019s SSN or ITIN above and full name here."
+            "Enter spouse’s/RDP’s SSN or ITIN above and full name here."
           ],
           "reason": null
         },
@@ -541,6 +573,7 @@
           "group_id": "filing_status",
           "option": "head_of_household",
           "component": null,
+          "format": "default",
           "evidence": [
             "4",
             "Head of household (with qualifying person). See instructions."
@@ -558,6 +591,7 @@
           "group_id": "filing_status",
           "option": "qualifying_surviving_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "5",
             "Qualifying surviving spouse/RDP. Enter year spouse/RDP died."
@@ -575,6 +609,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_yyyy",
           "evidence": [
             "Qualifying surviving spouse/RDP. Enter year spouse/RDP died."
           ],
@@ -586,11 +621,12 @@
           "label": "See instructions.",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.qualifying_person_name",
+          "semantic_id": "qualifying_person_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "See instructions."
           ],
@@ -607,6 +643,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "6",
             "If someone can claim you (or your spouse/RDP) as a dependent, check the box here. See instr."
@@ -624,6 +661,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "7",
             "Personal: If you checked box 1, 3, or 4 above, enter 1 in the box. If you checked",
@@ -642,6 +680,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7",
             "X $153 =",
@@ -660,6 +699,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Blind: If you (or your spouse/RDP) are visually impaired, enter 1;"
           ],
@@ -676,6 +716,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8",
             "X $153 =",
@@ -694,6 +735,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Senior: If you (or your spouse/RDP) are 65 or older, enter 1;"
           ],
@@ -710,6 +752,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9",
             "X $153 =",
@@ -723,11 +766,12 @@
           "label": "Dependent 1 First Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.first_name.dependent_1",
+          "semantic_id": "dependent.first_name.dependent_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "10",
             "Dependents: Do not include yourself or your spouse/RDP.",
@@ -742,11 +786,12 @@
           "label": "Dependent 1 Last Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.last_name.dependent_1",
+          "semantic_id": "dependent.last_name.dependent_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "10",
             "Dependent 1",
@@ -760,11 +805,12 @@
           "label": "Dependent 1 SSN",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.ssn.dependent_1",
+          "semantic_id": "dependent.ssn.dependent_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "10",
             "Dependent 1",
@@ -779,11 +825,12 @@
           "label": "Dependent 1 Dependent's relationship to you",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.relationship.dependent_1",
+          "semantic_id": "dependent.relationship.dependent_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "10",
             "Dependent 1",
@@ -799,11 +846,12 @@
           "label": "Dependent 2 First Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.first_name.dependent_2",
+          "semantic_id": "dependent.first_name.dependent_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "10",
             "Dependents: Do not include yourself or your spouse/RDP.",
@@ -818,11 +866,12 @@
           "label": "Dependent 2 Last Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.last_name.dependent_2",
+          "semantic_id": "dependent.last_name.dependent_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "Last Name"
@@ -835,11 +884,12 @@
           "label": "Dependent 2 SSN",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.ssn.dependent_2",
+          "semantic_id": "dependent.ssn.dependent_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "SSN. See",
@@ -853,11 +903,12 @@
           "label": "Dependent 2 Dependent's relationship to you",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.relationship.dependent_2",
+          "semantic_id": "dependent.relationship.dependent_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "Dependent's",
@@ -872,11 +923,12 @@
           "label": "Dependent 3 First Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.first_name.dependent_3",
+          "semantic_id": "dependent.first_name.dependent_3",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "10",
             "Dependents: Do not include yourself or your spouse/RDP.",
@@ -891,11 +943,12 @@
           "label": "Dependent 3 Last Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.last_name.dependent_3",
+          "semantic_id": "dependent.last_name.dependent_3",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "Last Name"
@@ -908,11 +961,12 @@
           "label": "Dependent 3 SSN",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.ssn.dependent_3",
+          "semantic_id": "dependent.ssn.dependent_3",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "SSN. See",
@@ -926,11 +980,12 @@
           "label": "Dependent 3 Dependent's relationship to you",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.dependent.relationship.dependent_3",
+          "semantic_id": "dependent.relationship.dependent_3",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "Dependent's",
@@ -950,6 +1005,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Total dependent exemptions",
             "10"
@@ -967,6 +1023,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Total dependent exemptions",
             "10",
@@ -991,6 +1048,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -1007,6 +1065,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -1023,6 +1082,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "11",
             "Exemption amount: Add line 7 through line 10",
@@ -1041,6 +1101,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12",
             "Total California wages from your federal",
@@ -1060,6 +1121,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13",
             "Enter federal adjusted gross income (AGI) from federal Form 1040, 1040-SR,",
@@ -1071,7 +1133,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_2.field_6",
           "line_id": "14",
-          "label": "California adjustments \u2013 subtractions. Enter the amount from Schedule CA (540NR), Part II, line 27, column B",
+          "label": "California adjustments – subtractions. Enter the amount from Schedule CA (540NR), Part II, line 27, column B",
           "value_type": "money",
           "mode": "calculated",
           "semantic_id": "ca.form540nr.ca_adjustments_subtractions",
@@ -1079,8 +1141,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "California adjustments \u2013 subtractions. Enter the amount from Schedule CA (540NR),"
+            "California adjustments – subtractions. Enter the amount from Schedule CA (540NR),"
           ],
           "reason": null
         },
@@ -1095,6 +1158,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "15",
             "Subtract line 14 from line 13. If less than zero, enter the result in parentheses.",
@@ -1106,7 +1170,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_2.field_8",
           "line_id": "16",
-          "label": "California adjustments \u2013 additions. Enter the amount from Schedule CA (540NR), Part II, line 27, column C",
+          "label": "California adjustments – additions. Enter the amount from Schedule CA (540NR), Part II, line 27, column C",
           "value_type": "money",
           "mode": "calculated",
           "semantic_id": "ca.form540nr.ca_adjustments_additions",
@@ -1114,8 +1178,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "California adjustments \u2013 additions. Enter the amount from Schedule CA (540NR), Part II,"
+            "California adjustments – additions. Enter the amount from Schedule CA (540NR), Part II,"
           ],
           "reason": null
         },
@@ -1130,6 +1195,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "17",
             "Adjusted gross income from all sources. Combine line 15 and line 16.",
@@ -1148,6 +1214,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "18",
             "Enter the larger of: Your California itemized deductions from Schedule CA (540NR),",
@@ -1167,6 +1234,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Subtract line 18 from line 17. This is your total taxable income. If less than zero,",
             "enter -0-",
@@ -1185,6 +1253,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Tax Table"
           ],
@@ -1201,6 +1270,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Tax Rate Schedule"
           ],
@@ -1217,6 +1287,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "FTB 3800"
           ],
@@ -1233,6 +1304,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "FTB 3803"
           ],
@@ -1249,6 +1321,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "31",
             "Tax. Check the box if from:"
@@ -1266,6 +1339,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "32",
             "CA adjusted gross income from",
@@ -1284,6 +1358,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "35",
             "CA Taxable Income from Schedule CA (540NR), Part IV, line 5. . . . . . . . . . . . . . . . . ."
@@ -1301,6 +1376,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "percent_int",
           "evidence": [
             "36",
             "CA Tax Rate. Divide line 31 by line 19. . . . . . . . . . . . . . . . . . . . . . ."
@@ -1318,6 +1394,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "percent_dec",
           "evidence": [
             "36",
             "CA Tax Rate. Divide line 31 by line 19. . . . . . . . . . . . . . . . . . . . . . ."
@@ -1335,6 +1412,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "CA Tax Before Exemption Credits. Multiply line 35 by line 36",
             "37"
@@ -1352,6 +1430,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "percent_int",
           "evidence": [
             "CA Exemption Credit Percentage. Divide line 35 by line 19.",
             "If more than 1, enter 1.0000.",
@@ -1370,6 +1449,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "percent_dec",
           "evidence": [
             "CA Exemption Credit Percentage. Divide line 35 by line 19.",
             "If more than 1, enter 1.0000.",
@@ -1388,6 +1468,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "CA Prorated Exemption Credits. Multiply line 11 by line 38.",
             "If the amount on line 13 is more than $252,203, see instructions",
@@ -1406,6 +1487,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "CA Regular Tax Before Credits. Subtract line 39 from line 37. If less than zero, enter -0-.",
             "40"
@@ -1423,6 +1505,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Schedule G-1"
           ],
@@ -1439,6 +1522,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "FTB 5870A"
           ],
@@ -1455,6 +1539,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Tax. See instructions.",
             "41"
@@ -1472,6 +1557,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Add line 40 and line 41",
             "42"
@@ -1489,6 +1575,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Nonrefundable Child and Dependent Care Expenses Credit. See instructions."
           ],
@@ -1505,6 +1592,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "51",
             "Credit for joint custody head of household.",
@@ -1523,6 +1611,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Credit for dependent parent. See instructions.",
             "52"
@@ -1540,6 +1629,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Credit for senior head of household.",
             "See instructions..",
@@ -1558,6 +1648,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "percent_int",
           "evidence": [
             "Credit percentage. Enter the amount from line 38 here.",
             "If more than 1, enter 1.0000. See instructions",
@@ -1576,6 +1667,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "percent_dec",
           "evidence": [
             "Credit percentage. Enter the amount from line 38 here.",
             "If more than 1, enter 1.0000. See instructions",
@@ -1594,6 +1686,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Credit amount. See instructions",
             "55"
@@ -1616,6 +1709,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -1632,6 +1726,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -1648,6 +1743,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_1",
+          "format": "default",
           "evidence": [
             "58 Enter credit name"
           ],
@@ -1664,6 +1760,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_1",
+          "format": "default",
           "evidence": [
             "code"
           ],
@@ -1680,6 +1777,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_1",
+          "format": "rounded_dollars",
           "evidence": [
             "and amount."
           ],
@@ -1696,6 +1794,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_2",
+          "format": "default",
           "evidence": [
             "59 Enter credit name"
           ],
@@ -1712,6 +1811,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_2",
+          "format": "default",
           "evidence": [
             "code"
           ],
@@ -1728,6 +1828,7 @@
           "group_id": null,
           "option": null,
           "component": "credit_2",
+          "format": "rounded_dollars",
           "evidence": [
             "and amount."
           ],
@@ -1744,6 +1845,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "60",
             "To claim more than two credits, see instructions. Attach Schedule P (540NR) . . . . . . . . . ."
@@ -1753,7 +1855,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_3.field_10",
           "line_id": "61",
-          "label": "61 Nonrefundable Renter\u2019s Credit. See instructions",
+          "label": "61 Nonrefundable Renter’s Credit. See instructions",
           "value_type": "money",
           "mode": "calculated",
           "semantic_id": "ca.form540nr.nonrefundable_renters_credit",
@@ -1761,9 +1863,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "61",
-            "Nonrefundable Renter\u2019s Credit. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+            "Nonrefundable Renter’s Credit. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . ."
           ],
           "reason": null
         },
@@ -1778,6 +1881,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "62",
             "Add line 50 and line 55 through line 61. These are your total credits."
@@ -1795,6 +1899,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "63",
             "Subtract line 62 from line 42. If less than zero, enter -0-"
@@ -1812,6 +1917,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Alternative Minimum Tax. Attach Schedule P (540NR)."
           ],
@@ -1828,6 +1934,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "72",
             "Behavioral Health Services Tax. See instructions"
@@ -1845,6 +1952,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Other taxes and credit recapture. See instructions"
           ],
@@ -1861,6 +1969,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "74",
             "Add line 63, line 71, line 72, and line 73. This is your total tax."
@@ -1873,11 +1982,12 @@
           "label": "California income tax withheld. See instructions",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.ca_income_tax_withheld",
+          "semantic_id": "ca_income_tax_withheld",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "81",
             "California income tax withheld. See instructions"
@@ -1895,6 +2005,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2025 California estimated tax and other payments. See instructions"
           ],
@@ -1911,6 +2022,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "83",
             "Withholding (Form 592-B and/or Form 593). See instructions."
@@ -1923,11 +2035,12 @@
           "label": "Refundable Program 4.0 California Motion Picture and Television Production Credit. See instructions",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.refundable_motion_picture_credit",
+          "semantic_id": "refundable_motion_picture_credit",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "84",
             "Refundable Program 4.0 California Motion Picture and Television Production Credit.",
@@ -1946,6 +2059,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Earned Income Tax Credit (EITC). See instructions"
           ],
@@ -1962,6 +2076,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Young Child Tax Credit (YCTC). See instructions"
           ],
@@ -1978,6 +2093,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Foster Youth Tax Credit (FYTC). See instructions"
           ],
@@ -1994,6 +2110,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "88",
             "Add line 81 through line 87. These are your total payments. See instructions"
@@ -2011,6 +2128,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "91",
             "If you and your household had full-year health care coverage, check the box.",
@@ -2030,6 +2148,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Individual Shared Responsibility (ISR) Penalty. See instructions"
           ],
@@ -2046,6 +2165,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "92",
             "Payments after Individual Shared Responsibility Penalty. If line 88 is more than line 91,",
@@ -2064,6 +2184,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "93",
             "Individual Shared Responsibility Penalty Balance. If line 91 is more than line 88,",
@@ -2082,6 +2203,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "101",
             "Overpaid tax. If line 92 is more than line 74, subtract line 74 from line 92."
@@ -2099,6 +2221,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "102 Amount of line 101 you want applied to your 2026 estimated tax"
           ],
@@ -2115,6 +2238,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "103 Overpaid tax available this year. Subtract line 102 from line 101"
           ],
@@ -2136,6 +2260,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -2152,6 +2277,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -2168,6 +2294,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "104 Tax due. If line 92 is less than line 74, subtract line 92 from line 74",
             "104"
@@ -2185,6 +2312,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Seniors Special Fund. See instructions."
           ],
@@ -2193,7 +2321,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_4.field_5",
           "line_id": "401",
-          "label": "Alzheimer\u2019s Disease and Related Dementia Voluntary Tax Contribution Fund",
+          "label": "Alzheimer’s Disease and Related Dementia Voluntary Tax Contribution Fund",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.contribution_alzheimers_disease_fund",
@@ -2201,8 +2329,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "Alzheimer\u2019s Disease and Related Dementia Voluntary Tax Contribution Fund",
+            "Alzheimer’s Disease and Related Dementia Voluntary Tax Contribution Fund",
             "401"
           ],
           "reason": null
@@ -2218,6 +2347,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Rare and Endangered Species Preservation Voluntary Tax Contribution Program",
             "403"
@@ -2235,6 +2365,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Breast Cancer Research Voluntary Tax Contribution Fund.",
             "405"
@@ -2244,7 +2375,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_4.field_8",
           "line_id": "406",
-          "label": "California Firefighters\u2019 Memorial Voluntary Tax Contribution Fund",
+          "label": "California Firefighters’ Memorial Voluntary Tax Contribution Fund",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.contribution_california_firefighters_memorial_fund",
@@ -2252,8 +2383,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "California Firefighters\u2019 Memorial Voluntary Tax Contribution Fund",
+            "California Firefighters’ Memorial Voluntary Tax Contribution Fund",
             "406"
           ],
           "reason": null
@@ -2269,6 +2401,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Emergency Food for Families Voluntary Tax Contribution Fund",
             "407"
@@ -2286,6 +2419,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Peace Officer Memorial Foundation Voluntary Tax Contribution Fund.",
             "408"
@@ -2303,6 +2437,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Cancer Research Voluntary Tax Contribution Fund",
             "413"
@@ -2320,6 +2455,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "School Supplies for Homeless Children Voluntary Tax Contribution Fund",
             "422"
@@ -2337,6 +2473,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "State Parks Protection Fund/Parks Pass Purchase",
             "423"
@@ -2354,6 +2491,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Protect Our Coast and Oceans Voluntary Tax Contribution Fund.",
             "424"
@@ -2371,6 +2509,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Prevention of Animal Homelessness and Cruelty Voluntary Tax Contribution Fund",
             "431"
@@ -2388,6 +2527,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Senior Citizen Advocacy Voluntary Tax Contribution Fund",
             "438"
@@ -2405,6 +2545,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Native California Wildlife Rehabilitation Voluntary Tax Contribution Fund.",
             "439"
@@ -2422,6 +2563,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Mental Health Crisis Prevention Voluntary Tax Contribution Fund.",
             "445"
@@ -2439,6 +2581,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California ALS Research Network Voluntary Tax Contribution Fund..",
             "447"
@@ -2456,6 +2599,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Pediatric Cancer Research Voluntary Tax Contribution Fund.",
             "448"
@@ -2473,6 +2617,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Parkinson's Disease Research Voluntary Tax Contribution Fund.",
             "449"
@@ -2490,6 +2635,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "120",
             "Add amounts in code 400 through code 449. This is your total contribution"
@@ -2512,6 +2658,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -2528,6 +2675,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -2544,6 +2692,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "121 AMOUNT YOU OWE. Add line 93, line 104, and line 120. See instructions. Do not send cash.",
             "121"
@@ -2556,11 +2705,12 @@
           "label": "Interest, late return penalties, and late payment penalties.",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.interest_and_penalties",
+          "semantic_id": "interest_and_penalties",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Interest, late return penalties, and late payment penalties.",
             "122"
@@ -2578,6 +2728,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "FTB 5805 attached"
           ],
@@ -2594,6 +2745,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "FTB 5805F attached"
           ],
@@ -2610,6 +2762,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Underpayment of estimated tax."
           ],
@@ -2626,6 +2779,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Total amount due. See instructions. Enclose, but do not staple, any payment",
             "124"
@@ -2643,6 +2797,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "125 REFUND OR NO AMOUNT DUE. Subtract line 120 from line 103. See instructions.",
             "125"
@@ -2655,11 +2810,12 @@
           "label": "Direct deposit amount",
           "value_type": "money",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.direct_deposit.amount.account_1",
+          "semantic_id": "direct_deposit.amount.account_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "account_1",
+          "format": "rounded_dollars",
           "evidence": [
             "126",
             "Direct deposit amount",
@@ -2673,11 +2829,12 @@
           "label": "Routing number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.direct_deposit.routing_number.account_1",
+          "semantic_id": "direct_deposit.routing_number.account_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "account_1",
+          "format": "digits_only",
           "evidence": [
             "Routing number"
           ],
@@ -2689,11 +2846,12 @@
           "label": "Checking",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.direct_deposit.account_type.account_1",
+          "semantic_id": "direct_deposit.account_type.account_1",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.direct_deposit.account_type.account_1",
+          "group_id": "direct_deposit.account_type.account_1",
           "option": "checking",
           "component": "account_1",
+          "format": "default",
           "evidence": [
             "Checking"
           ],
@@ -2705,11 +2863,12 @@
           "label": "Savings",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.direct_deposit.account_type.account_1",
+          "semantic_id": "direct_deposit.account_type.account_1",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.direct_deposit.account_type.account_1",
+          "group_id": "direct_deposit.account_type.account_1",
           "option": "savings",
           "component": "account_1",
+          "format": "default",
           "evidence": [
             "Savings"
           ],
@@ -2721,11 +2880,12 @@
           "label": "Account number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.direct_deposit.account_number.account_1",
+          "semantic_id": "direct_deposit.account_number.account_1",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "account_1",
+          "format": "default",
           "evidence": [
             "Account number"
           ],
@@ -2742,6 +2902,7 @@
           "group_id": null,
           "option": null,
           "component": "account_2",
+          "format": "rounded_dollars",
           "evidence": [
             "127",
             "Direct deposit amount",
@@ -2755,11 +2916,12 @@
           "label": "Routing number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.direct_deposit.routing_number.account_2",
+          "semantic_id": "direct_deposit.routing_number.account_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "account_2",
+          "format": "digits_only",
           "evidence": [
             "Routing number"
           ],
@@ -2771,11 +2933,12 @@
           "label": "Checking",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.direct_deposit.account_type.account_2",
+          "semantic_id": "direct_deposit.account_type.account_2",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.direct_deposit.account_type.account_2",
+          "group_id": "direct_deposit.account_type.account_2",
           "option": "checking",
           "component": "account_2",
+          "format": "default",
           "evidence": [
             "Checking"
           ],
@@ -2787,11 +2950,12 @@
           "label": "Savings",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.direct_deposit.account_type.account_2",
+          "semantic_id": "direct_deposit.account_type.account_2",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.direct_deposit.account_type.account_2",
+          "group_id": "direct_deposit.account_type.account_2",
           "option": "savings",
           "component": "account_2",
+          "format": "default",
           "evidence": [
             "Savings"
           ],
@@ -2803,11 +2967,12 @@
           "label": "Account number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.direct_deposit.account_number.account_2",
+          "semantic_id": "direct_deposit.account_number.account_2",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "account_2",
+          "format": "default",
           "evidence": [
             "Account number"
           ],
@@ -2824,6 +2989,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "For voter registration information, check the box and go to sos.ca.gov/elections. See instructions . . . . . . . . . . . . . . . ."
           ],
@@ -2840,6 +3006,7 @@
           "group_id": "ca.form540nr.share_info_with_covered_california",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want information on no-cost or low-cost health care coverage? By checking the \"Yes\" box, you authorize the",
             "Franchise Tax Board to share limited information from your tax return with Covered California. See instructions . . . .",
@@ -2858,6 +3025,7 @@
           "group_id": "ca.form540nr.share_info_with_covered_california",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want information on no-cost or low-cost health care coverage? By checking the \"Yes\" box, you authorize the",
             "Franchise Tax Board to share limited information from your tax return with Covered California. See instructions . . . .",
@@ -2881,6 +3049,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -2897,6 +3066,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -2908,11 +3078,12 @@
           "label": "Date",
           "value_type": "date",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.signature_date",
+          "semantic_id": "taxpayer.signature_date",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Date"
           ],
@@ -2924,11 +3095,12 @@
           "label": "Your email address. Enter only one email address.",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.email_address",
+          "semantic_id": "taxpayer.email_address",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your email address. Enter only one email address."
           ],
@@ -2940,11 +3112,12 @@
           "label": "Preferred phone number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.taxpayer.phone_number",
+          "semantic_id": "taxpayer.phone_number",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Preferred phone number"
           ],
@@ -2953,23 +3126,24 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_6",
           "line_id": null,
-          "label": "Print paid preparer\u2019s name",
+          "label": "Print paid preparer’s name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.paid_preparer.name",
+          "semantic_id": "paid_preparer_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Print paid preparer\u2019s name"
+            "Print paid preparer’s name"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_7",
           "line_id": null,
-          "label": "Paid preparer\u2019s phone number",
+          "label": "Paid preparer’s phone number",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.paid_preparer.phone_number",
@@ -2977,15 +3151,16 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
-            "Paid preparer\u2019s phone number"
+            "Paid preparer’s phone number"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_8",
           "line_id": null,
-          "label": "Firm\u2019s name (or yours, if self-employed)",
+          "label": "Firm’s name (or yours, if self-employed)",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.paid_preparer.firm_name",
@@ -2993,8 +3168,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Firm\u2019s name (or yours, if self-employed)"
+            "Firm’s name (or yours, if self-employed)"
           ],
           "reason": null
         },
@@ -3004,11 +3180,12 @@
           "label": "PTIN",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.paid_preparer.ptin",
+          "semantic_id": "paid_preparer_ptin",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "PTIN"
           ],
@@ -3017,7 +3194,7 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_10",
           "line_id": null,
-          "label": "Firm\u2019s address",
+          "label": "Firm’s address",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.paid_preparer.firm_address",
@@ -3025,15 +3202,16 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Firm\u2019s address"
+            "Firm’s address"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_11",
           "line_id": null,
-          "label": "Firm\u2019s FEIN",
+          "label": "Firm’s FEIN",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "ca.form540nr.paid_preparer.fein",
@@ -3041,8 +3219,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
-            "Firm\u2019s FEIN"
+            "Firm’s FEIN"
           ],
           "reason": null
         },
@@ -3052,11 +3231,12 @@
           "label": "Do you want to allow another person to discuss this tax return with us? See instructions. Yes",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.third_party_designee_authorization",
+          "semantic_id": "third_party_designee_authorization",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.third_party_designee_authorization",
+          "group_id": "third_party_designee_authorization",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this tax return with us? See instructions.",
             "Yes"
@@ -3069,11 +3249,12 @@
           "label": "Do you want to allow another person to discuss this tax return with us? See instructions. No",
           "value_type": "choice",
           "mode": "choice",
-          "semantic_id": "ca.form540nr.third_party_designee_authorization",
+          "semantic_id": "third_party_designee_authorization",
           "binding": "choice_option",
-          "group_id": "ca.form540nr.third_party_designee_authorization",
+          "group_id": "third_party_designee_authorization",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this tax return with us? See instructions.",
             "No"
@@ -3083,16 +3264,17 @@
         {
           "field_id": "ca.source_documents.2025_540nr.page_6.field_14",
           "line_id": null,
-          "label": "Print Third Party Designee\u2019s Name",
+          "label": "Print Third Party Designee’s Name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.third_party_designee.name",
+          "semantic_id": "third_party_designee.name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Print Third Party Designee\u2019s Name"
+            "Print Third Party Designee’s Name"
           ],
           "reason": null
         },
@@ -3102,11 +3284,12 @@
           "label": "Telephone Number",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form540nr.third_party_designee.phone_number",
+          "semantic_id": "third_party_designee.phone_number",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Telephone Number"
           ],
@@ -3191,7 +3374,7 @@
       "page": 3,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_3.field_9\",\"line_id\":\"60\",\"label\":\"60 To claim more than two credits, see instructions. Attach Schedule P (540NR)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.credits_from_schedule_p\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"60\",\"To claim more than two credits, see instructions. Attach Schedule P (540NR) . . . . . . . . . .\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Line 60 is not a copy of a single published Schedule P line. The Schedule P (540NR) instructions, 'How to Claim Your Credits', say: if you have more than two other credits (lines 4, 6\u201310 and 16\u201321), do not use line 58 or 59, add the column (b) amounts and enter the total on Form 540NR, line 60. So line 60 is a sum the form calculates. Mapping it as binding copy / mode copied with a self-namespaced semantic_id ('ca.form540nr.credits_from_schedule_p') conflicts with what the rule actually does: it sums many Schedule P column (b) values. The mapping should be an output / calculated field. The rule also has problems. It adds Section C solar and commercial solar carryover amounts (lines 23 and 24), but those reduce AMT on line 71 through Schedule P line 25 and are not listed among the 'other credits' that go to line 60. It also fills line 60 even when only one or two other credits exist; in that case the instructions route them to lines 58 and 59 instead."
+      "message": "Corrected by the checking agent (rule_ignores_mapped_copy): Line 60 is not a copy of a single published Schedule P line. The Schedule P (540NR) instructions, 'How to Claim Your Credits', say: if you have more than two other credits (lines 4, 6–10 and 16–21), do not use line 58 or 59, add the column (b) amounts and enter the total on Form 540NR, line 60. So line 60 is a sum the form calculates. Mapping it as binding copy / mode copied with a self-namespaced semantic_id ('ca.form540nr.credits_from_schedule_p') conflicts with what the rule actually does: it sums many Schedule P column (b) values. The mapping should be an output / calculated field. The rule also has problems. It adds Section C solar and commercial solar carryover amounts (lines 23 and 24), but those reduce AMT on line 71 through Schedule P line 25 and are not listed among the 'other credits' that go to line 60. It also fills line 60 even when only one or two other credits exist; in that case the instructions route them to lines 58 and 59 instead."
     },
     {
       "field_id": "ca.source_documents.2025_540nr.page_5.field_12",
@@ -3295,14 +3478,14 @@
       "field_id": "ca.source_documents.2025_540nr.page_2.field_6",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_2.field_6\",\"line_id\":\"14\",\"label\":\"California adjustments \u2013 subtractions. Enter the amount from Schedule CA (540NR), Part II, line 27, column B\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"nonresident_adjusted_gross_income_subtractions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14\",\"California adjustments \u2013 subtractions. Enter the amount from Schedule CA (540NR),\",\"Part II, line 27, column B\",\"14\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_2.field_6\",\"line_id\":\"14\",\"label\":\"California adjustments – subtractions. Enter the amount from Schedule CA (540NR), Part II, line 27, column B\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"nonresident_adjusted_gross_income_subtractions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"14\",\"California adjustments – subtractions. Enter the amount from Schedule CA (540NR),\",\"Part II, line 27, column B\",\"14\"],\"reason\":null}",
       "message": "Corrected by the checking agent (form_review): Schedule CA (540NR), Part II, line 27 computes line 10 minus line 26 in columns B and C, so either column is negative whenever Section C adjustment differences exceed income differences (for example, an HSA or educator expense subtraction in column B, or a moving expense or student loan interest addition in column C). The Form 540NR instructions for Lines 14 and 16 explicitly prohibit entering a negative number on Line 14 or Line 16 and require transferring a negative column B amount as a positive number to Line 16 and a negative column C amount as a positive number to Line 14. Currently, page_2.field_6 and page_2.field_8 simply copy columns B and C directly, producing negative entries on Lines 14 or 16 and incorrect Line 15 subtotals."
     },
     {
       "field_id": "ca.source_documents.2025_540nr.page_2.field_8",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_2.field_8\",\"line_id\":\"16\",\"label\":\"California adjustments \u2013 additions. Enter the amount from Schedule CA (540NR), Part II, line 27, column C\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"nonresident_adjusted_gross_income_additions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16\",\"California adjustments \u2013 additions. Enter the amount from Schedule CA (540NR), Part II,\",\"line 27, column C\",\"16\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_2.field_8\",\"line_id\":\"16\",\"label\":\"California adjustments – additions. Enter the amount from Schedule CA (540NR), Part II, line 27, column C\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"nonresident_adjusted_gross_income_additions\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16\",\"California adjustments – additions. Enter the amount from Schedule CA (540NR), Part II,\",\"line 27, column C\",\"16\"],\"reason\":null}",
       "message": "Corrected by the checking agent (form_review): Schedule CA (540NR), Part II, line 27 computes line 10 minus line 26 in columns B and C, so either column is negative whenever Section C adjustment differences exceed income differences (for example, an HSA or educator expense subtraction in column B, or a moving expense or student loan interest addition in column C). The Form 540NR instructions for Lines 14 and 16 explicitly prohibit entering a negative number on Line 14 or Line 16 and require transferring a negative column B amount as a positive number to Line 16 and a negative column C amount as a positive number to Line 14. Currently, page_2.field_6 and page_2.field_8 simply copy columns B and C directly, producing negative entries on Lines 14 or 16 and incorrect Line 15 subtotals."
     },
     {
@@ -3331,7 +3514,7 @@
       "page": 2,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"ca.source_documents.2025_540nr.page_2.field_1\",\"line_id\":null,\"label\":\"Your name:\",\"value_type\":\"text\",\"mode\":\"copied\",\"semantic_id\":\"ca.form540nr.taxpayer.name\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Your name:\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): Side 1 collects the taxpayer's first name (page_1.field_3), middle initial (page_1.field_4), last name (page_1.field_5), and suffix (page_1.field_6). However, the 'Your name:' header fields on Sides 2\u20136 (page_2.field_1 through page_6.field_1) call fact(context, 'ca.form540nr.taxpayer.name', ...), which is not collected on Side 1, unnecessarily asking the taxpayer to re-enter their name and risking a mismatch with Side 1."
+      "message": "Corrected by the checking agent (form_review): Side 1 collects the taxpayer's first name (page_1.field_3), middle initial (page_1.field_4), last name (page_1.field_5), and suffix (page_1.field_6). However, the 'Your name:' header fields on Sides 2–6 (page_2.field_1 through page_6.field_1) call fact(context, 'ca.form540nr.taxpayer.name', ...), which is not collected on Side 1, unnecessarily asking the taxpayer to re-enter their name and risking a mismatch with Side 1."
     },
     {
       "field_id": "ca.source_documents.2025_540nr.page_3.field_3",

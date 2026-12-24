@@ -8,7 +8,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_1",
           "line_id": null,
-          "label": "For the year Jan. 1\u2013Dec. 31, 2025, or other tax year beginning",
+          "label": "For the year Jan. 1–Dec. 31, 2025, or other tax year beginning",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "fiscal_tax_year_begin_month_day",
@@ -16,8 +16,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "For the year Jan. 1\u2013Dec. 31, 2025, or other tax year beginning"
+            "For the year Jan. 1–Dec. 31, 2025, or other tax year beginning"
           ],
           "reason": null
         },
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             ", 2025, ending"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_yy",
           "evidence": [
             ", 20"
           ],
@@ -64,6 +67,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Filed pursuant to section 301.9100-2"
           ],
@@ -80,6 +84,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Combat zone"
           ],
@@ -96,6 +101,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Combat zone"
           ],
@@ -112,6 +118,7 @@
           "group_id": null,
           "option": null,
           "component": "taxpayer",
+          "format": "default",
           "evidence": [
             "Deceased"
           ],
@@ -128,6 +135,7 @@
           "group_id": null,
           "option": null,
           "component": "taxpayer",
+          "format": "date_mm",
           "evidence": [
             "Deceased",
             "MM"
@@ -145,6 +153,7 @@
           "group_id": null,
           "option": null,
           "component": "taxpayer",
+          "format": "date_dd",
           "evidence": [
             "Deceased",
             "DD"
@@ -162,6 +171,7 @@
           "group_id": null,
           "option": null,
           "component": "taxpayer",
+          "format": "date_yyyy",
           "evidence": [
             "Deceased",
             "YYYY"
@@ -179,6 +189,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "date_mm",
           "evidence": [
             "Spouse",
             "MM"
@@ -196,6 +207,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "date_dd",
           "evidence": [
             "Spouse",
             "DD"
@@ -213,6 +225,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "date_yyyy",
           "evidence": [
             "Spouse",
             "YYYY"
@@ -230,6 +243,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Other"
           ],
@@ -246,6 +260,7 @@
           "group_id": null,
           "option": null,
           "component": "condition_1",
+          "format": "default",
           "evidence": [
             "Other"
           ],
@@ -262,6 +277,7 @@
           "group_id": null,
           "option": null,
           "component": "condition_2",
+          "format": "default",
           "evidence": [
             "Other"
           ],
@@ -278,6 +294,7 @@
           "group_id": null,
           "option": null,
           "component": "condition_3",
+          "format": "default",
           "evidence": [
             "Other"
           ],
@@ -294,6 +311,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your first name and middle initial"
           ],
@@ -310,6 +328,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -326,6 +345,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Your social security number"
           ],
@@ -334,7 +354,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_21",
           "line_id": null,
-          "label": "If joint return, spouse\u2019s first name and middle initial",
+          "label": "If joint return, spouse’s first name and middle initial",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "spouse_first_name_and_middle_initial",
@@ -342,8 +362,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "If joint return, spouse\u2019s first name and middle initial"
+            "If joint return, spouse’s first name and middle initial"
           ],
           "reason": null
         },
@@ -358,6 +379,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -366,7 +388,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_23",
           "line_id": null,
-          "label": "Spouse\u2019s social security number",
+          "label": "Spouse’s social security number",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "spouse_ssn",
@@ -374,8 +396,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
-            "Spouse\u2019s social security number"
+            "Spouse’s social security number"
           ],
           "reason": null
         },
@@ -390,6 +413,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Home address (number and street). If you have a P.O. box, see instructions."
           ],
@@ -406,6 +430,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Apt. no."
           ],
@@ -422,6 +447,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City, town, or post office. If you have a foreign address, also complete spaces below."
           ],
@@ -438,6 +464,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -454,6 +481,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "ZIP code"
           ],
@@ -470,6 +498,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign country name"
           ],
@@ -486,6 +515,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign province/state/county"
           ],
@@ -502,6 +532,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign postal code"
           ],
@@ -510,7 +541,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_32",
           "line_id": null,
-          "label": "Check here if your main home, and your spouse\u2019s if filing a joint return, was in the U.S. for more than half of 2025.",
+          "label": "Check here if your main home, and your spouse’s if filing a joint return, was in the U.S. for more than half of 2025.",
           "value_type": "boolean",
           "mode": "user_entry",
           "semantic_id": "main_home_in_us_more_than_half_year_indicator",
@@ -518,9 +549,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check here if your main home, and your",
-            "spouse\u2019s if filing a joint return, was in",
+            "spouse’s if filing a joint return, was in",
             "the U.S. for more than half of 2025."
           ],
           "reason": null
@@ -536,6 +568,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Presidential Election Campaign",
             "Check here if you, or your spouse",
@@ -557,6 +590,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Presidential Election Campaign",
             "Check here if you, or your spouse",
@@ -578,6 +612,7 @@
           "group_id": "filing_status",
           "option": "single",
           "component": null,
+          "format": "default",
           "evidence": [
             "Filing Status",
             "Check only",
@@ -597,6 +632,7 @@
           "group_id": "filing_status",
           "option": "married_filing_jointly",
           "component": null,
+          "format": "default",
           "evidence": [
             "Filing Status",
             "Check only",
@@ -616,18 +652,19 @@
           "group_id": "filing_status",
           "option": "married_filing_separately",
           "component": null,
+          "format": "default",
           "evidence": [
             "Filing Status",
             "Check only",
             "one box.",
-            "Married filing separately (MFS). Enter spouse\u2019s SSN above"
+            "Married filing separately (MFS). Enter spouse’s SSN above"
           ],
           "reason": null
         },
         {
           "field_id": "federal.source_documents.f1040.page_1.field_38",
           "line_id": null,
-          "label": "Married filing separately (MFS). Enter spouse\u2019s SSN above and full name here:",
+          "label": "Married filing separately (MFS). Enter spouse’s SSN above and full name here:",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "married_filing_separately_spouse_full_name",
@@ -635,8 +672,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Married filing separately (MFS). Enter spouse\u2019s SSN above",
+            "Married filing separately (MFS). Enter spouse’s SSN above",
             "and full name here:"
           ],
           "reason": null
@@ -652,6 +690,7 @@
           "group_id": "filing_status",
           "option": "head_of_household",
           "component": null,
+          "format": "default",
           "evidence": [
             "Filing Status",
             "Check only",
@@ -671,6 +710,7 @@
           "group_id": "filing_status",
           "option": "qualifying_surviving_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "Filing Status",
             "Check only",
@@ -682,7 +722,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_41",
           "line_id": null,
-          "label": "If you checked the HOH or QSS box, enter the child\u2019s name if the qualifying person is a child but not your dependent:",
+          "label": "If you checked the HOH or QSS box, enter the child’s name if the qualifying person is a child but not your dependent:",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "qualifying_child_name_not_dependent",
@@ -690,8 +730,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "If you checked the HOH or QSS box, enter the child\u2019s name",
+            "If you checked the HOH or QSS box, enter the child’s name",
             "if the qualifying person is a child but not your dependent:"
           ],
           "reason": null
@@ -707,6 +748,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If treating a nonresident alien or dual-status alien spouse as a U.S. resident for the entire tax year, check the box and enter their",
             "name (see instructions and attach statement if required):"
@@ -724,6 +766,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If treating a nonresident alien or dual-status alien spouse as a U.S. resident for the entire tax year, check the box and enter their",
             "name (see instructions and attach statement if required):"
@@ -738,9 +781,10 @@
           "mode": "choice",
           "semantic_id": "digital_assets_indicator",
           "binding": "choice_option",
-          "group_id": "digital_assets",
+          "group_id": "digital_assets_indicator",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Digital Assets",
             "At any time during 2025, did you: (a) receive (as a reward, award, or payment for property or services); or (b) sell,",
@@ -757,9 +801,10 @@
           "mode": "choice",
           "semantic_id": "digital_assets_indicator",
           "binding": "choice_option",
-          "group_id": "digital_assets",
+          "group_id": "digital_assets_indicator",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Digital Assets",
             "At any time during 2025, did you: (a) receive (as a reward, award, or payment for property or services); or (b) sell,",
@@ -779,6 +824,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If more",
             "than four",
@@ -800,6 +846,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 1",
@@ -818,6 +865,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 2",
@@ -836,6 +884,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 3",
@@ -854,6 +903,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 4",
@@ -872,6 +922,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 1",
@@ -890,6 +941,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 2",
@@ -908,6 +960,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 3",
@@ -926,6 +979,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 4",
@@ -944,6 +998,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "digits_only",
           "evidence": [
             "Dependents",
             "Dependent 1",
@@ -962,6 +1017,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "digits_only",
           "evidence": [
             "Dependents",
             "Dependent 2",
@@ -980,6 +1036,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "digits_only",
           "evidence": [
             "Dependents",
             "Dependent 3",
@@ -998,6 +1055,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "digits_only",
           "evidence": [
             "Dependents",
             "Dependent 4",
@@ -1016,6 +1074,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 1",
@@ -1034,6 +1093,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 2",
@@ -1052,6 +1112,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 3",
@@ -1070,6 +1131,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "Dependents",
             "Dependent 4",
@@ -1088,6 +1150,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1108,6 +1171,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1128,6 +1192,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1148,6 +1213,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1168,6 +1234,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1188,6 +1255,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1208,6 +1276,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1228,6 +1297,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "(5) Check if lived",
             "with you more",
@@ -1248,6 +1318,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Full-time",
@@ -1266,6 +1337,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Permanently",
@@ -1285,6 +1357,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Full-time",
@@ -1303,6 +1376,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Permanently",
@@ -1322,6 +1396,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Full-time",
@@ -1340,6 +1415,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Permanently",
@@ -1359,6 +1435,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Full-time",
@@ -1377,6 +1454,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "(6) Check if",
             "Permanently",
@@ -1396,6 +1474,7 @@
           "group_id": "dependent_credit_dependent_1",
           "option": "child_tax_credit",
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Child tax credit"
           ],
@@ -1412,6 +1491,7 @@
           "group_id": "dependent_credit_dependent_1",
           "option": "credit_for_other_dependents",
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Credit for other dependents"
           ],
@@ -1428,6 +1508,7 @@
           "group_id": "dependent_credit_dependent_2",
           "option": "child_tax_credit",
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Child tax credit"
           ],
@@ -1444,6 +1525,7 @@
           "group_id": "dependent_credit_dependent_2",
           "option": "credit_for_other_dependents",
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Credit for other dependents"
           ],
@@ -1460,6 +1542,7 @@
           "group_id": "dependent_3_credit",
           "option": "child_tax_credit",
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Child tax credit"
           ],
@@ -1476,6 +1559,7 @@
           "group_id": "dependent_3_credit",
           "option": "credit_for_other_dependents",
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Credit for other dependents"
           ],
@@ -1492,6 +1576,7 @@
           "group_id": "dependent_4_credit",
           "option": "child_tax_credit",
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "Child tax credit"
           ],
@@ -1508,6 +1593,7 @@
           "group_id": "dependent_4_credit",
           "option": "credit_for_other_dependents",
           "component": "dependent_4",
+          "format": "default",
           "evidence": [
             "Credit for other dependents"
           ],
@@ -1524,6 +1610,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if your filing status is MFS or HOH and you lived apart from your spouse for the last 6 months of 2025, or you are legally\nseparated according to your state law under a written separation agreement or a decree of separate maintenance and you did not\nlive in the same household as your spouse at the end of 2025."
           ],
@@ -1540,6 +1627,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "1 a",
             "Total amount from Form(s) W-2, box 1 (see instructions)",
@@ -1558,6 +1646,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Household employee wages not reported on Form(s) W-2",
@@ -1576,6 +1665,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "Tip income not reported on line 1a (see instructions)",
@@ -1594,6 +1684,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "d",
             "Medicaid waiver payments not reported on Form(s) W-2 (see instructions)",
@@ -1612,6 +1703,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "e",
             "Taxable dependent care benefits from Form 2441, line 26",
@@ -1630,6 +1722,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "f",
             "Employer-provided adoption benefits from Form 8839, line 31",
@@ -1648,6 +1741,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "g",
             "Wages from Form 8919, line 6",
@@ -1666,6 +1760,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "h",
             "Other earned income (see instructions). Enter type and amount:"
@@ -1683,6 +1778,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "h",
             "Other earned income (see instructions). Enter type and amount:",
@@ -1701,6 +1797,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "i",
             "Nontaxable combat pay election (see instructions)",
@@ -1719,6 +1816,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "z",
             "Add lines 1a through 1h",
@@ -1737,6 +1835,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "2a",
             "Tax-exempt interest"
@@ -1754,6 +1853,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Taxable interest",
             "2b"
@@ -1771,6 +1871,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3a",
             "Qualified dividends"
@@ -1788,6 +1889,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Ordinary dividends",
             "3b"
@@ -1797,7 +1899,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_103",
           "line_id": "3c",
-          "label": "Check if your child\u2019s dividends are included in: Line 3a",
+          "label": "Check if your child’s dividends are included in: Line 3a",
           "value_type": "boolean",
           "mode": "user_entry",
           "semantic_id": "child_dividends_included_in_line_3a_indicator",
@@ -1805,9 +1907,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
-            "Check if your child\u2019s dividends are included in",
+            "Check if your child’s dividends are included in",
             "1",
             "Line 3a"
           ],
@@ -1816,7 +1919,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_104",
           "line_id": "3c",
-          "label": "Check if your child\u2019s dividends are included in: Line 3b",
+          "label": "Check if your child’s dividends are included in: Line 3b",
           "value_type": "boolean",
           "mode": "user_entry",
           "semantic_id": "child_dividends_included_in_line_3b_indicator",
@@ -1824,9 +1927,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
-            "Check if your child\u2019s dividends are included in",
+            "Check if your child’s dividends are included in",
             "2",
             "Line 3b"
           ],
@@ -1843,6 +1947,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "4a",
             "IRA distributions"
@@ -1860,6 +1965,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Taxable amount"
           ],
@@ -1876,6 +1982,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "Check if (see instructions)",
@@ -1895,6 +2002,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "Check if (see instructions)",
@@ -1914,6 +2022,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "Check if (see instructions)",
@@ -1932,6 +2041,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "Check if (see instructions)",
@@ -1950,6 +2060,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "5a",
             "Pensions and annuities"
@@ -1967,6 +2078,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Taxable amount",
             "5b"
@@ -1984,6 +2096,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if (see instructions)",
             "Rollover"
@@ -2001,6 +2114,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if (see instructions)",
             "PSO"
@@ -2018,6 +2132,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if (see instructions)",
             "3"
@@ -2035,6 +2150,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if (see instructions)",
             "3"
@@ -2052,6 +2168,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "6a",
             "Social security benefits"
@@ -2069,6 +2186,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Taxable amount",
             "6b"
@@ -2086,6 +2204,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If you elect to use the lump-sum election method, check here (see instructions)"
           ],
@@ -2102,6 +2221,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If you are married filing separately and lived apart from your spouse the entire year (see inst.), check here"
           ],
@@ -2118,6 +2238,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "7a",
             "Capital gain or (loss). Attach Schedule D if required"
@@ -2135,6 +2256,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Check if:",
@@ -2145,7 +2267,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_1.field_123",
           "line_id": "7b",
-          "label": "Check if: Includes child\u2019s capital gain or (loss)",
+          "label": "Check if: Includes child’s capital gain or (loss)",
           "value_type": "boolean",
           "mode": "user_entry",
           "semantic_id": "includes_child_capital_gain_or_loss_indicator",
@@ -2153,17 +2275,18 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Check if:",
-            "Includes child\u2019s capital gain or (loss)"
+            "Includes child’s capital gain or (loss)"
           ],
           "reason": null
         },
         {
           "field_id": "federal.source_documents.f1040.page_1.field_124",
           "line_id": "7b",
-          "label": "Includes child\u2019s capital gain or (loss)",
+          "label": "Includes child’s capital gain or (loss)",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "child_capital_gain_or_loss_amount",
@@ -2171,8 +2294,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Includes child\u2019s capital gain or (loss)"
+            "Includes child’s capital gain or (loss)"
           ],
           "reason": null
         },
@@ -2187,6 +2311,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "8",
             "Additional income from Schedule 1, line 10"
@@ -2204,6 +2329,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "9",
             "Add lines 1z, 2b, 3b, 4b, 5b, 6b, 7a, and 8. This is your total income"
@@ -2221,6 +2347,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "10",
             "Adjustments to income from Schedule 1, line 26"
@@ -2238,6 +2365,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "11a",
             "Subtract line 10 from line 9. This is your adjusted gross income"
@@ -2260,6 +2388,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "11b",
             "Amount from line 11a (adjusted gross income) ."
@@ -2277,6 +2406,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12a",
             "Someone can claim",
@@ -2295,6 +2425,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "12a",
             "Someone can claim",
@@ -2313,6 +2444,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Spouse itemizes on a separate return"
@@ -2330,6 +2462,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "You were a dual-status alien"
@@ -2347,6 +2480,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "d",
             "You:",
@@ -2365,6 +2499,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "d",
             "You:",
@@ -2383,6 +2518,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Spouse:",
             "Was born before January 2, 1961"
@@ -2400,6 +2536,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Spouse:",
             "Is blind"
@@ -2417,6 +2554,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "e",
             "Standard deduction or itemized deductions (from Schedule A) .",
@@ -2435,6 +2573,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "13a",
             "Qualified business income deduction from Form 8995 or Form 8995-A"
@@ -2452,6 +2591,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Additional deductions from Schedule 1-A, line 38",
@@ -2470,6 +2610,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "14",
             "Add lines 12e, 13a, and 13b"
@@ -2487,6 +2628,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "15",
             "Subtract line 14 from line 11b. If zero or less, enter -0-. This is your taxable income"
@@ -2504,6 +2646,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "Tax (see instructions). Check if any from Form(s):",
@@ -2523,6 +2666,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "Tax (see instructions). Check if any from Form(s):",
@@ -2542,6 +2686,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "Tax (see instructions). Check if any from Form(s):",
@@ -2560,6 +2705,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "Tax (see instructions). Check if any from Form(s):",
@@ -2578,6 +2724,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "16",
             "Tax (see instructions). Check if any from Form(s):"
@@ -2595,6 +2742,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "17",
             "Amount from Schedule 2, line 3"
@@ -2612,6 +2760,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "18",
             "Add lines 16 and 17"
@@ -2629,6 +2778,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "19",
             "Child tax credit or credit for other dependents from Schedule 8812"
@@ -2646,6 +2796,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "20",
             "Amount from Schedule 3, line 8"
@@ -2663,6 +2814,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "21",
             "Add lines 19 and 20"
@@ -2680,6 +2832,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "22",
             "Subtract line 21 from line 18. If zero or less, enter -0-"
@@ -2697,6 +2850,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "23",
             "Other taxes, including self-employment tax, from Schedule 2, line 21"
@@ -2714,6 +2868,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "24",
             "Add lines 22 and 23. This is your total tax"
@@ -2731,6 +2886,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Federal income tax withheld from:",
             "a",
@@ -2750,6 +2906,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Form(s) 1099",
@@ -2768,6 +2925,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Other forms (see instructions)"
           ],
@@ -2784,6 +2942,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "d",
             "Add lines 25a through 25c",
@@ -2802,6 +2961,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "26",
             "2025 estimated tax payments and amount applied from 2024 return"
@@ -2819,6 +2979,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "If you made estimated tax payments with your former spouse in 2025,",
             "enter their SSN (see instructions):"
@@ -2836,6 +2997,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "27a",
             "Earned income credit (EIC)"
@@ -2853,6 +3015,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b",
             "Clergy filing Schedule SE (see instructions)"
@@ -2870,6 +3033,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c",
             "If you do not want to claim the EIC, check here"
@@ -2887,6 +3051,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "28",
             "Additional child tax credit (ACTC) from Schedule 8812. If you do not want",
@@ -2905,6 +3070,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "28",
             "Additional child tax credit (ACTC) from Schedule 8812."
@@ -2922,6 +3088,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "29",
             "American opportunity credit from Form 8863, line 8"
@@ -2939,6 +3106,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "30",
             "Refundable adoption credit from Form 8839, line 13"
@@ -2956,6 +3124,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "31",
             "Amount from Schedule 3, line 15"
@@ -2973,6 +3142,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "32",
             "Add lines 27a, 28, 29, 30, and 31. These are your total other payments and refundable credits"
@@ -2990,6 +3160,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "33",
             "Add lines 25d, 26, and 32. These are your total payments"
@@ -3007,6 +3178,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "34",
             "If line 33 is more than line 24, subtract line 24 from line 33. This is the amount you overpaid"
@@ -3024,6 +3196,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "35a",
             "Amount of line 34 you want refunded to you. If Form 8888 is attached, check here"
@@ -3041,6 +3214,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Amount of line 34 you want refunded to you"
           ],
@@ -3057,6 +3231,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "b",
             "Routing number"
@@ -3074,6 +3249,7 @@
           "group_id": "direct_deposit_account_type",
           "option": "checking",
           "component": null,
+          "format": "default",
           "evidence": [
             "c Type:",
             "Checking"
@@ -3091,6 +3267,7 @@
           "group_id": "direct_deposit_account_type",
           "option": "savings",
           "component": null,
+          "format": "default",
           "evidence": [
             "c Type:",
             "Savings"
@@ -3108,6 +3285,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "d",
             "Account number"
@@ -3125,6 +3303,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "36",
             "Amount of line 34 you want applied to your 2026 estimated tax"
@@ -3142,6 +3321,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "37",
             "Subtract line 33 from line 24. This is the amount you owe.",
@@ -3160,6 +3340,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "38",
             "Estimated tax penalty (see instructions)"
@@ -3177,6 +3358,7 @@
           "group_id": "third_party_designee_authorization",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this return with the IRS? See instructions.",
             "Yes. Complete below."
@@ -3194,6 +3376,7 @@
           "group_id": "third_party_designee_authorization",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this return with the IRS? See instructions.",
             "No"
@@ -3203,7 +3386,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_2.field_56",
           "line_id": null,
-          "label": "Designee\u2019s name",
+          "label": "Designee’s name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "third_party_designee_name",
@@ -3211,8 +3394,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Designee\u2019s",
+            "Designee’s",
             "name"
           ],
           "reason": null
@@ -3228,6 +3412,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Phone",
             "no."
@@ -3245,6 +3430,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Personal identification",
             "number (PIN)"
@@ -3262,6 +3448,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Your occupation"
           ],
@@ -3278,6 +3465,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If the IRS sent you an Identity",
             "Protection PIN, enter it here"
@@ -3287,7 +3475,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_2.field_61",
           "line_id": null,
-          "label": "Spouse\u2019s occupation",
+          "label": "Spouse’s occupation",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "spouse_occupation",
@@ -3295,8 +3483,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Spouse\u2019s occupation"
+            "Spouse’s occupation"
           ],
           "reason": null
         },
@@ -3311,6 +3500,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If the IRS sent your spouse an",
             "Identity Protection PIN, enter it here"
@@ -3328,6 +3518,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Phone no."
           ],
@@ -3344,6 +3535,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Email address"
           ],
@@ -3352,7 +3544,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_2.field_65",
           "line_id": null,
-          "label": "Paid Preparer Use Only: Preparer\u2019s name",
+          "label": "Paid Preparer Use Only: Preparer’s name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "paid_preparer_name",
@@ -3360,9 +3552,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Paid",
-            "Preparer\u2019s name"
+            "Preparer’s name"
           ],
           "reason": null
         },
@@ -3377,6 +3570,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "PTIN"
           ],
@@ -3393,6 +3587,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check if:",
             "Self-employed"
@@ -3402,7 +3597,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_2.field_68",
           "line_id": null,
-          "label": "Paid Preparer Use Only: Firm\u2019s name",
+          "label": "Paid Preparer Use Only: Firm’s name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "paid_preparer_firm_name",
@@ -3410,8 +3605,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Firm\u2019s name"
+            "Firm’s name"
           ],
           "reason": null
         },
@@ -3426,6 +3622,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Phone no."
           ],
@@ -3434,7 +3631,7 @@
         {
           "field_id": "federal.source_documents.f1040.page_2.field_70",
           "line_id": null,
-          "label": "Paid Preparer Use Only: Firm\u2019s address",
+          "label": "Paid Preparer Use Only: Firm’s address",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "paid_preparer_firm_address",
@@ -3442,15 +3639,16 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Firm\u2019s address"
+            "Firm’s address"
           ],
           "reason": null
         },
         {
           "field_id": "federal.source_documents.f1040.page_2.field_71",
           "line_id": null,
-          "label": "Paid Preparer Use Only: Firm\u2019s EIN",
+          "label": "Paid Preparer Use Only: Firm’s EIN",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "paid_preparer_firm_ein",
@@ -3458,8 +3656,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
-            "Firm\u2019s EIN"
+            "Firm’s EIN"
           ],
           "reason": null
         }
@@ -3472,28 +3671,28 @@
       "page": 2,
       "code": "table_line_input",
       "evidence": "line 16",
-      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet\u2014Line 16) produces it; confirm it is not computed from the table"
+      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet—Line 16) produces it; confirm it is not computed from the table"
     },
     {
       "field_id": "federal.source_documents.f1040.page_2.field_16",
       "page": 2,
       "code": "table_line_input",
       "evidence": "line 16",
-      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet\u2014Line 16) produces it; confirm it is not computed from the table"
+      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet—Line 16) produces it; confirm it is not computed from the table"
     },
     {
       "field_id": "federal.source_documents.f1040.page_2.field_17",
       "page": 2,
       "code": "table_line_input",
       "evidence": "line 16",
-      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet\u2014Line 16) produces it; confirm it is not computed from the table"
+      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet—Line 16) produces it; confirm it is not computed from the table"
     },
     {
       "field_id": "federal.source_documents.f1040.page_2.field_18",
       "page": 2,
       "code": "table_line_input",
       "evidence": "line 16",
-      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet\u2014Line 16) produces it; confirm it is not computed from the table"
+      "message": "line 16 is mapped as a user-entered input, but lookup table federal.form1040.tax_table (2025 Tax Table), federal.form1040.tax_computation_worksheet (2025 Tax Computation Worksheet), federal.form1040.qualified_dividends_and_capital_gain_tax_worksheet (Qualified Dividends and Capital Gain Tax Worksheet—Line 16) produces it; confirm it is not computed from the table"
     },
     {
       "field_id": "federal.source_documents.f1040.page_2.field_23",
@@ -3521,56 +3720,56 @@
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_79\",\"line_id\":null,\"label\":\"Dependents: Dependent 1 (7) Credits: Child tax credit\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_credit_dependent_1\",\"option\":\"child_tax_credit\",\"component\":\"dependent_1\",\"evidence\":[\"(7) Credits\",\"Child tax\",\"credit\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_80",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_80\",\"line_id\":null,\"label\":\"Dependents: Dependent 1 (7) Credits: Credit for other dependents\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_credit_dependent_1\",\"option\":\"credit_for_other_dependents\",\"component\":\"dependent_1\",\"evidence\":[\"(7) Credits\",\"Credit for\",\"other\",\"dependents\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_81",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_81\",\"line_id\":null,\"label\":\"Dependents: Dependent 2 (7) Credits: Child tax credit\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_credit_dependent_2\",\"option\":\"child_tax_credit\",\"component\":\"dependent_2\",\"evidence\":[\"(7) Credits\",\"Child tax\",\"credit\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_82",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_82\",\"line_id\":null,\"label\":\"Dependents: Dependent 2 (7) Credits: Credit for other dependents\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_credit_dependent_2\",\"option\":\"credit_for_other_dependents\",\"component\":\"dependent_2\",\"evidence\":[\"(7) Credits\",\"Credit for\",\"other\",\"dependents\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_83",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_83\",\"line_id\":null,\"label\":\"Dependents: Dependent 3 (7) Credits: Child tax credit\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_3_credit\",\"option\":\"child_tax_credit\",\"component\":\"dependent_3\",\"evidence\":[\"Dependent 3\",\"(7) Credits\",\"Child tax\\ncredit\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_84",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_84\",\"line_id\":null,\"label\":\"Dependents: Dependent 3 (7) Credits: Credit for other dependents\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_3_credit\",\"option\":\"credit_for_other_dependents\",\"component\":\"dependent_3\",\"evidence\":[\"Dependent 3\",\"(7) Credits\",\"Credit for\\nother\\ndependents\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_85",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_85\",\"line_id\":null,\"label\":\"Dependents: Dependent 4 (7) Credits: Child tax credit\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_4_credit\",\"option\":\"child_tax_credit\",\"component\":\"dependent_4\",\"evidence\":[\"Dependent 4\",\"(7) Credits\",\"Child tax\\ncredit\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_86",
       "page": 1,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"federal.source_documents.f1040.page_1.field_86\",\"line_id\":null,\"label\":\"Dependents: Dependent 4 (7) Credits: Credit for other dependents\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"dependent_credit\",\"binding\":\"choice_option\",\"group_id\":\"dependent_4_credit\",\"option\":\"credit_for_other_dependents\",\"component\":\"dependent_4\",\"evidence\":[\"Dependent 4\",\"(7) Credits\",\"Credit for\\nother\\ndependents\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1\u20134 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
+      "message": "Corrected by the checking agent (form_review): The line (7) credit boxes for dependents 1–4 all use semantic_id 'dependent_credit', and every rule asks the same choice. Each dependent qualifies independently for either the child tax credit or the credit for other dependents. With one shared answer, every dependent gets the same box checked, which miscounts children for Schedule 8812."
     },
     {
       "field_id": "federal.source_documents.f1040.page_1.field_121",

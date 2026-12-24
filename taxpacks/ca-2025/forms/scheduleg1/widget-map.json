@@ -2,12 +2,12 @@
   "schema_version": 1,
   "form_id": "ca.scheduleg1",
   "document_id": "ca.source_documents.2025_540_g_1",
-  "template_pdf_sha256": "2dac1eef7ed31c18c1db3b36b26ed73bcad36b0e683f75d8a839a43212330de5",
+  "template_pdf_sha256": "10fe5473b61388b7898e37cfeed0c97be986b6fbd314281f4228ec76263588c0",
   "widgets": {
     "ca.source_documents.2025_540_g_1.page_1.field_1": {
       "page": 1,
       "widget_index": 1,
-      "pdf_field_name": "Name(s) as shown on tax return",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_1",
       "pdf_field_type": "Text",
       "rect": [
         35.6945,
@@ -17,61 +17,77 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_10": {
       "page": 1,
       "widget_index": 10,
-      "pdf_field_name": "Line 4. Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant in the plan for at least 5 years before the year of distribution?",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_10",
+      "pdf_field_type": "CheckBox",
       "rect": [
         548.254,
         209.237,
         557.237,
         218.188
       ],
-      "on_state": "No.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_11": {
       "page": 1,
       "widget_index": 11,
-      "pdf_field_name": "Line 5. Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan participant, including yourself, for whom the 2025 distribution was made? If \"Yes,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_11",
+      "pdf_field_type": "CheckBox",
       "rect": [
         520.223,
         251.33,
         529.255,
         260.341
       ],
-      "on_state": "Yes.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "yes",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_12": {
       "page": 1,
       "widget_index": 12,
-      "pdf_field_name": "Line 5. Did you use Schedule G-1 in a prior year for any distribution received after 1986 for the same plan participant, including yourself, for whom the 2025 distribution was made? If \"Yes,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_12",
+      "pdf_field_type": "CheckBox",
       "rect": [
         548.128,
         251.33,
         557.292,
         260.494
       ],
-      "on_state": "No.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_13": {
       "page": 1,
       "widget_index": 13,
-      "pdf_field_name": "Part II, Line 6. Capital gain from federal Form 1099-R, box 3. If you are taking the death benefit exclusion, see instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_13",
       "pdf_field_type": "Text",
       "rect": [
         485.525,
@@ -81,13 +97,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_14": {
       "page": 1,
       "widget_index": 14,
-      "pdf_field_name": "Line 7. Multiply line 6 by 5.5% (.055) and enter here. If you elect to use Part III, go to line 8. Otherwise, enter the amount from line 7 on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_14",
       "pdf_field_type": "Text",
       "rect": [
         485.65,
@@ -97,13 +117,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_15": {
       "page": 1,
       "widget_index": 15,
-      "pdf_field_name": "Part III, Line 8. If you completed Part II, enter the amount from federal Form 1099-R, box 2a minus box 3. If you did not complete Part II, enter the amount from federal Form 1099-R, box 2a. See instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_15",
       "pdf_field_type": "Text",
       "rect": [
         485.977,
@@ -113,13 +137,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_16": {
       "page": 1,
       "widget_index": 16,
-      "pdf_field_name": "Line 9. Death benefit exclusion for a beneficiary of a plan participant who died before August 21, 1996. See instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_16",
       "pdf_field_type": "Text",
       "rect": [
         485.977,
@@ -129,13 +157,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_17": {
       "page": 1,
       "widget_index": 17,
-      "pdf_field_name": "Line 10. Total taxable amount. Subtract line 9 from line 8",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_17",
       "pdf_field_type": "Text",
       "rect": [
         485.977,
@@ -145,13 +177,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_18": {
       "page": 1,
       "widget_index": 18,
-      "pdf_field_name": "Line 11. Current actuarial value of annuity, if applicable, from federal Form 1099-R, box 8. See instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_18",
       "pdf_field_type": "Text",
       "rect": [
         485.977,
@@ -161,13 +197,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_19": {
       "page": 1,
       "widget_index": 19,
-      "pdf_field_name": "Line 12. Adjusted total taxable amount. Add line 10 and line 11. If this amount is $70,000 or more, skip line 13 through line 16, and enter this amount on line 17",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_19",
       "pdf_field_type": "Text",
       "rect": [
         485.977,
@@ -177,13 +217,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_2": {
       "page": 1,
       "widget_index": 2,
-      "pdf_field_name": "S S N, I T I N, or F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_2",
       "pdf_field_type": "Text",
       "rect": [
         415.385,
@@ -193,13 +237,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_20": {
       "page": 1,
       "widget_index": 20,
-      "pdf_field_name": "Line 13. Multiply line 12 by 50% (.50), but do not enter more than $10,000",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_20",
       "pdf_field_type": "Text",
       "rect": [
         386.998,
@@ -209,13 +257,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_21": {
       "page": 1,
       "widget_index": 21,
-      "pdf_field_name": "Line 14. Subtract $20,000 from line 12 and enter the difference. If the result is zero or less, enter 0",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_21",
       "pdf_field_type": "Text",
       "rect": [
         294.005,
@@ -225,13 +277,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_22": {
       "page": 1,
       "widget_index": 22,
-      "pdf_field_name": "Line 15. Multiply line 14 by 20% (.20)",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_22",
       "pdf_field_type": "Text",
       "rect": [
         386.991,
@@ -241,13 +297,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_23": {
       "page": 1,
       "widget_index": 23,
-      "pdf_field_name": "Line 16. Minimum distribution allowance. Subtract line 15 from line 13",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_23",
       "pdf_field_type": "Text",
       "rect": [
         485.991,
@@ -257,13 +317,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_24": {
       "page": 1,
       "widget_index": 24,
-      "pdf_field_name": "Line 17. Subtract line 16 from line 12",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_24",
       "pdf_field_type": "Text",
       "rect": [
         485.991,
@@ -273,13 +337,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_25": {
       "page": 1,
       "widget_index": 25,
-      "pdf_field_name": "Line 18. Multiply line 17 by 10% (.10)",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_25",
       "pdf_field_type": "Text",
       "rect": [
         485.991,
@@ -289,13 +357,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_26": {
       "page": 1,
       "widget_index": 26,
-      "pdf_field_name": "Line 19. Tax on amount on line 18. Use the Tax Rate Schedule in the instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_26",
       "pdf_field_type": "Text",
       "rect": [
         485.991,
@@ -305,13 +377,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_27": {
       "page": 1,
       "widget_index": 27,
-      "pdf_field_name": "Line 20. Multiply line 19 by ten (10). If line 11 is blank, skip line 21 through line 26 and enter this amount on line 27. Otherwise, continue to line 21",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_27",
       "pdf_field_type": "Text",
       "rect": [
         485.991,
@@ -321,13 +397,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_28": {
       "page": 1,
       "widget_index": 28,
-      "pdf_field_name": "Line 21. Divide line 11 by line 12 (rounded to at least three places). See instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_28",
       "pdf_field_type": "Text",
       "rect": [
         492.055,
@@ -337,13 +417,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 6,
-      "read_only": false
+      "read_only": false,
+      "format": "rate_fixed_4",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_29": {
       "page": 1,
       "widget_index": 29,
-      "pdf_field_name": "Line 22. Multiply line 16 by the decimal amount on line 21",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_29",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -353,29 +437,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_3": {
       "page": 1,
       "widget_index": 3,
-      "pdf_field_name": "Part I, Line 1. Was this a distribution of a plan participant's entire balance from all of an employer's qualified plans of one kind (pension, profit-sharing, or stock bonus)? If \"No,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_3",
+      "pdf_field_type": "CheckBox",
       "rect": [
         520.277,
         152.27,
         529.261,
         161.259
       ],
-      "on_state": "Yes.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "yes",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_30": {
       "page": 1,
       "widget_index": 30,
-      "pdf_field_name": "Line 23. Subtract line 22 from line 11",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_30",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -385,13 +477,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_31": {
       "page": 1,
       "widget_index": 31,
-      "pdf_field_name": "Line 24. Multiply line 23 by 10% (.10)",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_31",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -401,13 +497,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_32": {
       "page": 1,
       "widget_index": 32,
-      "pdf_field_name": "Line 25. Tax on amount on line 24. Use the Tax Rate Schedule in the instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_32",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -417,13 +517,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_33": {
       "page": 1,
       "widget_index": 33,
-      "pdf_field_name": "Line 26. Multiply line 25 by ten (10)",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_33",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -433,13 +537,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_34": {
       "page": 1,
       "widget_index": 34,
-      "pdf_field_name": "Line 27. Subtract line 26 from line 20",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_34",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -449,13 +557,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_35": {
       "page": 1,
       "widget_index": 35,
-      "pdf_field_name": "Line 28. Tax on lump-sum distribution. Add Part II, line 7 and Part III, line 27. Enter here and on Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b. Multiple recipients, see instructions",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_35",
       "pdf_field_type": "Text",
       "rect": [
         485.933,
@@ -465,104 +577,132 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_4": {
       "page": 1,
       "widget_index": 4,
-      "pdf_field_name": "Part I, Line 1. Was this a distribution of a plan participant's entire balance from all of an employer's qualified plans of one kind (pension, profit-sharing, or stock bonus)? If \"No,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_4",
+      "pdf_field_type": "CheckBox",
       "rect": [
         548.254,
         152.27,
         557.237,
         161.221
       ],
-      "on_state": "No.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_5": {
       "page": 1,
       "widget_index": 5,
-      "pdf_field_name": "Line 2. Did you roll over any part of the distribution? If \"Yes,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_5",
+      "pdf_field_type": "CheckBox",
       "rect": [
         520.277,
         167.346,
         529.31,
         176.357
       ],
-      "on_state": "Yes.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "yes",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_6": {
       "page": 1,
       "widget_index": 6,
-      "pdf_field_name": "Line 2. Did you roll over any part of the distribution? If \"Yes,\" do not use this form",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_6",
+      "pdf_field_type": "CheckBox",
       "rect": [
         548.254,
         167.346,
         557.237,
         176.297
       ],
-      "on_state": "No.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_7": {
       "page": 1,
       "widget_index": 7,
-      "pdf_field_name": "Line 3. Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_7",
+      "pdf_field_type": "CheckBox",
       "rect": [
         520.277,
         182.269,
         529.31,
         191.279
       ],
-      "on_state": "Yes.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "yes",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_8": {
       "page": 1,
       "widget_index": 8,
-      "pdf_field_name": "Line 3. Was this distribution paid to you as a beneficiary of a plan participant who was born before January 2, 1936?",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_8",
+      "pdf_field_type": "CheckBox",
       "rect": [
         548.254,
         182.269,
         557.237,
         191.219
       ],
-      "on_state": "No.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_540_g_1.page_1.field_9": {
       "page": 1,
       "widget_index": 9,
-      "pdf_field_name": "Line 4. Were you (a) a plan participant who received this distribution, (b) born before January 2, 1936, and (c) a participant in the plan for at least 5 years before the year of distribution?",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_540_g_1.page_1.field_9",
+      "pdf_field_type": "CheckBox",
       "rect": [
         520.277,
         209.292,
         529.31,
         218.302
       ],
-      "on_state": "Yes.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "yes",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     }
   }
 }

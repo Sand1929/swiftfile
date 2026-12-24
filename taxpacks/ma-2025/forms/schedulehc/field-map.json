@@ -1,0 +1,1999 @@
+{
+  "form_id": "ma.schedulehc",
+  "document_id": "ma.source_documents.2025_schedule_hc",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_1",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "TAXPAYER\u2019S FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_4",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn.occurrence_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "TAXPAYER\u2019S SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_5",
+          "line_id": "1a",
+          "label": "1 a. Date of birth",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "1 a. Date of birth"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_6",
+          "line_id": "1b",
+          "label": "b. Spouse\u2019s date of birth",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "spouse_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "b. Spouse\u2019s date of birth"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_7",
+          "line_id": "1c",
+          "label": "c. Family size. See instructions",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "family_size",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "c. Family size. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_8",
+          "line_id": "2",
+          "label": "Federal adjusted gross income if loss",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "return.federal_agi_is_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Federal adjusted gross income (required information; from U.S. Form 1040, line 11a). If married filing"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_9",
+          "line_id": "2",
+          "label": "2 Federal adjusted gross income (required information; from U.S. Form 1040, line 11a). If married filing separately, see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_adjusted_gross_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Federal adjusted gross income (required information; from U.S. Form 1040, line 11a). If married filing"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_10",
+          "line_id": "3a",
+          "label": "a. You: Full-year MCC",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "taxpayer_mcc_enrolled_period",
+          "option": "full_year",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "a. You",
+            "Full-year MCC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_11",
+          "line_id": "3a",
+          "label": "a. You: Part-year MCC",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "taxpayer_mcc_enrolled_period",
+          "option": "part_year",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "a. You",
+            "Part-year MCC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_12",
+          "line_id": "3a",
+          "label": "a. You: No MCC/None",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "taxpayer_mcc_enrolled_period",
+          "option": "none",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "a. You",
+            "No MCC/None"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_13",
+          "line_id": "3b",
+          "label": "b. Spouse: Full-year MCC",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "spouse_mcc_enrolled_period",
+          "option": "full_year",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. Spouse",
+            "Full-year MCC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_14",
+          "line_id": "3b",
+          "label": "b. Spouse: Part-year MCC",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "spouse_mcc_enrolled_period",
+          "option": "part_year",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. Spouse",
+            "Part-year MCC"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_15",
+          "line_id": "3b",
+          "label": "b. Spouse: No MCC/None",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_mcc_enrolled_period",
+          "binding": "choice_option",
+          "group_id": "spouse_mcc_enrolled_period",
+          "option": "none",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. Spouse",
+            "No MCC/None"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_16",
+          "line_id": "4a",
+          "label": "a. Private insurance, including ConnectorCare. Complete lines 4f and/or 4g below: You",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_enrolled_mcc_private_insurance",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "a. Private insurance, including ConnectorCare. Complete lines 4f and/or 4g below",
+            "4a",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_17",
+          "line_id": "4a",
+          "label": "a. Private insurance, including ConnectorCare. Complete lines 4f and/or 4g below: Spouse",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_enrolled_mcc_private_insurance",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "a. Private insurance, including ConnectorCare. Complete lines 4f and/or 4g below",
+            "4a",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_18",
+          "line_id": "4b",
+          "label": "b. MassHealth. Fill in oval(s) and go to line 5: You",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_enrolled_mcc_masshealth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "b. MassHealth. Fill in oval(s) and go to line 5",
+            "4b",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_19",
+          "line_id": "4b",
+          "label": "b. MassHealth. Fill in oval(s) and go to line 5: Spouse",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_enrolled_mcc_masshealth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. MassHealth. Fill in oval(s) and go to line 5",
+            "4b",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_20",
+          "line_id": "4c",
+          "label": "c. Medicare (including a replacement or supplemental plan). Fill in oval(s) and go to line 5: You",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_enrolled_mcc_medicare",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "c. Medicare (including a replacement or supplemental plan). Fill in oval(s) and go to line 5",
+            "4c",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_21",
+          "line_id": "4c",
+          "label": "c. Medicare (including a replacement or supplemental plan). Fill in oval(s) and go to line 5: Spouse",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_enrolled_mcc_medicare",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "c. Medicare (including a replacement or supplemental plan). Fill in oval(s) and go to line 5",
+            "4c",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_22",
+          "line_id": "4d",
+          "label": "d. U.S. military (including Veteran\u2019s Administration and Tri-Care). Fill in oval(s) and go to line 5: You",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_enrolled_mcc_military",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "d. U.S. military (including Veteran\u2019s Administration and Tri-Care). Fill in oval(s) and go to line 5",
+            "4d",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_23",
+          "line_id": "4d",
+          "label": "d. U.S. military (including Veteran\u2019s Administration and Tri-Care). Fill in oval(s) and go to line 5: Spouse",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_enrolled_mcc_military",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "d. U.S. military (including Veteran\u2019s Administration and Tri-Care). Fill in oval(s) and go to line 5",
+            "4d",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_24",
+          "line_id": "4e",
+          "label": "e. Other program. Enter program name(s) only in lines 4f and/or 4g below (see instructions): You",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_enrolled_mcc_other",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "e. Other program. Enter program name(s) only in lines 4f and/or 4g below (see instructions)",
+            "4e",
+            "You"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_25",
+          "line_id": "4e",
+          "label": "e. Other program. Enter program name(s) only in lines 4f and/or 4g below (see instructions): Spouse",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_enrolled_mcc_other",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "e. Other program. Enter program name(s) only in lines 4f and/or 4g below (see instructions)",
+            "4e",
+            "Spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_26",
+          "line_id": "4f.1",
+          "label": "1. NAME OF PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_health_insurance_company_name_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "4f YOUR HEALTH INSURANCE. Complete if you answered line(s) 4a or 4e and go to line 5.",
+            "1. NAME OF PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_27",
+          "line_id": "4f.1",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_health_insurance_subscriber_number_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_28",
+          "line_id": "4f.2",
+          "label": "2. NAME OF SECOND PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM IF NECESSARY (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_health_insurance_company_name_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "2. NAME OF SECOND PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM IF NECESSARY (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_29",
+          "line_id": "4f.2",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_health_insurance_subscriber_number_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_30",
+          "line_id": "4g.1",
+          "label": "1. NAME OF PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM FOR SPOUSE (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_health_insurance_company_name_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "1. NAME OF PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM FOR SPOUSE (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_31",
+          "line_id": "4g.1",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_health_insurance_subscriber_number_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_32",
+          "line_id": "4g.2",
+          "label": "2. NAME OF SECOND PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_health_insurance_company_name_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "2. NAME OF SECOND PRIVATE INSURANCE COMPANY, ADMINISTRATOR OR OTHER GOVERNMENT PROGRAM IF NECESSARY FOR SPOUSE (from box 1 of Form MA 1099-HC)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_1.field_33",
+          "line_id": "4g.2",
+          "label": "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_health_insurance_subscriber_number_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SUBSCRIBER NUMBER (from Form MA 1099-HC) Note: If you were not issued Form MA 1099-HC, enter the Identification number from your health insurance card."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_1",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S FIRST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_first_name.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "TAXPAYER\u2019S FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_middle_initial.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_last_name.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_4",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "TAXPAYER\u2019S SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_5",
+          "line_id": null,
+          "label": "You: I authorize DOR to share this tax return including attached schedules with the Massachusetts Health Connector for the purpose of assessing my eligibility for insurance affordability programs and contacting me with information about the same.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_authorize_dor_share_health_connector",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "You:",
+            "I authorize DOR to share this tax return including attached schedules with the Massachusetts Health Connector for the purpose of assessing my",
+            "eligibility for insurance affordability programs and contacting me with information about the same."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_6",
+          "line_id": null,
+          "label": "Spouse: I authorize DOR to share this tax return including attached schedules with the Massachusetts Health Connector for the purpose of assessing my eligibility for insurance affordability programs and contacting me with information about the same.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_authorize_dor_share_health_connector",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse:",
+            "I authorize DOR to share this tax return including attached schedules with the Massachusetts Health Connector for the purpose of assessing my",
+            "eligibility for insurance affordability programs and contacting me with information about the same."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_7",
+          "line_id": "6",
+          "label": "6 Was your income in 2025 at or below 150% of the federal poverty level? Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "income_at_or_below_150_pct_fpl_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Was your income in 2025 at or below 150% of the federal poverty level?"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_8",
+          "line_id": "6",
+          "label": "6 Was your income in 2025 at or below 150% of the federal poverty level? No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "income_at_or_below_150_pct_fpl_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Was your income in 2025 at or below 150% of the federal poverty level?"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_9",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: JAN",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_january",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JAN",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_10",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: FEB",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_february",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "FEB",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_11",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: MARCH",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_march",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "MARCH",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_12",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: APRIL",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_april",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "APRIL",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_13",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: MAY",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_may",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "MAY",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_14",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: JUNE",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_june",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JUNE",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_15",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: JULY",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_july",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JULY",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_16",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: AUG",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_august",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "AUG",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_17",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: SEPT",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_september",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "SEPT",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_18",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: OCT",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_october",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "OCT",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_19",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: NOV",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_november",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "NOV",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_20",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: You: DEC",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_mcc_covered_december",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "DEC",
+            "You:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_21",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: JAN",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_january",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JAN",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_22",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: FEB",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_february",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "FEB",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_23",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: MARCH",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_march",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "MARCH",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_24",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: APRIL",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_april",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "APRIL",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_25",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: MAY",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_may",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "MAY",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_26",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: JUNE",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_june",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JUNE",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_27",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: JULY",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_july",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "JULY",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_28",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: AUG",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_august",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "AUG",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_29",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: SEPT",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_september",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "SEPT",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_30",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: OCT",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_october",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "OCT",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_31",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: NOV",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_november",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "NOV",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_32",
+          "line_id": "7",
+          "label": "7 Months covered by health insurance that met minimum creditable coverage: Spouse: DEC",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_mcc_covered_december",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "7 Complete this section only if you, and/or your spouse if married filing jointly, were enrolled in a health insurance plan(s) that met the Minimum Creditable Coverage",
+            "MONTHS COVERED BY HEALTH INSURANCE THAT MET MINIMUM CREDITABLE COVERAGE",
+            "DEC",
+            "Spouse:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_33",
+          "line_id": "8a",
+          "label": "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause you to object to substantially all forms of treatment covered by health insurance? You: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_claiming_religious_exemption",
+          "binding": "choice_option",
+          "group_id": "taxpayer_claiming_religious_exemption",
+          "option": "yes",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause",
+            "you to object to substantially all forms of treatment covered by health insurance?",
+            "8a.",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_34",
+          "line_id": "8a",
+          "label": "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause you to object to substantially all forms of treatment covered by health insurance? You: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_claiming_religious_exemption",
+          "binding": "choice_option",
+          "group_id": "taxpayer_claiming_religious_exemption",
+          "option": "no",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause",
+            "you to object to substantially all forms of treatment covered by health insurance?",
+            "8a.",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_35",
+          "line_id": "8a",
+          "label": "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause you to object to substantially all forms of treatment covered by health insurance? Spouse: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_claiming_religious_exemption",
+          "binding": "choice_option",
+          "group_id": "spouse_claiming_religious_exemption",
+          "option": "yes",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause",
+            "you to object to substantially all forms of treatment covered by health insurance?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_36",
+          "line_id": "8a",
+          "label": "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause you to object to substantially all forms of treatment covered by health insurance? Spouse: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_claiming_religious_exemption",
+          "binding": "choice_option",
+          "group_id": "spouse_claiming_religious_exemption",
+          "option": "no",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "8 a. Religious exemption. Are you claiming an exemption from the requirement to purchase health insurance based on your sincerely-held religious beliefs that cause",
+            "you to object to substantially all forms of treatment covered by health insurance?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_37",
+          "line_id": "8b",
+          "label": "8 b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year? You: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_received_medical_health_care",
+          "binding": "choice_option",
+          "group_id": "taxpayer_received_medical_health_care",
+          "option": "yes",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year?",
+            "8b.",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_38",
+          "line_id": "8b",
+          "label": "8 b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year? You: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_received_medical_health_care",
+          "binding": "choice_option",
+          "group_id": "taxpayer_received_medical_health_care",
+          "option": "no",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year?",
+            "8b.",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_39",
+          "line_id": "8b",
+          "label": "8 b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year? Spouse: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_received_medical_health_care",
+          "binding": "choice_option",
+          "group_id": "spouse_received_medical_health_care",
+          "option": "yes",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_40",
+          "line_id": "8b",
+          "label": "8 b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year? Spouse: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_received_medical_health_care",
+          "binding": "choice_option",
+          "group_id": "spouse_received_medical_health_care",
+          "option": "no",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "b. If you are claiming a religious exemption in line 8a, did you receive medical health care during the 2025 tax year?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_41",
+          "line_id": "9",
+          "label": "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year? You: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_obtained_certificate_of_exemption",
+          "binding": "choice_option",
+          "group_id": "taxpayer_obtained_certificate_of_exemption",
+          "option": "yes",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year?",
+            "9.",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_42",
+          "line_id": "9",
+          "label": "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year? You: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_obtained_certificate_of_exemption",
+          "binding": "choice_option",
+          "group_id": "taxpayer_obtained_certificate_of_exemption",
+          "option": "no",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year?",
+            "9.",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_43",
+          "line_id": "9",
+          "label": "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year? Spouse: Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_obtained_certificate_of_exemption",
+          "binding": "choice_option",
+          "group_id": "spouse_obtained_certificate_of_exemption",
+          "option": "yes",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_44",
+          "line_id": "9",
+          "label": "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year? Spouse: No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_obtained_certificate_of_exemption",
+          "binding": "choice_option",
+          "group_id": "spouse_obtained_certificate_of_exemption",
+          "option": "no",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "9 Certificate of exemption. Have you obtained a Certificate of Exemption issued by the Massachusetts Health Connector for the 2025 tax year?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_45",
+          "line_id": "9",
+          "label": "YOUR MASSACHUSETTS CERTIFICATE NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_certificate_of_exemption_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "YOUR MASSACHUSETTS CERTIFICATE NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_46",
+          "line_id": "9",
+          "label": "SPOUSE\u2019S MASSACHUSETTS CERTIFICATE NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_certificate_of_exemption_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SPOUSE\u2019S MASSACHUSETTS CERTIFICATE NUMBER"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_1",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S FIRST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_first_name.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "TAXPAYER\u2019S FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_middle_initial.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_last_name.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_4",
+          "line_id": null,
+          "label": "TAXPAYER\u2019S SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn.occurrence_1",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "TAXPAYER\u2019S SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_5",
+          "line_id": "10",
+          "label": "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? You: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_employer_offered_affordable_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for",
+            "Line 10?",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_6",
+          "line_id": "10",
+          "label": "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? You: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_employer_offered_affordable_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for",
+            "Line 10?",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_7",
+          "line_id": "10",
+          "label": "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? Spouse: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_employer_offered_affordable_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for",
+            "Line 10?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_8",
+          "line_id": "10",
+          "label": "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? Spouse: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_employer_offered_affordable_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for",
+            "Line 10?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_9",
+          "line_id": "11",
+          "label": "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? You: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_eligible_subsidized_health_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_10",
+          "line_id": "11",
+          "label": "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? You: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_eligible_subsidized_health_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_11",
+          "line_id": "11",
+          "label": "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? Spouse: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_eligible_subsidized_health_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_12",
+          "line_id": "11",
+          "label": "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? Spouse: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_eligible_subsidized_health_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_13",
+          "line_id": "12",
+          "label": "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? You: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_able_to_purchase_affordable_private_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC",
+            "Worksheet for Line 12?",
+            "You",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_14",
+          "line_id": "12",
+          "label": "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? You: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "taxpayer_able_to_purchase_affordable_private_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC",
+            "Worksheet for Line 12?",
+            "You",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_15",
+          "line_id": "12",
+          "label": "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? Spouse: Yes",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_able_to_purchase_affordable_private_insurance_yes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC",
+            "Worksheet for Line 12?",
+            "Spouse",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_16",
+          "line_id": "12",
+          "label": "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? Spouse: No",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "spouse_able_to_purchase_affordable_private_insurance_no",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC",
+            "Worksheet for Line 12?",
+            "Spouse",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_17",
+          "line_id": null,
+          "label": "You: I wish to appeal the penalty. I authorize DOR to share this tax return including this schedule with the Massachusetts Health Connector for purposes of deciding this appeal.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_appeal_penalty",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "You:",
+            "I wish to appeal the penalty. I authorize DOR to share this tax return including this schedule with the Massachusetts Health Connector for",
+            "purposes of deciding this appeal."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_18",
+          "line_id": null,
+          "label": "Spouse: I wish to appeal the penalty. I authorize DOR to share this tax return including this schedule with the Massachusetts Health Connector for purposes of deciding this appeal.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "spouse_appeal_penalty",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse:",
+            "I wish to appeal the penalty. I authorize DOR to share this tax return including this schedule with the Massachusetts Health Connector for",
+            "purposes of deciding this appeal."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_7",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_7\",\"line_id\":\"6\",\"label\":\"6 Was your income in 2025 at or below 150% of the federal poverty level? (See worksheet) Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"income_at_or_below_150_pct_fpl\",\"binding\":\"choice_option\",\"group_id\":\"income_at_or_below_150_pct_fpl\",\"option\":\"yes\",\"component\":null,\"evidence\":[\"6 Was your income in 2025 at or below 150% of the federal poverty level? (See worksheet) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Line 6 Federal Poverty Worksheet is fully determined by amounts on this form. Worksheet line 1 is the federal AGI from Schedule HC line 2. Worksheet line 2 is the Table 1 150% FPL amount for the family size on line 1c. The instructions say: if line 1 is less than or equal to line 2, fill in Yes; otherwise fill in No. The rules instead ask the taxpayer to choose Yes or No. That answer can contradict the computed result, and it decides whether the taxpayer is exempt from the penalty. Table 1 also prints an 'additional +$8,070' row for families larger than 8. The table stores only sizes 1 through 8, so the rule must extrapolate for larger families."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_8",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_8\",\"line_id\":\"6\",\"label\":\"6 Was your income in 2025 at or below 150% of the federal poverty level? (See worksheet) No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"income_at_or_below_150_pct_fpl\",\"binding\":\"choice_option\",\"group_id\":\"income_at_or_below_150_pct_fpl\",\"option\":\"no\",\"component\":null,\"evidence\":[\"6 Was your income in 2025 at or below 150% of the federal poverty level? (See worksheet) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Line 6 Federal Poverty Worksheet is fully determined by amounts on this form. Worksheet line 1 is the federal AGI from Schedule HC line 2. Worksheet line 2 is the Table 1 150% FPL amount for the family size on line 1c. The instructions say: if line 1 is less than or equal to line 2, fill in Yes; otherwise fill in No. The rules instead ask the taxpayer to choose Yes or No. That answer can contradict the computed result, and it decides whether the taxpayer is exempt from the penalty. Table 1 also prints an 'additional +$8,070' row for families larger than 8. The table stores only sizes 1 through 8, so the rule must extrapolate for larger families."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_9",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_9\",\"line_id\":\"11\",\"label\":\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? You: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_eligible_subsidized_health_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_eligible_subsidized_health_insurance\",\"option\":\"yes\",\"component\":\"taxpayer\",\"evidence\":[\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?\",\"You\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 11 ('Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?') is determined by the Schedule HC Worksheet for Line 11 (instructions page HC-8), which compares federal AGI (line 2) against Table 2 (500% FPL by family size from line 1c) and only applies when the taxpayer is subject to the penalty and answered No on line 10. Currently, fields 9 and 10 (You: Yes / No) are mapped as a direct taxpayer choice without running the worksheet or Table 2 lookup. They should be mapped as calculated boolean outputs so their rules can compute the worksheet result (asking only about the disqualifying conditions when AGI is at or below 500% FPL)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_10",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_10\",\"line_id\":\"11\",\"label\":\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? You: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_eligible_subsidized_health_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_eligible_subsidized_health_insurance\",\"option\":\"no\",\"component\":\"taxpayer\",\"evidence\":[\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?\",\"You\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 11 ('Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?') is determined by the Schedule HC Worksheet for Line 11 (instructions page HC-8), which compares federal AGI (line 2) against Table 2 (500% FPL by family size from line 1c) and only applies when the taxpayer is subject to the penalty and answered No on line 10. Currently, fields 9 and 10 (You: Yes / No) are mapped as a direct taxpayer choice without running the worksheet or Table 2 lookup. They should be mapped as calculated boolean outputs so their rules can compute the worksheet result (asking only about the disqualifying conditions when AGI is at or below 500% FPL)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_11",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_11\",\"line_id\":\"11\",\"label\":\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? Spouse: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_eligible_subsidized_health_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_eligible_subsidized_health_insurance\",\"option\":\"yes\",\"component\":\"spouse\",\"evidence\":[\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?\",\"Spouse\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 11 ('Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?') is currently mapped as a taxpayer choice that asks the user for the final Yes/No answer directly. However, the Schedule HC Worksheet for Line 11 (instructions page HC-8) determines the answer by comparing federal AGI (Schedule HC line 2) against Table 2 (500% FPL for family size, already extracted as ma.schedulehc.table_2), and only asking about specific disqualifying conditions when AGI is less than or equal to the Table 2 threshold. Therefore, the Spouse Yes/No ovals (field_11 and field_12) should be calculated boolean outputs rather than a raw choice."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_12",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_12\",\"line_id\":\"11\",\"label\":\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11? Spouse: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_eligible_subsidized_health_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_eligible_subsidized_health_insurance\",\"option\":\"no\",\"component\":\"spouse\",\"evidence\":[\"11 Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?\",\"Spouse\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 11 ('Were you eligible for government-subsidized health insurance as determined by completing the Schedule HC Worksheet for Line 11?') is currently mapped as a taxpayer choice that asks the user for the final Yes/No answer directly. However, the Schedule HC Worksheet for Line 11 (instructions page HC-8) determines the answer by comparing federal AGI (Schedule HC line 2) against Table 2 (500% FPL for family size, already extracted as ma.schedulehc.table_2), and only asking about specific disqualifying conditions when AGI is less than or equal to the Table 2 threshold. Therefore, the Spouse Yes/No ovals (field_11 and field_12) should be calculated boolean outputs rather than a raw choice."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_13",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_13\",\"line_id\":\"12\",\"label\":\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? You: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_able_to_purchase_affordable_private_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_able_to_purchase_affordable_private_insurance\",\"option\":\"yes\",\"component\":\"taxpayer\",\"evidence\":[\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC\",\"Worksheet for Line 12?\",\"You\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Schedule HC line 12 ('Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12?') is currently mapped as a taxpayer choice asking the taxpayer directly. However, the Schedule HC instructions (page 9, Schedule HC Worksheet for Line 12) deterministically calculate the answer from federal AGI, county of residency, age, filing status, and Tables 3 and 4 (already extracted in ma.schedulehc.tables_3_and_4). Therefore, the You Yes/No ovals (field_13 and field_14) should be mapped as calculated boolean outputs rather than choice options, and their rules should implement the Schedule HC Worksheet for Line 12."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_14",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_14\",\"line_id\":\"12\",\"label\":\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? You: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_able_to_purchase_affordable_private_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_able_to_purchase_affordable_private_insurance\",\"option\":\"no\",\"component\":\"taxpayer\",\"evidence\":[\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC\",\"Worksheet for Line 12?\",\"You\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Schedule HC line 12 ('Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12?') is currently mapped as a taxpayer choice asking the taxpayer directly. However, the Schedule HC instructions (page 9, Schedule HC Worksheet for Line 12) deterministically calculate the answer from federal AGI, county of residency, age, filing status, and Tables 3 and 4 (already extracted in ma.schedulehc.tables_3_and_4). Therefore, the You Yes/No ovals (field_13 and field_14) should be mapped as calculated boolean outputs rather than choice options, and their rules should implement the Schedule HC Worksheet for Line 12."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_15",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_15\",\"line_id\":\"12\",\"label\":\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? Spouse: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_able_to_purchase_affordable_private_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_able_to_purchase_affordable_private_insurance\",\"option\":\"yes\",\"component\":\"spouse\",\"evidence\":[\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC\",\"Worksheet for Line 12?\",\"Spouse\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 12 on Schedule HC asks whether the taxpayer/spouse was able to purchase affordable private health insurance 'as determined by completing the Schedule HC Worksheet for Line 12.' The Schedule HC Worksheet for Line 12 (instructions page HC-9) deterministically computes this answer from Federal AGI (U.S. Form 1040, line 11a), Table 3 (Affordability percentage), and Table 4 (Monthly Premiums by county/region, age of older spouse if MFJ, and filing status), both of which are already extracted in ma.schedulehc.tables_3_and_4. Currently, page_4.field_15 (Spouse: Yes) and its paired oval page_4.field_16 (Spouse: No) are mapped as a taxpayer choice instead of calculated boolean outputs."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_16",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_16\",\"line_id\":\"12\",\"label\":\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 12? Spouse: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_able_to_purchase_affordable_private_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_able_to_purchase_affordable_private_insurance\",\"option\":\"no\",\"component\":\"spouse\",\"evidence\":[\"12 Were you able to purchase affordable private health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC\",\"Worksheet for Line 12?\",\"Spouse\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (field_map_question_about_lines): Line 12 on Schedule HC asks whether the taxpayer/spouse was able to purchase affordable private health insurance 'as determined by completing the Schedule HC Worksheet for Line 12.' The Schedule HC Worksheet for Line 12 (instructions page HC-9) deterministically computes this answer from Federal AGI (U.S. Form 1040, line 11a), Table 3 (Affordability percentage), and Table 4 (Monthly Premiums by county/region, age of older spouse if MFJ, and filing status), both of which are already extracted in ma.schedulehc.tables_3_and_4. Currently, page_4.field_15 (Spouse: Yes) and its paired oval page_4.field_16 (Spouse: No) are mapped as a taxpayer choice instead of calculated boolean outputs."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_5",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_5\",\"line_id\":\"10\",\"label\":\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? You: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_employer_offered_affordable_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_employer_offered_affordable_insurance\",\"option\":\"yes\",\"component\":\"taxpayer\",\"evidence\":[\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for\",\"Line 10?\",\"You\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 (`page_4.field_5` and `field_6` for You; `page_4.field_7` and `field_8` for Spouse) is mapped as `choice_option`/`choice` and asks the taxpayer directly whether their employer offered affordable MCC health insurance as determined by completing the Schedule HC Worksheet for Line 10. Under the instructions on page HC-7, Line 10 is a calculated worksheet outcome combining Line 2 federal AGI, filing status and dependents (determining the $22,590 / $30,660 / $38,730 threshold and Table 3 tier), the affordability percentage from Table 3 (`ma.schedulehc.tables_3_and_4`), and the factual employer-offer inputs (whether qualifying MCC coverage was offered, whether it was free, and the lowest monthly employee premium). Asking the taxpayer for the final Yes/No conclusion skips the worksheet and Table 3 lookup and can misdetermine whether the taxpayer owes a health care penalty."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_6",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_6\",\"line_id\":\"10\",\"label\":\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? You: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"taxpayer_employer_offered_affordable_insurance\",\"binding\":\"choice_option\",\"group_id\":\"taxpayer_employer_offered_affordable_insurance\",\"option\":\"no\",\"component\":\"taxpayer\",\"evidence\":[\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for\",\"Line 10?\",\"You\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 (`page_4.field_5` and `field_6` for You; `page_4.field_7` and `field_8` for Spouse) is mapped as `choice_option`/`choice` and asks the taxpayer directly whether their employer offered affordable MCC health insurance as determined by completing the Schedule HC Worksheet for Line 10. Under the instructions on page HC-7, Line 10 is a calculated worksheet outcome combining Line 2 federal AGI, filing status and dependents (determining the $22,590 / $30,660 / $38,730 threshold and Table 3 tier), the affordability percentage from Table 3 (`ma.schedulehc.tables_3_and_4`), and the factual employer-offer inputs (whether qualifying MCC coverage was offered, whether it was free, and the lowest monthly employee premium). Asking the taxpayer for the final Yes/No conclusion skips the worksheet and Table 3 lookup and can misdetermine whether the taxpayer owes a health care penalty."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_7",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_7\",\"line_id\":\"10\",\"label\":\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? Spouse: Yes\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_employer_offered_affordable_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_employer_offered_affordable_insurance\",\"option\":\"yes\",\"component\":\"spouse\",\"evidence\":[\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for\",\"Line 10?\",\"Spouse\",\"Yes\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 (`page_4.field_5` and `field_6` for You; `page_4.field_7` and `field_8` for Spouse) is mapped as `choice_option`/`choice` and asks the taxpayer directly whether their employer offered affordable MCC health insurance as determined by completing the Schedule HC Worksheet for Line 10. Under the instructions on page HC-7, Line 10 is a calculated worksheet outcome combining Line 2 federal AGI, filing status and dependents (determining the $22,590 / $30,660 / $38,730 threshold and Table 3 tier), the affordability percentage from Table 3 (`ma.schedulehc.tables_3_and_4`), and the factual employer-offer inputs (whether qualifying MCC coverage was offered, whether it was free, and the lowest monthly employee premium). Asking the taxpayer for the final Yes/No conclusion skips the worksheet and Table 3 lookup and can misdetermine whether the taxpayer owes a health care penalty."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_8",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_8\",\"line_id\":\"10\",\"label\":\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for Line 10? Spouse: No\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"spouse_employer_offered_affordable_insurance\",\"binding\":\"choice_option\",\"group_id\":\"spouse_employer_offered_affordable_insurance\",\"option\":\"no\",\"component\":\"spouse\",\"evidence\":[\"10 Did your employer offer affordable health insurance that met the minimum creditable coverage requirements as determined by completing the Schedule HC Worksheet for\",\"Line 10?\",\"Spouse\",\"No\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 (`page_4.field_5` and `field_6` for You; `page_4.field_7` and `field_8` for Spouse) is mapped as `choice_option`/`choice` and asks the taxpayer directly whether their employer offered affordable MCC health insurance as determined by completing the Schedule HC Worksheet for Line 10. Under the instructions on page HC-7, Line 10 is a calculated worksheet outcome combining Line 2 federal AGI, filing status and dependents (determining the $22,590 / $30,660 / $38,730 threshold and Table 3 tier), the affordability percentage from Table 3 (`ma.schedulehc.tables_3_and_4`), and the factual employer-offer inputs (whether qualifying MCC coverage was offered, whether it was free, and the lowest monthly employee premium). Asking the taxpayer for the final Yes/No conclusion skips the worksheet and Table 3 lookup and can misdetermine whether the taxpayer owes a health care penalty."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_1",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_1\",\"line_id\":null,\"label\":\"TAXPAYER\u2019S FIRST NAME\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"TAXPAYER\u2019S FIRST NAME\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_2",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_2\",\"line_id\":null,\"label\":\"MI\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_middle_initial.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"MI\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_3",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_3\",\"line_id\":null,\"label\":\"LAST NAME\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"LAST NAME\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_3.field_4",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_3.field_4\",\"line_id\":null,\"label\":\"TAXPAYER\u2019S SOCIAL SECURITY NUMBER\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.occurrence_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"TAXPAYER\u2019S SOCIAL SECURITY NUMBER\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_1",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_1\",\"line_id\":null,\"label\":\"TAXPAYER\u2019S FIRST NAME\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_first_name.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"TAXPAYER\u2019S FIRST NAME\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_2",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_2\",\"line_id\":null,\"label\":\"MI\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_middle_initial.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"MI\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_3",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_3\",\"line_id\":null,\"label\":\"LAST NAME\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_last_name.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"LAST NAME\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_hc.page_4.field_4",
+      "page": 4,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_hc.page_4.field_4\",\"line_id\":null,\"label\":\"TAXPAYER\u2019S SOCIAL SECURITY NUMBER\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"taxpayer_ssn.occurrence_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"taxpayer\",\"evidence\":[\"TAXPAYER\u2019S SOCIAL SECURITY NUMBER\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The taxpayer identification header fields on Schedule HC page 2 (`page_3.field_1` through `page_3.field_4`) and page 3 (`page_4.field_1` through `page_4.field_4`) are mapped as `input`/`user_entry` with separate semantic IDs (`.occurrence_2` and `.occurrence_3`) and call `fact(...)` independently. As a result, the taxpayer is asked three separate times for their first name, middle initial, last name, and Social Security number on the same schedule instead of copying the values entered on page 1 (`page_1.field_1` through `page_1.field_4`)."
+    }
+  ]
+}

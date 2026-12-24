@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on tax return"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Your SSN or ITIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If you are separated from your spouse/registered domestic partner (RDP), filing a separate return, and meet the requirements to claim",
             "the California Earned Income Tax Credit (EITC) (see instructions), check here. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
@@ -65,6 +68,7 @@
           "group_id": "irs_previously_disallowed_federal_eic",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? . .",
             "Yes"
@@ -82,6 +86,7 @@
           "group_id": "irs_previously_disallowed_federal_eic",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "1 a Has the Internal Revenue Service (IRS) previously disallowed your federal Earned Income Credit (EIC)? . .",
             "No"
@@ -99,6 +104,7 @@
           "group_id": "ftb_previously_disallowed_california_eitc",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? . . . . . . . . . . . . . . . .",
             "Yes"
@@ -116,6 +122,7 @@
           "group_id": "ftb_previously_disallowed_california_eitc",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "b Has the Franchise Tax Board (FTB) previously disallowed your California EITC? . . . . . . . . . . . . . . . .",
             "No"
@@ -133,6 +140,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Federal adjusted gross income (AGI) (federal Form 1040 or 1040-SR, line 11b)"
           ],
@@ -149,6 +157,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "3 Federal EIC (federal Form 1040 or 1040-SR, line 27a) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
           ],
@@ -165,6 +174,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Investment Income. See instructions for Step 2 – Investment Income . . . . . . . . . . . . . . . . . . . . . . . . ."
           ],
@@ -181,6 +191,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "5 First name."
@@ -198,6 +209,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "6 Last name"
@@ -215,6 +227,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "digits_only",
           "evidence": [
             "Child 1",
             "7 SSN or ITIN.",
@@ -233,6 +246,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Child 1",
             "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
@@ -251,6 +265,7 @@
           "group_id": "qualifying_child_1_student_under_24",
           "option": "yes",
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -270,6 +285,7 @@
           "group_id": "qualifying_child_1_student_under_24",
           "option": "no",
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -289,6 +305,7 @@
           "group_id": "qualifying_child_1_permanently_disabled",
           "option": "yes",
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -308,6 +325,7 @@
           "group_id": "qualifying_child_1_permanently_disabled",
           "option": "no",
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -327,6 +345,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "10 Child’s relationship to you. See instructions."
@@ -344,6 +363,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
@@ -361,6 +381,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "5 First name. . . . . ."
@@ -378,6 +399,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "6 Last name . . . . . ."
@@ -395,6 +417,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "digits_only",
           "evidence": [
             "Child 2",
             "7 SSN or ITIN.",
@@ -413,6 +436,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Child 2",
             "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
@@ -431,6 +455,7 @@
           "group_id": "qualifying_child_2_student_under_24",
           "option": "yes",
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -450,6 +475,7 @@
           "group_id": "qualifying_child_2_student_under_24",
           "option": "no",
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -469,6 +495,7 @@
           "group_id": "qualifying_child_2_permanently_disabled",
           "option": "yes",
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -488,6 +515,7 @@
           "group_id": "qualifying_child_2_permanently_disabled",
           "option": "no",
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -507,6 +535,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "10 Child’s relationship to you. See instructions."
@@ -524,6 +553,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
@@ -541,6 +571,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "5 First name."
@@ -558,6 +589,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "6 Last name"
@@ -575,6 +607,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "digits_only",
           "evidence": [
             "Child 3",
             "7 SSN or ITIN.",
@@ -593,6 +626,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Child 3",
             "8 Date of birth (mm/dd/yyyy). If born after 2006 and the child is younger than you (or your spouse/RDP, if filing jointly),",
@@ -611,6 +645,7 @@
           "group_id": "qualifying_child_3_student_under_24",
           "option": "yes",
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -630,6 +665,7 @@
           "group_id": "qualifying_child_3_student_under_24",
           "option": "no",
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "9 a Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse/RDP, if filing jointly)?",
@@ -649,6 +685,7 @@
           "group_id": "qualifying_child_3_permanently_disabled",
           "option": "yes",
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -668,6 +705,7 @@
           "group_id": "qualifying_child_3_permanently_disabled",
           "option": "no",
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "b Was the child permanently and totally disabled during any part of 2025? If yes, go to line 10. If no, stop here.",
@@ -687,6 +725,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "10 Child’s relationship to you. See instructions."
@@ -704,6 +743,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "Child 3",
             "11 Number of days child lived with you in California during 2025. Do not enter more than 365 days (or more than 366 days if it is a leap year). See instr."
@@ -726,6 +766,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "12 Child’s physical address during 2025. See instructions.",
             "a Street address (number, street, and apt. no./ste. no.)",
@@ -744,6 +785,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "b City"
@@ -761,6 +803,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "c State"
@@ -778,6 +821,7 @@
           "group_id": null,
           "option": null,
           "component": "child_1",
+          "format": "default",
           "evidence": [
             "Child 1",
             "d ZIP code"
@@ -795,6 +839,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "a Street address (number, street, and apt. no./ste. no.)",
             "Child 2"
@@ -812,6 +857,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "b City"
@@ -829,6 +875,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "c State"
@@ -846,6 +893,7 @@
           "group_id": null,
           "option": null,
           "component": "child_2",
+          "format": "default",
           "evidence": [
             "Child 2",
             "d ZIP code"
@@ -863,6 +911,7 @@
           "group_id": null,
           "option": null,
           "component": "child_3",
+          "format": "default",
           "evidence": [
             "a Street address (number, street, and apt. no./ste. no.)",
             "Child 3"
@@ -880,6 +929,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Child 3",
             "b City"
@@ -897,6 +947,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Child 3",
             "c State"
@@ -914,6 +965,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Child 3",
             "d ZIP code"
@@ -931,6 +983,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13 Wages, salaries, tips, and other employee compensation, subject to California withholding. See instructions . .",
             "• 13"
@@ -948,6 +1001,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "14 IHSS payments. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "14"
@@ -965,6 +1019,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "15 Prison inmate wages and/or pension or annuity from a nonqualified deferred compensation plan or a",
             "nongovernmental IRC Section 457 plan. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . .",
@@ -983,6 +1038,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "16 Subtract line 14 and line 15 from line 13 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "16",
@@ -1001,6 +1057,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "17 Nontaxable combat pay. See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "17"
@@ -1018,6 +1075,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "18 Business income or (loss). Enter amount from Worksheet 3, line 5. See instructions . . . . . . . . . . . .",
             "18"
@@ -1035,6 +1093,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "a Business name. . . . . . . . . . . . ."
           ],
@@ -1051,6 +1110,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Street address (number, street, and apt. no./ste. no.)",
             "b Business address . . . . . . ."
@@ -1068,6 +1128,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City"
           ],
@@ -1084,6 +1145,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -1100,6 +1162,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "ZIP code"
           ],
@@ -1116,6 +1179,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "c Business license number . . . . . . ."
           ],
@@ -1132,6 +1196,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "d SEIN. . . . . . . . . . . . . . . . . . . . . . ."
           ],
@@ -1148,6 +1213,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "e Business code . . . . . . . . . . . . . . ."
           ],
@@ -1164,6 +1230,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "19 California earned income. Add line 16, line 17, and line 18 . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "19"
@@ -1181,6 +1248,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "20 California EITC. Enter amount from California Earned Income Tax Credit Worksheet, Part III, line 6.",
             "This amount should also be entered on Form 540, line 75; or Form 540 2EZ, line 23a . . . . . . . . . . . . . . . . . .",
@@ -1204,6 +1272,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "percent_int",
           "evidence": [
             "21 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1220,6 +1289,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "percent_dec",
           "evidence": [
             "21 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1236,6 +1306,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "22 Part-year resident EITC. Multiply line 20 by line 21.",
             "This amount should also be entered on Form 540NR, line 85 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • 22"
@@ -1253,6 +1324,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "23. California earned income. Enter the amount from form FTB 3514, line 19. If the amount entered here",
             "is greater than $0, do not complete line 23a or line 23b and continue on to line 24 . . . . . . . . . . . . . . . . . ."
@@ -1270,6 +1342,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "a Total wages, salaries, tips, and other employee compensation. See instructions"
           ],
@@ -1286,6 +1359,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If your total net loss exceeds $35,640 or your federal AGI exceeds $32,900"
           ],
@@ -1302,6 +1376,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "24 Available Young Child Tax Credit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "1,189"
@@ -1319,6 +1394,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "25 Excess earned income over threshold. Subtract $27,425 from line 23 . . . . . . . . . . . . . . . . . . . . . . . ."
           ],
@@ -1335,6 +1411,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "default",
           "evidence": [
             "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round . . . . . . . . . . . ."
           ],
@@ -1351,6 +1428,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "default",
           "evidence": [
             "26 Divide line 25 by 100. Enter the result as a decimal out to two decimal places, do not round . . . . . . . . . . . .",
             "."
@@ -1368,6 +1446,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places,",
             "do not round",
@@ -1386,6 +1465,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "27 Reduction amount. Multiply line 26 by $21.71. Enter the result as a decimal out to two decimal places,",
             "do not round",
@@ -1404,6 +1484,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "28 Young Child Tax Credit.",
             "This amount should also be entered on Form 540, line 76; or Form 540 2EZ, line 23b",
@@ -1422,6 +1503,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "percent_int",
           "evidence": [
             "29 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1438,6 +1520,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "percent_dec",
           "evidence": [
             "29 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1454,6 +1537,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "30 Part-year resident YCTC. Multiply line 28 by line 29.",
             "This amount should also be entered on Form 540NR, line 86",
@@ -1472,6 +1556,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "31 Who is claiming the FYTC? If both spouses/RDPs qualify, you must each check the box that applies to you. See instructions.",
             "a Primary Taxpayer: My name is the first name listed on this return"
@@ -1489,6 +1574,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Spouse/RDP: My name is listed as the spouse/RDP on this joint return"
           ],
@@ -1505,6 +1591,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "32 Qualifying foster youth information. See instructions.",
             "Primary Taxpayer",
@@ -1523,6 +1610,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Primary Taxpayer",
             "b Last name . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
@@ -1540,6 +1628,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "32 Qualifying foster youth information. See instructions.",
             "Spouse/RDP",
@@ -1558,6 +1647,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "32 Qualifying foster youth information. See instructions.",
             "Spouse/RDP",
@@ -1581,6 +1671,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "33 To better assist us in verifying your eligibility, please check the applicable box(es) below. See instructions.",
             "a Primary Taxpayer: By checking the box and signing the tax return to which this",
@@ -1603,6 +1694,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Spouse/RDP: By checking the box and signing the tax return to which this form is",
             "attached, I certify that I am the spouse/RDP listed on this joint return and voluntarily",
@@ -1624,6 +1716,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "34 California earned income. Enter the amount from form FTB 3514, line 19",
             "34"
@@ -1641,6 +1734,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "35 Available Foster Youth Tax Credit",
             "35"
@@ -1658,6 +1752,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "36 Excess earned income over threshold. Subtract $27,425 from line 34",
             "36"
@@ -1675,6 +1770,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "default",
           "evidence": [
             "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round",
             "37"
@@ -1692,6 +1788,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "default",
           "evidence": [
             "37 Divide line 36 by 100. Enter the result as a decimal out to two decimal places, do not round",
             "37"
@@ -1709,6 +1806,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "default",
           "evidence": [
             "38 Reduction amount",
             "◼38"
@@ -1726,6 +1824,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "default",
           "evidence": [
             "38 Reduction amount"
           ],
@@ -1742,6 +1841,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "39 Foster Youth Tax Credit.",
             "This amount should also be entered on Form 540, line 77; or Form 540 2EZ, line 23c",
@@ -1760,6 +1860,7 @@
           "group_id": null,
           "option": null,
           "component": "integer",
+          "format": "percent_int",
           "evidence": [
             "40 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1776,6 +1877,7 @@
           "group_id": null,
           "option": null,
           "component": "decimal",
+          "format": "percent_dec",
           "evidence": [
             "40 CA exemption credit percentage from Form 540NR, line 38. See instructions"
           ],
@@ -1792,6 +1894,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "41 Part-year resident FYTC. Multiply line 39 by line 40. This amount should also be entered on",
             "Form 540NR, line 87"

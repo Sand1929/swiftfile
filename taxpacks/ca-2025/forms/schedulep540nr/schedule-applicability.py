@@ -8,7 +8,7 @@ def schedule_p_540nr_attachment(context):
     amti_cite = instruction("ca.source_documents.2025_540nr_p_instructions.section_0017", "Schedule P (540NR), Part I, line 21 is more than Part II, line 22, and you have one or more adjustments on Part I, line 4 or line 7 through line 13l.")
 
     # Part III column (a) credit amounts from upstream facts and other-form semantics
-    c4 = fact(context, "ca.schedulep540nr.prison_inmate_labor_credit_amount", type="money", label="Code: 162 Prison inmate labor credit (FTB 3507), (a) Credit amount")
+    c4 = fact(context, "prison_inmate_labor_credit", type="money", label="Code: 162 Prison inmate labor credit (FTB 3507), (a) Credit amount")
     if c4 is None:
         c4 = dollars(0)
     c5 = semantic_value(context, "child_and_dependent_care_credit", type="money", blank="zero")
@@ -116,9 +116,9 @@ def schedule_p_540nr_attachment(context):
         if l3_raw is not None:
             l3 = l3_raw
         else:
-            re_tax = fact(context, "state_and_local_real_estate_taxes_federal_amount", type="money", label="State and local real estate taxes (federal)")
-            pp_tax = fact(context, "state_and_local_personal_property_taxes_federal_amount", type="money", label="State and local personal property taxes (federal)")
-            oth_fed = fact(context, "other_taxes_federal_amount", type="money", label="Other taxes (federal)")
+            re_tax = fact(context, "state_and_local_real_estate_taxes_federal", type="money", label="State and local real estate taxes (federal)")
+            pp_tax = fact(context, "state_and_local_personal_property_taxes_federal", type="money", label="State and local personal property taxes (federal)")
+            oth_fed = fact(context, "other_taxes_federal", type="money", label="Other taxes (federal)")
             oth_sub = fact(context, "other_taxes_subtractions", type="money", label="Other taxes (subtractions)")
             oth_add = fact(context, "other_taxes_additions", type="money", label="Other taxes (additions)")
             l3 = (
@@ -161,7 +161,7 @@ def schedule_p_540nr_attachment(context):
     l10 = fact(context, "ca.schedulep540nr.incentive_and_california_qualified_stock_options", type="money", label="Incentive stock options (ISOs) and California qualified stock options (CQSOs). See instructions")
     if l10 is None:
         l10 = dollars(0)
-    l11 = fact(context, "ca.schedulep540nr.passive_activities_adjustment", type="money", label="Passive activities adjustment. See instructions")
+    l11 = fact(context, "passive_activities_adjustment", type="money", label="Passive activities adjustment. See instructions")
     if l11 is None:
         l11 = dollars(0)
     l12 = fact(context, "ca.schedulep540nr.beneficiaries_of_estates_and_trusts", type="money", label="Beneficiaries of estates and trusts. Enter the amount from Schedule K-1 (541), line 12a")
@@ -170,7 +170,7 @@ def schedule_p_540nr_attachment(context):
     a13 = fact(context, "ca.schedulep540nr.circulation_expenditures", type="money", label="Circulation expenditures")
     if a13 is None:
         a13 = dollars(0)
-    b13 = fact(context, "ca.schedulep540nr.depletion", type="money", label="Depletion")
+    b13 = fact(context, "depletion", type="money", label="Depletion")
     if b13 is None:
         b13 = dollars(0)
     c13a = fact(context, "ca.schedulep540nr.installment_sales", type="money", label="Installment sales")
@@ -188,7 +188,7 @@ def schedule_p_540nr_attachment(context):
     g13 = fact(context, "ca.schedulep540nr.mining_costs", type="money", label="Mining costs")
     if g13 is None:
         g13 = dollars(0)
-    h13 = fact(context, "ca.schedulep540nr.patrons_adjustment", type="money", label="Patron’s adjustment")
+    h13 = fact(context, "patrons_adjustment", type="money", label="Patron’s adjustment")
     if h13 is None:
         h13 = dollars(0)
     i13 = fact(context, "ca.schedulep540nr.pollution_control_facilities", type="money", label="Pollution control facilities")
@@ -227,7 +227,7 @@ def schedule_p_540nr_attachment(context):
     l16_other = fact(context, "nol_deduction_other_forms_subtractions", type="money", label="NOL deduction from other forms subtractions")
     l16 = abs(l16_dis) + abs(l16_3805v) + abs(l16_other if l16_other is not None else dollars(0))
 
-    l17_raw = fact(context, "ca.schedulep540nr.amti_exclusion", type="money", label="AMTI exclusion")
+    l17_raw = fact(context, "amti_exclusion", type="money", label="AMTI exclusion")
     l17 = max(dollars(0), l17_raw) if l17_raw is not None else dollars(0)
 
     itemized_combined = semantic_value(context, "total_itemized_deductions_combined", type="money", blank="zero")
@@ -238,9 +238,9 @@ def schedule_p_540nr_attachment(context):
     agi_susp_nr = semantic_value(context, "ca.form540nr.adjusted_gross_income_all_sources", type="money")
     if agi_susp_nr is None:
         agi_susp_nr = fact(context, "federal_adjusted_gross_income", type="money", label="Federal adjusted gross income (AGI) from Form 540NR, line 13")
-    bc_susp_nr = fact(context, "business_income_or_loss_federal_amount", type="money", label="Business income or (loss) (federal)")
+    bc_susp_nr = fact(context, "business_income_or_loss_federal", type="money", label="Business income or (loss) (federal)")
     be_susp_nr = fact(context, "federal_schedule_e_lines_26_32_40_ca_amounts", type="money", label="Federal Schedule E (Form 1040), lines 26, 32, and 40 (California amounts)")
-    bf_susp_nr = fact(context, "farm_income_or_loss_federal_amount", type="money", label="Farm income or (loss) (federal)")
+    bf_susp_nr = fact(context, "farm_income_or_loss_federal", type="money", label="Farm income or (loss) (federal)")
     net_b_susp_nr = (
         (bc_susp_nr if bc_susp_nr is not None else dollars(0))
         + (be_susp_nr if be_susp_nr is not None else dollars(0))

@@ -1,0 +1,628 @@
+{
+  "form_id": "ma.schedulecb",
+  "document_id": "ma.source_documents.2025_schedule_cb",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_5",
+          "line_id": null,
+          "label": "ADDRESS OF PRINCIPAL RESIDENCE IN MASSACHUSETTS (DO NOT ENTER PO BOX)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "ADDRESS OF PRINCIPAL RESIDENCE IN MASSACHUSETTS (DO NOT ENTER PO BOX)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_6",
+          "line_id": null,
+          "label": "CITY/TOWN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "CITY/TOWN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_7",
+          "line_id": null,
+          "label": "STATE",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "STATE"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_8",
+          "line_id": null,
+          "label": "ZIP",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "zip_5",
+          "evidence": [
+            "ZIP"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_9",
+          "line_id": "1",
+          "label": "Living quarters status during 2025: Homeowner",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "living_quarters_status",
+          "binding": "choice_option",
+          "group_id": "living_quarters_status",
+          "option": "homeowner",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Living quarters status during 2025:",
+            "Homeowner. Fill in if:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_10",
+          "line_id": "1",
+          "label": "Living quarters status during 2025: Renter",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "living_quarters_status",
+          "binding": "choice_option",
+          "group_id": "living_quarters_status",
+          "option": "renter",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Living quarters status during 2025:",
+            "Renter (if you received any federal and/or state rent subsidy, or you rent from",
+            "a tax-exempt entity, you do not qualify for the Circuit Breaker Credit; see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_11",
+          "line_id": "2",
+          "label": "Homeowners only, enter assessed value of principal residence as of January 1, 2025. If over $1,298,000, you do not qualify for this credit. See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_assessed_value",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Homeowners only, enter assessed value of principal residence as of January 1, 2025. If over $1,298,000,",
+            "you do not qualify for this credit. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_12",
+          "line_id": "3",
+          "label": "Massachusetts adjusted gross income (from line 20 of Schedule CB, line 3 worksheet on reverse)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "massachusetts_adjusted_gross_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Massachusetts adjusted gross income (from line 20 of Schedule CB, line 3 worksheet on reverse)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_13",
+          "line_id": "4",
+          "label": "Full amount of Social Security benefits received before Medicare premiums (from Form 1099)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "social_security_benefits_before_medicare",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Full amount of Social Security benefits received before Medicare premiums (from Form 1099)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_14",
+          "line_id": "5",
+          "label": "Pensions/annuities/IRA/Keogh distributions not taxed on your Massachusetts tax return",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "untaxed_pensions_annuities_ira_keogh_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Pensions/annuities/IRA/Keogh distributions not taxed on your Massachusetts tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_15",
+          "line_id": "6",
+          "label": "Miscellaneous income, including cash public assistance",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "miscellaneous_income_cash_public_assistance",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Miscellaneous income, including cash public assistance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_16",
+          "line_id": "7",
+          "label": "Massachusetts total income. Add lines 3 through 6",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "massachusetts_total_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Massachusetts total income. Add lines 3 through 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_17",
+          "line_id": "8",
+          "label": "Combine Form 1, lines 2b through 2d or Form 1-NR/PY, lines 4b through 4d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "additional_exemptions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Combine Form 1, lines 2b through 2d or Form 1-NR/PY, lines 4b through 4d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_18",
+          "line_id": "9",
+          "label": "Qualifying income. Subtract line 8 from line 7.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Qualifying income. Subtract line 8 from line 7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_19",
+          "line_id": "10",
+          "label": "Real estate taxes paid in calendar year 2025 for your principal residence (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "real_estate_taxes_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Real estate taxes paid in calendar year 2025 for your principal residence (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_20",
+          "line_id": "11",
+          "label": "Adjustments to real estate taxes (from line 4 of Schedule CB, line 11 worksheet on reverse)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "real_estate_tax_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Adjustments to real estate taxes (from line 4 of Schedule CB, line 11 worksheet on reverse)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_21",
+          "line_id": "12",
+          "label": "Subtract line 11 from line 10",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "real_estate_taxes_less_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12",
+            "Subtract line 11 from line 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_22",
+          "line_id": "13",
+          "label": "Enter 50% (.50) of water and sewer use charges paid in 2025",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "half_of_water_and_sewer_charges_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13",
+            "Enter 50% (.50) of water and sewer use charges paid in 2025"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_23",
+          "line_id": "14",
+          "label": "Add lines 12 and 13",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_qualifying_homeowner_real_estate_and_water_charges",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14",
+            "Add lines 12 and 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_24",
+          "line_id": "15",
+          "label": "Income threshold. Multiply line 9 by 10% (.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_threshold_homeowner",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15",
+            "Income threshold. Multiply line 9 by 10% (.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_25",
+          "line_id": "16",
+          "label": "Subtract line 15 from line 14. If line 15 is equal to or greater than line 14, you do not qualify for this credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "homeowner_credit_before_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16",
+            "Subtract line 15 from line 14. If line 15 is equal to or greater than line 14, you do not qualify for this credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_26",
+          "line_id": "17",
+          "label": "Enter the lesser of line 16 or $2,820 here and on Form 1, line 44 or Form 1-NR/PY, line 48",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "circuit_breaker_credit_homeowner",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17",
+            "Enter the lesser of line 16 or $2,820 here and on Form 1, line 44 or Form 1-NR/PY, line 48"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_27",
+          "line_id": "18a",
+          "label": "Enter total amount of rent paid for your principal residence in 2025: a.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "total_rent_paid",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18",
+            "Enter total amount of rent paid for your principal residence in 2025: a."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_28",
+          "line_id": "18",
+          "label": "Enter total amount of rent paid for your principal residence in 2025: a. ÷ 4 =",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualifying_rent_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Enter total amount of rent paid for your principal residence in 2025: a.",
+            "0 0 ÷ 4 = . . . . . . . . . . . . . . . . . . . . . . . . 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_29",
+          "line_id": null,
+          "label": "Landlord’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "landlord_name_and_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Landlord’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_30",
+          "line_id": "19",
+          "label": "Income threshold. Multiply line 9 by 10% (.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_threshold_renter",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19",
+            "Income threshold. Multiply line 9 by 10% (.10)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_31",
+          "line_id": "20",
+          "label": "Subtract line 19 from line 18. If line 19 is equal to or greater than line 18, you do not qualify for this credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "renter_credit_before_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "20",
+            "Subtract line 19 from line 18. If line 19 is equal to or greater than line 18, you do not qualify for this credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_32",
+          "line_id": "21",
+          "label": "Enter the lesser of line 20 or $2,820 here and on Form 1, line 44 or Form 1-NR/PY, line 48",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "circuit_breaker_credit_renter",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "21",
+            "Enter the lesser of line 20 or $2,820 here and on Form 1, line 44 or Form 1-NR/PY, line 48"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_33",
+          "line_id": "1",
+          "label": "Homeowner. Fill in if: multi-use or multi-family property",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_multi_use_or_multi_family",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Living quarters status during 2025:",
+            "Homeowner. Fill in if:",
+            "multi-use or multi-family property"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_34",
+          "line_id": "1",
+          "label": "Homeowner. Fill in if: land exceeds one acre (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_land_exceeds_one_acre",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1",
+            "Living quarters status during 2025:",
+            "Homeowner. Fill in if:",
+            "land exceeds one acre (see instructions)"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_cb.page_1.field_19\",\"line_id\":\"10\",\"label\":\"Real estate taxes paid in calendar year 2025 for your principal residence (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"real_estate_taxes_paid\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Real estate taxes paid in calendar year 2025 for your principal residence (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 10 (field_19) is mapped as input/user_entry and asks every taxpayer—including renters—to enter real_estate_taxes_paid directly, completely omitting the 11-line 'Schedule CB, Line 10 — Property in Excess of One Acre Real Estate Tax Calculation Worksheet' printed on page 2 of Schedule CB. When a homeowner checks the 'land exceeds one acre' oval on Line 1 (field_34), the instructions require computing the proportional share of real estate taxes via the Line 10 worksheet (land value, total property value, total acreage, and total real estate tax paid) and entering line 11 of that worksheet on Schedule CB, line 10. In addition, Line 10 is inside the homeowner-only section ('If you filled in Homeowner in line 1, complete lines 10–17; if Renter, skip to line 18') and should not be asked or filled for renters."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_cb.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_cb.page_1.field_22\",\"line_id\":\"13\",\"label\":\"Enter 50% (.50) of water and sewer use charges paid in 2025\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"half_of_water_and_sewer_charges_paid\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"13\",\"Enter 50% (.50) of water and sewer use charges paid in 2025\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 13 (field_22) is mapped as input/user_entry and asks every taxpayer (including renters) to enter 50% of water and sewer use charges directly. Under the Form 1 instructions for Line 13, homeowners in communities that have elected to include water and sewer debt charges in the property tax assessment must enter $0 in Line 13, whereas homeowners in communities that have not elected to include those charges enter 50% of actual water and sewer use charges (including stormwater fees) paid in 2025. Line 13 should be calculated so the rule gates on homeowner status, enforces the $0 community-assessment rule, and applies the 50% multiplier."
+    }
+  ]
+}

@@ -188,7 +188,7 @@ def form3514_schedule_decision(context):
         inv_int = fact(context, "taxable_interest", type="money", label="Taxable interest (federal)")
         inv_div = fact(context, "ordinary_dividends", type="money", label="Ordinary dividends (federal)")
         inv_te = fact(context, "tax_exempt_interest", type="money", label="Tax-exempt interest")
-        inv_cg = fact(context, "capital_gain_or_loss_federal_amount", type="money", label="Capital gain or (loss) (federal)")
+        inv_cg = fact(context, "capital_gain_or_loss_federal", type="money", label="Capital gain or (loss) (federal)")
         inv_4797 = fact(context, "federal_form_4797_line_7", type="money", label="Federal Form 4797, line 7 (or line 9) gain")
         inv_1099_b3 = dollars(0)
     elif return_form == "form_540_2ez":
@@ -320,9 +320,9 @@ def form3514_schedule_decision(context):
     if combat_pay is None:
         combat_pay = dollars(0)
     if return_form == "form_540nr":
-        business_inc = fact(context, "business_income_or_loss_federal_amount", type="money", label="Business income or (loss)")
-        farm_inc = fact(context, "farm_income_or_loss_federal_amount", type="money", label="Farm income or (loss)")
-        se_tax_ded = fact(context, "deductible_part_of_self_employment_tax_federal_amount", type="money", label="Deductible part of self-employment tax")
+        business_inc = fact(context, "business_income_or_loss_federal", type="money", label="Business income or (loss)")
+        farm_inc = fact(context, "farm_income_or_loss_federal", type="money", label="Farm income or (loss)")
+        se_tax_ded = fact(context, "deductible_part_of_self_employment_tax_federal", type="money", label="Deductible part of self-employment tax")
     else:
         business_inc = fact(context, "business_income_or_loss_federal", type="money", label="Business income or (loss)")
         farm_inc = fact(context, "farm_income_or_loss_federal", type="money", label="Farm income or (loss)")

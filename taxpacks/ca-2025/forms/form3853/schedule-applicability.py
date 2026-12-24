@@ -59,7 +59,7 @@ def form3853_health_coverage_exemptions_and_penalty(context):
         return outcome("required", reason="Taxpayer is filing a California return with payments, credits, or tax without full-year coverage and must file form FTB 3853", evidence=[who_must_file, cannot_check_box, below_threshold_file])
 
     if is_540nr:
-        withheld = fact(context, "ca.form540nr.ca_income_tax_withheld", type="money", label="California income tax withheld")
+        withheld = fact(context, "ca_income_tax_withheld", type="money", label="California income tax withheld")
     elif is_2ez:
         withheld = fact(context, "total_tax_withheld", type="money", label="Total California income tax withheld")
     else:

@@ -50,7 +50,7 @@ class W2(SwiftFileModel):
     box2_federal_income_tax_withheld: Cents = ZERO_CENTS
     box3_social_security_wages: Cents = ZERO_CENTS
     box4_social_security_tax_withheld: Cents = ZERO_CENTS
-    box5_medicare_wages: Cents = ZERO_CENTS
+    box5_medicare_wages: Cents | None = None
     box6_medicare_tax_withheld: Cents = ZERO_CENTS
     box10_dependent_care_benefits: Cents = ZERO_CENTS
     box12_codes: tuple[str, ...] = ()
@@ -125,7 +125,7 @@ class Form1099R(SwiftFileModel):
     recipient_filer_id: str
     payer_name: str
     box1_gross_distribution: Cents = ZERO_CENTS
-    box2a_taxable_amount: Cents = ZERO_CENTS
+    box2a_taxable_amount: Cents | None = None
     box4_federal_income_tax_withheld: Cents = ZERO_CENTS
     box7_distribution_code: str | None = None
     ira_sep_simple: bool = False

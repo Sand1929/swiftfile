@@ -1,0 +1,1161 @@
+{
+  "form_id": "ny.formnyc210",
+  "document_id": "ny.source_documents.nyc210_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Your first name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.first",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your first name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Your last name (for a combined claim, enter spouse\u2019s name on line below)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.last",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your last name (for a combined claim, enter spouse\u2019s name on line below)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Your date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Your date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Spouse\u2019s first name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse.name.first",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse\u2019s first name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse.name.middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse\u2019s last name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse.name.last",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse\u2019s last name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Spouse\u2019s date of birth (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "spouse_date_of_birth",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Spouse\u2019s date of birth (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Spouse\u2019s Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "digits_only",
+          "evidence": [
+            "Spouse\u2019s Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_11",
+          "line_id": null,
+          "label": "Mailing address (number and street or PO Box)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.street",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Mailing address (number and street or PO Box)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "Apartment number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.apartment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Apartment number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "City, village, or post office",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "City, village, or post office"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_14",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Country",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.mailing_address.country",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Country"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_17",
+          "line_id": null,
+          "label": "NYS county of residence while living in NY City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.residence.county",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "NYS county of residence while living in NY City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_18",
+          "line_id": null,
+          "label": "Address of New York City residence that qualifies you for this credit, if different from above",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.qualifying_residence.street",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Address of New York City residence that qualifies you for this credit, if different from above"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_19",
+          "line_id": null,
+          "label": "Apartment number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.qualifying_residence.apartment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Apartment number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "City",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.qualifying_residence.city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Address of New York City residence that qualifies you for this credit, if different from above",
+            "City"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_21",
+          "line_id": null,
+          "label": "ZIP code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.qualifying_residence.zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "ZIP code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_22",
+          "line_id": null,
+          "label": "Taxpayer\u2019s date of death (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.death_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Decedent",
+            "information",
+            "Taxpayer\u2019s date of death (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "Spouse\u2019s date of death (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "spouse.death_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Decedent",
+            "information",
+            "Spouse\u2019s date of death (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_24",
+          "line_id": "a",
+          "label": "Single (complete lines 1, 2, and 5)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.claim_type",
+          "binding": "choice_option",
+          "group_id": "claim_type",
+          "option": "single",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of claim \u2013",
+            "a",
+            "Single",
+            "(complete lines 1, 2, and 5)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_25",
+          "line_id": "c",
+          "label": "Married but filing a separate claim (complete lines 1, 2, and 5)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.claim_type",
+          "binding": "choice_option",
+          "group_id": "claim_type",
+          "option": "married_filing_separately",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of claim \u2013",
+            "c",
+            "Married but filing a separate claim",
+            "(complete lines 1, 2, and 5)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_26",
+          "line_id": "b",
+          "label": "Married filing a combined claim (complete lines 1 through 5)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.claim_type",
+          "binding": "choice_option",
+          "group_id": "claim_type",
+          "option": "married_filing_combined",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of claim \u2013",
+            "b",
+            "Married filing a combined claim",
+            "(complete lines 1 through 5)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_27",
+          "line_id": "d",
+          "label": "Qualifying surviving spouse (you must meet all of the conditions outlined in the instr., including having a dependent child; complete lines 1, 2, and 5)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.claim_type",
+          "binding": "choice_option",
+          "group_id": "claim_type",
+          "option": "qualifying_surviving_spouse",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of claim \u2013",
+            "d",
+            "Qualifying surviving spouse",
+            "(you must meet all of the conditions outlined in the instr.,",
+            "including having a dependent child; complete lines 1,",
+            "2, and 5)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_28",
+          "line_id": "1",
+          "label": "1 Can you be claimed as a dependent on another taxpayer\u2019s 2025 federal return? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_can_be_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "taxpayer_can_be_claimed_as_dependent",
+          "option": "yes",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "1 Can you be claimed as a dependent on another taxpayer\u2019s 2025 federal return?............................. 1",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_29",
+          "line_id": "1",
+          "label": "1 Can you be claimed as a dependent on another taxpayer\u2019s 2025 federal return? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_can_be_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "taxpayer_can_be_claimed_as_dependent",
+          "option": "no",
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "1 Can you be claimed as a dependent on another taxpayer\u2019s 2025 federal return?............................. 1",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_30",
+          "line_id": "2",
+          "label": "2 Enter, in the box to the right, the number of months during 2025 that you lived in New York City (see Note above; also see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.nyc_resident_months",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "2 Enter, in the box to the right, the number of months during 2025 that you lived in",
+            "New York City (see Note above; also see instructions).......................................................................",
+            "2",
+            "months"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_31",
+          "line_id": "3",
+          "label": "3 Can your spouse be claimed as a dependent on another taxpayer\u2019s 2025 federal return? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_can_be_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "spouse_can_be_claimed_as_dependent",
+          "option": "yes",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "3 Can your spouse be claimed as a dependent on another taxpayer\u2019s 2025 federal return?.............. 3",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_32",
+          "line_id": "3",
+          "label": "3 Can your spouse be claimed as a dependent on another taxpayer\u2019s 2025 federal return? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_can_be_claimed_as_dependent",
+          "binding": "choice_option",
+          "group_id": "spouse_can_be_claimed_as_dependent",
+          "option": "no",
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "3 Can your spouse be claimed as a dependent on another taxpayer\u2019s 2025 federal return?.............. 3",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_33",
+          "line_id": "4",
+          "label": "4 Enter, in the box to the right, the number of months during 2025 your spouse lived in New York City (see Note above; also see instructions)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "spouse.nyc_resident_months",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "4 Enter, in the box to the right, the number of months during 2025 your spouse lived in",
+            "New York City (see Note above; also see instructions)\u2009.......................................................................",
+            "4",
+            "months"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_34",
+          "line_id": "5",
+          "label": "5 Mark one refund choice (see instructions): direct deposit (fill in line 6)",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.refund_choice",
+          "binding": "choice_option",
+          "group_id": "refund_choice",
+          "option": "direct_deposit",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Mark one refund choice (see instructions):",
+            "direct deposit (fill in line 6)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_35",
+          "line_id": "5",
+          "label": "5 Mark one refund choice (see instructions): paper check",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.refund_choice",
+          "binding": "choice_option",
+          "group_id": "refund_choice",
+          "option": "paper_check",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Mark one refund choice (see instructions):",
+            "paper check"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_36",
+          "line_id": null,
+          "label": "If the funds for your refund would go to an account outside the U.S., mark an X in this box (see instructions)",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.direct_deposit.account_outside_us",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If the funds for your refund would go to an account outside the U.S., mark an X in this box (see instructions) ................................"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_37",
+          "line_id": "6a",
+          "label": "6a Account type: Personal checking",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "bank_account_type",
+          "binding": "choice_option",
+          "group_id": "bank_account_type",
+          "option": "personal_checking",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Personal",
+            "6a Account type:",
+            "checking"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_38",
+          "line_id": "6a",
+          "label": "6a Account type: Personal savings",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "bank_account_type",
+          "binding": "choice_option",
+          "group_id": "bank_account_type",
+          "option": "personal_savings",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Personal",
+            "savings"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_39",
+          "line_id": "6a",
+          "label": "6a Account type: Business checking",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "bank_account_type",
+          "binding": "choice_option",
+          "group_id": "bank_account_type",
+          "option": "business_checking",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Business",
+            "checking"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_40",
+          "line_id": "6a",
+          "label": "6a Account type: Business savings",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "bank_account_type",
+          "binding": "choice_option",
+          "group_id": "bank_account_type",
+          "option": "business_savings",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Business",
+            "savings"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_41",
+          "line_id": "6b",
+          "label": "6b Routing number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.direct_deposit.routing_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "6b Routing number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_42",
+          "line_id": "6c",
+          "label": "6c Account number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.direct_deposit.account_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6c Account number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_43",
+          "line_id": null,
+          "label": "Third-party designee? (see instr.) Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.third_party_designee.authorized",
+          "binding": "choice_option",
+          "group_id": "taxpayer.third_party_designee.authorized",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Third-party",
+            "designee? (see instr.)",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_44",
+          "line_id": null,
+          "label": "Third-party designee? (see instr.) No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer.third_party_designee.authorized",
+          "binding": "choice_option",
+          "group_id": "taxpayer.third_party_designee.authorized",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Third-party",
+            "designee? (see instr.)",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_45",
+          "line_id": null,
+          "label": "Print designee\u2019s name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.third_party_designee.name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Print designee\u2019s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_46",
+          "line_id": null,
+          "label": "Designee\u2019s phone number (area code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.third_party_designee.phone.area_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Designee\u2019s phone number",
+            "(",
+            ")"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_47",
+          "line_id": null,
+          "label": "Designee\u2019s phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.third_party_designee.phone.number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Designee\u2019s phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_48",
+          "line_id": null,
+          "label": "Email:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.third_party_designee.email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Email:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_49",
+          "line_id": null,
+          "label": "Personal identification number (PIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.third_party_designee.pin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Personal identification",
+            "number (PIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_50",
+          "line_id": null,
+          "label": "Preparer\u2019s NYTPRIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_nytprin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Preparer\u2019s NYTPRIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_51",
+          "line_id": null,
+          "label": "NYTPRIN excl. code",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "preparer.nytprin_exclusion_code",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "NYTPRIN",
+            "excl. code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_52",
+          "line_id": null,
+          "label": "Preparer\u2019s printed name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer.name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Preparer\u2019s printed name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_53",
+          "line_id": null,
+          "label": "Preparer\u2019s PTIN or SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_ptin_or_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "alphanumeric_only",
+          "evidence": [
+            "Preparer\u2019s PTIN or SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_54",
+          "line_id": null,
+          "label": "Firm\u2019s name (or yours, if self-employed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Firm\u2019s name (or yours, if self-employed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_55",
+          "line_id": null,
+          "label": "Address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer.firm.address.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_56",
+          "line_id": null,
+          "label": "Address (continued)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer.firm.address.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_57",
+          "line_id": null,
+          "label": "Email:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Email:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_58",
+          "line_id": null,
+          "label": "Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer.firm.ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_59",
+          "line_id": null,
+          "label": "Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "preparer.date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_60",
+          "line_id": null,
+          "label": "Your occupation",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_occupation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Your occupation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_61",
+          "line_id": null,
+          "label": "Spouse\u2019s signature and occupation (if joint claim)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_occupation",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Spouse\u2019s signature and occupation (if joint claim)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_62",
+          "line_id": null,
+          "label": "Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_signature_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_63",
+          "line_id": null,
+          "label": "Daytime phone number (area code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.phone.area_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "digits_only",
+          "evidence": [
+            "Daytime phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_64",
+          "line_id": null,
+          "label": "Daytime phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.phone.number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Daytime phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.nyc210_2025_fill_in.page_1.field_65",
+          "line_id": null,
+          "label": "Email:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Email:"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

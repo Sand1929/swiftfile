@@ -357,7 +357,9 @@ def filing_status_single(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         },
     )
-    return value(status, evidence=[embedded("Single")])
+    if status == 'single':
+        return value('single', evidence=[embedded("Single")])
+    return no_value(evidence=[embedded("Single")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_36", type="choice", mode="choice")
 def filing_status_married_filing_jointly(context):
@@ -373,7 +375,9 @@ def filing_status_married_filing_jointly(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         },
     )
-    return value(status, evidence=[embedded("Married filing jointly (even if only one had income)")])
+    if status == 'married_filing_jointly':
+        return value('married_filing_jointly', evidence=[embedded("Married filing jointly (even if only one had income)")])
+    return no_value(evidence=[embedded("Married filing jointly (even if only one had income)")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_37", type="choice", mode="choice")
 def filing_status_married_filing_separately(context):
@@ -389,7 +393,9 @@ def filing_status_married_filing_separately(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         },
     )
-    return value(status, evidence=[embedded("Married filing separately (MFS). Enter spouse’s SSN above")])
+    if status == 'married_filing_separately':
+        return value('married_filing_separately', evidence=[embedded("Married filing separately (MFS). Enter spouse’s SSN above")])
+    return no_value(evidence=[embedded("Married filing separately (MFS). Enter spouse’s SSN above")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_38", type="text", mode="user_entry")
 def married_filing_separately_spouse_name(context):
@@ -415,7 +421,9 @@ def filing_status_head_of_household(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         },
     )
-    return value(status, evidence=[embedded("Head of household (HOH)")])
+    if status == 'head_of_household':
+        return value('head_of_household', evidence=[embedded("Head of household (HOH)")])
+    return no_value(evidence=[embedded("Head of household (HOH)")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_40", type="choice", mode="choice")
 def filing_status_qualifying_surviving_spouse(context):
@@ -431,7 +439,9 @@ def filing_status_qualifying_surviving_spouse(context):
             "qualifying_surviving_spouse": "Qualifying surviving spouse",
         },
     )
-    return value(status, evidence=[embedded("Qualifying surviving spouse (QSS)")])
+    if status == 'qualifying_surviving_spouse':
+        return value('qualifying_surviving_spouse', evidence=[embedded("Qualifying surviving spouse (QSS)")])
+    return no_value(evidence=[embedded("Qualifying surviving spouse (QSS)")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_41", type="text", mode="user_entry")
 def qualifying_child_name_not_dependent(context):
@@ -476,7 +486,9 @@ def digital_assets_yes(context):
         label="Digital assets",
         options={"no": "No", "yes": "Yes"},
     )
-    return value(val, evidence=[embedded("Yes")])
+    if val == 'yes':
+        return value('yes', evidence=[embedded("Yes")])
+    return no_value(evidence=[embedded("Yes")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_45", type="choice", mode="choice")
 def digital_assets_no(context):
@@ -486,7 +498,9 @@ def digital_assets_no(context):
         label="Digital assets",
         options={"no": "No", "yes": "Yes"},
     )
-    return value(val, evidence=[embedded("No")])
+    if val == 'no':
+        return value('no', evidence=[embedded("No")])
+    return no_value(evidence=[embedded("No")])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_46", type="boolean", mode="user_entry")
 def more_than_four_dependents_box(context):
@@ -839,16 +853,21 @@ def dependent_1_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_80", type="choice", mode="choice")
 def dependent_1_credit_other_dependents(context):
@@ -862,16 +881,21 @@ def dependent_1_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_81", type="choice", mode="choice")
 def dependent_2_credit_child_tax_credit(context):
@@ -885,16 +909,21 @@ def dependent_2_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_82", type="choice", mode="choice")
 def dependent_2_credit_other_dependents(context):
@@ -908,16 +937,21 @@ def dependent_2_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_83", type="choice", mode="choice")
 def dependent_3_credit_child_tax_credit(context):
@@ -931,16 +965,21 @@ def dependent_3_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_84", type="choice", mode="choice")
 def dependent_3_credit_other_dependents(context):
@@ -954,16 +993,21 @@ def dependent_3_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_85", type="choice", mode="choice")
 def dependent_4_credit_child_tax_credit(context):
@@ -977,16 +1021,21 @@ def dependent_4_credit_child_tax_credit(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'child_tax_credit':
+        return value('child_tax_credit', evidence=[
             embedded("Child tax credit"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Child tax credit"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the\n“Child tax credit” box\non row (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this\nperson.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_86", type="choice", mode="choice")
 def dependent_4_credit_other_dependents(context):
@@ -1000,16 +1049,21 @@ def dependent_4_credit_other_dependents(context):
             "credit_for_other_dependents": "Credit for other dependents",
         },
     )
-    return value(
-        val,
-        evidence=[
+    if val == 'credit_for_other_dependents':
+        return value('credit_for_other_dependents', evidence=[
             embedded("Credit for other dependents"),
             instruction(
                 "federal.source_documents.i1040gi.section_0027",
                 "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
             ),
-        ],
-    )
+        ])
+    return no_value(evidence=[
+            embedded("Credit for other dependents"),
+            instruction(
+                "federal.source_documents.i1040gi.section_0027",
+                "Check the “Credit for\nother dependents” box on\nrow (7) of the\nDependents section on\npage 1 of Form 1040 or\n1040-SR for this person.",
+            ),
+        ])
 
 @field_rule(target="federal.source_documents.f1040.page_1.field_87", type="boolean", mode="user_entry")
 def mfs_or_hoh_lived_apart_from_spouse_box(context):
@@ -2223,6 +2277,20 @@ def spouse_born_before_january_2_1961_box(context):
 
 @field_rule(target="federal.source_documents.f1040.page_2.field_9", type="boolean", mode="user_entry")
 def spouse_blind_box(context):
+    fs = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+            "qualifying_surviving_spouse": "Qualifying surviving spouse",
+        },
+    )
+    if fs not in ("married_filing_jointly", "married_filing_separately"):
+        return no_value(evidence=[embedded("Is blind")])
     val = fact(
         context,
         "spouse_is_blind",
@@ -2498,9 +2566,9 @@ def qualified_business_income_deduction_line_13a(context):
         "To figure your Qualified Business In-\ncome Deduction, use Form 8995 or\nForm 8995-A as applicable.",
     )
     val = semantic_value(context, "qualified_business_income_deduction", type="money")
-    if val is not None:
-        return value(val, evidence=[label, src])
     val_a = semantic_value(context, "total_qualified_business_income_deduction", type="money")
+    if val is not None and (val > dollars(0) or val_a is None or val_a <= dollars(0)):
+        return value(val, evidence=[label, src])
     if val_a is not None:
         return value(val_a, evidence=[label, src])
     return value(dollars(0), evidence=[label, src])
@@ -3909,7 +3977,9 @@ def direct_deposit_account_type_checking(context):
             "savings": "Savings",
         },
     )
-    return value(val, evidence=[embedded("Checking")])
+    if val == 'checking':
+        return value('checking', evidence=[embedded("Checking")])
+    return no_value(evidence=[embedded("Checking")])
 
 @field_rule(
     target="federal.source_documents.f1040.page_2.field_49",
@@ -3926,7 +3996,9 @@ def direct_deposit_account_type_savings(context):
             "savings": "Savings",
         },
     )
-    return value(val, evidence=[embedded("Savings")])
+    if val == 'savings':
+        return value('savings', evidence=[embedded("Savings")])
+    return no_value(evidence=[embedded("Savings")])
 
 @field_rule(
     target="federal.source_documents.f1040.page_2.field_50",
@@ -4024,7 +4096,9 @@ def third_party_designee_authorization_yes(context):
             "yes": "Yes",
         },
     )
-    return value(val, evidence=[embedded("Yes. Complete below.")])
+    if val == 'yes':
+        return value('yes', evidence=[embedded("Yes. Complete below.")])
+    return no_value(evidence=[embedded("Yes. Complete below.")])
 
 @field_rule(
     target="federal.source_documents.f1040.page_2.field_55",
@@ -4041,7 +4115,9 @@ def third_party_designee_authorization_no(context):
             "yes": "Yes",
         },
     )
-    return value(val, evidence=[embedded("No")])
+    if val == 'no':
+        return value('no', evidence=[embedded("No")])
+    return no_value(evidence=[embedded("No")])
 
 @field_rule(
     target="federal.source_documents.f1040.page_2.field_56",

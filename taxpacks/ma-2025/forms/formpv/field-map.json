@@ -1,0 +1,244 @@
+{
+  "form_id": "ma.formpv",
+  "document_id": "ma.source_documents.2025_form_pv",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_1",
+          "line_id": null,
+          "label": "Name of taxpayer’s spouse",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer’s spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number of taxpayer’s spouse",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security",
+            "number of taxpayer’s",
+            "spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_3",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_address_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_4",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_address_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_5",
+          "line_id": null,
+          "label": "Phone",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Phone"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_6",
+          "line_id": null,
+          "label": "E-mail",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "E-mail"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_7",
+          "line_id": null,
+          "label": "Fill in if name/address changed since 2024",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "name_or_address_changed_since_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "boolean_x_blank",
+          "evidence": [
+            "Fill in if name/address changed since 2024"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_8",
+          "line_id": null,
+          "label": "Payment for period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "payment_period_end_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Payment for period end date (mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_9",
+          "line_id": null,
+          "label": "Name of taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_10",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_11",
+          "line_id": "-",
+          "label": "Amount enclosed",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "payment_voucher_amount_enclosed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Amount enclosed"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_12",
+          "line_id": null,
+          "label": "Street address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_address_street",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Street address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_pv.page_1.field_13",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_address_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_form_pv.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_pv.page_1.field_11\",\"line_id\":null,\"label\":\"Amount enclosed\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"amount_enclosed\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Amount enclosed\",\"$\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The voucher goes with payment of the balance due on the return. Form 1 line 55 and Form 1-NR/PY line 59 compute that balance ('TAX DUE. Subtract line 51 from line 37. Pay in full online at mass.gov/masstaxconnect'). Asking the taxpayer for the amount separately can contradict the computed balance, so the voucher may show a different payment than the return requires."
+    }
+  ]
+}

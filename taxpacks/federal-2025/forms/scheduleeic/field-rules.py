@@ -180,9 +180,9 @@ def child_1_line_4a_student_yes(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_1", label="Child 1: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("Yes.")])
+    return value("yes", evidence=[q, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_22", type="choice", mode="choice")
@@ -198,9 +198,9 @@ def child_1_line_4a_student_no(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_1", label="Child 1: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("No.")])
+    return value("no", evidence=[q, embedded("No.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_23", type="choice", mode="choice")
@@ -216,9 +216,9 @@ def child_2_line_4a_student_yes(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_2", label="Child 2: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("Yes.")])
+    return value("yes", evidence=[q, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_24", type="choice", mode="choice")
@@ -234,9 +234,9 @@ def child_2_line_4a_student_no(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_2", label="Child 2: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("No.")])
+    return value("no", evidence=[q, embedded("No.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_25", type="choice", mode="choice")
@@ -252,9 +252,9 @@ def child_3_line_4a_student_yes(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_3", label="Child 3: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("Yes.")])
+    return value("yes", evidence=[q, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_26", type="choice", mode="choice")
@@ -270,9 +270,9 @@ def child_3_line_4a_student_no(context):
         if younger:
             return no_value(evidence=[q, skip])
     ans = choice(context, "qualifying_child_student_under_24_and_younger.child_3", label="Child 3: Was the child under age 24 at the end of 2025, a student, and younger than you (or your spouse if filing jointly)?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, embedded("No.")])
+    return value("no", evidence=[q, embedded("No.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_27", type="choice", mode="choice")
@@ -292,9 +292,9 @@ def child_1_line_4b_disabled_yes(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_1", label="Child 1: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("Yes.")])
+    return value("yes", evidence=[q, go4b, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_28", type="choice", mode="choice")
@@ -314,9 +314,9 @@ def child_1_line_4b_disabled_no(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_1", label="Child 1: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("No.")])
+    return value("no", evidence=[q, go4b, embedded("No.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_29", type="choice", mode="choice")
@@ -336,9 +336,9 @@ def child_2_line_4b_disabled_yes(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_2", label="Child 2: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("Yes.")])
+    return value("yes", evidence=[q, go4b, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_30", type="choice", mode="choice")
@@ -358,9 +358,9 @@ def child_2_line_4b_disabled_no(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_2", label="Child 2: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("No.")])
+    return value("no", evidence=[q, go4b, embedded("No.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_31", type="choice", mode="choice")
@@ -380,9 +380,9 @@ def child_3_line_4b_disabled_yes(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_3", label="Child 3: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "yes":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("Yes.")])
+    return value("yes", evidence=[q, go4b, embedded("Yes.")])
 
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_32", type="choice", mode="choice")
@@ -402,9 +402,9 @@ def child_3_line_4b_disabled_no(context):
     if a4 != "no":
         return no_value(evidence=[q, go4b])
     ans = choice(context, "qualifying_child_permanently_and_totally_disabled.child_3", label="Child 3: Was the child permanently and totally disabled during any part of 2025?", options={"yes": "Yes", "no": "No"})
-    if ans is None:
+    if ans != "no":
         return no_value(evidence=[q])
-    return value(ans, evidence=[q, go4b, embedded("No.")])
+    return value("no", evidence=[q, go4b, embedded("No.")])
 
 @field_rule(target="federal.source_documents.f1040sei.page_1.field_33", type="text", mode="user_entry")
 def qualifying_child_1_relationship(context):

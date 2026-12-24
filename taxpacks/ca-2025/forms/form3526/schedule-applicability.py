@@ -7,7 +7,7 @@ def form3526_investment_interest_expense_deduction(context):
     if line9 is None:
         line9 = fact(context, "investment_interest_federal", type="money", label="Investment interest (federal Schedule A, line 9)")
     if line9 is None:
-        line9 = fact(context, "investment_interest_federal_amount", type="money", label="Investment interest (federal Schedule A, line 9)")
+        line9 = fact(context, "investment_interest_federal", type="money", label="Investment interest (federal Schedule A, line 9)")
 
     no_deduction = instruction("ca.source_documents.2025_3526.section_0001", "Investment interest expense does not include")
     required_cite = instruction("ca.source_documents.2025_3526.section_0008", "between the deduction allowed by California")

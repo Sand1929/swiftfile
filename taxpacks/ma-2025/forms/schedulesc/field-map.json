@@ -1,0 +1,1797 @@
+{
+  "form_id": "ma.schedulesc",
+  "document_id": "ma.source_documents.2025_schedule_sc",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_3",
+          "line_id": null,
+          "label": "Street address of principal residence with a failed system (must be in Massachusetts; do not enter PO box)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Street address of principal residence with a failed system (must be in Massachusetts; do not enter PO box)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_4",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_5",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_6",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "property_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "zip_5",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_7",
+          "line_id": null,
+          "label": "Phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_phone_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_8",
+          "line_id": "1a",
+          "label": "Date certificate of compliance or verification letter issued (mm/dd/yyyy). Retain a copy of certificate or letter",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "certificate_of_compliance_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "1a Date certificate of compliance or verification letter issued (mm/dd/yyyy). Retain a copy of certificate or letter"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_9",
+          "line_id": "1b",
+          "label": "Name of approving authority",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "approving_authority_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1b Name of approving authority"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_10",
+          "line_id": "2",
+          "label": "If you were the sole owner of the property, enter 100%; otherwise enter the percentage of the total actual costs that you paid",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "ownership_or_costs_paid_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 If you were the sole owner of the property, enter 100%; otherwise enter the percentage of the total actual costs that you paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_11",
+          "line_id": null,
+          "label": "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "co_owners_or_condominium_info.line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_1",
+          "format": "default",
+          "evidence": [
+            "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_12",
+          "line_id": null,
+          "label": "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "co_owners_or_condominium_info.line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_2",
+          "format": "default",
+          "evidence": [
+            "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_13",
+          "line_id": null,
+          "label": "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "co_owners_or_condominium_info.line_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "line_3",
+          "format": "default",
+          "evidence": [
+            "List names, addresses and pct. of ownership of any co-owners of above property. If a condominium, list legal name of condominium association and total number of owners"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_14",
+          "line_id": "3a",
+          "label": "Subsidized loan issued under homeowner septic repair program",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_subsidized_loan_issued",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Subsidized loan issued under homeowner septic repair program"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_15",
+          "line_id": "3a",
+          "label": "Name of participating lender",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "subsidized_loan_participating_lender",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Name of participating lender"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_16",
+          "line_id": "3a",
+          "label": "Amount of loan",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "subsidized_loan_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Amount of loan"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_17",
+          "line_id": "3a",
+          "label": "Loan term (in months)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "subsidized_loan_term_months",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Loan term (in months)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_18",
+          "line_id": "3a",
+          "label": "Interest rate (fill in one only): 0%",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "subsidized_loan_interest_rate",
+          "binding": "choice_option",
+          "group_id": "subsidized_loan_interest_rate",
+          "option": "0%",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Interest rate (fill in one only)",
+            "0%"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_19",
+          "line_id": "3a",
+          "label": "Interest rate (fill in one only): 3%",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "subsidized_loan_interest_rate",
+          "binding": "choice_option",
+          "group_id": "subsidized_loan_interest_rate",
+          "option": "3%",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Interest rate (fill in one only)",
+            "3%"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_20",
+          "line_id": "3a",
+          "label": "Interest rate (fill in one only): 5%",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "subsidized_loan_interest_rate",
+          "binding": "choice_option",
+          "group_id": "subsidized_loan_interest_rate",
+          "option": "5%",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3a",
+            "Interest rate (fill in one only)",
+            "5%"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_21",
+          "line_id": "3b",
+          "label": "Loan issued by municipality and assessed as a betterment (see instructions) to your property tax bill",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "is_betterment_loan_issued",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3b",
+            "Loan issued by municipality and assessed as a betterment (see instructions) to your property tax bill"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_22",
+          "line_id": "3b",
+          "label": "Name of municipality",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "betterment_municipality_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of municipality"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_23",
+          "line_id": "3b",
+          "label": "Amount of betterment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "betterment_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Amount of betterment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_24",
+          "line_id": "3b",
+          "label": "Number of years to repay betterment",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "betterment_repayment_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Number of years to repay betterment"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_25",
+          "line_id": "3b",
+          "label": "Interest rate",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "betterment_interest_rate",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Interest rate"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_26",
+          "line_id": "4a",
+          "label": "Description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_description.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "format": "default",
+          "evidence": [
+            "4",
+            "a. Description"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_27",
+          "line_id": "4b",
+          "label": "Date paid",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_date_paid.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "4",
+            "b. Date paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_28",
+          "line_id": "4c",
+          "label": "Actual cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_actual_cost.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "format": "default",
+          "evidence": [
+            "4",
+            "c. Actual cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_29",
+          "line_id": "4a",
+          "label": "Description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_description.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "format": "default",
+          "evidence": [
+            "a. Description"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_30",
+          "line_id": "4b",
+          "label": "Date paid",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_date_paid.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "b. Date paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_31",
+          "line_id": "4c",
+          "label": "Actual cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_actual_cost.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "format": "default",
+          "evidence": [
+            "c. Actual cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_32",
+          "line_id": "4a",
+          "label": "Description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_description.row_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_3",
+          "format": "default",
+          "evidence": [
+            "a. Description"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_33",
+          "line_id": "4b",
+          "label": "Date paid",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_date_paid.row_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "b. Date paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_34",
+          "line_id": "4c",
+          "label": "Actual cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_actual_cost.row_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_3",
+          "format": "default",
+          "evidence": [
+            "c. Actual cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_35",
+          "line_id": "4a",
+          "label": "Description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_description.row_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_4",
+          "format": "default",
+          "evidence": [
+            "a. Description"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_36",
+          "line_id": "4b",
+          "label": "Date paid",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_date_paid.row_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "b. Date paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_37",
+          "line_id": "4c",
+          "label": "Actual cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_actual_cost.row_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_4",
+          "format": "default",
+          "evidence": [
+            "c. Actual cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_38",
+          "line_id": "4a",
+          "label": "Description",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_description.row_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_5",
+          "format": "default",
+          "evidence": [
+            "a. Description"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_39",
+          "line_id": "4b",
+          "label": "Date paid",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_date_paid.row_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "b. Date paid"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_40",
+          "line_id": "4c",
+          "label": "Actual cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_expenditure_actual_cost.row_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_5",
+          "format": "default",
+          "evidence": [
+            "c. Actual cost"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_41",
+          "line_id": "5a",
+          "label": "Total actual costs to repair or replace a failed cesspool or septic system or to connect to a municipal sewer system. Add all amounts in line 4, col. c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_total_actual_costs",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5a Total actual costs to repair or replace a failed cesspool or septic system or to connect to a municipal sewer",
+            "system. Add all amounts in line 4, col. c . . . . . . . . . . . . . . . . . . . . . . . 5a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_42",
+          "line_id": "5b",
+          "label": "Enter amounts of grants or reimbursements received for amounts shown in line 5a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_grants_or_reimbursements",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5b Enter amounts of grants or reimbursements received for amounts shown in line 5a.. . . . . . . . . . . . 5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_1.field_43",
+          "line_id": "5c",
+          "label": "Subtract line 5b from line 5a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_net_costs",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5c Subtract line 5b from line 5a. . . . . . . . . . . . . . . . . . . . . . . . . . . . 5c"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_3",
+          "line_id": "6",
+          "label": "Maximum amount available for computation of the credit. Enter the smaller of line 5c or $30,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_max_amount_computation",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Maximum amount available for computation of the credit. Enter the smaller of line 5c or $30,000. . . . . . . . . . . . . .6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_4",
+          "line_id": "7",
+          "label": "Amount of actual costs available for the credit. Multiply line 6 by .60 (60%)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_costs_available_for_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Amount of actual costs available for the credit. Multiply line 6 by .60 (60%) . . . . . . . . . . . . . . . . . . . . . . . . .7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_5",
+          "line_id": "8",
+          "label": "Maximum Septic Credit available this year. If Certificate of Compliance or verification letter was issued in 2025, enter the smaller of line 7 or $4,000. If you are claiming a prior year unused septic credit carryover, see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_max_credit_available_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8 Maximum Septic Credit available this year. If Certificate of Compliance or verification letter was issued in",
+            "2025, enter the smaller of line 7 or $4,000.  If you are claiming a prior year unused septic credit carryover,",
+            "see instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_6",
+          "line_id": "9",
+          "label": "Adjusted Septic Credit. Multiply line 8 by the percentage in line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_adjusted_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Adjusted Septic Credit. Multiply line 8 by the percentage in line 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_7",
+          "line_id": "10",
+          "label": "Interest subsidy received, if any (from Part 5, line 36)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10 Interest subsidy received, if any (from Part 5, line 36) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_8",
+          "line_id": "11",
+          "label": "Adjusted Septic Credit available for 2025. Subtract line 10 from line 9. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_adjusted_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Adjusted Septic Credit available for 2025. Subtract line 10 from line 9. Not less than 0 . . . . . . . . . . . . . . . . . . . . .11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_9",
+          "line_id": "12",
+          "label": "Total tax from Form 1, line 28 or Form 1-NR/PY, line 32 less Limited Income Credit, and/or Credit for Taxes Paid to Other Jurisdictions, and/or certain other credits, if any. Not less than 0. See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_tax_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "12 Total tax from Form 1, line 28 or Form 1-NR/PY, line 32 less Limited Income Credit, and/or Credit for Taxes",
+            "Paid to Other Jurisdictions, and/or certain other credits, if any. Not less than 0. See instructions . . . . . . . . . . . . .12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_10",
+          "line_id": "13",
+          "label": "Massachusetts Septic Credit allowable this year. Enter the smaller of line 11 or line 12 here and on Schedule CMS. You must enclose Schedule SC with your return. Failure to do so will result in this credit being disallowed on your tax return and an adjustment of your reported tax",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "13 Massachusetts Septic Credit allowable this year. Enter the smaller of line 11 or line 12 here and on Schedule",
+            "CMS. You must enclose Schedule SC with your return. Failure to do so will result in this credit being",
+            "disallowed on your tax return and an adjustment of your reported tax . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_11",
+          "line_id": "14a",
+          "label": "2021 Total credit available (2024 Sch. SC, line 14, col. c))",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_credit_carryover_available.2021",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total credit available",
+            "2021",
+            "(2024 Sch. SC, line 14, col. c))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_12",
+          "line_id": "14b",
+          "label": "2021 Portion used this year (2025 Sch. SC, line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_used_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_13",
+          "line_id": "14c",
+          "label": "2021 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_unused_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Unused",
+            "credit available",
+            "Subtract col.",
+            "b from col. a",
+            "2021"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_14",
+          "line_id": "14a",
+          "label": "2022 Total credit available (2024 Sch. SC, line 14, col. c))",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_credit_carryover_available.2022",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total credit available",
+            "2022",
+            "(2024 Sch. SC, line 14, col. c))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_15",
+          "line_id": "14b",
+          "label": "2022 Portion used this year (2025 Sch. SC, line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_used_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_16",
+          "line_id": "14c",
+          "label": "2022 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_unused_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Unused",
+            "credit available",
+            "Subtract col.",
+            "b from col. a",
+            "2022"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_17",
+          "line_id": "14a",
+          "label": "2023 Total credit available (2024 Sch. SC, line 14, col. c))",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_credit_carryover_available.2023",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total credit available",
+            "2023",
+            "(2024 Sch. SC, line 14, col. c))"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_18",
+          "line_id": "14b",
+          "label": "2023 Portion used this year (2025 Sch. SC, line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_used_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_19",
+          "line_id": "14c",
+          "label": "2023 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_unused_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Unused",
+            "credit available",
+            "Subtract col.",
+            "b from col. a",
+            "2023"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_20",
+          "line_id": "14a",
+          "label": "2024 Total credit available (2024 Sch. SC, line 14, col. c))",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_credit_carryover_available.2024",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2024",
+            "(2024 Sch. SC, line 14, col. c))",
+            "Total credit available"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_21",
+          "line_id": "14b",
+          "label": "2024 Portion used this year (2025 Sch. SC, line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_used_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_22",
+          "line_id": "14c",
+          "label": "2024 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_unused_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2024",
+            "c. Unused\tcredit available",
+            "Subtract col.\tb from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_23",
+          "line_id": "14a",
+          "label": "2025 Total credit available (2025 Sch. SC, line 7)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "septic_costs_available_for_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2025",
+            "(2025 Sch. SC, line 7)",
+            "Total credit available"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_24",
+          "line_id": "14b",
+          "label": "2025 Portion used this year (2025 Sch. SC, line 13)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_used_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Portion used"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_25",
+          "line_id": "14c",
+          "label": "2025 Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_unused_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2025",
+            "c. Unused\tcredit available",
+            "Subtract col.\tb from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_26",
+          "line_id": "15",
+          "label": "Totals - Total of line 14a entries (Total credit available)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15Totals",
+            "Total credit available"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_27",
+          "line_id": "15",
+          "label": "Totals - Total of line 14b entries (Portion used this year)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_total_used",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15Totals",
+            "b. Portion used",
+            "this year (2025",
+            "Sch. SC, line 13)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_28",
+          "line_id": "15",
+          "label": "Totals - Total of line 14c entries (Unused credit available)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_credit_carryover_total_unused",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15Totals",
+            "c. Unused\tcredit available",
+            "Subtract col.\tb from col. a"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Forms 1 or 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_3",
+          "line_id": "16",
+          "label": "Total amount of loan or betterment outstanding during 2020",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2020",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "16 Total amount of loan or betterment outstanding during 2020."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_4",
+          "line_id": "17",
+          "label": "Number of days the loan or betterment was issued during 2020",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2020",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "17 Number of days the loan or betterment was issued during 2020"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_5",
+          "line_id": "18",
+          "label": "Amount in line 16 × (number of days in line 17 ÷ 365) × 5%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2020",
+          "format": "default",
+          "evidence": [
+            "18 Amount in line 16 × (number of days in line 17 ÷ 365) × 5%."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_6",
+          "line_id": "19",
+          "label": "Total amount of loan or betterment outstanding during 2021",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2021",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "19 Total amount of loan or betterment outstanding during 2021."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_7",
+          "line_id": "20",
+          "label": "Number of days the loan or betterment was issued during 2021",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2021",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "20 Number of days the loan or betterment was issued during 2021"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_8",
+          "line_id": "21",
+          "label": "Amount in line 19 × (number of days in line 20 ÷ 365) × 4%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2021",
+          "format": "default",
+          "evidence": [
+            "21 Amount in line 19 × (number of days in line 20 ÷ 365) × 4%."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_9",
+          "line_id": "22",
+          "label": "Total amount of loan or betterment outstanding during 2022",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2022",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "22 Total amount of loan or betterment outstanding during 2022."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_10",
+          "line_id": "23",
+          "label": "Number of days the loan or betterment was issued for during 2022",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2022",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "23 Number of days the loan or betterment was issued for during 2022."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_11",
+          "line_id": "24",
+          "label": "Amount in line 22 × (number of days in line 23 ÷ 365) × 5.5%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2022",
+          "format": "default",
+          "evidence": [
+            "24 Amount in line 22 × (number of days in line 23 ÷ 365) × 5.5%..",
+            "24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_12",
+          "line_id": "25",
+          "label": "Total amount of loan or betterment outstanding during 2023",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2023",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "25 Total amount of loan or betterment outstanding during 2023.",
+            "25"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_13",
+          "line_id": "26",
+          "label": "Number of days the loan or betterment was issued for during 2023",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2023",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "26 Number of days the loan or betterment was issued for during 2023.",
+            "26"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_14",
+          "line_id": "27",
+          "label": "Amount in line 25 × (number of days in line 26 ÷ 365) × 8.25%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "default",
+          "evidence": [
+            "27 Amount in line 25 × (number of days in line 26 ÷ 365) × 8.25%.",
+            "27"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_15",
+          "line_id": "28",
+          "label": "Total amount of loan or betterment outstanding during 2024",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2024",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "28 Total amount of loan or betterment outstanding during 2024.",
+            "28"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_16",
+          "line_id": "29",
+          "label": "Number of days the loan or betterment was issued for during 2024",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2024",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "29 Number of days the loan or betterment was issued for during 2024.",
+            "29"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_17",
+          "line_id": "30",
+          "label": "Amount in line 28 × (number of days in line 29 ÷ 365) × 9%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "default",
+          "evidence": [
+            "30 Amount in line 28 × (number of days in line 29 ÷ 365) × 9%..",
+            "30"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_18",
+          "line_id": "31",
+          "label": "Total amount of loan or betterment outstanding during 2025",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_loan_outstanding.2025",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "31 Total amount of loan or betterment outstanding during 2025.",
+            "31"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_19",
+          "line_id": "32",
+          "label": "Number of days the loan or betterment was issued for during 2025",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_days_issued.2025",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "32 Number of days the loan or betterment was issued for during 2025.",
+            "32"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_20",
+          "line_id": "33",
+          "label": "Amount in line 31 × (number of days in line 32 ÷ 365) × 8%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_market_interest_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "default",
+          "evidence": [
+            "33 Amount in line 31 × (number of days in line 32 ÷ 365) × 8%.",
+            "33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_21",
+          "line_id": "34",
+          "label": "Total interest at market rate. Add lines 18, 21, 24, 27, 30 and 33",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_total_market_interest",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "34 Total interest at market rate. Add lines 18, 21, 24, 27, 30 and 33."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_22",
+          "line_id": "35",
+          "label": "Total interest actually paid on the loan or betterment. If claiming a carryover credit, enter the total interest paid during all periods listed above",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "septic_interest_subsidy_total_interest_paid",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "35 Total interest actually paid on the loan or betterment. If claiming a carryover credit, enter the total",
+            "interest paid during all periods listed above."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_23",
+          "line_id": "36",
+          "label": "Amount of interest subsidy. Subtract line 35 from line 34. Enter result here and in Part 3, line 10. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "septic_interest_subsidy_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "36 Amount of interest subsidy. Subtract line 35 from line 34. Enter result here and in Part 3, line 10.",
+            "Not less than 0."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_13",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_13\",\"line_id\":\"14c\",\"label\":\"2021 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_credit_carryover_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2021\",\"evidence\":[\"c. Unused\",\"credit available\",\"Subtract col.\",\"b from col. a\",\"2021\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_credit_carryover_unused'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_16",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_16\",\"line_id\":\"14c\",\"label\":\"2022 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_credit_carryover_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2022\",\"evidence\":[\"c. Unused\",\"credit available\",\"Subtract col.\",\"b from col. a\",\"2022\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_credit_carryover_unused'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_19",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_19\",\"line_id\":\"14c\",\"label\":\"2023 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_credit_carryover_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"c. Unused\",\"credit available\",\"Subtract col.\",\"b from col. a\",\"2023\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_credit_carryover_unused'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_22",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_22\",\"line_id\":\"14c\",\"label\":\"2024 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_credit_carryover_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"2024\",\"c. Unused\\tcredit available\",\"Subtract col.\\tb from col. a\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_credit_carryover_unused'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_25",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_25\",\"line_id\":\"14c\",\"label\":\"2025 Unused credit available. Subtract col. b from col. a\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_credit_carryover_unused\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"2025\",\"c. Unused\\tcredit available\",\"Subtract col.\\tb from col. a\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_credit_carryover_unused'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_5",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_5\",\"line_id\":\"18\",\"label\":\"Amount in line 16 × (number of days in line 17 ÷ 365) × 5%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2020\",\"evidence\":[\"18 Amount in line 16 × (number of days in line 17 ÷ 365) × 5%.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_8",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_8\",\"line_id\":\"21\",\"label\":\"Amount in line 19 × (number of days in line 20 ÷ 365) × 4%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2021\",\"evidence\":[\"21 Amount in line 19 × (number of days in line 20 ÷ 365) × 4%.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_11",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_11\",\"line_id\":\"24\",\"label\":\"Amount in line 22 × (number of days in line 23 ÷ 365) × 5.5%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2022\",\"evidence\":[\"24 Amount in line 22 × (number of days in line 23 ÷ 365) × 5.5%..\",\"24\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_14",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_14\",\"line_id\":\"27\",\"label\":\"Amount in line 25 × (number of days in line 26 ÷ 365) × 8.25%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"27 Amount in line 25 × (number of days in line 26 ÷ 365) × 8.25%.\",\"27\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_17",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_17\",\"line_id\":\"30\",\"label\":\"Amount in line 28 × (number of days in line 29 ÷ 365) × 9%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"30 Amount in line 28 × (number of days in line 29 ÷ 365) × 9%..\",\"30\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_3.field_20",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_3.field_20\",\"line_id\":\"33\",\"label\":\"Amount in line 31 × (number of days in line 32 ÷ 365) × 8%\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"septic_interest_subsidy_market_interest\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"33 Amount in line 31 × (number of days in line 32 ÷ 365) × 8%.\",\"33\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'septic_interest_subsidy_market_interest'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_12",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_12\",\"line_id\":\"14b\",\"label\":\"2021 Portion used this year (2025 Sch. SC, line 13)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"septic_credit_carryover_used.2021\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2021\",\"evidence\":[\"b. Portion used\",\"this year (2025\",\"Sch. SC, line 13)\",\"2021\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column b is the portion of this year's credit, from line 13, applied to each row. Line 13 is computed on this form. Asking the taxpayer for each row can contradict line 13, and that changes column c and the carryover. For a 2025 certificate with no prior carryover, the 2025 column b must equal line 13."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_15",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_15\",\"line_id\":\"14b\",\"label\":\"2022 Portion used this year (2025 Sch. SC, line 13)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"septic_credit_carryover_used.2022\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2022\",\"evidence\":[\"b. Portion used\",\"this year (2025\",\"Sch. SC, line 13)\",\"2022\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column b is the portion of this year's credit, from line 13, applied to each row. Line 13 is computed on this form. Asking the taxpayer for each row can contradict line 13, and that changes column c and the carryover. For a 2025 certificate with no prior carryover, the 2025 column b must equal line 13."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_18",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_18\",\"line_id\":\"14b\",\"label\":\"2023 Portion used this year (2025 Sch. SC, line 13)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"septic_credit_carryover_used.2023\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"b. Portion used\",\"this year (2025\",\"Sch. SC, line 13)\",\"2023\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column b is the portion of this year's credit, from line 13, applied to each row. Line 13 is computed on this form. Asking the taxpayer for each row can contradict line 13, and that changes column c and the carryover. For a 2025 certificate with no prior carryover, the 2025 column b must equal line 13."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_21",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_21\",\"line_id\":\"14b\",\"label\":\"2024 Portion used this year (2025 Sch. SC, line 13)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"septic_credit_carryover_used.2024\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"2024\",\"b. Portion used\",\"this year (2025\",\"Sch. SC, line 13)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column b is the portion of this year's credit, from line 13, applied to each row. Line 13 is computed on this form. Asking the taxpayer for each row can contradict line 13, and that changes column c and the carryover. For a 2025 certificate with no prior carryover, the 2025 column b must equal line 13."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_sc.page_2.field_24",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_sc.page_2.field_24\",\"line_id\":\"14b\",\"label\":\"2025 Portion used this year (2025 Sch. SC, line 13)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"septic_credit_carryover_used.2025\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2025\",\"evidence\":[\"2025\",\"b. Portion used\",\"this year (2025\",\"Sch. SC, line 13)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Column b is the portion of this year's credit, from line 13, applied to each row. Line 13 is computed on this form. Asking the taxpayer for each row can contradict line 13, and that changes column c and the carryover. For a 2025 certificate with no prior carryover, the 2025 column b must equal line 13."
+    }
+  ]
+}

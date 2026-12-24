@@ -1,0 +1,1097 @@
+{
+  "form_id": "ny.formit135",
+  "document_id": "ny.source_documents.it135_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name as shown on income tax return or sales and use tax return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name as shown on income tax return or sales and use tax return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security or employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_id",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security or employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Spouse’s name as shown on income tax return, if applicable",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse’s name as shown on income tax return, if applicable"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Spouse’s Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse’s Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "default",
+          "evidence": [
+            "C",
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "E",
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "F",
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_11",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "G",
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "default",
+          "evidence": [
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_14",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "default",
+          "evidence": [
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "default",
+          "evidence": [
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_17",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_18",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_19",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_20",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "default",
+          "evidence": [
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_21",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "default",
+          "evidence": [
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_22",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "default",
+          "evidence": [
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_23",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_24",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_25",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_26",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_27",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "default",
+          "evidence": [
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_28",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "default",
+          "evidence": [
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_29",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "default",
+          "evidence": [
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_30",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_31",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_32",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_33",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_34",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_35",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "default",
+          "evidence": [
+            "C",
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_36",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_37",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "E",
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_38",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "F",
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_39",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_5",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "G",
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_40",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "A",
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_41",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_42",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "default",
+          "evidence": [
+            "C",
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_43",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "default",
+          "evidence": [
+            "D",
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_44",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "rounded_dollars",
+          "evidence": [
+            "E",
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_45",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "rounded_dollars",
+          "evidence": [
+            "F",
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_46",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_6",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_6",
+          "format": "rounded_dollars",
+          "evidence": [
+            "G",
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_47",
+          "line_id": null,
+          "label": "Date item or service was delivered or brought into New York",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "purchase_delivery_date.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date item or",
+            "service was",
+            "delivered or brought",
+            "into New York"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_48",
+          "line_id": null,
+          "label": "Description of item or service purchased",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "purchase_description.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "default",
+          "evidence": [
+            "Description of",
+            "item or service",
+            "purchased"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_49",
+          "line_id": null,
+          "label": "Seller’s name and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "seller_name_and_address.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "default",
+          "evidence": [
+            "Seller’s name and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_50",
+          "line_id": null,
+          "label": "Delivery address and address of use (if different from delivery address)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "delivery_and_use_address.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "default",
+          "evidence": [
+            "Delivery address and",
+            "address of use (if different",
+            "from delivery address)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_51",
+          "line_id": null,
+          "label": "Purchase price",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "purchase_price.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase price"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_52",
+          "line_id": null,
+          "label": "Tax paid to another taxing jurisdiction, if any",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_paid_to_another_jurisdiction.item_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax paid to",
+            "another taxing",
+            "jurisdiction, if",
+            "any"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_53",
+          "line_id": null,
+          "label": "Tax due to NYS",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_due_to_nys_row_7",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "item_7",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Tax due",
+            "to NYS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_54",
+          "line_id": "1",
+          "label": "Enter the total sales or use tax due on purchases not listed above",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unlisted_purchases_sales_use_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Enter the total sales or use tax due on purchases not listed above.........................................................................",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_55",
+          "line_id": "2",
+          "label": "Total sales or use tax (add the column G amounts; this total must equal the sales or use tax reported on your return)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_sales_use_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Total sales or use tax (add the column G amounts; this total must equal the sales or use tax reported on your return).........",
+            "2"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_11",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_11\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_1\",\"evidence\":[\"G\",\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_18",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_18\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_2\",\"evidence\":[\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_25",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_25\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_3\",\"evidence\":[\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_32",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_32\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_4\",\"evidence\":[\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_39\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_5\",\"evidence\":[\"G\",\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_46",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_46\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_6\",\"evidence\":[\"G\",\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    },
+    {
+      "field_id": "ny.source_documents.it135_2025_fill_in.page_1.field_53",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it135_2025_fill_in.page_1.field_53\",\"line_id\":null,\"label\":\"Tax due to NYS\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_due_to_nys\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"item_7\",\"evidence\":[\"Tax due\",\"to NYS\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'tax_due_to_nys'"
+    }
+  ]
+}

@@ -1,0 +1,1005 @@
+{
+  "form_id": "md.form502up",
+  "document_id": "md.source_documents.2025_form_502up",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_1",
+          "line_id": null,
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_3",
+          "line_id": null,
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_4",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_5",
+          "line_id": null,
+          "label": "Spouse's First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse's First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_6",
+          "line_id": null,
+          "label": "Spouse's MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_7",
+          "line_id": null,
+          "label": "Spouse's Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse's Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse's Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse's Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_9",
+          "line_id": "1",
+          "label": "Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.total_maryland_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_10",
+          "line_id": "2",
+          "label": "2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.maryland_and_local_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_11",
+          "line_id": "3",
+          "label": "Refundable earned income credit (from Line 44 of Form 502)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "refundable_earned_income_credit",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3.Refundable earned income credit (from Line 44 of Form 502) .......3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_12",
+          "line_id": "4",
+          "label": "Refundable income tax credits (from Line 45 of Form 502 or Line 48 of Form 505)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "part_cc_total_refundable_credits",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4.Refundable income tax credits (from Line 45 of Form 502 or Line 48 of",
+            "Form 505) ...........................................4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_13",
+          "line_id": "5",
+          "label": "Total tax developed on tax preference items",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.tax_preference_items",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total tax developed on tax preference items"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_14",
+          "line_id": "6",
+          "label": "Total (Add Lines 3, 4 and 5)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.total_refundable_credits_and_tax_preference",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6.Total (Add Lines 3, 4 and 5) .................................................6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_15",
+          "line_id": "7",
+          "label": "Balance (Subtract Line 6 from Line 2)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.balance_tax_minus_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7.Balance (Subtract Line 6 from Line 2) ...........................................7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_16",
+          "line_id": "8",
+          "label": "Multiply Line 7 by 90% (.90)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.tax_times_90_pct",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8.Multiply Line 7 by 90% (.90) .................................................8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_17",
+          "line_id": "9a",
+          "label": "2024 tax: Enter Line 34 of 2024 Form 502 or Line 37 of 2024 Form 505 (See Instructions.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "md.form502up.prior_year_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9.a. 2024 tax: Enter Line 34 of 2024 Form 502",
+            "or Line 37 of 2024 Form 505 (See Instructions.). ...............................9a."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_18",
+          "line_id": "9b",
+          "label": "Multiply Line 9a by 110% (1.10)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.prior_year_tax_times_110_pct",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b.Multiply Line 9a by 110% (1.10) ...........................................9b."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_19",
+          "line_id": "10",
+          "label": "Minimum withholding and/or estimated tax required (Enter the lesser of Line 8 or 9b. If first-time filer, enter Line 8)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.minimum_tax_required",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10.Minimum withholding and/or estimated tax required (Enter the lesser of Line 8 or 9b.",
+            "If first-time filer, enter Line 8) ...............................................10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_20",
+          "line_id": "11",
+          "label": "Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 2nd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.earnings_per_period.period_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Divide total Maryland income on Line 1 into",
+            "2nd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_21",
+          "line_id": "11",
+          "label": "Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 1st Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.earnings_per_period.period_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Divide total Maryland income on Line 1 into",
+            "1st Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_22",
+          "line_id": "11",
+          "label": "Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 3rd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.earnings_per_period.period_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Divide total Maryland income on Line 1 into",
+            "3rd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_23",
+          "line_id": "11",
+          "label": "Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 4th Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.earnings_per_period.period_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Divide total Maryland income on Line 1 into",
+            "4th Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_24",
+          "line_id": "12",
+          "label": "Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 3rd Period",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.percent_per_period_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "default",
+          "evidence": [
+            "12.Divide earnings per period on Line 11 by",
+            "the amount on Line 1 to",
+            "determine the percent per period.",
+            "If less than zero, enter zero. .........12.",
+            "3rd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_25",
+          "line_id": "12",
+          "label": "Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 1st Period",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.percent_per_period_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "default",
+          "evidence": [
+            "12.Divide earnings per period on Line 11 by",
+            "the amount on Line 1 to",
+            "determine the percent per period.",
+            "If less than zero, enter zero. .........12.",
+            "1st Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_26",
+          "line_id": "12",
+          "label": "Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 2nd Period",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.percent_per_period_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "default",
+          "evidence": [
+            "12.Divide earnings per period on Line 11 by",
+            "the amount on Line 1 to",
+            "determine the percent per period.",
+            "If less than zero, enter zero. .........12.",
+            "2nd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_27",
+          "line_id": "12",
+          "label": "Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 4th Period",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.percent_per_period_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "default",
+          "evidence": [
+            "12.Divide earnings per period on Line 11 by",
+            "the amount on Line 1 to",
+            "determine the percent per period.",
+            "If less than zero, enter zero. .........12.",
+            "4th Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_28",
+          "line_id": "13",
+          "label": "Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 1st Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.payments_required_period_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.Payments required. Multiply the amount",
+            "on Line 10 by the percent on Line 12 for",
+            "each period.",
+            "1st Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_29",
+          "line_id": "13",
+          "label": "Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 2nd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.payments_required_period_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.Payments required. Multiply the amount",
+            "on Line 10 by the percent on Line 12 for",
+            "each period.",
+            "2nd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_30",
+          "line_id": "13",
+          "label": "Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 3rd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.payments_required_period_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.Payments required. Multiply the amount",
+            "on Line 10 by the percent on Line 12 for",
+            "each period.",
+            "3rd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_31",
+          "line_id": "13",
+          "label": "Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 4th Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.payments_required_period_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.Payments required. Multiply the amount",
+            "on Line 10 by the percent on Line 12 for",
+            "each period.",
+            "4th Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_32",
+          "line_id": "14",
+          "label": "Estimated tax paid and tax withheld per period (See Instructions.) - 1st Period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "md.form502up.estimated_tax_paid_and_withheld.period_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14.Estimated tax paid and tax withheld",
+            "per period (See Instructions.)",
+            "1st Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_33",
+          "line_id": "14",
+          "label": "Estimated tax paid and tax withheld per period (See Instructions.) - 2nd Period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "md.form502up.estimated_tax_paid_and_withheld.period_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14.Estimated tax paid and tax withheld",
+            "per period (See Instructions.)",
+            "2nd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_34",
+          "line_id": "14",
+          "label": "Estimated tax paid and tax withheld per period (See Instructions.) - 3rd Period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "md.form502up.estimated_tax_paid_and_withheld.period_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14.Estimated tax paid and tax withheld",
+            "per period (See Instructions.)",
+            "3rd Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_35",
+          "line_id": "14",
+          "label": "Estimated tax paid and tax withheld per period (See Instructions.) - 4th Period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "md.form502up.estimated_tax_paid_and_withheld.period_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "14.Estimated tax paid and tax withheld",
+            "per period (See Instructions.)",
+            "4th Period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_36",
+          "line_id": "15",
+          "label": "Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 1st Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.underpayment_per_period_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1st Period",
+            "15.Underpayment per period (subtract Line 14",
+            "from Line 13). If less than zero, enter zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_37",
+          "line_id": "15",
+          "label": "Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 2nd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.underpayment_per_period_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2nd Period",
+            "15.Underpayment per period (subtract Line 14",
+            "from Line 13). If less than zero, enter zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_38",
+          "line_id": "15",
+          "label": "Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 3rd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.underpayment_per_period_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3rd Period",
+            "15.Underpayment per period (subtract Line 14",
+            "from Line 13). If less than zero, enter zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_39",
+          "line_id": "15",
+          "label": "Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 4th Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.underpayment_per_period_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4th Period",
+            "15.Underpayment per period (subtract Line 14",
+            "from Line 13). If less than zero, enter zero."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_40",
+          "line_id": "17",
+          "label": "Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 1st Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.interest_per_period_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1st Period",
+            "Multiply underpayment on Line 15 by the",
+            "factor on Line 16 for each period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_41",
+          "line_id": "17",
+          "label": "Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 2nd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.interest_per_period_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2nd Period",
+            "Multiply underpayment on Line 15 by the",
+            "factor on Line 16 for each period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_42",
+          "line_id": "17",
+          "label": "Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 3rd Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.interest_per_period_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3rd Period",
+            "Multiply underpayment on Line 15 by the",
+            "factor on Line 16 for each period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_43",
+          "line_id": "17",
+          "label": "Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 4th Period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.interest_per_period_4",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "period_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4th Period",
+            "Multiply underpayment on Line 15 by the",
+            "factor on Line 16 for each period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502up.page_1.field_44",
+          "line_id": "18",
+          "label": "Interest. Add amounts on Line 17. Place total in appropriate box on Line 51 of Form 502 or Line 54 of Form 505 and include amount in your total payment with return.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "md.form502up.total_interest",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18.Interest. Add amounts on Line 17. Place",
+            "total in appropriate box on Line 51 of Form",
+            "502 or Line 54 of Form 505 and include",
+            "amount in your total payment with return. ........................................18."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_40",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_40\",\"line_id\":\"17\",\"label\":\"Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 1st Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.interest_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_1\",\"evidence\":[\"1st Period\",\"Multiply underpayment on Line 15 by the\",\"factor on Line 16 for each period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.interest_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_41",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_41\",\"line_id\":\"17\",\"label\":\"Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 2nd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.interest_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_2\",\"evidence\":[\"2nd Period\",\"Multiply underpayment on Line 15 by the\",\"factor on Line 16 for each period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.interest_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_42",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_42\",\"line_id\":\"17\",\"label\":\"Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 3rd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.interest_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_3\",\"evidence\":[\"3rd Period\",\"Multiply underpayment on Line 15 by the\",\"factor on Line 16 for each period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.interest_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_43",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_43\",\"line_id\":\"17\",\"label\":\"Multiply underpayment on Line 15 by the factor on Line 16 for each period. - 4th Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.interest_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_4\",\"evidence\":[\"4th Period\",\"Multiply underpayment on Line 15 by the\",\"factor on Line 16 for each period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.interest_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_28",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_28\",\"line_id\":\"13\",\"label\":\"Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 1st Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.payments_required\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_1\",\"evidence\":[\"13.Payments required. Multiply the amount\",\"on Line 10 by the percent on Line 12 for\",\"each period.\",\"1st Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.payments_required'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_29",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_29\",\"line_id\":\"13\",\"label\":\"Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 2nd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.payments_required\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_2\",\"evidence\":[\"13.Payments required. Multiply the amount\",\"on Line 10 by the percent on Line 12 for\",\"each period.\",\"2nd Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.payments_required'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_30",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_30\",\"line_id\":\"13\",\"label\":\"Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 3rd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.payments_required\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_3\",\"evidence\":[\"13.Payments required. Multiply the amount\",\"on Line 10 by the percent on Line 12 for\",\"each period.\",\"3rd Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.payments_required'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_31",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_31\",\"line_id\":\"13\",\"label\":\"Payments required. Multiply the amount on Line 10 by the percent on Line 12 for each period. - 4th Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.payments_required\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_4\",\"evidence\":[\"13.Payments required. Multiply the amount\",\"on Line 10 by the percent on Line 12 for\",\"each period.\",\"4th Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.payments_required'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_24",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_24\",\"line_id\":\"12\",\"label\":\"Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 3rd Period\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.percent_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_3\",\"evidence\":[\"12.Divide earnings per period on Line 11 by\",\"the amount on Line 1 to\",\"determine the percent per period.\",\"If less than zero, enter zero. .........12.\",\"3rd Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.percent_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_25",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_25\",\"line_id\":\"12\",\"label\":\"Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 1st Period\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.percent_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_1\",\"evidence\":[\"12.Divide earnings per period on Line 11 by\",\"the amount on Line 1 to\",\"determine the percent per period.\",\"If less than zero, enter zero. .........12.\",\"1st Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.percent_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_26",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_26\",\"line_id\":\"12\",\"label\":\"Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 2nd Period\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.percent_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_2\",\"evidence\":[\"12.Divide earnings per period on Line 11 by\",\"the amount on Line 1 to\",\"determine the percent per period.\",\"If less than zero, enter zero. .........12.\",\"2nd Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.percent_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_27",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_27\",\"line_id\":\"12\",\"label\":\"Divide earnings per period on Line 11 by the amount on Line 1 to determine the percent per period. If less than zero, enter zero. - 4th Period\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.percent_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_4\",\"evidence\":[\"12.Divide earnings per period on Line 11 by\",\"the amount on Line 1 to\",\"determine the percent per period.\",\"If less than zero, enter zero. .........12.\",\"4th Period\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.percent_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_36",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_36\",\"line_id\":\"15\",\"label\":\"Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 1st Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.underpayment_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_1\",\"evidence\":[\"1st Period\",\"15.Underpayment per period (subtract Line 14\",\"from Line 13). If less than zero, enter zero.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.underpayment_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_37",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_37\",\"line_id\":\"15\",\"label\":\"Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 2nd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.underpayment_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_2\",\"evidence\":[\"2nd Period\",\"15.Underpayment per period (subtract Line 14\",\"from Line 13). If less than zero, enter zero.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.underpayment_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_38",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_38\",\"line_id\":\"15\",\"label\":\"Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 3rd Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.underpayment_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_3\",\"evidence\":[\"3rd Period\",\"15.Underpayment per period (subtract Line 14\",\"from Line 13). If less than zero, enter zero.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.underpayment_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_39",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_39\",\"line_id\":\"15\",\"label\":\"Underpayment per period (subtract Line 14 from Line 13). If less than zero, enter zero. - 4th Period\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.underpayment_per_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"period_4\",\"evidence\":[\"4th Period\",\"15.Underpayment per period (subtract Line 14\",\"from Line 13). If less than zero, enter zero.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'md.form502up.underpayment_per_period'"
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_9\",\"line_id\":\"1\",\"label\":\"Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"md.form502up.total_maryland_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1.Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR) ...............1.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 502UP Line 1 instructs to enter Total Maryland income from Line 16 of Form 502 (published by md.form502 as 'maryland_adjusted_gross_income') or Line 8 of Form 505NR (published by md.form505nr as 'nonresident_maryland_adjusted_gross_income'). The field is currently mapped as a copy of 'md.form502up.total_maryland_income', which no package form publishes, causing its rule to ask the taxpayer instead of reading the published values. Because it selects between two different published semantic values depending on whether Form 502 or Form 505NR is filed, it should be mapped as a calculated output and its rule updated to read 'maryland_adjusted_gross_income' from Form 502 or 'nonresident_maryland_adjusted_gross_income' from Form 505NR."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_12\",\"line_id\":\"4\",\"label\":\"Refundable income tax credits (from Line 45 of Form 502 or Line 48 of Form 505)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"md.form502up.refundable_income_tax_credits\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4.Refundable income tax credits (from Line 45 of Form 502 or Line 48 of\",\"Form 505) ...........................................4.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 502UP line 4 ('Refundable income tax credits (from Line 45 of Form 502 or Line 48 of Form 505)') is mapped as a copy of 'md.form502up.refundable_income_tax_credits' and its rule asks the taxpayer via fact(). Both Form 502 line 45 and Form 505 line 48 copy their value from Form 502CR Part CC, line 10, which is published as 'part_cc_total_refundable_credits'. The field map should set semantic_id to 'part_cc_total_refundable_credits' and the rule should read that published semantic value instead of asking the taxpayer."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_10\",\"line_id\":\"2\",\"label\":\"2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"md.form502up.maryland_and_local_tax\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2.2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505) ...............2. 00\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_copy_has_no_provider): Form 502UP line 2 (md.source_documents.2025_form_502up.page_1.field_10) is '2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505)'. Currently it is mapped as binding 'copy' / mode 'copied' with semantic_id 'md.form502up.maryland_and_local_tax', which no form publishes, causing the rule to ask the taxpayer via fact(). Instead, Form 502 line 34 publishes 'total_maryland_and_local_tax' and Form 505 line 37 publishes 'nonresident_maryland_tax_after_credits'. Because line 2 selects between two different published values depending on whether Form 502 or Form 505 is filed, it should be mapped as binding 'output' / mode 'calculated' and its rule should read 'total_maryland_and_local_tax' (Form 502 line 34) or 'nonresident_maryland_tax_after_credits' (Form 505 line 37) rather than asking the taxpayer."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_20\",\"line_id\":\"11\",\"label\":\"Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 2nd Period\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"md.form502up.earnings_per_period.period_2\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"period_2\",\"evidence\":[\"11. Divide total Maryland income on Line 1 into\",\"2nd Period\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Line 11 fields (1st through 4th Period) are mapped as unconditional user_entry inputs. Per the Page 2 instructions for Line 11, if income was received evenly throughout the year, Line 11 must enter 1/4, 1/2, 3/4, and 100% of Line 1 in Columns 1 through 4 respectively; only when the taxpayer elects actual dates of receipt are cumulative actual earnings entered for Columns 1-3, and Column 4 is still always 100% of Line 1. Asking the taxpayer to manually divide Line 1 (especially Column 4) allows entries that contradict Line 1 and distort Line 12 percentages, Line 13 required payments, and Line 17-18 interest. In addition, all four Line 11 columns must be left blank (no_value) when the farmer/fisherman special calculation applies."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_21\",\"line_id\":\"11\",\"label\":\"Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 1st Period\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"md.form502up.earnings_per_period.period_1\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"period_1\",\"evidence\":[\"11. Divide total Maryland income on Line 1 into\",\"1st Period\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Line 11 fields (1st through 4th Period) are mapped as unconditional user_entry inputs. Per the Page 2 instructions for Line 11, if income was received evenly throughout the year, Line 11 must enter 1/4, 1/2, 3/4, and 100% of Line 1 in Columns 1 through 4 respectively; only when the taxpayer elects actual dates of receipt are cumulative actual earnings entered for Columns 1-3, and Column 4 is still always 100% of Line 1. Asking the taxpayer to manually divide Line 1 (especially Column 4) allows entries that contradict Line 1 and distort Line 12 percentages, Line 13 required payments, and Line 17-18 interest. In addition, all four Line 11 columns must be left blank (no_value) when the farmer/fisherman special calculation applies."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_22\",\"line_id\":\"11\",\"label\":\"Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 3rd Period\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"md.form502up.earnings_per_period.period_3\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"period_3\",\"evidence\":[\"11. Divide total Maryland income on Line 1 into\",\"3rd Period\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Line 11 fields (1st through 4th Period) are mapped as unconditional user_entry inputs. Per the Page 2 instructions for Line 11, if income was received evenly throughout the year, Line 11 must enter 1/4, 1/2, 3/4, and 100% of Line 1 in Columns 1 through 4 respectively; only when the taxpayer elects actual dates of receipt are cumulative actual earnings entered for Columns 1-3, and Column 4 is still always 100% of Line 1. Asking the taxpayer to manually divide Line 1 (especially Column 4) allows entries that contradict Line 1 and distort Line 12 percentages, Line 13 required payments, and Line 17-18 interest. In addition, all four Line 11 columns must be left blank (no_value) when the farmer/fisherman special calculation applies."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_23\",\"line_id\":\"11\",\"label\":\"Divide total Maryland income on Line 1 into earnings per period (See Instructions.) - 4th Period\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"md.form502up.earnings_per_period.period_4\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"period_4\",\"evidence\":[\"11. Divide total Maryland income on Line 1 into\",\"4th Period\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): All four Line 11 fields (1st through 4th Period) are mapped as unconditional user_entry inputs. Per the Page 2 instructions for Line 11, if income was received evenly throughout the year, Line 11 must enter 1/4, 1/2, 3/4, and 100% of Line 1 in Columns 1 through 4 respectively; only when the taxpayer elects actual dates of receipt are cumulative actual earnings entered for Columns 1-3, and Column 4 is still always 100% of Line 1. Asking the taxpayer to manually divide Line 1 (especially Column 4) allows entries that contradict Line 1 and distort Line 12 percentages, Line 13 required payments, and Line 17-18 interest. In addition, all four Line 11 columns must be left blank (no_value) when the farmer/fisherman special calculation applies."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_13\",\"line_id\":\"5\",\"label\":\"Total tax developed on tax preference items\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"md.form502up.tax_preference_items\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5.Total tax developed on tax preference items ...................5.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 5 ('Total tax developed on tax preference items') is mapped as input/user_entry and asks the taxpayer for the amount manually. However, the Page 2 instructions specify an exact calculation using Form 502TP Line 5 (which md.form502tp publishes as 'taxable_tax_preference_items') multiplied by the highest state tax rate used on the return plus Form 502TP Line 5 multiplied by the local (or special nonresident) tax rate. Asking the taxpayer manually can contradict Form 502TP and misstate Lines 6, 7, 8, 10, 13, 15, 17, and 18."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_9\",\"line_id\":\"1\",\"label\":\"Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.total_maryland_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1.Total Maryland income (from Line 16 of Form 502 or Line 8 of Form 505NR) ...............1.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Beyond copying Maryland AGI from Form 502 Line 16 or Form 505NR Line 8, the Page 2 instructions for Line 1 allow itemizing taxpayers an election to instead enter taxable net income from Form 502 Line 20 ('taxable_net_income') or net income from Form 505NR Line 11 ('maryland_net_income'). Because field_9 is mapped as copy/copied and ignores this election, itemizing taxpayers cannot use the alternative Line 1 base, which can alter their Line 12 period percentages, Line 13 required payments, and Line 17-18 interest."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502up.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502up.page_1.field_10\",\"line_id\":\"2\",\"label\":\"2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"md.form502up.maryland_and_local_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2.2025 Maryland and local tax (from Line 34 of Form 502 or Line 37 of Form 505) ...............2. 00\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Form 502UP states at the top 'ATTACH THIS FORM TO FORM 502, 505 or 515.' and Form 515 Line 58 reads md.form502up.total_interest. However, Line 2 (field_10) only references Form 502 Line 34 and Form 505 Line 37 and is mapped as copy/copied to a single non-published ID, omitting Form 515 Line 42 ('form_515_total_maryland_and_local_tax'). Without reading Form 515 Line 42, Form 502UP cannot compute tax and underpayment interest for Form 515 filers."
+    }
+  ]
+}

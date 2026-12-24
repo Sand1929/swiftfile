@@ -12,6 +12,7 @@ from swiftfile.taxpack.models import (
     FieldBinding,
     FieldMapArtifact,
     FormPackManifest,
+    IntakeBindingsArtifact,
     InterviewArtifact,
     LoadedForm,
     LoadedTaxPack,
@@ -182,12 +183,19 @@ def load_taxpack(pack_dir: Path, *, verify_hashes: bool = True) -> LoadedTaxPack
             interview_path.read_text(encoding="utf-8")
         )
 
-    intake_rules_source: str | None = None
-    intake_rules_path: Path | None = None
-    candidate_intake = root / "intake-rules.py"
-    if candidate_intake.is_file():
-        intake_rules_path = candidate_intake
-        intake_rules_source = candidate_intake.read_text(encoding="utf-8")
+    intake_bindings: IntakeBindingsArtifact | None = None
+    intake_bindings_path = root / "intake-bindings.json"
+    if intake_bindings_path.is_file():
+        intake_bindings = IntakeBindingsArtifact.model_validate_json(
+            intake_bindings_path.read_text(encoding="utf-8")
+        )
+
+    input_rules_source: str | None = None
+    input_rules_path: Path | None = None
+    candidate_input_rules = root / "input-rules.py"
+    if candidate_input_rules.is_file():
+        input_rules_path = candidate_input_rules
+        input_rules_source = candidate_input_rules.read_text(encoding="utf-8")
 
     return LoadedTaxPack(
         manifest=manifest,
@@ -196,8 +204,9 @@ def load_taxpack(pack_dir: Path, *, verify_hashes: bool = True) -> LoadedTaxPack
         registry=registry,
         forms=loaded_forms,
         interview=interview,
-        intake_rules_source=intake_rules_source,
-        intake_rules_path=intake_rules_path,
+        intake_bindings=intake_bindings,
+        input_rules_source=input_rules_source,
+        input_rules_path=input_rules_path,
     )
 
 

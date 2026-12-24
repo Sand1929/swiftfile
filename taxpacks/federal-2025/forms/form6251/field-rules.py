@@ -165,7 +165,7 @@ def amt_line_2a_taxes(context):
         and bool(
             fact(
                 context,
-                "spouse_itemizes_on_separate_return",
+                "spouse_itemizes_on_separate_return_indicator",
                 type="boolean",
                 label="Spouse itemizes on a separate return or you were a dual-status alien",
             )

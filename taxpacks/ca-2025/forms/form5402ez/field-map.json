@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Check here if this is an AMENDED return."
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your first name"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Initial"
           ],
@@ -64,6 +67,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -80,6 +84,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Suffix"
           ],
@@ -96,6 +101,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN"
           ],
@@ -104,16 +110,17 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_1.field_7",
           "line_id": null,
-          "label": "If joint tax return, spouse\u2019s/RDP\u2019s first name",
+          "label": "If joint tax return, spouse’s/RDP’s first name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "first_name.spouse",
+          "semantic_id": "spouse_first_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
-            "If joint tax return, spouse\u2019s/RDP\u2019s first name"
+            "If joint tax return, spouse’s/RDP’s first name"
           ],
           "reason": null
         },
@@ -123,11 +130,12 @@
           "label": "Initial",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "middle_initial.spouse",
+          "semantic_id": "spouse.middle_initial",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "Initial"
           ],
@@ -139,11 +147,12 @@
           "label": "Last name",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "last_name.spouse",
+          "semantic_id": "spouse_last_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "Last name"
           ],
@@ -160,6 +169,7 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "Suffix"
           ],
@@ -168,7 +178,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_1.field_11",
           "line_id": null,
-          "label": "Spouse\u2019s/RDP\u2019s SSN or ITIN",
+          "label": "Spouse’s/RDP’s SSN or ITIN",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "ssn_or_itin.occurrence_2",
@@ -176,8 +186,9 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
-            "Spouse\u2019s/RDP\u2019s SSN or ITIN"
+            "Spouse’s/RDP’s SSN or ITIN"
           ],
           "reason": null
         },
@@ -192,6 +203,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Additional information (see instructions)"
           ],
@@ -208,6 +220,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Street address (number and street) or PO box"
           ],
@@ -224,6 +237,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Apt. no/ste. no."
           ],
@@ -240,6 +254,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "PMB/private mailbox"
           ],
@@ -256,6 +271,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City (If you have a foreign address, see instructions)"
           ],
@@ -272,6 +288,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -288,6 +305,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "ZIP code"
           ],
@@ -304,6 +322,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign country name"
           ],
@@ -320,6 +339,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign province/state/county"
           ],
@@ -336,6 +356,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Your DOB (mm/dd/yyyy)"
           ],
@@ -344,7 +365,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_1.field_22",
           "line_id": null,
-          "label": "Spouse\u2019s/RDP\u2019s DOB (mm/dd/yyyy)",
+          "label": "Spouse’s/RDP’s DOB (mm/dd/yyyy)",
           "value_type": "date",
           "mode": "user_entry",
           "semantic_id": "spouse_date_of_birth",
@@ -352,8 +373,9 @@
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "date_mm_dd_yyyy",
           "evidence": [
-            "Spouse\u2019s/RDP\u2019s DOB (mm/dd/yyyy)"
+            "Spouse’s/RDP’s DOB (mm/dd/yyyy)"
           ],
           "reason": null
         },
@@ -368,6 +390,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your prior name (see instructions)"
           ],
@@ -376,16 +399,17 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_1.field_24",
           "line_id": null,
-          "label": "Spouse\u2019s/RDP\u2019s prior name (see instructions)",
+          "label": "Spouse’s/RDP’s prior name (see instructions)",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "prior_name.spouse",
+          "semantic_id": "spouse.prior_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
-            "Spouse\u2019s/RDP\u2019s prior name (see instructions)"
+            "Spouse’s/RDP’s prior name (see instructions)"
           ],
           "reason": null
         },
@@ -400,6 +424,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Enter your county at time of filing (see instructions)"
           ],
@@ -416,6 +441,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If your address above is the same as your principal/physical residence address at the time of filing, check this box"
           ],
@@ -432,6 +458,7 @@
           "group_id": null,
           "option": null,
           "component": "principal_residence",
+          "format": "default",
           "evidence": [
             "Street address (number and street) (If foreign address, see instructions.)"
           ],
@@ -448,6 +475,7 @@
           "group_id": null,
           "option": null,
           "component": "principal_residence",
+          "format": "default",
           "evidence": [
             "Apt. no./ste.no."
           ],
@@ -464,6 +492,7 @@
           "group_id": null,
           "option": null,
           "component": "principal_residence",
+          "format": "default",
           "evidence": [
             "City"
           ],
@@ -480,6 +509,7 @@
           "group_id": null,
           "option": null,
           "component": "principal_residence",
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -496,6 +526,7 @@
           "group_id": null,
           "option": null,
           "component": "principal_residence",
+          "format": "default",
           "evidence": [
             "ZIP code"
           ],
@@ -512,6 +543,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "If your California filing status is different from your federal filing status, check the box here"
           ],
@@ -528,6 +560,7 @@
           "group_id": "filing_status",
           "option": "single",
           "component": null,
+          "format": "default",
           "evidence": [
             "1",
             "Single"
@@ -545,6 +578,7 @@
           "group_id": "filing_status",
           "option": "married_filing_jointly",
           "component": null,
+          "format": "default",
           "evidence": [
             "2",
             "Married/RDP filing jointly"
@@ -562,6 +596,7 @@
           "group_id": "filing_status",
           "option": "head_of_household",
           "component": null,
+          "format": "default",
           "evidence": [
             "4",
             "Head of household. STOP! See instructions."
@@ -579,6 +614,7 @@
           "group_id": "filing_status",
           "option": "qualifying_surviving_spouse",
           "component": null,
+          "format": "default",
           "evidence": [
             "5",
             "Qualifying surviving spouse/RDP."
@@ -596,6 +632,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_yyyy",
           "evidence": [
             "Qualifying surviving spouse/RDP. Enter year spouse/RDP died."
           ],
@@ -612,6 +649,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Qualifying surviving spouse/RDP.",
             "See instructions."
@@ -629,6 +667,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "6",
             "If someone can claim you (or your spouse/RDP) as a dependent, check the box here."
@@ -646,6 +685,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Foreign postal code"
           ],
@@ -667,6 +707,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -683,6 +724,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -699,6 +741,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "7 Senior: If you (or your spouse/RDP) are 65 or older, enter 1; if both are 65 or older, enter 2. See instructions"
           ],
@@ -715,6 +758,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "8 Dependents: (Do not include yourself or your spouse/RDP) Enter number of dependents here."
           ],
@@ -731,6 +775,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependent 1",
             "First Name"
@@ -748,6 +793,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependent 1",
             "Last Name"
@@ -765,6 +811,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependent 1",
             "SSN\n(see\ninstructions)"
@@ -774,7 +821,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_2.field_8",
           "line_id": "8",
-          "label": "Dependent 1 Dependent\u2019s relationship to you",
+          "label": "Dependent 1 Dependent’s relationship to you",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "relationship.dependent_1",
@@ -782,9 +829,10 @@
           "group_id": null,
           "option": null,
           "component": "dependent_1",
+          "format": "default",
           "evidence": [
             "Dependent 1",
-            "Dependent\u2019s\nrelationship\nto you"
+            "Dependent’s\nrelationship\nto you"
           ],
           "reason": null
         },
@@ -799,6 +847,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "First Name"
@@ -816,6 +865,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "Last Name"
@@ -833,6 +883,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
             "SSN",
@@ -844,7 +895,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_2.field_12",
           "line_id": "8",
-          "label": "Dependent 2 Dependent\u2019s relationship to you",
+          "label": "Dependent 2 Dependent’s relationship to you",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "relationship.dependent_2",
@@ -852,9 +903,10 @@
           "group_id": null,
           "option": null,
           "component": "dependent_2",
+          "format": "default",
           "evidence": [
             "Dependent 2",
-            "Dependent\u2019s",
+            "Dependent’s",
             "relationship",
             "to you"
           ],
@@ -871,6 +923,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "First Name"
@@ -888,6 +941,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "Last Name"
@@ -905,6 +959,7 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
             "SSN",
@@ -916,7 +971,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_2.field_16",
           "line_id": "8",
-          "label": "Dependent 3 Dependent\u2019s relationship to you",
+          "label": "Dependent 3 Dependent’s relationship to you",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "relationship.dependent_3",
@@ -924,9 +979,10 @@
           "group_id": null,
           "option": null,
           "component": "dependent_3",
+          "format": "default",
           "evidence": [
             "Dependent 3",
-            "Dependent\u2019s",
+            "Dependent’s",
             "relationship",
             "to you"
           ],
@@ -943,6 +999,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9 Total wages (federal Form W-2, box 16). See instructions."
           ],
@@ -959,6 +1016,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Total interest income (federal Form 1099-INT, box 1). See instructions."
           ],
@@ -975,6 +1033,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "11 Total dividend income (federal Form 1099-DIV, box 1a). See instructions."
           ],
@@ -991,6 +1050,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12 Total pension income"
           ],
@@ -1007,8 +1067,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "See instructions. Taxable amount. . . . . . . . . . . . \u2022 12"
+            "See instructions. Taxable amount. . . . . . . . . . . . • 12"
           ],
           "reason": null
         },
@@ -1023,9 +1084,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13 Total capital gains distributions from mutual funds (federal Form 1099-DIV,",
-            "box 2a). See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \u2022 13"
+            "box 2a). See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • 13"
           ],
           "reason": null
         },
@@ -1040,8 +1102,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "16 Add line 9, line 10, line 11, line 12, and line 13.. . . . . . . . . . . . . . . . . . . . . . . . . \u2022 16"
+            "16 Add line 9, line 10, line 11, line 12, and line 13.. . . . . . . . . . . . . . . . . . . . . . . . . • 16"
           ],
           "reason": null
         },
@@ -1056,6 +1119,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "17 Using the 2EZ Table for your filing status, enter the tax for the amount on line 16.",
             "Caution: If you checked the box on line 6, STOP. See instructions for",
@@ -1074,6 +1138,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "18 Senior exemption: See instructions. If you are 65 or older and entered 1 in the",
             "box on line 7, enter $153. If you entered 2 in the box on line 7, enter $306. . . . . . . . . 18"
@@ -1083,7 +1148,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_2.field_26",
           "line_id": "19",
-          "label": "19 Nonrefundable renter\u2019s credit. See instructions.",
+          "label": "19 Nonrefundable renter’s credit. See instructions.",
           "value_type": "money",
           "mode": "calculated",
           "semantic_id": "form_540_2ez_nonrefundable_renters_credit",
@@ -1091,8 +1156,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "Nonrefundable renter\u2019s credit"
+            "Nonrefundable renter’s credit"
           ],
           "reason": null
         },
@@ -1107,6 +1173,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "20 Credits. Add line 18 and line 19. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "20"
@@ -1124,8 +1191,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "21 Tax. Subtract line 20 from line 17. If zero or less, enter -0-. . . . . . . . . . . . . . . . . . . . . \u2022 21"
+            "21 Tax. Subtract line 20 from line 17. If zero or less, enter -0-. . . . . . . . . . . . . . . . . . . . . • 21"
           ],
           "reason": null
         },
@@ -1140,8 +1208,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "22 Total tax withheld (federal Form W-2, box 17 or federal Form 1099-R, box 14). . . . . . \u2022 22"
+            "22 Total tax withheld (federal Form W-2, box 17 or federal Form 1099-R, box 14). . . . . . • 22"
           ],
           "reason": null
         },
@@ -1156,6 +1225,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Earned Income Tax Credit (EITC)"
           ],
@@ -1172,6 +1242,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Young Child Tax Credit (YCTC)"
           ],
@@ -1188,6 +1259,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Foster Youth Tax Credit (FYTC)"
           ],
@@ -1204,6 +1276,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "25 Total payments. Add line 22, line 23a, line 23b, and line 23c."
           ],
@@ -1220,9 +1293,10 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "26 Use tax. Do not leave blank. See instructions.",
-            "\u2022 26"
+            "• 26"
           ],
           "reason": null
         },
@@ -1237,6 +1311,7 @@
           "group_id": "zero_use_tax_reason",
           "option": "no_use_tax_owed",
           "component": null,
+          "format": "default",
           "evidence": [
             "If line 26 is zero, check if: No use tax is owed."
           ],
@@ -1253,6 +1328,7 @@
           "group_id": "zero_use_tax_reason",
           "option": "paid_use_tax_directly_to_cdtfa",
           "component": null,
+          "format": "default",
           "evidence": [
             "You paid your use tax obligation directly to CDTFA."
           ],
@@ -1274,6 +1350,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -1290,6 +1367,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -1306,6 +1384,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "27 If you and your household had full-year health care coverage, check the box.",
             "See instructions. Medicare Part A or C coverage is qualifying health care coverage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
@@ -1323,8 +1402,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "Individual Shared Responsibility (ISR) Penalty. See instructions . . . . . . . . . . . . . . . \u2022 27"
+            "Individual Shared Responsibility (ISR) Penalty. See instructions . . . . . . . . . . . . . . . • 27"
           ],
           "reason": null
         },
@@ -1339,6 +1419,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "28 Payments balance. If line 25 is more than line 26, subtract line 26 from line 25 . . . . 28"
           ],
@@ -1355,6 +1436,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "29 Use Tax balance. If line 26 is more than line 25, subtract line 25 from line 26. . . . . 29"
           ],
@@ -1371,6 +1453,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "30 Payments after Individual Shared Responsibility Penalty. If line 28 is more than",
             "line 27, subtract line 27 from line 28. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30"
@@ -1388,6 +1471,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "31 Individual Shared Responsibility Penalty balance. If line 27 is more than line 28,",
             "subtract line 28 from line 27. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
@@ -1406,8 +1490,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "32 Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.. . . . . . . . \u2022 32"
+            "32 Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.. . . . . . . . • 32"
           ],
           "reason": null
         },
@@ -1422,6 +1507,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "33 Tax due. If line 30 is less than line 21, subtract line 30 from line 21.",
             "See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33"
@@ -1439,6 +1525,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Seniors Special Fund. See instructions"
           ],
@@ -1447,7 +1534,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_3.field_12",
           "line_id": "401",
-          "label": "Alzheimer\u2019s Disease and Related Dementia Voluntary Tax Contribution Fund",
+          "label": "Alzheimer’s Disease and Related Dementia Voluntary Tax Contribution Fund",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "voluntary_contribution_alzheimers_disease_and_related_dementia",
@@ -1455,8 +1542,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "Alzheimer\u2019s Disease and Related Dementia Voluntary Tax Contribution Fund",
+            "Alzheimer’s Disease and Related Dementia Voluntary Tax Contribution Fund",
             "401"
           ],
           "reason": null
@@ -1472,6 +1560,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Rare and Endangered Species Preservation Voluntary Tax Contribution Program",
             "403"
@@ -1489,6 +1578,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Breast Cancer Research Voluntary Tax Contribution Fund.",
             "405"
@@ -1498,7 +1588,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_3.field_15",
           "line_id": "406",
-          "label": "California Firefighters\u2019 Memorial Voluntary Tax Contribution Fund.",
+          "label": "California Firefighters’ Memorial Voluntary Tax Contribution Fund.",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "voluntary_contribution_california_firefighters_memorial",
@@ -1506,8 +1596,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "California Firefighters\u2019 Memorial Voluntary Tax Contribution Fund.",
+            "California Firefighters’ Memorial Voluntary Tax Contribution Fund.",
             "406"
           ],
           "reason": null
@@ -1523,6 +1614,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Emergency Food for Families Voluntary Tax Contribution Fund.",
             "407"
@@ -1540,6 +1632,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Peace Officer Memorial Foundation Voluntary Tax Contribution Fund.",
             "408"
@@ -1557,6 +1650,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Cancer Research Voluntary Tax Contribution Fund.",
             "413"
@@ -1574,6 +1668,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "School Supplies for Homeless Children Voluntary Tax Contribution Fund",
             "422"
@@ -1591,6 +1686,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "State Parks Protection Fund/Parks Pass Purchase",
             "423"
@@ -1608,6 +1704,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Protect Our Coast and Oceans Voluntary Tax Contribution Fund",
             "424"
@@ -1625,6 +1722,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Prevention of Animal Homelessness and Cruelty Voluntary Tax Contribution Fund",
             "431"
@@ -1642,6 +1740,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Senior Citizen Advocacy Voluntary Tax Contribution Fund",
             "438"
@@ -1659,6 +1758,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Native California Wildlife Rehabilitation Voluntary Tax Contribution Fund",
             "439"
@@ -1681,6 +1781,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -1697,6 +1798,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -1713,6 +1815,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Mental Health Crisis Prevention Voluntary Tax Contribution Fund",
             "445"
@@ -1730,6 +1833,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California ALS Research Network Voluntary Tax Contribution Fund",
             "447"
@@ -1747,6 +1851,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "California Pediatric Cancer Research Voluntary Tax Contribution Fund",
             "448"
@@ -1756,7 +1861,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_4.field_6",
           "line_id": "449",
-          "label": "Parkinson\u2019s Disease Research Voluntary Tax Contribution Fund",
+          "label": "Parkinson’s Disease Research Voluntary Tax Contribution Fund",
           "value_type": "money",
           "mode": "user_entry",
           "semantic_id": "voluntary_contribution_parkinsons_disease_research",
@@ -1764,8 +1869,9 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
-            "Parkinson\u2019s Disease Research Voluntary Tax Contribution Fund",
+            "Parkinson’s Disease Research Voluntary Tax Contribution Fund",
             "449"
           ],
           "reason": null
@@ -1781,6 +1887,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Add amounts in code 400 through code 449. This is your total contribution",
             "34"
@@ -1798,6 +1905,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "AMOUNT YOU OWE. Add line 29, line 31, line 33, and line 34. See instructions. Do not send cash.",
             "35"
@@ -1815,6 +1923,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "REFUND OR NO AMOUNT DUE. Subtract line 34 from line 32. See instructions.",
             "36"
@@ -1832,6 +1941,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_1",
+          "format": "rounded_dollars",
           "evidence": [
             "37 Direct deposit amount"
           ],
@@ -1848,6 +1958,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_1",
+          "format": "digits_only",
           "evidence": [
             "Routing number"
           ],
@@ -1864,6 +1975,7 @@
           "group_id": "account_type_1",
           "option": "checking",
           "component": "direct_deposit_account_1",
+          "format": "default",
           "evidence": [
             "Checking"
           ],
@@ -1880,6 +1992,7 @@
           "group_id": "account_type_1",
           "option": "savings",
           "component": "direct_deposit_account_1",
+          "format": "default",
           "evidence": [
             "Savings"
           ],
@@ -1896,6 +2009,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_1",
+          "format": "default",
           "evidence": [
             "Account number"
           ],
@@ -1912,6 +2026,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_2",
+          "format": "rounded_dollars",
           "evidence": [
             "38 Direct deposit amount"
           ],
@@ -1928,6 +2043,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_2",
+          "format": "digits_only",
           "evidence": [
             "Routing number"
           ],
@@ -1944,6 +2060,7 @@
           "group_id": "account_type_2",
           "option": "checking",
           "component": "direct_deposit_account_2",
+          "format": "default",
           "evidence": [
             "Checking"
           ],
@@ -1960,6 +2077,7 @@
           "group_id": "account_type_2",
           "option": "savings",
           "component": "direct_deposit_account_2",
+          "format": "default",
           "evidence": [
             "Savings"
           ],
@@ -1976,6 +2094,7 @@
           "group_id": null,
           "option": null,
           "component": "direct_deposit_account_2",
+          "format": "default",
           "evidence": [
             "Account number"
           ],
@@ -1992,6 +2111,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "For voter registration information, check the box and go to sos.ca.gov/elections. See instructions"
           ],
@@ -2000,7 +2120,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_4.field_21",
           "line_id": null,
-          "label": "Do you want information on no-cost or low-cost health care coverage? By checking the \u201cYes\u201d box, you authorize the Franchise Tax Board to share limited information from your tax return with Covered California. See instructions - Yes",
+          "label": "Do you want information on no-cost or low-cost health care coverage? By checking the “Yes” box, you authorize the Franchise Tax Board to share limited information from your tax return with Covered California. See instructions - Yes",
           "value_type": "choice",
           "mode": "choice",
           "semantic_id": "wants_health_care_coverage_information",
@@ -2008,9 +2128,10 @@
           "group_id": "wants_health_care_coverage_information",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want information on no-cost or low-cost health care coverage?",
-            "By checking the \u201cYes\u201d box, you authorize the Franchise Tax Board to share limited",
+            "By checking the “Yes” box, you authorize the Franchise Tax Board to share limited",
             "information from your tax return with Covered California. See instructions",
             "Yes"
           ],
@@ -2019,7 +2140,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_4.field_22",
           "line_id": null,
-          "label": "Do you want information on no-cost or low-cost health care coverage? By checking the \u201cYes\u201d box, you authorize the Franchise Tax Board to share limited information from your tax return with Covered California. See instructions - No",
+          "label": "Do you want information on no-cost or low-cost health care coverage? By checking the “Yes” box, you authorize the Franchise Tax Board to share limited information from your tax return with Covered California. See instructions - No",
           "value_type": "choice",
           "mode": "choice",
           "semantic_id": "wants_health_care_coverage_information",
@@ -2027,9 +2148,10 @@
           "group_id": "wants_health_care_coverage_information",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want information on no-cost or low-cost health care coverage?",
-            "By checking the \u201cYes\u201d box, you authorize the Franchise Tax Board to share limited",
+            "By checking the “Yes” box, you authorize the Franchise Tax Board to share limited",
             "information from your tax return with Covered California. See instructions",
             "No"
           ],
@@ -2051,6 +2173,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your name:"
           ],
@@ -2067,6 +2190,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your SSN or ITIN:"
           ],
@@ -2083,6 +2207,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "date_mm_dd_yyyy",
           "evidence": [
             "Date"
           ],
@@ -2099,6 +2224,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Your email address. Enter only one email address."
           ],
@@ -2115,6 +2241,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Preferred phone number"
           ],
@@ -2123,7 +2250,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_6",
           "line_id": null,
-          "label": "Print paid preparer\u2019s name",
+          "label": "Print paid preparer’s name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "preparer.name",
@@ -2131,15 +2258,16 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
-            "Print paid preparer\u2019s name"
+            "Print paid preparer’s name"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_7",
           "line_id": null,
-          "label": "Paid preparer\u2019s phone number",
+          "label": "Paid preparer’s phone number",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "phone_number.paid_preparer",
@@ -2147,15 +2275,16 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
-            "Paid preparer\u2019s phone number"
+            "Paid preparer’s phone number"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_8",
           "line_id": null,
-          "label": "Firm\u2019s name (or yours, if self-employed)",
+          "label": "Firm’s name (or yours, if self-employed)",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "firm_name",
@@ -2163,8 +2292,9 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
-            "Firm\u2019s name (or yours, if self-employed)"
+            "Firm’s name (or yours, if self-employed)"
           ],
           "reason": null
         },
@@ -2179,6 +2309,7 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
             "PTIN"
           ],
@@ -2187,7 +2318,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_10",
           "line_id": null,
-          "label": "Firm\u2019s address",
+          "label": "Firm’s address",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "firm_address",
@@ -2195,15 +2326,16 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
-            "Firm\u2019s address"
+            "Firm’s address"
           ],
           "reason": null
         },
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_11",
           "line_id": null,
-          "label": "Firm\u2019s FEIN",
+          "label": "Firm’s FEIN",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "fein",
@@ -2211,8 +2343,9 @@
           "group_id": null,
           "option": null,
           "component": "paid_preparer",
+          "format": "default",
           "evidence": [
-            "Firm\u2019s FEIN"
+            "Firm’s FEIN"
           ],
           "reason": null
         },
@@ -2227,6 +2360,7 @@
           "group_id": "allow_third_party_discussion",
           "option": "yes",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this tax return with us? See instructions.",
             "Yes"
@@ -2244,6 +2378,7 @@
           "group_id": "allow_third_party_discussion",
           "option": "no",
           "component": null,
+          "format": "default",
           "evidence": [
             "Do you want to allow another person to discuss this tax return with us? See instructions.",
             "No"
@@ -2253,7 +2388,7 @@
         {
           "field_id": "ca.source_documents.2025_540_2ez.page_5.field_14",
           "line_id": null,
-          "label": "Print Third Party Designee\u2019s Name",
+          "label": "Print Third Party Designee’s Name",
           "value_type": "text",
           "mode": "user_entry",
           "semantic_id": "name.occurrence_5",
@@ -2261,8 +2396,9 @@
           "group_id": null,
           "option": null,
           "component": "third_party_designee",
+          "format": "default",
           "evidence": [
-            "Print Third Party Designee\u2019s Name"
+            "Print Third Party Designee’s Name"
           ],
           "reason": null
         },
@@ -2277,6 +2413,7 @@
           "group_id": null,
           "option": null,
           "component": "third_party_designee",
+          "format": "default",
           "evidence": [
             "Telephone Number"
           ],
@@ -2293,6 +2430,7 @@
           "group_id": null,
           "option": null,
           "component": "primary_taxpayer",
+          "format": "default",
           "evidence": [
             "Organ Donor Election",
             "Primary taxpayer"
@@ -2305,11 +2443,12 @@
           "label": "Organ Donor Election - Spouse/RDP (if joint tax return)",
           "value_type": "boolean",
           "mode": "user_entry",
-          "semantic_id": "organ_donor_election.spouse",
+          "semantic_id": "spouse.organ_donor_election",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": "spouse",
+          "format": "default",
           "evidence": [
             "Organ Donor Election",
             "Spouse/RDP",
@@ -2346,14 +2485,14 @@
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_34",
       "page": 2,
       "code": "semantic_collision_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_34\",\"line_id\":\"26\",\"label\":\"26 Use tax. Do not leave blank. See instructions.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"use_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"26 Use tax. Do not leave blank. See instructions.\",\"\u2022 26\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_34\",\"line_id\":\"26\",\"label\":\"26 Use tax. Do not leave blank. See instructions.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"use_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"26 Use tax. Do not leave blank. See instructions.\",\"• 26\"],\"reason\":null}",
       "message": "Gemini corrected cross-form semantic collision 'use_tax'"
     },
     {
       "field_id": "ca.source_documents.2025_540_2ez.page_3.field_4",
       "page": 3,
       "code": "semantic_collision_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_3.field_4\",\"line_id\":\"27\",\"label\":\"Individual Shared Responsibility (ISR) Penalty. See instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"individual_shared_responsibility_penalty\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Individual Shared Responsibility (ISR) Penalty. See instructions . . . . . . . . . . . . . . . \u2022 27\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_3.field_4\",\"line_id\":\"27\",\"label\":\"Individual Shared Responsibility (ISR) Penalty. See instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"individual_shared_responsibility_penalty\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Individual Shared Responsibility (ISR) Penalty. See instructions . . . . . . . . . . . . . . . • 27\"],\"reason\":null}",
       "message": "Gemini corrected cross-form semantic collision 'individual_shared_responsibility_penalty'"
     },
     {
@@ -2388,7 +2527,7 @@
       "field_id": "ca.source_documents.2025_540_2ez.page_3.field_9",
       "page": 3,
       "code": "semantic_collision_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_3.field_9\",\"line_id\":\"32\",\"label\":\"Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"overpaid_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"32 Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.. . . . . . . . \u2022 32\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_3.field_9\",\"line_id\":\"32\",\"label\":\"Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"overpaid_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"32 Overpaid tax. If line 30 is more than line 21, subtract line 21 from line 30.. . . . . . . . • 32\"],\"reason\":null}",
       "message": "Gemini corrected cross-form semantic collision 'overpaid_tax'"
     },
     {
@@ -2430,21 +2569,21 @@
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_31",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_31\",\"line_id\":\"23b\",\"label\":\"b Young Child Tax Credit (YCTC). See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"young_child_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b Young Child Tax Credit (YCTC). See instructions.\",\"\u2022 23b\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (rule_asks_for_computed_value): Form 540 2EZ line 23b is the Young Child Tax Credit, and the rule wrongly asks the taxpayer for it. The 540 2EZ instructions (page 22) say: \"Line 23b \u2013 Young Child Tax Credit (YCTC) Enter your Young Child Tax Credit from form FTB 3514, line 28.\" FTB 3514 line 28 (page 3) prints \"This amount should also be entered on Form 540, line 76; or Form 540 2EZ, line 23b.\" The form3514 field map makes line 28 (page_3.field_13) a calculated output with semantic_id young_child_tax_credit. The 540 2EZ field is mapped as user_entry, so it should instead be a copy of that computed amount."
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_31\",\"line_id\":\"23b\",\"label\":\"b Young Child Tax Credit (YCTC). See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"young_child_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b Young Child Tax Credit (YCTC). See instructions.\",\"• 23b\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_asks_for_computed_value): Form 540 2EZ line 23b is the Young Child Tax Credit, and the rule wrongly asks the taxpayer for it. The 540 2EZ instructions (page 22) say: \"Line 23b – Young Child Tax Credit (YCTC) Enter your Young Child Tax Credit from form FTB 3514, line 28.\" FTB 3514 line 28 (page 3) prints \"This amount should also be entered on Form 540, line 76; or Form 540 2EZ, line 23b.\" The form3514 field map makes line 28 (page_3.field_13) a calculated output with semantic_id young_child_tax_credit. The 540 2EZ field is mapped as user_entry, so it should instead be a copy of that computed amount."
     },
     {
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_32",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_32\",\"line_id\":\"23c\",\"label\":\"c Foster Youth Tax Credit (FYTC). See instructions..\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"foster_youth_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"c Foster Youth Tax Credit (FYTC). See instructions..\",\"\u2022 23c\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (rule_asks_for_computed_value): Form 540 2EZ line 23c (page_2.field_32) is mapped as a taxpayer input (input/user_entry) with semantic_id 'foster_youth_tax_credit', and its rule asks the taxpayer for the amount. The sources show this line should be copied. The 540 2EZ booklet says 'Line 23c \u2013 Foster Youth Tax Credit (FYTC) Enter your Foster Youth Tax Credit from form FTB 3514, line 39.' FTB 3514 line 39 prints 'This amount should also be entered on Form 540, line 77; or Form 540 2EZ, line 23c.' The form3514 field map already calculates line 39 (page_4.field_10) as an output with semantic_id 'foster_youth_tax_credit'. Line 23c should copy that value so both forms use one amount."
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_32\",\"line_id\":\"23c\",\"label\":\"c Foster Youth Tax Credit (FYTC). See instructions..\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"foster_youth_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"c Foster Youth Tax Credit (FYTC). See instructions..\",\"• 23c\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_asks_for_computed_value): Form 540 2EZ line 23c (page_2.field_32) is mapped as a taxpayer input (input/user_entry) with semantic_id 'foster_youth_tax_credit', and its rule asks the taxpayer for the amount. The sources show this line should be copied. The 540 2EZ booklet says 'Line 23c – Foster Youth Tax Credit (FYTC) Enter your Foster Youth Tax Credit from form FTB 3514, line 39.' FTB 3514 line 39 prints 'This amount should also be entered on Form 540, line 77; or Form 540 2EZ, line 23c.' The form3514 field map already calculates line 39 (page_4.field_10) as an output with semantic_id 'foster_youth_tax_credit'. Line 23c should copy that value so both forms use one amount."
     },
     {
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_30",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_30\",\"line_id\":\"23a\",\"label\":\"23 a Earned Income Tax Credit (EITC). See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"earned_income_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"23 a Earned Income Tax Credit (EITC). See instructions.\",\"\u2022 23a\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_30\",\"line_id\":\"23a\",\"label\":\"23 a Earned Income Tax Credit (EITC). See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"earned_income_tax_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"23 a Earned Income Tax Credit (EITC). See instructions.\",\"• 23a\"],\"reason\":null}",
       "message": "Corrected by the checking agent (form_review): Line 23a reports the California Earned Income Tax Credit. Form 3514 in this package computes that credit on line 20 and publishes it as 'california_earned_income_tax_credit'. The rule instead asks for a separate 'earned_income_tax_credit' fact. The taxpayer can then enter an amount that differs from the one Form 3514 computes, which flows into line 25 total payments and changes the refund or amount owed."
     },
     {
@@ -2493,14 +2632,14 @@
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_26",
       "page": 2,
       "code": "check_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_26\",\"line_id\":\"19\",\"label\":\"19 Nonrefundable renter\u2019s credit. See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"nonrefundable_renters_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"19 Nonrefundable renter\u2019s credit. See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . \u2022 19\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_26\",\"line_id\":\"19\",\"label\":\"19 Nonrefundable renter’s credit. See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"nonrefundable_renters_credit\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"19 Nonrefundable renter’s credit. See instructions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • 19\"],\"reason\":null}",
       "message": "Corrected by the checking agent (form_review): The Nonrefundable Renter's Credit Qualification Record determines line 19 with fixed amounts.\n\nIt first tests California AGI on Form 540 2EZ, line 16. The limit is $53,994 or less if single, and $107,988 or less if married/RDP filing jointly, head of household, or qualifying surviving spouse/RDP.\n\nIt then asks a series of yes/no eligibility questions:\n- rent paid for at least half of 2025 on a California principal residence;\n- whether the taxpayer can be claimed as a dependent and lived in that person's home for more than half the year;\n- whether the rented property was exempt from property tax;\n- whether the taxpayer or spouse claimed the homeowner's exemption, and whether the spouses lived apart.\n\nThe credit is $60 if single and $120 if HOH, QSS or MFJ. MFJ drops to $60 when one spouse claimed the homeowner's exemption and the spouses lived apart all year.\n\nThe current rule asks the taxpayer for any dollar amount. That answer can contradict line 16 and filing status, for example $120 for a single filer or a credit with AGI over the limit. This overstates line 20 credits and understates line 21 tax."
     },
     {
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_26",
       "page": 2,
       "code": "semantic_collision_corrected",
-      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_26\",\"line_id\":\"19\",\"label\":\"19 Nonrefundable renter\u2019s credit. See instructions.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"nonrefundable_renters_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Nonrefundable renter\u2019s credit\"],\"reason\":null}",
+      "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_2.field_26\",\"line_id\":\"19\",\"label\":\"19 Nonrefundable renter’s credit. See instructions.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"nonrefundable_renters_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Nonrefundable renter’s credit\"],\"reason\":null}",
       "message": "Gemini corrected cross-form semantic collision 'nonrefundable_renters_credit'"
     },
     {
@@ -2508,7 +2647,7 @@
       "page": 3,
       "code": "check_corrected",
       "evidence": "{\"field_id\":\"ca.source_documents.2025_540_2ez.page_3.field_11\",\"line_id\":\"400\",\"label\":\"California Seniors Special Fund. See instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"voluntary_contribution_california_seniors_special_fund\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"California Seniors Special Fund. See instructions\",\"400\"],\"reason\":null}",
-      "message": "Corrected by the checking agent (form_review): Code 400 (California Seniors Special Fund) is mapped as an unconstrained user_entry input, so every taxpayer\u2014even those under age 65 or ineligible for the Senior Exemption Credit on Line 18\u2014is asked for a contribution and can enter any amount. Per the booklet instructions, only taxpayers age 65 or older who claim the Senior Exemption Credit may contribute to Code 400, and the maximum contribution is $153 per qualifying senior ($153 if Line 18 is $153; $306 if Line 18 is $306). Allowing ineligible or over-limit contributions inflates Line 34 (total voluntary contributions), which directly increases Line 35 (Amount You Owe) or reduces Line 36 (Refund)."
+      "message": "Corrected by the checking agent (form_review): Code 400 (California Seniors Special Fund) is mapped as an unconstrained user_entry input, so every taxpayer—even those under age 65 or ineligible for the Senior Exemption Credit on Line 18—is asked for a contribution and can enter any amount. Per the booklet instructions, only taxpayers age 65 or older who claim the Senior Exemption Credit may contribute to Code 400, and the maximum contribution is $153 per qualifying senior ($153 if Line 18 is $153; $306 if Line 18 is $306). Allowing ineligible or over-limit contributions inflates Line 34 (total voluntary contributions), which directly increases Line 35 (Amount You Owe) or reduces Line 36 (Refund)."
     },
     {
       "field_id": "ca.source_documents.2025_540_2ez.page_2.field_1",

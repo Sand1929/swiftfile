@@ -1,0 +1,321 @@
+{
+  "form_id": "ny.formit245",
+  "document_id": "ny.source_documents.it245_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Your name as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your name as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Spouse’s name",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "spouse_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse’s name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Spouse’s Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "spouse_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Spouse’s Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_5",
+          "line_id": "1",
+          "label": "Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "nys_resident_full_year",
+          "binding": "choice_option",
+          "group_id": "nys_resident_full_year",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? .......",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_6",
+          "line_id": "1",
+          "label": "Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "nys_resident_full_year",
+          "binding": "choice_option",
+          "group_id": "nys_resident_full_year",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Were you (and your spouse if filing a joint return) a New York State resident for all of this tax year? .......",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_7",
+          "line_id": "2",
+          "label": "Were you an active volunteer firefighter or ambulance worker for all of this tax year who did not receive a real property tax exemption for these services (see instructions)? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_qualifying_volunteer",
+          "binding": "choice_option",
+          "group_id": "taxpayer_qualifying_volunteer",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Were you an active volunteer firefighter or ambulance worker for all of this tax year",
+            "who did not receive a real property tax exemption for these services (see instructions)?........................",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_8",
+          "line_id": "2",
+          "label": "Were you an active volunteer firefighter or ambulance worker for all of this tax year who did not receive a real property tax exemption for these services (see instructions)? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "taxpayer_qualifying_volunteer",
+          "binding": "choice_option",
+          "group_id": "taxpayer_qualifying_volunteer",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Were you an active volunteer firefighter or ambulance worker for all of this tax year",
+            "who did not receive a real property tax exemption for these services (see instructions)?........................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_9",
+          "line_id": "3",
+          "label": "If your filing status is Married filing joint return, was your spouse an active volunteer firefighter or ambulance worker for all of this tax year who did not receive a real property tax exemption for these services (see instructions)? Yes",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_qualifying_volunteer",
+          "binding": "choice_option",
+          "group_id": "spouse_qualifying_volunteer",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3 If your filing status is Married filing joint return, was your spouse an active volunteer firefighter",
+            "or ambulance worker for all of this tax year who did not receive a real property tax exemption for",
+            "these services (see instructions)? .............................................................................................................",
+            "Yes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_10",
+          "line_id": "3",
+          "label": "If your filing status is Married filing joint return, was your spouse an active volunteer firefighter or ambulance worker for all of this tax year who did not receive a real property tax exemption for these services (see instructions)? No",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "spouse_qualifying_volunteer",
+          "binding": "choice_option",
+          "group_id": "spouse_qualifying_volunteer",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3 If your filing status is Married filing joint return, was your spouse an active volunteer firefighter",
+            "or ambulance worker for all of this tax year who did not receive a real property tax exemption for",
+            "these services (see instructions)? .............................................................................................................",
+            "No"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_11",
+          "line_id": null,
+          "label": "Name of qualifying volunteer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_name.volunteer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_1",
+          "format": "default",
+          "evidence": [
+            "Part 3: Enter qualifying information (see instructions)",
+            "Name of qualifying volunteer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "Volunteer fire company/department or ambulance company",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_organization_name.volunteer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_1",
+          "format": "default",
+          "evidence": [
+            "Volunteer fire company/department",
+            "or ambulance company"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "Address of volunteer fire company/department or ambulance company",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_organization_address.volunteer_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_1",
+          "format": "default",
+          "evidence": [
+            "Address of volunteer fire company/department or",
+            "ambulance company"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_14",
+          "line_id": null,
+          "label": "Name of qualifying volunteer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_name.volunteer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_2",
+          "format": "default",
+          "evidence": [
+            "Part 3: Enter qualifying information (see instructions)",
+            "Name of qualifying volunteer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_15",
+          "line_id": null,
+          "label": "Volunteer fire company/department or ambulance company",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_organization_name.volunteer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_2",
+          "format": "default",
+          "evidence": [
+            "Volunteer fire company/department",
+            "or ambulance company"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_16",
+          "line_id": null,
+          "label": "Address of volunteer fire company/department or ambulance company",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "volunteer_organization_address.volunteer_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "volunteer_2",
+          "format": "default",
+          "evidence": [
+            "Address of volunteer fire company/department or",
+            "ambulance company"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it245_2025_fill_in.page_1.field_17",
+          "line_id": "4",
+          "label": "If you marked an X in the Yes box at either line 2 or line 3, but not both enter 200. If you marked an X in the Yes box at both lines 2 and 3, enter 400",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "volunteer_firefighters_ambulance_workers_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 If you marked an X in the Yes box at either line 2 or line 3, but not both enter 200.",
+            "If you marked an X in the Yes box at both lines 2 and 3, enter 400 ......................................................",
+            "4"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

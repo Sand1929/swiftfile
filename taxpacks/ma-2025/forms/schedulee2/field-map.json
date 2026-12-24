@@ -1,0 +1,441 @@
+{
+  "form_id": "ma.schedulee2",
+  "document_id": "ma.source_documents.2025_schedule_e_2",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_1",
+          "line_id": null,
+          "label": "Name",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_3",
+          "line_id": null,
+          "label": "Name of entity",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "schedulee2_entity_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of entity"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_4",
+          "line_id": null,
+          "label": "Federal Identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "entity_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Federal Identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_5",
+          "line_id": null,
+          "label": "Fill in one only: S corporations",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "schedulee2_entity_type",
+          "binding": "choice_option",
+          "group_id": "entity_type",
+          "option": "s_corporation",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only:",
+            "● S corporations"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_6",
+          "line_id": null,
+          "label": "Fill in one only: Partnership",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "schedulee2_entity_type",
+          "binding": "choice_option",
+          "group_id": "entity_type",
+          "option": "partnership",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Fill in one only:",
+            "● Partnership"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_7",
+          "line_id": null,
+          "label": "Enter amount of 90% refundable PTE Excise Credit claimed from the Massachusetts K-1 issued by this entity (see Schedule E instructions):",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedulee2_pte_excise_credit_claimed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Enter amount of 90% refundable PTE Excise Credit claimed from the",
+            "Massachusetts K-1 issued by this entity (see Schedule E instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_8",
+          "line_id": "1",
+          "label": "Passive loss allowed. (Enter as positive amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_loss_allowed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Passive loss allowed. (Enter as positive amount.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_9",
+          "line_id": "2",
+          "label": "Passive income (from U.S. Schedule K-1)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "passive_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Passive income (from U.S. Schedule K-1)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_10",
+          "line_id": "3",
+          "label": "Non-passive loss (from U.S. Schedule K-1). (Enter as positive amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_loss",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Non-passive loss (from U.S. Schedule K-1). (Enter as positive amount.)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_11",
+          "line_id": "4",
+          "label": "Section 179 expense deduction (from US Form 4562). (Enter as positive amount.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "section_179_expense_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Section 179 expense deduction (from US Form 4562). (Enter as positive amount.) . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_12",
+          "line_id": "5",
+          "label": "Non-passive income (from U.S. Schedule K-1)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nonpassive_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Non-passive income (from U.S. Schedule K-1). . . . . . . . . . . . . . . . . . . . . . . . . 5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_13",
+          "line_id": "6",
+          "label": "Combine lines 2 and 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combined_passive_and_nonpassive_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Combine lines 2 and 5. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_14",
+          "line_id": "7",
+          "label": "Combine lines 1, 3 and 4. (Fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "combined_losses_and_deductions_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Combine lines 1, 3 and 4.",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_15",
+          "line_id": "7",
+          "label": "Combine lines 1, 3 and 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "combined_losses_and_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Combine lines 1, 3 and 4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_16",
+          "line_id": "8",
+          "label": "Partnership or S corporation income or (loss). Combine lines 6 and 7. (Enter loss as negative amount.). (Fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "partnership_or_s_corp_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8 Partnership or S corporation income or (loss). Combine lines 6 and 7. (Enter loss as negative amount.).",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_17",
+          "line_id": "8",
+          "label": "Partnership or S corporation income or (loss). Combine lines 6 and 7. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "partnership_or_s_corp_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Partnership or S corporation income or (loss). Combine lines 6 and 7. (Enter loss as negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_18",
+          "line_id": "9",
+          "label": "Interest (other than from Massachusetts banks) and dividends if included in line 8",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_other_than_ma_banks_and_dividends_included_in_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Interest (other than from Massachusetts banks) and dividends if included in line 8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_19",
+          "line_id": "10",
+          "label": "Interest from Massachusetts banks if included in line 8",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_from_ma_banks_included_in_line_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Interest from Massachusetts banks if included in line 8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_20",
+          "line_id": "11",
+          "label": "Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as negative amount.). (Fill in oval if showing a loss)",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "schedule_e_2_total_partnership_and_s_corp_income_or_loss_is_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as",
+            "negative amount.).",
+            "Fill in oval if showing a loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_21",
+          "line_id": "11",
+          "label": "Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as negative amount.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_e_2_total_partnership_and_s_corp_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as",
+            "negative amount.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_22",
+          "line_id": "12",
+          "label": "Fill in if reporting any loss not allowed in a prior year due to the at-risk, or basis limitations; a prior year unallowed loss from a passive activity (if that loss was not reported on US Form 8582) or unreimbursed partnership expenses",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "has_prior_year_unallowed_loss_or_unreimbursed_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "12 Fill in if reporting any loss not allowed in a prior year due to the at-risk, or basis limitations; a prior year unallowed loss from a passive",
+            "activity (if that loss was not reported on US Form 8582) or unreimbursed partnership expenses."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_23",
+          "line_id": "13",
+          "label": "Fill in if any amount of this investment not at risk...",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "investment_not_at_risk",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "13 Fill in if any amount of this investment not at risk..."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_20",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_2.page_1.field_20\",\"line_id\":\"11\",\"label\":\"Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as negative amount.). (Fill in oval if showing a loss)\",\"value_type\":\"boolean\",\"mode\":\"calculated\",\"semantic_id\":\"total_partnership_and_s_corp_income_or_loss_is_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11 Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as\",\"negative amount.).\",\"Fill in oval if showing a loss\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_partnership_and_s_corp_income_or_loss_is_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_21",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_2.page_1.field_21\",\"line_id\":\"11\",\"label\":\"Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as negative amount.)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_partnership_and_s_corp_income_or_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"11 Total partnership and S corporation income or (loss). Subtract the total of lines 9 and 10 from line 8. (Enter loss as\",\"negative amount.).\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_partnership_and_s_corp_income_or_loss'"
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_2.page_1.field_5\",\"line_id\":null,\"label\":\"Fill in one only: S corporations\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"entity_type\",\"binding\":\"choice_option\",\"group_id\":\"entity_type\",\"option\":\"s_corporation\",\"component\":null,\"evidence\":[\"Fill in one only:\",\"● S corporations\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Schedule E-2 and Schedule E-3 both declare a choice input named 'entity_type' with incompatible option sets: Schedule E-2 asks to fill in one of 'S corporations' or 'Partnership', whereas Schedule E-3 asks to fill in one of 'Estate/trust', 'REMIC', or 'Farm'. Schedule E-2's entity type fields (field_5 and field_6) must use a distinct semantic_id ('schedulee2_entity_type') so they do not collide with Schedule E-3."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_e_2.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_e_2.page_1.field_6\",\"line_id\":null,\"label\":\"Fill in one only: Partnership\",\"value_type\":\"choice\",\"mode\":\"choice\",\"semantic_id\":\"entity_type\",\"binding\":\"choice_option\",\"group_id\":\"entity_type\",\"option\":\"partnership\",\"component\":null,\"evidence\":[\"Fill in one only:\",\"● Partnership\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (input_declared_differently): Schedule E-2 and Schedule E-3 both declare a choice input named 'entity_type' with incompatible option sets: Schedule E-2 asks to fill in one of 'S corporations' or 'Partnership', whereas Schedule E-3 asks to fill in one of 'Estate/trust', 'REMIC', or 'Farm'. Schedule E-2's entity type fields (field_5 and field_6) must use a distinct semantic_id ('schedulee2_entity_type') so they do not collide with Schedule E-3."
+    }
+  ]
+}

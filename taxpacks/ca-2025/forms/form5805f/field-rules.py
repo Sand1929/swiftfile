@@ -30,7 +30,7 @@ def taxpayer_name_on_return(context):
             )
             spouse_middle = fact(
                 context,
-                "ca.form540nr.spouse.middle_initial",
+                "spouse.middle_initial",
                 type="text",
                 label="Spouse's/RDP's middle initial",
             )
@@ -42,7 +42,7 @@ def taxpayer_name_on_return(context):
             )
             spouse_suffix = fact(
                 context,
-                "ca.form540nr.spouse.suffix",
+                "spouse.suffix",
                 type="text",
                 label="Spouse's/RDP's suffix",
             )
@@ -205,7 +205,7 @@ def current_year_tax_after_credits(context):
     )
     form_540nr_tax = semantic_value(context, "ca.form540nr.tax_after_credits", type="money")
     if form_540nr_tax is not None:
-        is_amended = fact(context, "ca.form540nr.is_amended_return", type="boolean", label="Amended return")
+        is_amended = fact(context, "is_amended_return", type="boolean", label="Amended return")
         if is_amended:
             after_due = fact(context, "ca.form5805f.amended_filed_after_due_date", type="boolean", label="Was this amended return filed after the due date of the original return?")
             if after_due:
@@ -329,7 +329,7 @@ def current_year_lump_sum_and_accumulation_tax(context):
     source_2 = embedded("line 34; Form 540NR, line 41; or Form 541, line 21b")
     form_540nr_tax = semantic_value(context, "ca.form540nr.tax_after_credits", type="money")
     if form_540nr_tax is not None:
-        is_amended = fact(context, "ca.form540nr.is_amended_return", type="boolean", label="Amended return")
+        is_amended = fact(context, "is_amended_return", type="boolean", label="Amended return")
         if is_amended:
             after_due = fact(context, "ca.form5805f.amended_filed_after_due_date", type="boolean", label="Was this amended return filed after the due date of the original return?")
             if after_due:
@@ -426,7 +426,7 @@ def current_year_withholding_taxes(context):
     source_2 = embedded("and line 83; or Form 541, line 29 and line 31")
     nr_tax_after_credits = semantic_value(context, "ca.form540nr.tax_after_credits", type="money")
     if nr_tax_after_credits is not None:
-        is_amended = fact(context, "ca.form540nr.is_amended_return", type="boolean", label="Amended return")
+        is_amended = fact(context, "is_amended_return", type="boolean", label="Amended return")
         if is_amended:
             after_due = fact(context, "ca.form5805f.amended_filed_after_due_date", type="boolean", label="Was this amended return filed after the due date of the original return?")
             if after_due:
@@ -439,7 +439,7 @@ def current_year_withholding_taxes(context):
                     return value(orig_wh if orig_wh is not None else dollars(0), evidence=[source_1, source_2])
         nr_line_81 = fact(
             context,
-            "ca.form540nr.ca_income_tax_withheld",
+            "ca_income_tax_withheld",
             type="money",
             label="California income tax withheld",
             description="2025 California income tax withheld from Form 540NR, line 81.",
@@ -588,7 +588,7 @@ def prior_year_tax_after_credits(context):
 
     filed_full_year = fact(
         context,
-        "ca.form5805f.filed_full_year_2024_return",
+        "ca.form5805.filed_full_year_2024_return",
         type="boolean",
         label="Filed a 2024 California tax return covering a full 12-month taxable year",
         description="Whether you filed a 2024 California tax return for a full 12-month taxable year.",
@@ -670,7 +670,7 @@ def prior_year_tax_on_lump_sum_distributions(context):
 
     filed_full_year = fact(
         context,
-        "ca.form5805f.filed_full_year_2024_return",
+        "ca.form5805.filed_full_year_2024_return",
         type="boolean",
         label="Filed a 2024 California tax return covering a full 12-month taxable year",
         description="Whether you filed a 2024 California tax return for a full 12-month taxable year.",
@@ -793,7 +793,7 @@ def required_annual_payment(context):
     agi_threshold = dollars(500000) if is_mfs else dollars(1000000)
     if nr_tax_after_credits is not None:
         use_orig_agi = False
-        if fact(context, "ca.form540nr.is_amended_return", type="boolean", label="Amended return"):
+        if fact(context, "is_amended_return", type="boolean", label="Amended return"):
             if fact(context, "ca.form5805f.amended_filed_after_due_date", type="boolean", label="Was this amended return filed after the due date of the original return?"):
                 replaces_sep = False
                 if status == "married_filing_jointly":
@@ -855,7 +855,7 @@ def current_year_withholding_and_timely_estimated_tax(context):
     nr_tax_after_credits = semantic_value(context, "ca.form540nr.tax_after_credits", type="money")
     if nr_tax_after_credits is not None:
         use_orig_est = False
-        if fact(context, "ca.form540nr.is_amended_return", type="boolean", label="Amended return"):
+        if fact(context, "is_amended_return", type="boolean", label="Amended return"):
             if fact(context, "ca.form5805f.amended_filed_after_due_date", type="boolean", label="Was this amended return filed after the due date of the original return?"):
                 fs = choice(context, "filing_status", label="Filing status", options={"single": "Single", "married_filing_jointly": "Married/RDP filing jointly", "married_filing_separately": "Married/RDP filing separately", "head_of_household": "Head of household", "qualifying_surviving_spouse": "Qualifying surviving spouse/RDP"})
                 replaces_sep = False
@@ -1066,7 +1066,7 @@ def underpayment_payment_or_due_date(context):
         description="Date the amount on line 12 was paid. Leave blank if not paid by the return due date.",
     )
     if semantic_value(context, "ca.form540nr.tax_after_credits", type="money") is not None:
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year ending month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year ending month")
     elif semantic_value(context, "tax_less_credits", type="money") is not None:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year ending month")
     else:
@@ -1113,7 +1113,7 @@ def underpayment_days_subject_to_penalty(context):
     if line_13 is None:
         return no_value(evidence=[source])
     if semantic_value(context, "ca.form540nr.tax_after_credits", type="money") is not None:
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year ending month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year ending month")
     elif semantic_value(context, "tax_less_credits", type="money") is not None:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year ending month")
     else:
@@ -1327,7 +1327,7 @@ def penalty_after_waiver(context):
 
     waiver_amount = fact(
         context,
-        "ca.form5805f.penalty_waiver_amount",
+        "ca.form5805.penalty_waiver_amount",
         type="money",
         label="Amount of penalty requested to be waived",
         description="The amount of the line 15 underpayment penalty you are requesting to be waived.",

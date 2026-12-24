@@ -1,0 +1,671 @@
+{
+  "form_id": "va.schedulea",
+  "document_id": "va.source_documents.2025_schedule_a",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_1",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "schedule_a_taxpayer_ssn",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_2",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia Return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia Return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_3",
+          "line_id": null,
+          "label": "Filing Status Claimed on Federal Return Enter in box to the right: 1=Single 2=Joint 3=Married Filing Separately 4=Head of household (HOH) 5=Qualifying surviving spouse (QSS)",
+          "value_type": "choice",
+          "mode": "user_entry",
+          "semantic_id": "federal_filing_status",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Filing Status Claimed",
+            "on Federal Return",
+            "Enter in box to the right: 1=Single 2=Joint 3=Married Filing Separately 4=Head of",
+            "household (HOH) 5=Qualifying surviving spouse (QSS)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_4",
+          "line_id": "1",
+          "label": "Medical and dental expenses.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "medical_and_dental_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1",
+            "Medical and dental expenses. ................................................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_5",
+          "line_id": "2",
+          "label": "Enter federal adjusted gross income from Line 5 of the Conformity Worksheet on Page 2 of this form. Part-year residents use only income attributable to Virginia residency. If negative enter 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "federal_agi_conformity",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2",
+            "Enter federal adjusted gross income from Line 5 of the Conformity Worksheet on Page 2 of this",
+            "form. Part-year residents use only income attributable to Virginia residency. If negative enter 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_6",
+          "line_id": "3",
+          "label": "Multiply Line 2 by 10% (0.10).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_expense_agi_floor",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "Multiply Line 2 by 10% (0.10)..................................................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_7",
+          "line_id": "4",
+          "label": "Subtract Line 3 from Line 1. If Line 3 is more than Line 1, enter -0-.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_medical_and_dental_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4",
+            "Subtract Line 3 from Line 1. If Line 3 is more than Line 1, enter -0-.................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_8",
+          "line_id": "5a",
+          "label": "If you are claiming a deduction for general sales taxes instead of income taxes, fill in this oval",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "claim_general_sales_tax_deduction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 a State and local income taxes or general sales taxes. If you are claiming a deduction for general",
+            "sales taxes instead of income taxes, fill in this oval..........................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_9",
+          "line_id": "5a",
+          "label": "State and local income taxes or general sales taxes.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_income_or_sales_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 a State and local income taxes or general sales taxes. If you are claiming a deduction for general",
+            "5a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_10",
+          "line_id": "5b",
+          "label": "State and local real estate taxes.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_real_estate_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b State and local real estate taxes...............................................................................5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_11",
+          "line_id": "5c",
+          "label": "State and local personal property taxes.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "state_and_local_personal_property_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c State and local personal property taxes......................................................................5c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_12",
+          "line_id": "6",
+          "label": "Other deductible taxes. List type and amount.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_deductible_taxes_description.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "format": "default",
+          "evidence": [
+            "6",
+            "Other deductible taxes. List type and amount."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_13",
+          "line_id": "6",
+          "label": "Other deductible taxes. List type and amount.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_deductible_taxes_description.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "format": "default",
+          "evidence": [
+            "6",
+            "Other deductible taxes. List type and amount."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_14",
+          "line_id": "6",
+          "label": "Foreign income taxes",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "foreign_income_taxes_claimed",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Foreign income taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_15",
+          "line_id": "6",
+          "label": "Other deductible taxes. List type and amount.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_deductible_taxes",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Other deductible taxes. List type and amount."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_16",
+          "line_id": "7",
+          "label": "Add Lines 5a, 5b, 5c, and 6.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxes_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7",
+            "Add Lines 5a, 5b, 5c, and 6.....................................................................................7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_17",
+          "line_id": "8",
+          "label": "Home mortgage interest and points. If you didn’t use all of your home mortgage loan(s) to buy, build, or improve your home fill in this oval.",
+          "value_type": "boolean",
+          "mode": "user_entry",
+          "semantic_id": "mortgage_loan_not_used_for_home",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8",
+            "Home mortgage interest and points. If you didn’t use all of your home mortgage loan(s) to buy,\nbuild, or improve your home fill in this oval......................................................"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_18",
+          "line_id": "8a",
+          "label": "Home mortgage interest and points reported to you on federal Form 1098.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_and_points_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "a Home mortgage interest and points reported to you on federal Form 1098. ........................8a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_19",
+          "line_id": "8b",
+          "label": "Home mortgage interest not reported to you on federal Form 1098. If paid to the person from whom you bought the home, show that person’s name, identifying no., and address.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_interest_not_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b Home mortgage interest not reported to you on federal Form 1098. If paid to the person from",
+            "whom you bought the home, show that person’s name, identifying no., and address.",
+            "8b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_20",
+          "line_id": "8b",
+          "label": "If paid to the person from whom you bought the home, show that person’s name, identifying no., and address.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "home_mortgage_seller_identifying_information",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "whom you bought the home, show that person’s name, identifying no., and address."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_21",
+          "line_id": "8c",
+          "label": "Points not reported to you on federal Form 1098.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "points_not_reported_on_form_1098",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c Points not reported to you on federal Form 1098..........................................................8c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_22",
+          "line_id": "8e",
+          "label": "Add Lines 8a through 8c.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_home_mortgage_interest_and_points",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "e Add Lines 8a through 8c.........................................................................................8e"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_23",
+          "line_id": "9",
+          "label": "Investment interest.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "investment_interest_expense",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9\nInvestment interest. ..............................................................................................9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_24",
+          "line_id": "10",
+          "label": "Add Lines 8e and 9.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_interest_expense",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10\nAdd Lines 8e and 9. ..............................................................................................10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_25",
+          "line_id": "11",
+          "label": "Gifts by cash or check.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gifts_to_charity_by_cash_or_check",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11\nGifts by cash or check............................................................................................11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_26",
+          "line_id": "12",
+          "label": "Other than by cash or check.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gifts_to_charity_other_than_cash_or_check",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12\nOther than by cash or check.\n12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_27",
+          "line_id": "13",
+          "label": "Carryover from prior year.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "charitable_contributions_carryover_from_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13\nCarryover from prior year. .......................................................................................13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_28",
+          "line_id": "14",
+          "label": "Add Lines 11 through 13.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_charitable_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14\nAdd Lines 11 through 13.........................................................................................14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_29",
+          "line_id": "15",
+          "label": "Casualty and theft loss(es) from a federally declared disaster (other than net qualified disaster losses). Enter the amount from Line 18 of federal Form 4684.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "casualty_and_theft_losses_federally_declared_disaster",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15\nCasualty and theft loss(es) from a federally declared disaster (other than net qualified disaster\nlosses). Enter the amount from Line 18 of federal Form 4684..........................................15"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_30",
+          "line_id": "16a",
+          "label": "Gambling Losses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "gambling_losses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 a Gambling Losses..................................................................................................16a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_31",
+          "line_id": "16b",
+          "label": "Other. List type and amount.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_itemized_deductions_description.row_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_1",
+          "format": "default",
+          "evidence": [
+            "b Other. List type and amount. ▶"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_32",
+          "line_id": "16b",
+          "label": "Other. List type and amount.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_itemized_deductions_description.row_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "row_2",
+          "format": "default",
+          "evidence": [
+            "b Other. List type and amount. ▶"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_33",
+          "line_id": "16b",
+          "label": "Other. List type and amount.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_itemized_deductions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b Other. List type and amount. ▶",
+            "16b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_34",
+          "line_id": "16c",
+          "label": "Add Lines 16a and 16b.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c Add Lines 16a and 16b. .........................................................................................16c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_35",
+          "line_id": "17",
+          "label": "Add Lines 4, 7, 10, 14, 15, and 16c. Enter here. If Line 1 on Forms 760, 760PY, or 763 is over $399,200 if filing jointly or qualifying surviving spouse, $365,950 if head of household, $332,700 if single, or $199,600 if married filing a separate return, complete the itemized deduction worksheet first. Itemized deductions may be limited. If so, enter amount from Line 12a or 12b of the limited itemized deduction worksheet.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Add Lines 4, 7, 10, 14, 15, and 16c. Enter here. If Line 1 on Forms 760, 760PY, or 763 is",
+            "12a or 12b of the limited itemized deduction worksheet............................................................ 17"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_36",
+          "line_id": "18",
+          "label": "If your total on Line 17 was limited, enter the amount from Part B, Line 15 of the limited itemized deduction worksheet here. Otherwise, enter the state and local income tax from Line 5a and any foreign income tax from Line 6 above. See instructions.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "state_and_local_and_foreign_income_taxes_itemized_subtraction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "If your total on Line 17 was limited, enter the amount from Part B, Line 15 of the limited",
+            "itemized deduction worksheet here. Otherwise, enter the state and local income tax from Line",
+            "5a and any foreign income tax from Line 6 above. See instructions......................................... 18"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_a.page_1.field_37",
+          "line_id": "19",
+          "label": "Virginia Itemized Deductions: Subtract Line 18 from Line 17 and enter the result here and on Form 760 Line 10, Form 760PY Line 11, or Form 763 Line 10. If negative enter 0.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "virginia_itemized_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Virginia Itemized Deductions: Subtract Line 18 from Line 17 and enter the result here and on",
+            "Form 760 Line 10, Form 760PY Line 11, or Form 763 Line 10. If negative enter 0................... 19"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_a.page_1.field_1",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_a.page_1.field_1\",\"line_id\":null,\"label\":\"Social Security Number\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":\"primary_taxpayer_ssn\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Social Security Number\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule A is a shared schedule for Form 760, Form 760PY, and Form 763, but field_1 is mapped as a user_entry input asking primary_taxpayer_ssn. Form 760 and Form 763 both collect the primary taxpayer's SSN under taxpayer_ssn, while Form 760PY uses primary_taxpayer_ssn. As a result, every Form 760 and Form 763 filer who itemizes is asked for their Social Security Number a second time under a different fact ID."
+    }
+  ]
+}

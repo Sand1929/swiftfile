@@ -1,0 +1,967 @@
+{
+  "form_id": "ny.formit219",
+  "document_id": "ny.source_documents.it219_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Taxpayer identification number (SSN or EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_tin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Taxpayer identification number (SSN or EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Name of partnership (as shown on Form NYC-204)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "partnership_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of partnership (as shown on Form NYC-204)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Partnership year end (from Form NYC-204)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "partnership_tax_year_end_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Partnership year end (from Form NYC-204)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Partnership EIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "partnership_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Partnership EIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_6",
+          "line_id": "1",
+          "label": "Enter the amount from Form NYC-204, line 23",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nyc_204_line_23_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Enter the amount from Form NYC-204, line 23"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_7",
+          "line_id": "2",
+          "label": "Enter the amount from Form NYC-204, line 20",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "nyc_204_line_20_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter the amount from Form NYC-204, line 20"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_8",
+          "line_id": "3",
+          "label": "Add lines 1 and 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "partner_ubt_tax_before_distributive_share",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Add lines 1 and 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_9",
+          "line_id": "4",
+          "label": "Enter your percentage of total distributive shares from Form NYC-204, Schedule C, column I. Enter amount as a decimal and round to the fourth decimal place (for example, 17.5% = .1750)",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "partner_distributive_share_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Enter your percentage of total distributive shares from Form NYC-204, Schedule C, column I.",
+            "Enter amount as a decimal and round to the fourth decimal place (for example, 17.5% = .1750)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_10",
+          "line_id": "5",
+          "label": "Multiply line 3 by line 4 (if more than one business or are a part-year resident, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "partner_share_ubt_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Multiply line 3 by line 4 (if more than one business or are a part-year resident, see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_11",
+          "line_id": "6",
+          "label": "Resident individual: Enter the amount from Form NYC-202, line 21, or Form NYC-202S, line 8 Part-year resident individual: Enter the amount from Worksheet A, line 5 (on back; see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "individual_ubt_tax_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Resident individual: Enter the amount from Form NYC-202, line 21, or Form NYC-202S, line 8",
+            "Part-year resident individual: Enter the amount from Worksheet A, line 5 (on back; see instructions) ...."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_12",
+          "line_id": null,
+          "label": "Name of estate or trust",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of estate or trust"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_13",
+          "line_id": null,
+          "label": "Employer identification number (EIN)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "estate_or_trust_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number (EIN)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_14",
+          "line_id": "7",
+          "label": "Beneficiary – Enter your share of New York City unincorporated business taxes imposed on the estate or trust (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_share_ubt_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Beneficiary – Enter your share of New York City unincorporated business taxes imposed",
+            "on the estate or trust (see instructions)",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_15",
+          "line_id": "8",
+          "label": "Fiduciaries: Enter the amount from Schedule A, Fiduciary line, column D (on back; see instr.) All others: Add lines 5, 6, and 7 (partners, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_ubt_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Fiduciaries: Enter the amount from Schedule A, Fiduciary line, column D (on back; see instr.)",
+            "All others: Add lines 5, 6, and 7 (partners, see instructions) ............................................................"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_16",
+          "line_id": "9",
+          "label": "Enter your taxable income from: Full-year NYC resident individuals – Form IT-201, line 47 Part-year NYC resident individuals – Form IT-360.1, line 47 Full-year NYC resident estates or trusts – Form IT-205, line 5 Part-year NYC resident trusts – Form IT-205-A, line 10, col. (b)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nyc_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Enter your taxable income from:",
+            "Full-year NYC resident individuals – Form IT-201, line 47",
+            "Part-year NYC resident individuals – Form IT-360.1, line 47",
+            "Full-year NYC resident estates or trusts – Form IT-205, line 5",
+            "Part-year NYC resident trusts – Form IT-205-A, line 10, col. (b) ."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_17",
+          "line_id": "10",
+          "label": "If line 9 above is: – $42,000 or less, enter 1.000 (100%) – more than $42,000, but less than $142,000, complete Worksheet B (on back) – $142,000 or more, enter .230 (23%)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "nyc_ubt_credit_factor",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10 If line 9 above is:",
+            "– $42,000 or less, enter 1.000 (100%)",
+            "– more than $42,000, but less than $142,000, complete Worksheet B (on back)",
+            "– $142,000 or more, enter .230 (23%)........................................................................................... 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_18",
+          "line_id": "11",
+          "label": "Multiply line 8 by line 10. New York City resident individuals – Continue on line 12 below. NYC part-year resident individuals: Stop; enter line 11 amount on Form IT-360.1, line 54. Estates and trusts: Stop; enter line 11 amount on Form IT-205, line 22",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nyc_ubt_credit_tentative",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Multiply line 8 by line 10. New York City resident individuals – Continue on line 12 below.",
+            "NYC part-year resident individuals: Stop; enter line 11 amount on Form IT-360.1, line 54.",
+            "Estates and trusts: Stop; enter line 11 amount on Form IT-205, line 22 ................................ 11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_19",
+          "line_id": "12",
+          "label": "NYC resident tax less NYC household credit (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nyc_resident_tax_less_household_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12 NYC resident tax less NYC household credit (see instructions) ...................................................... 12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_20",
+          "line_id": "13",
+          "label": "Amount from Form IT-201-ATT, line 32",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nyc_other_taxes_it201att_32",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "13 Amount from Form IT-201-ATT, line 32 ......................................................................................... 13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_21",
+          "line_id": "14",
+          "label": "Amount from Form IT-201-ATT, line 33",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "nyc_other_taxes_it201att_33",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "14 Amount from Form IT-201-ATT, line 33"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_22",
+          "line_id": "15",
+          "label": "Add lines 12, 13, and 14",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nyc_resident_tax_plus_other_taxes",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15 Add lines 12, 13, and 14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_1.field_23",
+          "line_id": "16",
+          "label": "Enter the lesser of line 11 or 15, and transfer the amount to Form IT-201-ATT, line 8",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nyc_ubt_credit_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16 Enter the lesser of line 11 or 15, and transfer the amount to Form IT-201-ATT, line 8"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_1",
+          "line_id": "1",
+          "label": "Enter the amount from Form NYC-202, line 21, Form NYC-202EIN, line 21, or Form NYC-202S, line 8",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "worksheet_a_ubt_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Enter the amount from Form NYC-202, line 21, Form NYC-202EIN, line 21, or Form NYC-202S, line 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_2",
+          "line_id": "2",
+          "label": "Individuals: Enter the amount from Form IT-360.1, line 6, column B Trusts: Enter the amount from Form IT-205-A, Schedule 4, line 16, column C (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "worksheet_a_resident_period_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Individuals: Enter the amount from Form IT-360.1, line 6, column B",
+            "Trusts: Enter the amount from Form IT-205-A, Schedule 4, line 16, column C",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_3",
+          "line_id": "3",
+          "label": "Individuals: Enter the amount from Form IT-360.1, line 6, column A Trusts: Enter the amount from Form IT-205-A, Schedule 4, line 16, column A (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "worksheet_a_total_period_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Individuals: Enter the amount from Form IT-360.1, line 6, column A",
+            "Trusts: Enter the amount from Form IT-205-A, Schedule 4, line 16, column A",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_4",
+          "line_id": "4",
+          "label": "Divide line 2 by line 3 and round the result to the fourth decimal place",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "worksheet_a_resident_income_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Divide line 2 by line 3 and round the result to the fourth decimal place"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_5",
+          "line_id": "5",
+          "label": "Multiply line 1 by line 4. This is the part-year resident tax imposed on the unincorporated business. Estates and trusts: Include this amount (below) in Schedule A, Totals line, column D. All others: Transfer this amount to line 6 on the front page",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_a_part_year_resident_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Multiply line 1 by line 4. This is the part-year resident tax imposed on the unincorporated business.",
+            "Estates and trusts: Include this amount (below) in Schedule A, Totals line, column D.",
+            "All others: Transfer this amount to line 6 on the front page"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_6",
+          "line_id": "2",
+          "label": "Enter your taxable income from the front page, line 9",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "worksheet_b_taxable_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter your taxable income from the front page, line 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_7",
+          "line_id": "4",
+          "label": "Subtract line 3 from line 2",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_taxable_income_excess",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Subtract line 3 from line 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_8",
+          "line_id": "5",
+          "label": "Divide line 4 by $100,000 and round to the third decimal place",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_excess_income_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Divide line 4 by $100,000 and round to the third decimal place"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_9",
+          "line_id": "6",
+          "label": "Multiply line 5 by .770",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_reduction_factor",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Multiply line 5 by .770"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_10",
+          "line_id": "7",
+          "label": "Subtract line 6 from line 1. Transfer this decimal amount to the front page, line 10",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "worksheet_b_credit_factor",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Subtract line 6 from line 1. Transfer this decimal amount to the front page, line 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_11",
+          "line_id": "Totals",
+          "label": "Totals – Beneficiary’s eligible unincorporated business taxes",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_a_totals_ubt_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals",
+            "Beneficiary’s eligible",
+            "unincorporated business",
+            "taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_12",
+          "line_id": null,
+          "label": "Name of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_13",
+          "line_id": null,
+          "label": "Address of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_address.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_14",
+          "line_id": null,
+          "label": "Beneficiary’s identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_tin.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "digits_only",
+          "evidence": [
+            "Beneficiary’s identifying",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_15",
+          "line_id": null,
+          "label": "Allocation percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_allocation_percentage.beneficiary_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "percent_int",
+          "evidence": [
+            "Allocation percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_16",
+          "line_id": null,
+          "label": "Beneficiary’s eligible unincorporated business taxes",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "beneficiary_eligible_ubt_tax_row_1",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Beneficiary’s eligible",
+            "unincorporated business",
+            "taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_17",
+          "line_id": null,
+          "label": "Name of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_18",
+          "line_id": null,
+          "label": "Address of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_address.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_19",
+          "line_id": null,
+          "label": "Beneficiary’s identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_tin.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "digits_only",
+          "evidence": [
+            "Beneficiary’s identifying",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_20",
+          "line_id": null,
+          "label": "Allocation percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_allocation_percentage.beneficiary_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "percent_int",
+          "evidence": [
+            "Allocation percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_21",
+          "line_id": null,
+          "label": "Beneficiary’s eligible unincorporated business taxes",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "beneficiary_eligible_ubt_tax_row_2",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Beneficiary’s eligible",
+            "unincorporated business",
+            "taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_22",
+          "line_id": null,
+          "label": "Name of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_name.beneficiary_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_3",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_23",
+          "line_id": null,
+          "label": "Address of beneficiary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_address.beneficiary_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_3",
+          "format": "default",
+          "evidence": [
+            "Name and address of",
+            "beneficiary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_24",
+          "line_id": null,
+          "label": "Beneficiary’s identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_tin.beneficiary_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_3",
+          "format": "digits_only",
+          "evidence": [
+            "Beneficiary’s identifying",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_25",
+          "line_id": null,
+          "label": "Allocation percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_allocation_percentage.beneficiary_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_3",
+          "format": "percent_int",
+          "evidence": [
+            "Allocation percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_26",
+          "line_id": null,
+          "label": "Beneficiary’s eligible unincorporated business taxes",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "beneficiary_eligible_ubt_tax_row_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "beneficiary_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Beneficiary’s eligible",
+            "unincorporated business",
+            "taxes"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_27",
+          "line_id": "Fiduciary",
+          "label": "Fiduciary – Beneficiary’s identifying number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_tin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Fiduciary",
+            "Beneficiary’s identifying",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_28",
+          "line_id": "Fiduciary",
+          "label": "Fiduciary – Allocation percentage",
+          "value_type": "rate",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_allocation_percentage",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "percent_int",
+          "evidence": [
+            "Fiduciary",
+            "Allocation percentage"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_29",
+          "line_id": "Fiduciary",
+          "label": "Fiduciary – Beneficiary’s eligible unincorporated business taxes",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "fiduciary_eligible_ubt_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Fiduciary",
+            "Beneficiary’s eligible",
+            "unincorporated business",
+            "taxes"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_16",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it219_2025_fill_in.page_2.field_16\",\"line_id\":null,\"label\":\"Beneficiary’s eligible unincorporated business taxes\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"beneficiary_eligible_ubt_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"beneficiary_1\",\"evidence\":[\"Beneficiary’s eligible\",\"unincorporated business\",\"taxes\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'beneficiary_eligible_ubt_tax'"
+    },
+    {
+      "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_21",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it219_2025_fill_in.page_2.field_21\",\"line_id\":null,\"label\":\"Beneficiary’s eligible unincorporated business taxes\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"beneficiary_eligible_ubt_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"beneficiary_2\",\"evidence\":[\"Beneficiary’s eligible\",\"unincorporated business\",\"taxes\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'beneficiary_eligible_ubt_tax'"
+    },
+    {
+      "field_id": "ny.source_documents.it219_2025_fill_in.page_2.field_26",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it219_2025_fill_in.page_2.field_26\",\"line_id\":null,\"label\":\"Beneficiary’s eligible unincorporated business taxes\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"beneficiary_eligible_ubt_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"beneficiary_3\",\"evidence\":[\"Beneficiary’s eligible\",\"unincorporated business\",\"taxes\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'beneficiary_eligible_ubt_tax'"
+    }
+  ]
+}

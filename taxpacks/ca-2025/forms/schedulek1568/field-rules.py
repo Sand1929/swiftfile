@@ -1706,7 +1706,7 @@ def schedule_k1_568_other_portfolio_income_loss_california_source_amount(context
 
 @field_rule(target='ca.source_documents.2025_568_k_1.page_2.field_75', type='money', mode='user_entry')
 def schedule_k1_568_total_other_income_federal_amount(context):
-    result = fact(context, 'other_income_federal_amount', type='money', label='Total other income. Attach schedule - (b) Amounts from federal Schedule K-1 (Form 1065)')
+    result = fact(context, 'other_income_federal', type='money', label='Total other income. Attach schedule - (b) Amounts from federal Schedule K-1 (Form 1065)')
     return value(result, evidence=[embedded('b Total other income. Attach schedule'), embedded('(b)'), embedded('Amounts from'), embedded('federal Schedule K-1'), embedded('(Form 1065)')])
 
 @field_rule(target='ca.source_documents.2025_568_k_1.page_2.field_76', type='money', mode='user_entry')

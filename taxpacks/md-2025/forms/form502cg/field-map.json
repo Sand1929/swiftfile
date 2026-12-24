@@ -1,0 +1,355 @@
+{
+  "form_id": "md.form502cg",
+  "document_id": "md.source_documents.2025_form_502cg",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_1",
+          "line_id": null,
+          "label": "First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_2",
+          "line_id": null,
+          "label": "MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_3",
+          "line_id": null,
+          "label": "Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_4",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_5",
+          "line_id": null,
+          "label": "Spouse’s First Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Spouse’s First Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_6",
+          "line_id": null,
+          "label": "Spouse's MI",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "MI"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_7",
+          "line_id": null,
+          "label": "Spouse's Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_8",
+          "line_id": null,
+          "label": "Spouse's Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_9",
+          "line_id": "1",
+          "label": "Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2 of Form 505. If less than or equal to 0 enter 0 and go to Line 9.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_income_in_maryland_agi",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2",
+            "of Form 505. If less than or equal to 0 enter 0 and go to Line 9.)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_10",
+          "line_id": "1a",
+          "label": "Net capital gain income reported on Maryland Schedule(s) K-1.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_income_maryland_schedule_k1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Net capital gain income reported on Maryland Schedule(s) K-1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_11",
+          "line_id": "2",
+          "label": "Net capital gain income from the sale or exchange of your primary residence reported on federal Form 8949 or 6252 (see instructions).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_income_primary_residence",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2. Net capital gain income from the sale or exchange of your primary residence reported on federal Form 8949",
+            "or 6252 (see instructions)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_12",
+          "line_id": "3",
+          "label": "Net capital gain income from the sale or exchange of assets held in a tax-advantaged retirement savings plan reported on federal Form 1040 Line 7.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_income_retirement_savings_plan",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3.\tNet capital gain income from the sale or exchange of assets held in a tax-advantaged retirement savings plan",
+            "reported on federal Form 1040 Line 7. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_13",
+          "line_id": "4",
+          "label": "Net capital gain income from the sale or exchange of cattle, horses, or breeding livestock reported on federal Form 4797 (see instructions).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_income_breeding_livestock",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4. Net capital gain income from the sale or exchange of cattle, horses, or breeding livestock reported on",
+            "federal Form 4797 (see instructions)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_14",
+          "line_id": "5",
+          "label": "Net capital gain income from the sale or exchange of land subject to a conservation, agricultural, or forest preservation easement reported on federal Form 8949 (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_income_preservation_easement",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5.\tNet capital gain income from the sale or exchange of land subject to a conservation, agricultural, or forest preservation",
+            "easement reported on federal Form 8949 (see instructions) . . . . . . . . . . . . . . . . . . . . . 5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_15",
+          "line_id": "6",
+          "label": "Net capital gain income from the sale or exchange of property used in a trade or business reported on federal Form(s) 4797, 8824, or 6252 (see instructions).",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_income_trade_or_business_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6.\tNet capital gain income from the sale or exchange of property used in a trade or business reported on",
+            "federal Form(s) 4797, 8824, or 6252 (see instructions). . . . . . . . . . . . . . . . . . . . . . . 6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_16",
+          "line_id": "7",
+          "label": "Net capital gain income from the sale or exchange of affordable housing owned by a nonprofit organization reported on federal Form 1040 Line 7.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "net_capital_gain_income_affordable_housing_nonprofit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7.\tNet capital gain income from the sale or exchange of affordable housing owned by a nonprofit organization reported",
+            "on federal Form 1040 Line 7. . . . . . . . . . . . . . . . . . . . . . . . . . . 7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_17",
+          "line_id": "8",
+          "label": "Net capital gain income not subject to additional tax (enter the sum of Lines 2 through 7).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_income_not_subject_to_additional_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8.\tNet capital gain income not subject to additional tax (enter the sum of Lines 2 through 7). . . . . . . . . . 8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "md.source_documents.2025_form_502cg.page_1.field_18",
+          "line_id": "9",
+          "label": "Net capital gain income subject to additional tax (subtract Line 8 from Line 1. Enter the amount here and on Line 20a of Form 502 or Line 31a of Form 505. If less than 0 enter 0.).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_capital_gain_income_subject_to_additional_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9.\tNet capital gain income subject to additional tax (subtract Line 8 from Line 1. Enter the amount",
+            "here and on Line 20a of Form 502 or Line 31a of Form 505. If less than 0 enter 0.). . . . . . . . . . . . . 9."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "md.source_documents.2025_form_502cg.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502cg.page_1.field_9\",\"line_id\":\"1\",\"label\":\"Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2 of Form 505. If less than or equal to 0 enter 0 and go to Line 9.).\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"net_capital_gain_income_in_maryland_agi\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form 502CG Line 1 references Line 1c of Form 502 ('Capital Gain or (loss)') or Line 7 Column 2 of Form 505 ('Capital gain or (loss)'). Neither Form 502 nor Form 505 publishes this value—both are taxpayer-entered income lines from the federal return—and Form 502CG Line 9 feeds into Form 502 Line 20a / Form 505 Line 31a. Because no package form publishes 'net_capital_gain_income_in_maryland_agi', mapping field_9 as binding='copy' / mode='copied' is invalid; it should be mapped as binding='input' / mode='user_entry' so it properly collects the taxpayer input."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502cg.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502cg.page_1.field_13\",\"line_id\":\"4\",\"label\":\"Net capital gain income from the sale or exchange of cattle, horses, or breeding livestock reported on federal Form 4797 (see instructions).\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"net_capital_gain_income_breeding_livestock\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4.\\tNet capital gain income from the sale or exchange of cattle, horses, or breeding livestock reported on\",\"federal Form 4797 (see instructions). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Line 4 instructions state that if less than 50% of the taxpayer's gross income for the taxable year is from farming or ranching, Line 4 must be left blank. Currently field_13 is mapped as an unconditional user_entry input that asks for Form 4797 livestock capital gain without checking this 50% gross income requirement, allowing ineligible taxpayers to add livestock gain to Line 8 and understate Line 9 taxable capital gain and the 2% additional tax."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502cg.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502cg.page_1.field_11\",\"line_id\":\"2\",\"label\":\"Net capital gain income from the sale or exchange of your primary residence reported on federal Form 8949 or 6252 (see instructions).\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"net_capital_gain_income_primary_residence\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2.\\tNet capital gain income from the sale or exchange of your primary residence reported on federal Form 8949\",\"or 6252 (see instructions). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Line 2 instructions prohibit including net capital gain income attributable to a primary residence sale totaling $1,500,000 or more. Currently field_11 is mapped as an unconditional user_entry input that asks for primary residence net capital gain reported on Form 8949 or 6252 without checking the $1,500,000 sale threshold, causing taxpayers who sold a home for $1,500,000 or more to improperly exclude that gain on Line 8 and understate their 2% additional tax."
+    },
+    {
+      "field_id": "md.source_documents.2025_form_502cg.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"md.source_documents.2025_form_502cg.page_1.field_9\",\"line_id\":\"1\",\"label\":\"Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2 of Form 505. If less than or equal to 0 enter 0 and go to Line 9.).\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"net_capital_gain_income_in_maryland_agi\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Net capital gain income included in Maryland adjusted gross income (Line 1c of Form 502 or Line 7 Column 2\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 1 is mapped as user_entry and asks a separate fact ('net_capital_gain_income_in_maryland_agi') even though the form and instructions specify using Line 1c of Form 502 ('capital_gain_or_loss') for residents or Line 7, Column 2 of Form 505 ('capital_gain_or_loss_maryland') for nonresidents, and the amended return instructions specify Part I, Line 7, Column C of Form 502X (published semantic value 'capital_gain_or_loss_corrected') or Part I, Line 7, Column B of Form 505X ('corrected_maryland_capital_gain_or_loss'). Asking a separate fact forces every filer to re-enter capital gain income, can contradict the main return, and ignores Form 502X's computed corrected capital gain."
+    }
+  ]
+}

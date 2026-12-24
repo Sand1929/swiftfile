@@ -1,0 +1,3535 @@
+{
+  "form_id": "ma.schedulernr",
+  "document_id": "ma.source_documents.2025_schedule_rnr",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number(s)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_3",
+          "line_id": "5",
+          "label": "Form 1-NR/PY 5 Wages, salaries, tips and other employee compensation. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_salaries_tips_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "5 Wages, salaries, tips and other employee compensation.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_4",
+          "line_id": "5",
+          "label": "Form 1-NR/PY 5 Wages, salaries, tips and other employee compensation. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_salaries_tips_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "5 Wages, salaries, tips and other employee compensation.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_5",
+          "line_id": "5",
+          "label": "Form 1-NR/PY 5 Wages, salaries, tips and other employee compensation. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_salaries_tips_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "5 Wages, salaries, tips and other employee compensation.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_6",
+          "line_id": "5",
+          "label": "Form 1-NR/PY 5 Wages, salaries, tips and other employee compensation. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages_salaries_tips_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "5 Wages, salaries, tips and other employee compensation.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_7",
+          "line_id": "5",
+          "label": "Form 1-NR/PY 5 Wages, salaries, tips and other employee compensation. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "wages_salaries_tips_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "5 Wages, salaries, tips and other employee compensation.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_8",
+          "line_id": "6",
+          "label": "Form 1-NR/PY 6 Taxable pensions and annuities. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pensions_annuities_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Taxable pensions and annuities.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_9",
+          "line_id": "6",
+          "label": "Form 1-NR/PY 6 Taxable pensions and annuities. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pensions_annuities_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Taxable pensions and annuities.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_10",
+          "line_id": "6",
+          "label": "Form 1-NR/PY 6 Taxable pensions and annuities. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pensions_annuities_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Taxable pensions and annuities.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_11",
+          "line_id": "6",
+          "label": "Form 1-NR/PY 6 Taxable pensions and annuities. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pensions_annuities_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Taxable pensions and annuities.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_12",
+          "line_id": "6",
+          "label": "Form 1-NR/PY 6 Taxable pensions and annuities. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "pensions_annuities_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 Taxable pensions and annuities.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_13",
+          "line_id": "7",
+          "label": "Form 1-NR/PY 7 Massachusetts bank interest. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "bank_interest_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts bank interest.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_14",
+          "line_id": "7",
+          "label": "Form 1-NR/PY 7 Massachusetts bank interest. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "bank_interest_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts bank interest.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_15",
+          "line_id": "7",
+          "label": "Form 1-NR/PY 7 Massachusetts bank interest. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "bank_interest_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts bank interest.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_16",
+          "line_id": "7",
+          "label": "Form 1-NR/PY 7 Massachusetts bank interest. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "bank_interest_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts bank interest.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_17",
+          "line_id": "7",
+          "label": "Form 1-NR/PY 7 Massachusetts bank interest. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "bank_interest_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Massachusetts bank interest.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_18",
+          "line_id": "8a",
+          "label": "Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_profession_income_loss_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8a Business/profession income/loss (see Schedule C)",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_19",
+          "line_id": "8a",
+          "label": "Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_profession_income_loss_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8a Business/profession income/loss (see Schedule C)",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_20",
+          "line_id": "8a",
+          "label": "Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_profession_income_loss_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8a Business/profession income/loss (see Schedule C)",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_21",
+          "line_id": "8a",
+          "label": "Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "business_profession_income_loss_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8a Business/profession income/loss (see Schedule C)",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_22",
+          "line_id": "8a",
+          "label": "Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "business_profession_income_loss_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8a Business/profession income/loss (see Schedule C)",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_23",
+          "line_id": "8b",
+          "label": "Form 1-NR/PY 8b Farming income/loss (from U.S. Schedule F). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farming_income_loss_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8b Farming income/loss (from U.S. Schedule F)",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_24",
+          "line_id": "8b",
+          "label": "Form 1-NR/PY 8b Farming income/loss (from U.S. Schedule F). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farming_income_loss_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8b Farming income/loss (from U.S. Schedule F)",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_25",
+          "line_id": "8b",
+          "label": "Form 1-NR/PY 8b Farming income/loss (from U.S. Schedule F). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farming_income_loss_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8b Farming income/loss (from U.S. Schedule F)",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_26",
+          "line_id": "8b",
+          "label": "Form 1-NR/PY 8b Farming income/loss (from U.S. Schedule F). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farming_income_loss_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8b Farming income/loss (from U.S. Schedule F)",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_27",
+          "line_id": "8b",
+          "label": "Form 1-NR/PY 8b Farming income/loss (from U.S. Schedule F). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "farming_income_loss_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8b Farming income/loss (from U.S. Schedule F)",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_28",
+          "line_id": "9",
+          "label": "Form 1-NR/PY 9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_royalty_income_loss_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E).",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_29",
+          "line_id": "9",
+          "label": "Form 1-NR/PY 9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_royalty_income_loss_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E).",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_30",
+          "line_id": "9",
+          "label": "Form 1-NR/PY 9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_royalty_income_loss_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E).",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_31",
+          "line_id": "9",
+          "label": "Form 1-NR/PY 9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_royalty_income_loss_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E).",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_32",
+          "line_id": "9",
+          "label": "Form 1-NR/PY 9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_royalty_income_loss_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Rental, royalty, REMIC, partnership, S corporation, trust income/loss (see Schedule E).",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_33",
+          "line_id": "10a",
+          "label": "Form 1-NR/PY 10a Unemployment compensation. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10a Unemployment compensation.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_34",
+          "line_id": "10a",
+          "label": "Form 1-NR/PY 10a Unemployment compensation. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10a Unemployment compensation.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_35",
+          "line_id": "10a",
+          "label": "Form 1-NR/PY 10a Unemployment compensation. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10a Unemployment compensation.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_36",
+          "line_id": "10a",
+          "label": "Form 1-NR/PY 10a Unemployment compensation. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unemployment_compensation_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10a Unemployment compensation.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_37",
+          "line_id": "10a",
+          "label": "Form 1-NR/PY 10a Unemployment compensation. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unemployment_compensation_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10a Unemployment compensation.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_38",
+          "line_id": "10b",
+          "label": "Form 1-NR/PY 10b Massachusetts state lottery winnings. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lottery_winnings_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10b Massachusetts state lottery winnings.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_39",
+          "line_id": "10b",
+          "label": "Form 1-NR/PY 10b Massachusetts state lottery winnings. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lottery_winnings_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10b Massachusetts state lottery winnings.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_40",
+          "line_id": "10b",
+          "label": "Form 1-NR/PY 10b Massachusetts state lottery winnings. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lottery_winnings_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10b Massachusetts state lottery winnings.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_41",
+          "line_id": "10b",
+          "label": "Form 1-NR/PY 10b Massachusetts state lottery winnings. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "lottery_winnings_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10b Massachusetts state lottery winnings.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_42",
+          "line_id": "10b",
+          "label": "Form 1-NR/PY 10b Massachusetts state lottery winnings. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "lottery_winnings_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10b Massachusetts state lottery winnings.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_43",
+          "line_id": "11",
+          "label": "Form 1-NR/PY 11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings, fees, prizes, etc.; see Schedule X). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings,",
+            "fees, prizes, etc.; see Schedule X).",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_44",
+          "line_id": "11",
+          "label": "Form 1-NR/PY 11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings, fees, prizes, etc.; see Schedule X). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings,",
+            "fees, prizes, etc.; see Schedule X).",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_45",
+          "line_id": "11",
+          "label": "Form 1-NR/PY 11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings, fees, prizes, etc.; see Schedule X). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings,",
+            "fees, prizes, etc.; see Schedule X).",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_46",
+          "line_id": "11",
+          "label": "Form 1-NR/PY 11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings, fees, prizes, etc.; see Schedule X). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings,",
+            "fees, prizes, etc.; see Schedule X).",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_47",
+          "line_id": "11",
+          "label": "Form 1-NR/PY 11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings, fees, prizes, etc.; see Schedule X). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_income_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11 Other income (taxable alimony, taxable IRA/Keogh and Roth IRA conversion distributions, other gambling winnings,",
+            "fees, prizes, etc.; see Schedule X).",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_48",
+          "line_id": "24",
+          "label": "Form 1-NR/PY 24 Interest and dividends (see Schedule B). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_dividends_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "24 Interest and dividends (see Schedule B).",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_49",
+          "line_id": "24",
+          "label": "Form 1-NR/PY 24 Interest and dividends (see Schedule B). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_dividends_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "24 Interest and dividends (see Schedule B).",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_50",
+          "line_id": "24",
+          "label": "Form 1-NR/PY 24 Interest and dividends (see Schedule B). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_dividends_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "24 Interest and dividends (see Schedule B).",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_51",
+          "line_id": "24",
+          "label": "Form 1-NR/PY 24 Interest and dividends (see Schedule B). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "interest_dividends_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "24 Interest and dividends (see Schedule B).",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_52",
+          "line_id": "24",
+          "label": "Form 1-NR/PY 24 Interest and dividends (see Schedule B). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "interest_dividends_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "24 Interest and dividends (see Schedule B).",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_53",
+          "line_id": "27",
+          "label": "Form 1-NR/PY 27 Certain capital gains (see Schedule B). Total income as modified col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_capital_gains_total_modified",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "27 Certain capital gains (see Schedule B).",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_54",
+          "line_id": "27",
+          "label": "Form 1-NR/PY 27 Certain capital gains (see Schedule B). Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_capital_gains_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "27 Certain capital gains (see Schedule B).",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_55",
+          "line_id": "27",
+          "label": "Form 1-NR/PY 27 Certain capital gains (see Schedule B). Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_capital_gains_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "27 Certain capital gains (see Schedule B).",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_56",
+          "line_id": "27",
+          "label": "Form 1-NR/PY 27 Certain capital gains (see Schedule B). Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_capital_gains_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "27 Certain capital gains (see Schedule B).",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_57",
+          "line_id": "27",
+          "label": "Form 1-NR/PY 27 Certain capital gains (see Schedule B). Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_capital_gains_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "27 Certain capital gains (see Schedule B).",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_58",
+          "line_id": "Schedule D",
+          "label": "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gains_losses_total_modified",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_59",
+          "line_id": "Schedule D",
+          "label": "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gains_losses_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_60",
+          "line_id": "Schedule D",
+          "label": "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gains_losses_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_61",
+          "line_id": "Schedule D",
+          "label": "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "long_term_capital_gains_losses_nonresident_mass_source",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_62",
+          "line_id": "Schedule D",
+          "label": "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "long_term_capital_gains_losses_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_63",
+          "line_id": "Total",
+          "label": "Total. Total income as modified col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_as_modified",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Total.",
+            "Total income",
+            "as modified",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_64",
+          "line_id": "Total",
+          "label": "Total. Massachusetts resident period col. b Income from col. a for this period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Total.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_65",
+          "line_id": "Total",
+          "label": "Total. Massachusetts nonresident period col. c Income from col. a for this period",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Total.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "Income from col. a",
+            "for this period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_66",
+          "line_id": "Total",
+          "label": "Total. Massachusetts nonresident period col. d Income from col. c from Mass. sources",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_nonresident_mass_source",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Total.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "Income from col. c",
+            "from Mass. sources"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_67",
+          "line_id": "Total",
+          "label": "Total. Total Massachusetts taxable income col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_total_mass_taxable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Total.",
+            "Total Massachusetts",
+            "taxable income",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_2",
+          "line_id": null,
+          "label": "Social Security number(s)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_3",
+          "line_id": "15a",
+          "label": "Form 1-NR/PY 15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "soc_sec_medicare_retirement_taxpayer_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_4",
+          "line_id": "15a",
+          "label": "Form 1-NR/PY 15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "soc_sec_medicare_retirement_taxpayer_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_5",
+          "line_id": "15a",
+          "label": "Form 1-NR/PY 15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "soc_sec_medicare_retirement_taxpayer_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15a Amount you paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_6",
+          "line_id": "15b",
+          "label": "Form 1-NR/PY 15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "soc_sec_medicare_retirement_spouse_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_7",
+          "line_id": "15b",
+          "label": "Form 1-NR/PY 15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "soc_sec_medicare_retirement_spouse_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_8",
+          "line_id": "15b",
+          "label": "Form 1-NR/PY 15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "soc_sec_medicare_retirement_spouse_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "15b Amount spouse paid to Social Security, Medicare, RR, US or Massachusetts retirement. Col. C cannot exceed $2,000.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_9",
+          "line_id": "2",
+          "label": "Schedule Y 2 Penalty on early savings withdrawal. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "penalty_early_savings_withdrawal_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "2 Penalty on early savings withdrawal.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_10",
+          "line_id": "2",
+          "label": "Schedule Y 2 Penalty on early savings withdrawal. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "penalty_early_savings_withdrawal_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "2 Penalty on early savings withdrawal.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_11",
+          "line_id": "2",
+          "label": "Schedule Y 2 Penalty on early savings withdrawal. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "penalty_early_savings_withdrawal_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "2 Penalty on early savings withdrawal.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_12",
+          "line_id": "4a",
+          "label": "Schedule Y 4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "incapacitated_firefighter_police_income_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_13",
+          "line_id": "4a",
+          "label": "Schedule Y 4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "incapacitated_firefighter_police_income_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_14",
+          "line_id": "4a",
+          "label": "Schedule Y 4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "incapacitated_firefighter_police_income_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4a Income received by a firefighter or police officer incapacitated in the line of duty excludible under MGL ch 41, § 111F.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_15",
+          "line_id": "4b",
+          "label": "Schedule Y 4b Amounts exempt under U.S. tax treaty. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "exempt_under_tax_treaty_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4b Amounts exempt under U.S. tax treaty.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_16",
+          "line_id": "4b",
+          "label": "Schedule Y 4b Amounts exempt under U.S. tax treaty. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "exempt_under_tax_treaty_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4b Amounts exempt under U.S. tax treaty.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_17",
+          "line_id": "4b",
+          "label": "Schedule Y 4b Amounts exempt under U.S. tax treaty. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exempt_under_tax_treaty_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "4b Amounts exempt under U.S. tax treaty.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_18",
+          "line_id": "5",
+          "label": "Schedule Y 5 Moving expenses for members of the Armed Forces. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "moving_expenses_armed_forces_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Moving expenses for members of the Armed Forces.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_19",
+          "line_id": "5",
+          "label": "Schedule Y 5 Moving expenses for members of the Armed Forces. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "moving_expenses_armed_forces_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Moving expenses for members of the Armed Forces.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_20",
+          "line_id": "5",
+          "label": "Schedule Y 5 Moving expenses for members of the Armed Forces. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "moving_expenses_armed_forces_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Moving expenses for members of the Armed Forces.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_21",
+          "line_id": "7",
+          "label": "Schedule Y 7 Self-employed health insurance deduction. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "self_employed_health_insurance_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Self-employed health insurance deduction.",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_22",
+          "line_id": "7",
+          "label": "Schedule Y 7 Self-employed health insurance deduction. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "self_employed_health_insurance_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Self-employed health insurance deduction.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_23",
+          "line_id": "7",
+          "label": "Schedule Y 7 Self-employed health insurance deduction. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "self_employed_health_insurance_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7 Self-employed health insurance deduction.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_24",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under the Trade Act of 1974 “Sub-pay TRS”, deductible expenses related to income from the rental of personal property engaged in for-profit “PPR”, and attorney’s fees and court costs involving certain unlawful discrimination claims “UDC” (part-year residents only). Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "jury_duty_and_other_deductions_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_25",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under the Trade Act of 1974 “Sub-pay TRS”, deductible expenses related to income from the rental of personal property engaged in for-profit “PPR”, and attorney’s fees and court costs involving certain unlawful discrimination claims “UDC” (part-year residents only). Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "jury_duty_and_other_deductions_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_26",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under the Trade Act of 1974 “Sub-pay TRS”, deductible expenses related to income from the rental of personal property engaged in for-profit “PPR”, and attorney’s fees and court costs involving certain unlawful discrimination claims “UDC” (part-year residents only). Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "jury_duty_and_other_deductions_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9a Jury duty pay given to your employer “Jury pay”, reforestation amortization “RFST”, repayment of supplemental unemployment benefits under",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_27",
+          "line_id": "9b",
+          "label": "Schedule Y 9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of National Guard and Reserve members. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_performing_arts_expenses_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of\nNational Guard and Reserve members.",
+            "Massachusetts",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_28",
+          "line_id": "9b",
+          "label": "Schedule Y 9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of National Guard and Reserve members. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_performing_arts_expenses_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of\nNational Guard and Reserve members.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_29",
+          "line_id": "9b",
+          "label": "Schedule Y 9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of National Guard and Reserve members. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_performing_arts_expenses_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9b Qualified performing arts-related expenses, employee business expenses of fee-basis state or local government officials, and business expenses of\nNational Guard and Reserve members.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_30",
+          "line_id": "9c",
+          "label": "Schedule Y 9c Charitable contributions deduction. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "charitable_contributions_deduction_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9c Charitable contributions deduction.",
+            "Massachusetts",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_31",
+          "line_id": "9c",
+          "label": "Schedule Y 9c Charitable contributions deduction. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "charitable_contributions_deduction_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9c Charitable contributions deduction.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_32",
+          "line_id": "9c",
+          "label": "Schedule Y 9c Charitable contributions deduction. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "charitable_contributions_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9c Charitable contributions deduction.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_33",
+          "line_id": "13",
+          "label": "Schedule Y 13 Deductible amount of qualified contributory pension income from another state or political subdivision. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_contributory_pension_income_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "13 Deductible amount of qualified contributory pension income from another state or political subdivision.",
+            "Massachusetts",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_34",
+          "line_id": "13",
+          "label": "Schedule Y 13 Deductible amount of qualified contributory pension income from another state or political subdivision. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_contributory_pension_income_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "13 Deductible amount of qualified contributory pension income from another state or political subdivision.",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_35",
+          "line_id": "13",
+          "label": "Schedule Y 13 Deductible amount of qualified contributory pension income from another state or political subdivision. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_contributory_pension_income_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "13 Deductible amount of qualified contributory pension income from another state or political subdivision.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_36",
+          "line_id": "14",
+          "label": "Schedule Y 14 Claim of right deduction. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "claim_of_right_deduction_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "14 Claim of right deduction.",
+            "Massachusetts",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_37",
+          "line_id": "14",
+          "label": "Schedule Y 14 Claim of right deduction. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "claim_of_right_deduction_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "14 Claim of right deduction.",
+            "Massachusetts",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_38",
+          "line_id": "14",
+          "label": "Schedule Y 14 Claim of right deduction. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "claim_of_right_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "14 Claim of right deduction.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_39",
+          "line_id": "17",
+          "label": "Schedule Y 17 Certain gambling losses deduction. Massachusetts resident period col. a",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_gambling_losses_deduction_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "17 Certain gambling losses deduction.",
+            "Massachusetts",
+            "resident period",
+            "col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_40",
+          "line_id": "17",
+          "label": "Schedule Y 17 Certain gambling losses deduction. Massachusetts nonresident period col. b",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "certain_gambling_losses_deduction_nonresident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "17 Certain gambling losses deduction.",
+            "Massachusetts",
+            "nonresident period",
+            "col. b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_2.field_41",
+          "line_id": "17",
+          "label": "Schedule Y 17 Certain gambling losses deduction. Total col. c add col’s. a and b",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_gambling_losses_deduction_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "17 Certain gambling losses deduction.",
+            "Total",
+            "col. c",
+            "add col’s. a and b"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_2",
+          "line_id": null,
+          "label": "Social Security number(s)",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Social Security number(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_3",
+          "line_id": "22",
+          "label": "Form 1-NR/PY 22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "total_exemptions_amount",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_4",
+          "line_id": "22",
+          "label": "Form 1-NR/PY 22 Exemptions. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exemptions_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_5",
+          "line_id": "22",
+          "label": "Form 1-NR/PY 22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exemptions_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_6",
+          "line_id": "22",
+          "label": "Form 1-NR/PY 22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exemptions_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_7",
+          "line_id": "22",
+          "label": "Form 1-NR/PY 22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exemptions_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Form 1-NR/PY",
+            "22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_8",
+          "line_id": "3",
+          "label": "Schedule Y 3 Deductible alimony paid. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_alimony_paid_total_before_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "3 Deductible alimony paid.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_9",
+          "line_id": "3",
+          "label": "Schedule Y 3 Deductible alimony paid. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "deductible_alimony_paid_resident_period",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "3 Deductible alimony paid.",
+            "Massachusetts",
+            "resident period",
+            "col. b",
+            "see instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_10",
+          "line_id": "3",
+          "label": "Schedule Y 3 Deductible alimony paid. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_alimony_paid_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "3 Deductible alimony paid.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_11",
+          "line_id": "3",
+          "label": "Schedule Y 3 Deductible alimony paid. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_alimony_paid_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "3 Deductible alimony paid.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_12",
+          "line_id": "3",
+          "label": "Schedule Y 3 Deductible alimony paid. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_alimony_paid_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "3 Deductible alimony paid.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_13",
+          "line_id": "6",
+          "label": "Schedule Y 6 Medical savings account. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "medical_savings_account_total_before_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "6 Medical savings account.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_14",
+          "line_id": "6",
+          "label": "Schedule Y 6 Medical savings account. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_savings_account_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_15",
+          "line_id": "6",
+          "label": "Schedule Y 6 Medical savings account. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_savings_account_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "6 Medical savings account.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_16",
+          "line_id": "6",
+          "label": "Schedule Y 6 Medical savings account. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_savings_account_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "6 Medical savings account.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_17",
+          "line_id": "6",
+          "label": "Schedule Y 6 Medical savings account. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_savings_account_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "6 Medical savings account.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_18",
+          "line_id": "8",
+          "label": "Schedule Y 8 Health savings accounts deduction. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "health_savings_accounts_total_before_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "8 Health savings accounts deduction.",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_19",
+          "line_id": "8",
+          "label": "Schedule Y 8 Health savings accounts deduction. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "health_savings_accounts_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_20",
+          "line_id": "8",
+          "label": "Schedule Y 8 Health savings accounts deduction. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "health_savings_accounts_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "8 Health savings accounts deduction.",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_21",
+          "line_id": "8",
+          "label": "Schedule Y 8 Health savings accounts deduction. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "health_savings_accounts_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "8 Health savings accounts deduction.",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_22",
+          "line_id": "8",
+          "label": "Schedule Y 8 Health savings accounts deduction. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "health_savings_accounts_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "8 Health savings accounts deduction.",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_23",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unlawful_discrimination_claims_total_before_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9a  Attorney’s fees and court costs involving certain unlawful discrimination claims.",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_24",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unlawful_discrimination_claims_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_25",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unlawful_discrimination_claims_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9a  Attorney’s fees and court costs involving certain unlawful discrimination claims.",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_26",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unlawful_discrimination_claims_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9a  Attorney’s fees and court costs involving certain unlawful discrimination claims.",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_27",
+          "line_id": "9a",
+          "label": "Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unlawful_discrimination_claims_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "9a  Attorney’s fees and court costs involving certain unlawful discrimination claims.",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_28",
+          "line_id": "10",
+          "label": "Schedule Y 10 Deductions for student loan interest. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_total_before_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "10 Deductions for student loan interest.",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_29",
+          "line_id": "10",
+          "label": "Schedule Y 10 Deductions for student loan interest. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_30",
+          "line_id": "10",
+          "label": "Schedule Y 10 Deductions for student loan interest. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "10 Deductions for student loan interest.",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_31",
+          "line_id": "10",
+          "label": "Schedule Y 10 Deductions for student loan interest. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "10 Deductions for student loan interest.",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_32",
+          "line_id": "10",
+          "label": "Schedule Y 10 Deductions for student loan interest. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "10 Deductions for student loan interest.",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_33",
+          "line_id": "12",
+          "label": "Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "undergraduate_student_loan_interest_total_before_adjustments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_34",
+          "line_id": "12",
+          "label": "Schedule Y 12 Undergraduate student loan interest deduction. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undergraduate_student_loan_interest_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_35",
+          "line_id": "12",
+          "label": "Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undergraduate_student_loan_interest_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_36",
+          "line_id": "12",
+          "label": "Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undergraduate_student_loan_interest_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_37",
+          "line_id": "12",
+          "label": "Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undergraduate_student_loan_interest_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_38",
+          "line_id": "15",
+          "label": "Schedule Y 15 Commuter deduction. See instructions. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction_total_before_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "15 Commuter deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_39",
+          "line_id": "15",
+          "label": "Schedule Y 15 Commuter deduction. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_40",
+          "line_id": "15",
+          "label": "Schedule Y 15 Commuter deduction. See instructions. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "15 Commuter deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_41",
+          "line_id": "15",
+          "label": "Schedule Y 15 Commuter deduction. See instructions. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "15 Commuter deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_42",
+          "line_id": "15",
+          "label": "Schedule Y 15 Commuter deduction. See instructions. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "15 Commuter deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_43",
+          "line_id": "18a",
+          "label": "Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_college_savings_total_before_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18a Prepaid tuition or college savings program deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_44",
+          "line_id": "18a",
+          "label": "Schedule Y 18a Prepaid tuition or college savings program deduction. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_college_savings_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_45",
+          "line_id": "18a",
+          "label": "Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_college_savings_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18a Prepaid tuition or college savings program deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_46",
+          "line_id": "18a",
+          "label": "Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_college_savings_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18a Prepaid tuition or college savings program deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_47",
+          "line_id": "18a",
+          "label": "Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_college_savings_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18a Prepaid tuition or college savings program deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_48",
+          "line_id": "18b",
+          "label": "Schedule Y 18b Student loan repayment assistance deduction. See instructions. Total before adjustments col. a Total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_total_before_adjustments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18b Student loan repayment assistance deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. a",
+            "Total"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_49",
+          "line_id": "18b",
+          "label": "Schedule Y 18b Student loan repayment assistance deduction. Massachusetts resident period col. b see instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_resident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "resident period"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_50",
+          "line_id": "18b",
+          "label": "Schedule Y 18b Student loan repayment assistance deduction. See instructions. Massachusetts nonresident period col. c subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_nonresident_period",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18b Student loan repayment assistance deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. c",
+            "subtract col. b",
+            "from col. a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_51",
+          "line_id": "18b",
+          "label": "Schedule Y 18b Student loan repayment assistance deduction. See instructions. Massachusetts nonresident period col. d multiply col. c by Form 1-NR/PY, line 14g",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_nonresident_period_prorated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18b Student loan repayment assistance deduction. See instructions.",
+            "Massachusetts",
+            "nonresident period",
+            "col. d",
+            "multiply col. c by",
+            "Form 1-NR/PY, line 14g"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_52",
+          "line_id": "18b",
+          "label": "Schedule Y 18b Student loan repayment assistance deduction. See instructions. Total before adjustments col. e add col’s. b and d",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_total_adjusted",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Schedule Y",
+            "18b Student loan repayment assistance deduction. See instructions.",
+            "Total before",
+            "adjustments",
+            "col. e",
+            "add col’s. b and d"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_1.field_18\",\"line_id\":\"8a\",\"label\":\"Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Total income as modified col. a\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"business_profession_income_loss_total_modified\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"8a Business/profession income/loss (see Schedule C)\",\"Total income\",\"as modified\",\"col. a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): The Form 1-NR/PY instructions for line 8a say to enter the business/profession income or loss from Massachusetts Schedule C, line 37. Schedule C line 37 prints 'Enter here and on Form 1, line 6a or Form 1 NR/PY, line 8a.' Schedule C publishes that line as net_profit_or_loss (field page_2.field_38, an output). Column a of Schedule R/NR line 8a (field_18) is the full-year total income as modified for that line. It should copy the published Schedule C value instead of asking the taxpayer. Columns b–d remain taxpayer allocations and column e is calculated, so only field_18 changes."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_14",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_14\",\"line_id\":\"6\",\"label\":\"Schedule Y 6 Medical savings account. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"medical_savings_account_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"6 Medical savings account.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule R/NR, page 3, line 6 col. b (field_14) is mapped as a taxpayer input, but it should be calculated. The page-38 instructions for Schedule Y, line 6 say to enter the total MSA deduction in column A, then 'Multiply the column A amount by Form 1-NR/PY, line 3 and enter the result in column B.' The col. b heading on the form also says 'see instructions'. So the value is a calculation from col. a (field_13) and Form 1-NR/PY line 3, not a taxpayer fact. It should not read Schedule Y line 6. That line is downstream: it receives col. e of this row ('Enter the amounts from each line in col. e ... on Form 1-NR/PY or Schedule Y'), so reading it would create a cycle. The field map must change to a calculated output."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_19",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_19\",\"line_id\":\"8\",\"label\":\"Schedule Y 8 Health savings accounts deduction. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"health_savings_accounts_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"8 Health savings accounts deduction.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule R/NR line 8 column b should not ask the taxpayer. The Form 1-NR/PY instructions for Schedule R/NR Section B, Schedule Y line 8 (page 39) say to enter the total HSA deduction in column A. They then say: \"Multiply the column A amount by Form 1-NR/PY, line 3 and enter the result in column B.\" The column header on Schedule R/NR page 3 also says 'see instructions'. So column b is a calculated value built from published values: this form's column a (field_18) and Form 1-NR/PY line 3. The lead is right that the rule asks the taxpayer instead of reading published values. However, the value to read is not Schedule Y line 8. The page footer says column e is what gets entered on Schedule Y, so Schedule Y line 8 is downstream of this row, and reading it here would create a cycle."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_24",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_24\",\"line_id\":\"9a\",\"label\":\"Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"unlawful_discrimination_claims_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"9a  Attorney’s fees and court costs involving certain unlawful discrimination claims.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): The flag is right that this rule should not ask the taxpayer, but it names the wrong source. Schedule R/NR page 3, Section B, line 9a column b (field_24) is computed on the worksheet itself. The column b header prints 'Massachusetts resident period' and 'see instructions'. The Form 1-NR/PY instructions on page 39, under 'Schedule Y, line 9', say to 'Multiply the column A amount by Form 1-NR/PY, line 3' to get column B. The same paragraph says column C = A − B, column D = C × Form 1-NR/PY line 14g, and column E = B + D, entered in Form 1-NR/PY, Schedule Y, line 9. So column b must be calculated from column a (field_23) times the Form 1-NR/PY line 3 ratio, not entered by the taxpayer. It must not read Schedule Y line 9a: that line receives this worksheet's column e, so reading it would create a cycle."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_29",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_29\",\"line_id\":\"10\",\"label\":\"Schedule Y 10 Deductions for student loan interest. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_interest_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"10 Deductions for student loan interest.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule R/NR page 3 line 10 column b (field_29) should not be a taxpayer entry. The Form 1-NR/PY instructions for Schedule Y, line 10 (page 39) say: \"In column A enter the total student loan interest deduction from U.S. Form 1040, Schedule 1, line 21. Multiply the column A amount by Form 1-NR/PY, line 3.\" Column b is therefore calculated from column a (field_28) times the Form 1-NR/PY line 3 ratio. The fix is not to read Schedule Y line 10. Under the same instructions, column e (B + D) feeds Schedule Y line 10, so reading Schedule Y would create a cycle. The field must change from input/user_entry to output/calculated."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_34",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_34\",\"line_id\":\"12\",\"label\":\"Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"undergraduate_student_loan_interest_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Field_34 is column b (Massachusetts resident period) of Schedule R/NR line 12. The Form 1-NR/PY instructions say to multiply the column A amount by Form 1-NR/PY, line 3 and enter the result in column B. The field is a computed value, so it should not be a taxpayer entry. The current rule asks the taxpayer for it."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_39",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_39\",\"line_id\":\"15\",\"label\":\"Schedule Y 15 Commuter deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"commuter_deduction_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"15 Commuter deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule R/NR line 15 column b should not be a taxpayer entry. The column b heading prints only \"see instructions\". The Form 1-NR/PY instructions (page 39, Schedule Y, Line 15) say to put the Schedule Y line 15 worksheet result (item 6) in column A, then \"Multiply the amount in column A by Form 1-NR/PY, line 3 and enter the result in column B.\" Column b is therefore a calculated value: column a (field_38) times the Form 1-NR/PY line 3 proration ratio. The lead's reasoning is only partly right. Column b does not read a Schedule Y value; Schedule Y receives column e. The underlying problem is real, though: the rule asks the taxpayer for a value the form tells you to compute. The cited instruction text in the existing rule even says this."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_44",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_44\",\"line_id\":\"18a\",\"label\":\"Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"prepaid_tuition_college_savings_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18a Prepaid tuition or college savings program deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Schedule R/NR page 3, line 18a column b (field_44, Massachusetts resident period) should not be a taxpayer entry. The Form 1-NR/PY instructions for Schedule Y, Line 18 say to enter the allowable deduction in column A, then \"Multiply the amount in column A by Form 1-NR/PY, line 3 and enter the result in column B.\" Column b is therefore calculated from column a (field_43) and the Form 1-NR/PY line 3 ratio. The current rule asks the taxpayer for it. Schedule Y line 18 is where column e is carried to, not the source of column b, so the fix is to calculate column b rather than copy it from Schedule Y."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_49",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_49\",\"line_id\":\"18b\",\"label\":\"Schedule Y 18b Student loan repayment assistance deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_repayment_assistance_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18b Student loan repayment assistance deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Field_49 is Schedule R/NR page 3, line 18b, column b (Massachusetts resident period). It is mapped as a taxpayer input, but the printed instructions say to compute it. The Schedule Y, Line 18 worksheet instruction in the Form 1-NR/PY instructions (page 39) says: put the allowable student loan repayment assistance amount in column A, then multiply the amount in column A by Form 1-NR/PY, line 3 and enter the result in column B. Column b is therefore a calculated value and should not be asked of the taxpayer. The lead names Schedule Y as the source, which is not quite right. Schedule Y line 18b receives the column e result from Schedule R/NR; it does not publish a column b value. Even so, the defect the lead points at is real: the rule asks the taxpayer instead of deriving the value. The fix is to change the field to a calculated output."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_4",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_4\",\"line_id\":\"22\",\"label\":\"Form 1-NR/PY 22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"exemptions_resident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Form 1-NR/PY\",\"22 Exemptions. Enter in col. a the amount from Form 1-NR/PY, line 4g.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For line 22, the instructions say to multiply the column A exemption amount (Form 1-NR/PY line 4g) by Form 1-NR/PY line 3 and enter the result in column B. Form 1-NR/PY publishes line 3 as 'part_year_residency_ratio'. The rule instead asks the taxpayer for the amount. That allows a value that contradicts the computed ratio, and the error flows into columns C, D and E and then into Form 1-NR/PY line 22, the allowable exemptions, which changes tax on most returns that use this schedule."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_14",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_14\",\"line_id\":\"6\",\"label\":\"Schedule Y 6 Medical savings account. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"medical_savings_account_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"6 Medical savings account.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_19",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_19\",\"line_id\":\"8\",\"label\":\"Schedule Y 8 Health savings accounts deduction. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"health_savings_accounts_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"8 Health savings accounts deduction.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_24",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_24\",\"line_id\":\"9a\",\"label\":\"Schedule Y 9a Attorney’s fees and court costs involving certain unlawful discrimination claims. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"unlawful_discrimination_claims_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"9a Attorney’s fees and court costs involving certain unlawful discrimination claims.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_29",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_29\",\"line_id\":\"10\",\"label\":\"Schedule Y 10 Deductions for student loan interest. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"student_loan_interest_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"10 Deductions for student loan interest.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_34",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_34\",\"line_id\":\"12\",\"label\":\"Schedule Y 12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"undergraduate_student_loan_interest_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"12 Undergraduate student loan interest deduction. Enter in col. a the amount of such interest paid.\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_39",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_39\",\"line_id\":\"15\",\"label\":\"Schedule Y 15 Commuter deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"commuter_deduction_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"15 Commuter deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_44",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_44\",\"line_id\":\"18a\",\"label\":\"Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"prepaid_tuition_college_savings_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18a Prepaid tuition or college savings program deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_49",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_49\",\"line_id\":\"18b\",\"label\":\"Schedule Y 18b Student loan repayment assistance deduction. See instructions. Massachusetts resident period col. b see instructions\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"student_loan_repayment_assistance_resident_period\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18b Student loan repayment assistance deduction. See instructions.\",\"Massachusetts\",\"resident period\",\"col. b\",\"see instructions\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): For several Section B rows, the instructions compute column B as the column A amount times Form 1-NR/PY line 3. These rows are line 6 (MSA), line 8 (HSA), line 9a (UDC), line 10 (student loan interest), line 12 (undergraduate interest), line 15 (commuter), line 18a (prepaid tuition) and line 18b (student loan repayment assistance). Each rule asks the taxpayer for column B instead. That changes columns C, D and E, which flow to Schedule Y and the deductions. This is a different problem from the Schedule Y wiring lead: the correct source is part_year_residency_ratio. Line 3 alimony (field_9) is correctly an input, because its column B is the amount actually paid while a resident."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_60",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_1.field_60\",\"line_id\":\"Schedule D\",\"label\":\"Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Massachusetts nonresident period col. c Income from col. a for this period\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"long_term_capital_gains_losses_nonresident_period\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.\",\"Massachusetts\",\"nonresident period\",\"col. c\",\"Income from col. a\",\"for this period\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Field 60 is Column C (Massachusetts nonresident period) of the Schedule D row on Schedule R/NR, Part 1. While it does not copy directly from Schedule D (Column A combines Schedule D, line 9 and line 10c), it should not ask the taxpayer for a user entry either: the Form 1-NR/PY instructions for Schedule R/NR, Part 1, Schedule D state to subtract Column B from Column A and enter the result in Column C. Field 60 must therefore be mapped as a calculated output (binding 'output', mode 'calculated') computed as Column A (field_58) minus Column B (field_59)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_58",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_1.field_58\",\"line_id\":\"Schedule D\",\"label\":\"Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D. Total income as modified col. a\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"long_term_capital_gains_losses_total_modified\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule D. Long-term capital gains/losses, excluding collectibles; see Schedule D.\",\"Total income\",\"as modified\",\"col. a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Schedule R/NR instructions for the Schedule D row state: 'Enter in column A the amount from Schedule D, line 9 combined with Schedule D, line 10c.' Package form ma.scheduled already publishes both Schedule D line 9 (long_term_capital_gains_losses_combined_amount and long_term_capital_gains_losses_combined_is_loss) and Schedule D line 10c (total_ma_adjustments_amount and total_ma_adjustments_is_loss). Currently page_1.field_58 is mapped as input/user_entry and asks the taxpayer with fact(...) instead of calculating the combined signed amount from Schedule D."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_1.field_18\",\"line_id\":\"8a\",\"label\":\"Form 1-NR/PY 8a Business/profession income/loss (see Schedule C). Total income as modified col. a\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"net_profit_or_loss\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"8a Business/profession income/loss (see Schedule C)\",\"Total income\",\"as modified\",\"col. a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): page_1.field_18 is mapped copy/copied to net_profit_or_loss from ma.schedulec. This causes two errors: (1) Massachusetts Schedule C on Form 1-NR/PY only reports Massachusetts-source business income (and separate Schedules C must be completed for resident vs. nonresident Massachusetts-source periods), whereas Schedule R/NR Part 1 column A requires total full-year federal business/profession income or loss modified as if received by a full-year Massachusetts resident (including non-Massachusetts-source business income during the nonresident period, just like lines 9, 11, 24, and 27); (2) ma.schedulec publishes net_profit_or_loss as an unsigned absolute value alongside a separate net_profit_or_loss_is_loss boolean, so copying net_profit_or_loss alone turns any Schedule C business loss into positive income and overstates total_income_as_modified (page_1.field_63)."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_28",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_28\",\"line_id\":\"10\",\"label\":\"Schedule Y 10 Deductions for student loan interest. Total before adjustments col. a Total\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_interest_total_before_adjustments\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"10 Deductions for student loan interest.\",\"col. a\",\"Total\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): page_3.field_28 (Schedule Y, line 10, col. a) is mapped as a raw user_entry without capping the student loan interest deduction from U.S. Form 1040, Schedule 1, line 21 at $2,500 (and flooring at $0). Because ma.scheduley line 10 directly adopts student_loan_interest_total_adjusted from Schedule R/NR for dual-status filers without applying the $2,500 cap, any entry above $2,500 flows uncapped onto Schedule Y line 10."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_38",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_38\",\"line_id\":\"15\",\"label\":\"Schedule Y 15 Commuter deduction. See instructions. Total before adjustments col. a Total\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"commuter_deduction_total_before_adjustments\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"15 Commuter deduction. See instructions.\",\"Total before\",\"adjustments\",\"col. a\",\"Total\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Schedule R/NR instructions for Schedule Y, line 15 direct taxpayers to complete the Schedule Y, Line 15 Worksheet through item 6 and enter that amount in column A: add 2025 E-ZPass tolls and qualifying commuting costs, subtract $150 (0 if $150 or less), and take the lesser of the excess or $750 per individual (with separate worksheets for each spouse on a joint return, max $1,500, and no transfer of excess between spouses). Currently page_3.field_38 is mapped as a raw user_entry, and because ma.scheduley line 15 copies commuter_deduction_total_adjusted directly from Schedule R/NR for dual-status filers, the worksheet, $150 floor, and $750 per-person cap are never applied."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_43",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_43\",\"line_id\":\"18a\",\"label\":\"Schedule Y 18a Prepaid tuition or college savings program deduction. See instructions. Total before adjustments col. a Total\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"prepaid_tuition_college_savings_total_before_adjustments\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18a Prepaid tuition or college savings program deduction. See instructions.\",\"Total before\",\"adjustments\",\"col. a\",\"Total\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Schedule R/NR instructions for Schedule Y, line 18 require entering in column A the allowable amount of the prepaid tuition or college savings plan deduction per Schedule Y, line 18 instructions, which cap the deduction at $1,000 for single, married filing separately, or head of household, and $2,000 for married filing jointly. Currently page_3.field_43 is mapped as an uncapped user_entry, and because ma.scheduley line 18a directly copies prepaid_tuition_college_savings_total_adjusted from Schedule R/NR for dual-status filers, contributions exceeding the statutory cap are not limited."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_rnr.page_3.field_48",
+      "page": 3,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_rnr.page_3.field_48\",\"line_id\":\"18b\",\"label\":\"Schedule Y 18b Student loan repayment assistance deduction. See instructions. Total before adjustments col. a Total\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_repayment_assistance_total_before_adjustments\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Schedule Y\",\"18b Student loan repayment assistance deduction. See instructions.\",\"Total before\",\"adjustments\",\"col. a\",\"Total\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The Schedule R/NR instructions for Schedule Y, line 18 require entering in column A the allowable Student Loan Repayment Assistance Deduction per Schedule Y, line 18b instructions, which allow a deduction only for employer-provided student loan repayment assistance exceeding $5,250. Currently page_3.field_48 is mapped as a raw user_entry, and because ma.scheduley line 18b directly copies student_loan_repayment_assistance_total_adjusted from Schedule R/NR for dual-status filers, the $5,250 threshold is never subtracted."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+@decision_rule(target='md.form502lu', kind='schedule')
+def form_502lu_decision(context):
+    ev = [instruction('md.source_documents.2025_form_502lu.section_0001', 'This form may be used by taxpayers to report income modifications and credits applicable to tax year 2025 that are enacted after\nDecember 31, 2025.')]
+    add_1 = fact(context, 'addition_reserved_1', type='money', label='Reserved for future use.')
+    add_2 = fact(context, 'addition_reserved_2', type='money', label='Reserved for future use.')
+    add_3 = fact(context, 'addition_reserved_3', type='money', label='Reserved for future use.')
+    sub_5 = fact(context, 'subtraction_reserved_5', type='money', label='Reserved for future use.')
+    sub_6 = fact(context, 'subtraction_reserved_6', type='money', label='Reserved for future use.')
+    sub_7 = fact(context, 'subtraction_reserved_7', type='money', label='Reserved for future use')
+    crd_9 = fact(context, 'credit_reserved_9', type='money', label='Reserved for future use.')
+    crd_10 = fact(context, 'credit_reserved_10', type='money', label='Reserved for future use.')
+    crd_11 = fact(context, 'credit_reserved_11', type='money', label='Reserved for future use.')
+    has_updates = (
+        (add_1 is not None and add_1 != dollars(0))
+        or (add_2 is not None and add_2 != dollars(0))
+        or (add_3 is not None and add_3 != dollars(0))
+        or (sub_5 is not None and sub_5 != dollars(0))
+        or (sub_6 is not None and sub_6 != dollars(0))
+        or (sub_7 is not None and sub_7 != dollars(0))
+        or (crd_9 is not None and crd_9 != dollars(0))
+        or (crd_10 is not None and crd_10 != dollars(0))
+        or (crd_11 is not None and crd_11 != dollars(0))
+    )
+    if has_updates:
+        return outcome('required', reason='Taxpayer is reporting legislative update additions, subtractions, or credits on Form 502LU.', evidence=ev)
+    return outcome('not_applicable', reason='No legislative update additions, subtractions, or credits are reported.', evidence=ev)

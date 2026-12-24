@@ -1254,7 +1254,7 @@ def medicaid_waiver_payments_ca_amount(context):
 def taxable_dependent_care_benefits_federal_amount(context):
     amount = fact(
         context,
-        "taxable_dependent_care_benefits_federal_amount",
+        "taxable_dependent_care_benefits_federal",
         type="money",
         label="1 e Taxable dependent care benefits from federal Form 2441, line 26 - Column A Federal Amounts",
     )
@@ -1398,7 +1398,7 @@ def taxable_dependent_care_benefits_ca_amount(context):
 def employer_provided_adoption_benefits_federal_amount(context):
     amount = fact(
         context,
-        "employer_provided_adoption_benefits_federal_amount",
+        "employer_provided_adoption_benefits_federal",
         type="money",
         label="1 f Employer-provided adoption benefits from federal Form 8839, line 31 - Column A Federal Amounts",
     )
@@ -1541,7 +1541,7 @@ def employer_provided_adoption_benefits_ca_amount(context):
 def wages_from_form_8919_federal_amount(context):
     amount = fact(
         context,
-        "wages_from_form_8919_federal_amount",
+        "wages_from_form_8919_federal",
         type="money",
         label="1 g Wages from federal Form 8919, line 6 - Column A Federal Amounts",
     )
@@ -1730,7 +1730,7 @@ def other_earned_income_type(context):
 def other_earned_income_federal_amount(context):
     amount = fact(
         context,
-        "other_earned_income_federal_amount",
+        "other_earned_income_federal",
         type="money",
         label="1 h Other earned income. See instr. Enter type & amount. - Column A Federal Amounts",
     )
@@ -2578,7 +2578,7 @@ def total_ira_distributions(context):
 def taxable_ira_distributions_federal_amount(context):
     amount = fact(
         context,
-        "taxable_ira_distributions_federal_amount",
+        "taxable_ira_distributions_federal",
         type="money",
         label="4 IRA distributions. See instr. 4b - Column A Federal Amounts",
     )
@@ -2751,7 +2751,7 @@ def total_pensions_and_annuities(context):
 def taxable_pensions_and_annuities_federal_amount(context):
     amount = fact(
         context,
-        "taxable_pensions_and_annuities_federal_amount",
+        "taxable_pensions_and_annuities_federal",
         type="money",
         label="5 Pensions and annuities. See instr. 5b - Column A Federal Amounts",
     )
@@ -2925,7 +2925,7 @@ def total_social_security_benefits(context):
 def taxable_social_security_benefits_federal_amount(context):
     amount = fact(
         context,
-        "taxable_social_security_benefits_federal_amount",
+        "taxable_social_security_benefits_federal",
         type="money",
         label="6 Social security benefits. 6b - Column A Federal Amounts",
         description="Taxable social security benefits from your federal return (line 6b)",
@@ -2966,7 +2966,7 @@ def taxable_social_security_benefits_subtractions_540nr(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_1.field_107', type='money', mode='user_entry')
 def capital_gain_or_loss_federal_amount(context):
-    amount = fact(context, 'capital_gain_or_loss_federal_amount', type='money', label='7 a Capital gain or (loss). See instructions 7a - Column A Federal Amounts', description='Capital gain or (loss) from your federal return (line 7a)')
+    amount = fact(context, 'capital_gain_or_loss_federal', type='money', label='7 a Capital gain or (loss). See instructions 7a - Column A Federal Amounts', description='Capital gain or (loss) from your federal return (line 7a)')
     evidence = [embedded('7 a Capital gain or (loss). See instructions . . . 7a'), embedded('Federal Amounts')]
     if amount is None:
         return no_value(evidence=[embedded('7 a Capital gain or (loss). See instructions . . . 7a'), embedded('Federal Amounts')])
@@ -3066,7 +3066,7 @@ def taxable_state_local_refunds_subtractions_540nr(context):
 def alimony_received_federal_amount(context):
     amount = fact(
         context,
-        "alimony_received_federal_amount",
+        "alimony_received_federal",
         type="money",
         label="Section B — Additional Income 2 a Alimony received. 2a - Column A Federal Amounts",
     )
@@ -3211,7 +3211,7 @@ def divorce_or_separation_agreement_date(context):
 def business_income_or_loss_federal_amount(context):
     amount = fact(
         context,
-        "business_income_or_loss_federal_amount",
+        "business_income_or_loss_federal",
         type="money",
         label="Section B — Additional Income 3 Business income or (loss). See instructions. - Column A Federal Amounts",
     )
@@ -3388,7 +3388,7 @@ def business_income_or_loss_ca_amount(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_2.field_6', type='money', mode='user_entry')
 def other_gains_or_losses_federal_amount(context):
-    amount = fact(context, 'other_gains_or_losses_federal_amount', type='money', label='Other gains or (losses) - federal amount', description='Section B line 4, Column A: other gains or (losses) from your federal return')
+    amount = fact(context, 'other_gains_or_losses_federal', type='money', label='Other gains or (losses) - federal amount', description='Section B line 4, Column A: other gains or (losses) from your federal return')
     evidence = [embedded('Section B — Additional Income'), embedded('4 Other gains or (losses) . . . . . . . . . . . . . . . . . 4'), embedded('Federal Amounts')]
     if amount is None:
         return no_value(evidence=[embedded('Section B — Additional Income'), embedded('4 Other gains or (losses) . . . . . . . . . . . . . . . . . 4'), embedded('Federal Amounts')])
@@ -3656,7 +3656,7 @@ def rental_real_estate_royalties_partnerships_etc_ca_amount(context):
 def farm_income_or_loss_federal_amount(context):
     amount = fact(
         context,
-        "farm_income_or_loss_federal_amount",
+        "farm_income_or_loss_federal",
         type="money",
         label="Section B — Additional Income 6 Farm income or (loss) - Column A Federal Amounts",
     )
@@ -3864,7 +3864,7 @@ def farm_income_or_loss_ca_amount(context):
 def unemployment_compensation_federal_amount(context):
     amount = fact(
         context,
-        "unemployment_compensation_federal_amount",
+        "unemployment_compensation_federal",
         type="money",
         label="Unemployment compensation - federal amount",
         description="Section B line 7, Column A: unemployment compensation reported on your federal return",
@@ -3911,7 +3911,7 @@ def unemployment_compensation_subtractions_540nr(context):
 def federal_net_operating_loss_federal_amount(context):
     amount = fact(
         context,
-        "federal_net_operating_loss_federal_amount",
+        "federal_net_operating_loss_federal",
         type="money",
         label="Federal net operating loss (enter as a positive amount)",
         description="Section B, line 8a, Column A: federal net operating loss from your federal return, entered as a positive amount (printed in parentheses on the form)",
@@ -3962,7 +3962,7 @@ def federal_net_operating_loss_additions_540nr(context):
 def gambling_income_federal_amount(context):
     amount = fact(
         context,
-        "gambling_income_federal_amount",
+        "gambling_income_federal",
         type="money",
         label="Gambling income - federal amount",
         description="Section B, line 8b, Column A: gambling income reported on your federal return",
@@ -4085,7 +4085,7 @@ def gambling_income_ca_amount(context):
 def cancellation_of_debt_federal_amount(context):
     amount = fact(
         context,
-        "cancellation_of_debt_federal_amount",
+        "cancellation_of_debt_federal",
         type="money",
         label="Cancellation of debt - federal amount",
         description="Section B, line 8c, Column A: cancellation of debt income reported on your federal return",
@@ -4246,7 +4246,7 @@ def cancellation_of_debt_ca_amount(context):
 def foreign_earned_income_exclusion_federal_amount(context):
     amount = fact(
         context,
-        "foreign_earned_income_exclusion_federal_amount",
+        "foreign_earned_income_exclusion_federal",
         type="money",
         label="Foreign earned income exclusion from federal Form 2555 (enter as a positive amount)",
         description="Section B, line 8d, Column A: foreign earned income exclusion from federal Form 2555, entered as a positive amount (printed in parentheses on the form)",
@@ -4296,7 +4296,7 @@ def foreign_earned_income_exclusion_additions_540nr(context):
 def income_from_form_8853_federal_amount(context):
     amount = fact(
         context,
-        "income_from_form_8853_federal_amount",
+        "income_from_form_8853_federal",
         type="money",
         label="Income from federal Form 8853 - federal amount",
         description="Section B, line 8e, Column A: income from federal Form 8853 reported on your federal return",
@@ -4425,7 +4425,7 @@ def income_from_form_8853_ca_amount(context):
 def income_from_form_8889_federal_amount(context):
     amount = fact(
         context,
-        "income_from_form_8889_federal_amount",
+        "income_from_form_8889_federal",
         type="money",
         label="Income from federal Form 8889 - federal amount",
         description="Section B, line 8f, Column A: income from federal Form 8889 (HSA distributions for unqualified medical expenses) reported on your federal return",
@@ -4475,7 +4475,7 @@ def income_from_form_8889_subtractions_540nr(context):
 def alaska_permanent_fund_dividends_federal_amount(context):
     amount = fact(
         context,
-        "alaska_permanent_fund_dividends_federal_amount",
+        "alaska_permanent_fund_dividends_federal",
         type="money",
         label="Alaska Permanent Fund dividends - federal amount",
         description="Section B, line 8g, Column A: Alaska Permanent Fund dividends reported on your federal return",
@@ -4554,7 +4554,7 @@ def alaska_permanent_fund_dividends_ca_amount(context):
 def jury_duty_pay_federal_amount(context):
     amount = fact(
         context,
-        "jury_duty_pay_federal_amount",
+        "jury_duty_pay_federal",
         type="money",
         label="Jury duty pay - federal amount",
         description="Section B, line 8h, Column A: jury duty pay reported on your federal return",
@@ -4633,7 +4633,7 @@ def jury_duty_pay_ca_amount(context):
 def prizes_and_awards_federal_amount(context):
     amount = fact(
         context,
-        "prizes_and_awards_federal_amount",
+        "prizes_and_awards_federal",
         type="money",
         label="Prizes and awards - federal amount",
         description="Section B, line 8i, Column A: prizes and awards reported on your federal return",
@@ -4790,7 +4790,7 @@ def not_for_profit_activity_income_ca_amount(context):
 def stock_options_federal_amount(context):
     amount = fact(
         context,
-        "stock_options_federal_amount",
+        "stock_options_federal",
         type="money",
         label="Stock options - federal amount",
         description="Section B, line 8k, Column A: stock options income reported on your federal return",
@@ -5136,7 +5136,7 @@ def irc_section_951_inclusion_subtractions_540nr(context):
 def irc_section_951a_inclusion_federal_amount(context):
     amount = fact(
         context,
-        "irc_section_951a_inclusion_federal_amount",
+        "irc_section_951_a_inclusion_federal",
         type="money",
         label="IRC Section 951A(a) inclusion - federal amount",
         description="Section B, line 8o, Column A: IRC Section 951A(a) global intangible low-taxed income (GILTI) inclusion reported on your federal return",
@@ -5186,7 +5186,7 @@ def irc_section_951a_inclusion_subtractions_540nr(context):
 def irc_section_461l_excess_business_loss_adjustment_federal_amount(context):
     amount = fact(
         context,
-        "irc_section_461l_excess_business_loss_adjustment_federal_amount",
+        "irc_section_461_l_excess_business_loss_adjustment_federal",
         type="money",
         label="IRC Section 461(l) excess business loss adjustment - federal amount",
         description="Section B, line 8p, Column A: federal IRC Section 461(l) excess business loss adjustment reported on your federal return",
@@ -5709,7 +5709,7 @@ def pension_or_annuity_from_nonqualified_plan_ca_amount(context):
 def wages_earned_while_incarcerated_federal_amount(context):
     amount = fact(
         context,
-        "wages_earned_while_incarcerated_federal_amount",
+        "wages_earned_while_incarcerated_federal",
         type="money",
         label="Section B — Additional Income 8 Other income: u Wages earned while incarcerated - Column A Federal Amounts",
     )
@@ -5952,7 +5952,7 @@ def other_income_type(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_2.field_94', type='money', mode='user_entry')
 def other_income_federal_amount(context):
-    amount = fact(context, 'other_income_federal_amount', type='money', label='Other income - federal amount', description='Section B, line 8z, Column A: other income reported on your federal return')
+    amount = fact(context, 'other_income_federal', type='money', label='Other income - federal amount', description='Section B, line 8z, Column A: other income reported on your federal return')
     source = [embedded('Section B — Additional Income'), embedded('8 Other income:'), embedded('z Other income. List type and amount.'), embedded('Federal Amounts')]
     if amount is None:
         return no_value(evidence=[embedded('Section B — Additional Income'), embedded('8 Other income:'), embedded('z Other income. List type and amount.'), embedded('Federal Amounts')])
@@ -6700,7 +6700,7 @@ def line_10_total_income_ca_amount(context):
 def educator_expenses_federal_amount_line_11(context):
     amount = fact(
         context,
-        "educator_expenses_federal_amount",
+        "educator_expenses_federal",
         type="money",
         label="Educator expenses - federal amount",
         description="Section C line 11, Column A: educator expenses deducted on your federal return",
@@ -6994,7 +6994,7 @@ def moving_expenses_federal_amount_line_14(context):
     e4 = embedded("Federal Amounts")
     amount = fact(
         context,
-        "moving_expenses_federal_amount",
+        "moving_expenses_federal",
         type="money",
         label="Moving expenses - federal amount",
         description="Section C, line 14, Column A: moving expenses deducted on your federal return",
@@ -7107,7 +7107,7 @@ def moving_expenses_ca_amount_line_14(context):
 def deductible_part_of_self_employment_tax_federal_amount(context):
     amount = fact(
         context,
-        "deductible_part_of_self_employment_tax_federal_amount",
+        "deductible_part_of_self_employment_tax_federal",
         type="money",
         label="Section C — Adjustments to Income 15 Deductible part of self-employment tax. See instructions - Column A Federal Amounts",
     )
@@ -7312,7 +7312,7 @@ def self_employed_sep_simple_qualified_plans_ca_amount(context):
 def self_employed_health_insurance_deduction_federal_amount(context):
     amount = fact(
         context,
-        "self_employed_health_insurance_deduction_federal_amount",
+        "self_employed_health_insurance_deduction_federal",
         type="money",
         label="Section C — Adjustments to Income 17 Self-employed health insurance deduction. See instructions - Column A Federal Amounts",
     )
@@ -7437,7 +7437,7 @@ def self_employed_health_insurance_deduction_ca_amount(context):
 def penalty_on_early_withdrawal_of_savings_federal_amount(context):
     amount = fact(
         context,
-        "penalty_on_early_withdrawal_of_savings_federal_amount",
+        "penalty_on_early_withdrawal_of_savings_federal",
         type="money",
         label="Section C — Adjustments to Income 18 Penalty on early withdrawal of savings - Column A Federal Amounts",
     )
@@ -7509,7 +7509,7 @@ def penalty_on_early_withdrawal_of_savings_ca_amount(context):
 def alimony_paid_federal_amount(context):
     amount = fact(
         context,
-        "alimony_paid_federal_amount",
+        "alimony_paid_federal",
         type="money",
         label="Section C — Adjustments to Income 19 a Alimony paid. 19a - Column A Federal Amounts",
     )
@@ -7768,7 +7768,7 @@ def alimony_paid_divorce_or_separation_agreement_date(context):
 def ira_deduction_federal_amount(context):
     amount = fact(
         context,
-        "ira_deduction_federal_amount",
+        "ira_deduction_federal",
         type="money",
         label="Section C — Adjustments to Income 20 IRA deduction - Column A Federal Amounts",
     )
@@ -7924,7 +7924,7 @@ def ira_deduction_ca_amount(context):
 def student_loan_interest_deduction_federal_amount(context):
     amount = fact(
         context,
-        "student_loan_interest_deduction_federal_amount",
+        "student_loan_interest_deduction_federal",
         type="money",
         label="Student loan interest deduction - federal amount",
         description="Section C, line 21, Column A: student loan interest deduction from your federal return",
@@ -8254,7 +8254,7 @@ def reserved_for_future_use_line_22(context):
 def archer_msa_deduction_federal_amount(context):
     amount = fact(
         context,
-        "archer_msa_deduction_federal_amount",
+        "archer_msa_deduction_federal",
         type="money",
         label="Section C — Adjustments to Income 23 Archer MSA deduction - Column A Federal Amounts",
     )
@@ -8326,7 +8326,7 @@ def archer_msa_deduction_ca_amount(context):
 def jury_duty_pay_adjustment_federal_amount(context):
     amount = fact(
         context,
-        "jury_duty_pay_adjustment_federal_amount",
+        "jury_duty_pay_adjustment_federal",
         type="money",
         label="Jury duty pay adjustment - federal amount",
         description="Section C, line 24a, Column A: jury duty pay adjustment reported on your federal return",
@@ -8614,7 +8614,7 @@ def personal_property_rental_expenses_ca_amount(context):
 def nontaxable_olympic_paralympic_medals_usoc_prize_money_federal_amount(context):
     amount = fact(
         context,
-        "nontaxable_olympic_paralympic_medals_usoc_prize_money_federal_amount",
+        "nontaxable_olympic_paralympic_medals_usoc_prize_money_federal",
         type="money",
         label="Nontaxable Olympic/Paralympic medals and USOC prize money - federal amount",
         description="Section C, line 24c, Column A: nontaxable amount of the value of Olympic and Paralympic medals and USOC prize money reported on line 8m",
@@ -8660,7 +8660,7 @@ def nontaxable_olympic_paralympic_medals_usoc_prize_money_subtractions_blank(con
 def reforestation_amortization_and_expenses_federal_amount(context):
     amount = fact(
         context,
-        "reforestation_amortization_and_expenses_federal_amount",
+        "reforestation_amortization_and_expenses_federal",
         type="money",
         label="Reforestation amortization and expenses - federal amount",
         description="Section C, line 24d, Column A: reforestation amortization and expenses deducted on your federal return",
@@ -8883,7 +8883,7 @@ def supplemental_unemployment_benefits_repayment_ca_amount(context):
 def contributions_to_irc_section_501c18d_pension_plans_federal_amount(context):
     amount = fact(
         context,
-        "contributions_to_irc_section_501c18d_pension_plans_federal_amount",
+        "contributions_to_irc_section_501_c_18_d_pension_plans_federal",
         type="money",
         label="Section C — Adjustments to Income 24 Other adjustments: f Contributions to IRC Section 501(c)(18)(D) pension plans - Column A Federal Amounts",
     )
@@ -9302,7 +9302,7 @@ def attorney_fees_irs_award_subtractions_540nr(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_4.field_3', type='money', mode='user_entry')
 def housing_deduction_form_2555_federal_amount(context):
-    amount = fact(context, 'housing_deduction_form_2555_federal_amount', type='money', label='Foreign housing deduction from federal Form 2555 - federal amount', description='Section C line 24j, Column A: housing deduction from federal Form 2555')
+    amount = fact(context, 'housing_deduction_form_2555_federal', type='money', label='Foreign housing deduction from federal Form 2555 - federal amount', description='Section C line 24j, Column A: housing deduction from federal Form 2555')
     ev = [embedded('j Housing deduction from federal'), embedded('Form 2555 . . . . . . . . . . . . . . . . . . . . . . . 24j'), embedded('Federal Amounts')]
     if amount is None:
         return no_value(evidence=[embedded('j Housing deduction from federal'), embedded('Form 2555 . . . . . . . . . . . . . . . . . . . . . . . 24j'), embedded('Federal Amounts')])
@@ -9368,7 +9368,7 @@ def other_adjustments_type(context):
 def other_adjustments_federal_amount(context):
     amount = fact(
         context,
-        "other_adjustments_federal_amount",
+        "other_adjustments_federal",
         type="money",
         label="Other adjustments - federal amount",
         description="Section C, line 24z, Column A: other adjustments reported on your federal return",
@@ -9576,7 +9576,6 @@ def total_other_adjustments_federal_amount(context):
 )
 def total_other_adjustments_subtractions_540nr(context):
     f68_raw = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_68", type="money")
-    f73_raw = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_73", type="money")
     f75_raw = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_75", type="money")
     f82_raw = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_82", type="money")
     f87_raw = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_87", type="money")
@@ -9588,7 +9587,6 @@ def total_other_adjustments_subtractions_540nr(context):
     col_ev = embedded("Subtractions")
     if (
         f68_raw is None
-        and f73_raw is None
         and f75_raw is None
         and f82_raw is None
         and f87_raw is None
@@ -9598,14 +9596,13 @@ def total_other_adjustments_subtractions_540nr(context):
     ):
         return no_value(evidence=[line_ev_1, line_ev_2, col_ev])
     f68 = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_68", type="money", blank="zero")
-    f73 = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_73", type="money", blank="zero")
     f75 = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_75", type="money", blank="zero")
     f82 = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_82", type="money", blank="zero")
     f87 = field(context, "ca.source_documents.2025_540nr_ca.page_3.field_87", type="money", blank="zero")
     f2 = field(context, "ca.source_documents.2025_540nr_ca.page_4.field_2", type="money", blank="zero")
     f4 = field(context, "ca.source_documents.2025_540nr_ca.page_4.field_4", type="money", blank="zero")
     f10 = field(context, "ca.source_documents.2025_540nr_ca.page_4.field_10", type="money", blank="zero")
-    total = f68 + f73 + f75 + f82 + f87 + f2 + f4 + f10
+    total = f68 + f75 + f82 + f87 + f2 + f4 + f10
     return value(total, evidence=[line_ev_1, line_ev_2, col_ev])
 
 
@@ -10114,7 +10111,7 @@ def part_iii_state_and_local_income_or_sales_taxes_federal_amount(context):
     e2 = embedded("Federal Amounts")
     amount = fact(
         context,
-        "state_and_local_income_or_sales_taxes_federal_amount",
+        "state_and_local_income_or_sales_taxes_federal",
         type="money",
         label="State and local income tax or general sales taxes (federal amount)",
         description="Part III, line 5a, Column A: state and local income tax or general sales taxes from federal Schedule A (Form 1040), line 5a",
@@ -10159,7 +10156,7 @@ def part_iii_state_and_local_real_estate_taxes_federal_amount(context):
     e2 = embedded("Federal Amounts")
     amount = fact(
         context,
-        "state_and_local_real_estate_taxes_federal_amount",
+        "state_and_local_real_estate_taxes_federal",
         type="money",
         label="State and local real estate taxes (federal amount)",
         description="Part III, line 5b, Column A: state and local real estate taxes from federal Schedule A (Form 1040), line 5b",
@@ -10179,7 +10176,7 @@ def part_iii_state_and_local_personal_property_taxes_federal_amount(context):
     e2 = embedded("Federal Amounts")
     amount = fact(
         context,
-        "state_and_local_personal_property_taxes_federal_amount",
+        "state_and_local_personal_property_taxes_federal",
         type="money",
         label="State and local personal property taxes (federal amount)",
         description="Part III, line 5c, Column A: state and local personal property taxes from federal Schedule A (Form 1040), line 5c",
@@ -10355,7 +10352,7 @@ def other_taxes_list_type_part_iii(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_4.field_44', type='money', mode='user_entry')
 def other_taxes_federal_amount_part_iii(context):
-    amount = fact(context, 'other_taxes_federal_amount', type='money', label='Part III Adjustments to Federal Itemized Deductions - Taxes You Paid 6 Other taxes - Column A Federal Amounts')
+    amount = fact(context, 'other_taxes_federal', type='money', label='Part III Adjustments to Federal Itemized Deductions - Taxes You Paid 6 Other taxes - Column A Federal Amounts')
     evidence = [embedded('Line 6. Other taxes. Enter amount. Column A. Federal Amounts.')]
     if amount is None:
         return no_value(evidence=[embedded('Line 6. Other taxes. Enter amount. Column A. Federal Amounts.')])
@@ -10413,7 +10410,7 @@ def total_taxes_paid_additions_line_7(context):
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_4.field_50', type='money', mode='user_entry')
 def home_mortgage_interest_1098_federal_line_8a(context):
     ev = [embedded('8a Home mortgage interest and points reported to you on federal Form 1098'), embedded('Federal Amounts')]
-    amount = fact(context, 'home_mortgage_interest_and_points_form_1098_federal_amount', type='money', label='Home mortgage interest and points reported on Form 1098 (federal amount)', description='Part III line 8a, Column A: amount from federal Schedule A (Form 1040), line 8a')
+    amount = fact(context, 'home_mortgage_interest_and_points_form_1098_federal', type='money', label='Home mortgage interest and points reported on Form 1098 (federal amount)', description='Part III line 8a, Column A: amount from federal Schedule A (Form 1040), line 8a')
     if amount is None:
         return no_value(evidence=[embedded('8a Home mortgage interest and points reported to you on federal Form 1098'), embedded('Federal Amounts')])
     return value(amount, evidence=[embedded('8a Home mortgage interest and points reported to you on federal Form 1098'), embedded('Federal Amounts')])
@@ -10506,7 +10503,7 @@ def investment_interest_federal_amount_line_9(context):
     e2 = embedded("Federal Amounts")
     amount = fact(
         context,
-        "investment_interest_federal_amount",
+        "investment_interest_federal",
         type="money",
         label="Part III Adjustments to Federal Itemized Deductions - Interest You Paid 9 Investment interest - Column A Federal Amounts",
         description="Investment interest deduction from federal Schedule A (Form 1040), line 9",
@@ -10641,7 +10638,7 @@ def total_interest_paid_additions_line_10(context):
 def gifts_by_cash_or_check_federal_amount_line_11(context):
     amount = fact(
         context,
-        "gifts_by_cash_or_check_federal_amount",
+        "gifts_by_cash_or_check_federal",
         type="money",
         label="Part III Adjustments to Federal Itemized Deductions - Gifts to Charity 11 Gifts by cash or check - Column A Federal Amounts",
     )
@@ -10732,7 +10729,7 @@ def gifts_by_cash_or_check_additions_line_11(context):
 def gifts_other_than_by_cash_or_check_federal_amount_line_12(context):
     amount = fact(
         context,
-        "gifts_other_than_by_cash_or_check_federal_amount",
+        "gifts_other_than_by_cash_or_check_federal",
         type="money",
         label="Part III Adjustments to Federal Itemized Deductions - Gifts to Charity 12 Other than by cash or check. - Column A Federal Amounts",
     )
@@ -10815,7 +10812,7 @@ def gifts_other_than_by_cash_or_check_additions_line_12(context):
 def gifts_carryover_from_prior_year_federal_amount_line_13(context):
     amount = fact(
         context,
-        "gifts_carryover_from_prior_year_federal_amount",
+        "gifts_carryover_from_prior_year_federal",
         type="money",
         label="Part III Adjustments to Federal Itemized Deductions - Gifts to Charity 13 Carryover from prior year. - Column A Federal Amounts",
     )
@@ -11001,7 +10998,7 @@ def casualty_and_theft_losses_additions_line_15(context):
 
 @field_rule(target='ca.source_documents.2025_540nr_ca.page_5.field_4', type='money', mode='user_entry')
 def other_itemized_deductions_federal_amount_line_16(context):
-    amount = fact(context, 'other_itemized_deductions_federal_amount', type='money', label='Part III Adjustments to Federal Itemized Deductions - Other Itemized Deductions 16 Other—from list in federal instructions - Column A Federal Amounts')
+    amount = fact(context, 'other_itemized_deductions_federal', type='money', label='Part III Adjustments to Federal Itemized Deductions - Other Itemized Deductions 16 Other—from list in federal instructions - Column A Federal Amounts')
     evidence = [embedded('16 Other—from list in federal instructions'), embedded('16'), embedded('Federal Amounts')]
     if amount is None:
         return no_value(evidence=[embedded('16 Other—from list in federal instructions'), embedded('16'), embedded('Federal Amounts')])
@@ -11625,7 +11622,8 @@ def allowable_deductions_line_30(context):
         )
         if spouse_itemizes is True:
             return value(line_29, evidence=[e_line_30, e_native, i_mfs])
-        mfs_force_standard = True
+        if spouse_itemizes is False:
+            mfs_force_standard = True
 
     if filing_status in ("single", "married_filing_separately"):
         standard_deduction = dollars(5706)

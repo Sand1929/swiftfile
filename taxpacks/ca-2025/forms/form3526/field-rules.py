@@ -278,7 +278,7 @@ def federal_investment_interest_expense_deduction_line_9(context):
     if federal_deduction is None:
         federal_deduction = fact(
             context,
-            "investment_interest_federal_amount",
+            "investment_interest_federal",
             type="money",
             label="Investment interest (federal Schedule A, line 9)",
         )

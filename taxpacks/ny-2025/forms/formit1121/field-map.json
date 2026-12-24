@@ -1,0 +1,463 @@
+{
+  "form_id": "ny.formit1121",
+  "document_id": "ny.source_documents.it112_1_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_identifying_number",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_3",
+          "line_id": "1",
+          "label": "Enter the name of the state, local government (including state in which located), or District of Columbia to which tax on the ordinary income part of lump-sum distributions was payable:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "jurisdiction_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Enter the name of the state, local government (including state in",
+            "ordinary income part of lump-sum distributions was payable:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_4",
+          "line_id": "2",
+          "label": "Enter the amount of tax imposed on the ordinary income part of lump-sum distributions by the above jurisdiction, including the tax on the capital gain part that you elected to treat as ordinary income",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_imposed_by_jurisdiction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter the amount of tax imposed on the ordinary income part of lump-sum distributions by the above",
+            "jurisdiction, including the tax on the capital gain part that you elected to treat as ordinary income"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Amount from federal Form 4972, line 8 that is subject to tax by the above jurisdiction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_fed_form_4972_line_8_subject_to_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount from federal",
+            "Form 4972, line 8 that is subject",
+            "to tax by the above jurisdiction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Total income subject to tax by the above jurisdiction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_total_income_subject_to_tax_by_jurisdiction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total income subject to tax",
+            "by the above jurisdiction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Total tax payable to the above jurisdiction (after any credits, exclusive of prepayments)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_total_tax_payable_to_jurisdiction",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total tax payable",
+            "to the above",
+            "jurisdiction",
+            "(after any credits,",
+            "exclusive of",
+            "prepayments)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_8",
+          "line_id": "3a",
+          "label": "Amount from Form IT-230, line 3 that is subject to tax by both New York State and the other taxing jurisdiction",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "it230_line_3_subject_to_tax_both_nys_and_other",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "(a) Amount from Form IT-230,",
+            "line 3 that is subject to tax",
+            "by both New York State and",
+            "the other taxing jurisdiction"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_9",
+          "line_id": "3a",
+          "label": "Amount from Form IT-230, line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "it230_line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount from Form IT-230,",
+            "line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_10",
+          "line_id": "3a",
+          "label": "New York State amount from Form IT-230, line 24",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nys",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York State",
+            "amount from",
+            "Form IT-230,",
+            "line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_11",
+          "line_id": "3",
+          "label": "Credit allowable",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 The credit against New York State separate tax on lump-sum distributions may not exceed:",
+            "Credit allowable 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_1.field_12",
+          "line_id": "4",
+          "label": "Resident credit claimed against New York State separate tax on lump-sum distributions: Enter amount from line 2 or line 3, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "resident_credit_claimed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Resident credit claimed against New York State separate tax on lump-sum distributions:",
+            "Enter amount from line 2 or line 3, whichever is less"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_1",
+          "line_id": "5",
+          "label": "Enter the name of the province of Canada where tax was paid:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "canadian_province_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5 Enter the name of the province of Canada where tax was paid:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_2",
+          "line_id": "6",
+          "label": "Enter (in U.S. dollars) the amount of separate tax on lump-sum distributions paid to the Canadian province, including the tax on the capital gain part you elected to treat as ordinary income",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_imposed_by_canadian_province",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Enter (in U.S. dollars) the amount of separate tax on lump-sum distributions paid to the Canadian province,",
+            "including the tax on the capital gain part you elected to treat as ordinary income......................................... 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_3",
+          "line_id": null,
+          "label": "Amount from federal Form 4972, line 8 that is subject to tax by the above Canadian province",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_canadian_fed_form_4972_line_8_subject_to_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount from federal",
+            "Form 4972, line 8 that is",
+            "subject to tax by the above",
+            "Canadian province"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_4",
+          "line_id": null,
+          "label": "Total income subject to tax by the above Canadian province",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_canadian_total_income_subject_to_tax",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total income subject to tax by",
+            "the above Canadian province"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_5",
+          "line_id": null,
+          "label": "Total tax payable to the above Canadian province (after any credits, exclusive of prepayments)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "formula_canadian_total_tax_payable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total tax payable to",
+            "the above Canadian",
+            "province (after any",
+            "credits, exclusive",
+            "of prepayments)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_6",
+          "line_id": "7",
+          "label": "Enter the amount from federal Form 1116, Part II, line 8, that pertains to the separate tax on lump-sum distributions paid to the above province",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "fed_form_1116_line_8_canadian_province",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Enter the amount from federal Form 1116, Part II, line 8, that pertains to the separate tax on lump-sum",
+            "distributions paid to the above province......................................................................................................... 7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_7",
+          "line_id": "8",
+          "label": "Portion of the Canadian province’s separate tax on lump-sum distributions not claimed as a credit for federal purposes (subtract line 7 from line 6)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "canadian_tax_not_claimed_federal_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Portion of the Canadian province’s separate tax on lump-sum distributions not claimed as a credit for",
+            "federal purposes (subtract line 7 from line 6)...................................................................................................... 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_8",
+          "line_id": "9a",
+          "label": "Amount from Form IT-230, line 3 that is subject to tax by both New York State and the above Canadian province",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "it230_line_3_subject_to_tax_both_nys_and_canadian_province",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "(a) Amount from Form IT-230,",
+            "line 3 that is subject to tax by",
+            "both New York State and the",
+            "above Canadian province"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_9",
+          "line_id": "9a",
+          "label": "Amount from Form IT-230, line 3",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "canadian_credit_it230_line_3",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount from Form IT-230,",
+            "line 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_10",
+          "line_id": "9a",
+          "label": "New York State amount from Form IT-230, line 24",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_on_lump_sum_distribution_ten_year_option_nys",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "New York State",
+            "amount from",
+            "Form IT-230,",
+            "line 24"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_11",
+          "line_id": "9",
+          "label": "Credit allowable",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "canadian_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable 9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it112_1_2025_fill_in.page_2.field_12",
+          "line_id": "10",
+          "label": "Resident credit claimed against New York State separate tax on lump-sum distributions: Enter the amount from line 8 or line 9, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "canadian_resident_credit_claimed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Resident credit claimed against New York State separate tax on lump-sum distributions:",
+            "Enter the amount from line 8 or line 9, whichever is less ............................................................... 10"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

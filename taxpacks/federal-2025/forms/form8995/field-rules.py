@@ -216,9 +216,29 @@ def income_limitation(context):
 
 @field_rule(target="federal.source_documents.f8995.page_1.field_31", type="money", mode="calculated", provides="qualified_business_income_deduction")
 def qualified_business_income_deduction(context):
-    line_10 = field(context, "federal.source_documents.f8995.page_1.field_26", type="money", blank="zero")
+    ev = [embedded("Qualified business income deduction. Enter the smaller of line 10 or line 14."), instruction("federal.source_documents.i8995.section_0018", "Enter this amount on your Form 1040, 1040-SR, or Form")]
+    line_11 = field(context, "federal.source_documents.f8995.page_1.field_27", type="money")
+    if line_11 is not None:
+        fs = choice(
+            context,
+            "filing_status",
+            label="Filing status",
+            options={
+                "single": "Single",
+                "married_filing_jointly": "Married filing jointly",
+                "married_filing_separately": "Married filing separately",
+                "head_of_household": "Head of household",
+                "qualifying_surviving_spouse": "Qualifying surviving spouse",
+            },
+        )
+        thresh = dollars(394600) if fs == "married_filing_jointly" else dollars(197300)
+        if line_11 > thresh:
+            return no_value(evidence=ev)
+    line_10_raw = field(context, "federal.source_documents.f8995.page_1.field_26", type="money")
+    if line_10_raw is None or line_10_raw <= dollars(0):
+        return no_value(evidence=ev)
     line_14 = field(context, "federal.source_documents.f8995.page_1.field_30", type="money", blank="zero")
-    return value(min(line_10, line_14), evidence=[embedded("Qualified business income deduction. Enter the smaller of line 10 or line 14."), instruction("federal.source_documents.i8995.section_0018", "Enter this amount on your Form 1040, 1040-SR, or Form")])
+    return value(min(line_10_raw, line_14), evidence=ev)
 
 
 @field_rule(target="federal.source_documents.f8995.page_1.field_32", type="money", mode="calculated", provides="total_qualified_business_loss_carryforward")

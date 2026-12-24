@@ -1,0 +1,1157 @@
+{
+  "form_id": "ny.formit280",
+  "document_id": "ny.source_documents.it280_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "First name, middle initial, and last name shown first on the return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_name.spouse_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse_1",
+          "format": "default",
+          "evidence": [
+            "First name, middle initial, and last name shown first on the return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number shown first",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn.spouse_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse_1",
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number shown first"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "If nonobligated spouse, mark an X here",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "nonobligated_spouse",
+          "binding": "choice_option",
+          "group_id": "nonobligated_spouse",
+          "option": "spouse_1",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If nonobligated spouse,",
+            "mark an X here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "First name, middle initial, and last name shown second on the return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_name.spouse_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse_2",
+          "format": "default",
+          "evidence": [
+            "First name, middle initial, and last name shown second on the return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Social Security number shown second",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn.spouse_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse_2",
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number shown second"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "If nonobligated spouse, mark an X here",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "nonobligated_spouse",
+          "binding": "choice_option",
+          "group_id": "nonobligated_spouse",
+          "option": "spouse_2",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If nonobligated spouse,",
+            "mark an X here"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_7",
+          "line_id": "A",
+          "label": "Yes. Complete this form.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "joint_refund_applied_to_spouse_debt",
+          "binding": "choice_option",
+          "group_id": "joint_refund_applied_to_spouse_debt",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "A. Did your jointly filed return result in a joint refund of which your share was (or will be) applied against your spouse’s past due debt (such as",
+            "child support)?",
+            "Yes. Complete this form."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_8",
+          "line_id": "A",
+          "label": "No. Stop. This form does not apply to your situation. If your refund was offset to a joint tax liability, you may be eligible to apply for innocent spouse relief by submitting Form IT-285, Request for Innocent Spouse Relief (and Separation of Liability and Equitable Relief). To determine if you qualify for innocent spouse relief, see Form IT-285 and its instructions.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "joint_refund_applied_to_spouse_debt",
+          "binding": "choice_option",
+          "group_id": "joint_refund_applied_to_spouse_debt",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "A. Did your jointly filed return result in a joint refund of which your share was (or will be) applied against your spouse’s past due debt (such as",
+            "child support)?",
+            "No. Stop. This form does not apply to your situation. If your",
+            "refund was offset to a joint tax liability, you may be eligible to",
+            "apply for innocent spouse relief by submitting Form IT-285,",
+            "Request for Innocent Spouse Relief (and Separation of",
+            "Liability and Equitable Relief). To determine if you qualify for",
+            "innocent spouse relief, see Form IT-285 and its instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_9",
+          "line_id": "B",
+          "label": "Yes. Submit a copy with this form.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "received_notice_of_claim",
+          "binding": "choice_option",
+          "group_id": "received_notice_of_claim",
+          "option": "yes",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "B. Did you receive a Notice of Claim Against Your Income Tax Refund?",
+            "Yes. Submit a copy with this form."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_1.field_10",
+          "line_id": "B",
+          "label": "No.",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "received_notice_of_claim",
+          "binding": "choice_option",
+          "group_id": "received_notice_of_claim",
+          "option": "no",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "B. Did you receive a Notice of Claim Against Your Income Tax Refund?",
+            "No."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_1",
+          "line_id": "1a",
+          "label": "1a Wages (from Forms IT-201 and IT-203, line 1) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Wages (from Forms IT-201 and IT-203, line 1) ......................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_2",
+          "line_id": "1a",
+          "label": "1a Wages (from Forms IT-201 and IT-203, line 1) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "wages.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Wages (from Forms IT-201 and IT-203, line 1) ......................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_3",
+          "line_id": "1a",
+          "label": "1a Wages (from Forms IT-201 and IT-203, line 1) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "wages",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Wages (from Forms IT-201 and IT-203, line 1) ......................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_4",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: A – Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "default",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "A – Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_5",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: B – Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount.item_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "B – Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_6",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: A – Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "default",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "A – Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_7",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: B – Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount.item_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "B – Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_8",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: A – Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "default",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "A – Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_9",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: B – Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount.item_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b All other income – Identify the type and amount below (from",
+            "B – Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_10",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: A – Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "default",
+          "evidence": [
+            "1b All other income – Identify the type and amount below",
+            "A – Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_11",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: B – Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount.item_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b All other income – Identify the type and amount below",
+            "B – Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_12",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: A – Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_income_type.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "default",
+          "evidence": [
+            "1b All other income – Identify the type and amount below",
+            "A – Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_13",
+          "line_id": "1b",
+          "label": "1b All other income – Identify the type and amount below: B – Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income_amount.item_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "item_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b All other income – Identify the type and amount below",
+            "B – Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_14",
+          "line_id": "1b",
+          "label": "1b Total (add column B amounts) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total (add column B amounts)..............................................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_15",
+          "line_id": "1b",
+          "label": "1b Total (add column B amounts) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_income.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total (add column B amounts)..............................................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_16",
+          "line_id": "1b",
+          "label": "1b Total (add column B amounts) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Total (add column B amounts)..............................................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_17",
+          "line_id": "1c",
+          "label": "1c Total income (add lines 1a and 1b) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_nonobligated_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c Total income (add lines 1a and 1b) .....................................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_18",
+          "line_id": "1c",
+          "label": "1c Total income (add lines 1a and 1b) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_other_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c Total income (add lines 1a and 1b) .....................................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_19",
+          "line_id": "1c",
+          "label": "1c Total income (add lines 1a and 1b) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_income_joint",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c Total income (add lines 1a and 1b) .....................................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_20",
+          "line_id": "2a",
+          "label": "2a Federal adjustments to income – Allocate separate adjustments, such as an IRA deduction, to the spouse to whom they belong (from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_adjustments_to_income.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a Federal adjustments to income – Allocate separate adjustments,",
+            "such as an IRA deduction, to the spouse to whom they belong",
+            "(from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) ....",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_21",
+          "line_id": "2a",
+          "label": "2a Federal adjustments to income – Allocate separate adjustments, such as an IRA deduction, to the spouse to whom they belong (from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_adjustments_to_income.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a Federal adjustments to income – Allocate separate adjustments,",
+            "such as an IRA deduction, to the spouse to whom they belong",
+            "(from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) ....",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_22",
+          "line_id": "2a",
+          "label": "2a Federal adjustments to income – Allocate separate adjustments, such as an IRA deduction, to the spouse to whom they belong (from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "federal_adjustments_to_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a Federal adjustments to income – Allocate separate adjustments,",
+            "such as an IRA deduction, to the spouse to whom they belong",
+            "(from Form IT-201, line 18; Form IT-203, line 18, Federal amount column) ....",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_23",
+          "line_id": "2b",
+          "label": "2b Total metropolitan commuter transportation mobility tax (MCTMT) net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add lines 52b and 52c) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mctmt_net_earnings.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2b Total metropolitan commuter transportation mobility tax (MCTMT)",
+            "net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add",
+            "lines 52b and 52c)................................................................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_24",
+          "line_id": "2b",
+          "label": "2b Total metropolitan commuter transportation mobility tax (MCTMT) net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add lines 52b and 52c) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "mctmt_net_earnings.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2b Total metropolitan commuter transportation mobility tax (MCTMT)",
+            "net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add",
+            "lines 52b and 52c)................................................................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_25",
+          "line_id": "2b",
+          "label": "2b Total metropolitan commuter transportation mobility tax (MCTMT) net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add lines 52b and 52c) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "mctmt_net_earnings",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2b Total metropolitan commuter transportation mobility tax (MCTMT)",
+            "net earnings (Form IT-201, add lines 54a and 54b; Form IT-203, add",
+            "lines 52b and 52c)................................................................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_26",
+          "line_id": "3",
+          "label": "3 Total New York State/New York City/Yonkers taxes/MCTMT and sales or use tax (Form IT-201, add lines 46, 58, and 59; Form IT-203, add lines 50, 55, and 56) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_taxes_and_sales_use_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Total New York State/New York City/Yonkers taxes/MCTMT and",
+            "sales or use tax (Form IT‑201, add lines 46, 58, and 59; Form IT-203,",
+            "add lines 50, 55, and 56) ......................................................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_27",
+          "line_id": "4a",
+          "label": "4a Income tax withheld – Allocate New York State/New York City/Yonkers income tax withheld to each spouse as shown on federal Forms W-2 - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income_tax_withheld.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4a Income tax withheld – Allocate New York State/New York City/Yonkers",
+            "income tax withheld to each spouse as shown on federal Forms W-2 ...",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_28",
+          "line_id": "4a",
+          "label": "4a Income tax withheld – Allocate New York State/New York City/Yonkers income tax withheld to each spouse as shown on federal Forms W-2 - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "income_tax_withheld.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4a Income tax withheld – Allocate New York State/New York City/Yonkers",
+            "income tax withheld to each spouse as shown on federal Forms W-2 ...",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_29",
+          "line_id": "4a",
+          "label": "4a Income tax withheld – Allocate New York State/New York City/Yonkers income tax withheld to each spouse as shown on federal Forms W-2 - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_tax_withheld",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4a Income tax withheld – Allocate New York State/New York City/Yonkers",
+            "income tax withheld to each spouse as shown on federal Forms W-2 ...",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_30",
+          "line_id": "4b",
+          "label": "4b Estimated tax payments (including estimated tax paid by nonresidents on the sale or transfer of real property, estimated tax paid by nonresidents on the gain from the sale of shares of stock in a cooperative housing corporation, and estimated tax paid on your behalf by a partnership or corporation) and amount paid with extension Form IT-370 – Allocate joint estimated tax payments (Form IT-201, line 75; Form IT-203, line 65) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estimated_tax_payments.nonobligated_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4b Estimated tax payments (including estimated tax paid by",
+            "nonresidents on the sale or transfer of real property, estimated tax",
+            "paid by nonresidents on the gain from the sale of shares of stock",
+            "in a cooperative housing corporation, and estimated tax paid on",
+            "your behalf by a partnership or corporation) and amount paid with",
+            "extension Form IT-370 – Allocate joint estimated tax payments",
+            "(Form IT-201, line 75; Form IT-203, line 65) ............................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_31",
+          "line_id": "4b",
+          "label": "4b Estimated tax payments (including estimated tax paid by nonresidents on the sale or transfer of real property, estimated tax paid by nonresidents on the gain from the sale of shares of stock in a cooperative housing corporation, and estimated tax paid on your behalf by a partnership or corporation) and amount paid with extension Form IT-370 – Allocate joint estimated tax payments (Form IT-201, line 75; Form IT-203, line 65) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estimated_tax_payments.other_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4b Estimated tax payments (including estimated tax paid by",
+            "nonresidents on the sale or transfer of real property, estimated tax",
+            "paid by nonresidents on the gain from the sale of shares of stock",
+            "in a cooperative housing corporation, and estimated tax paid on",
+            "your behalf by a partnership or corporation) and amount paid with",
+            "extension Form IT-370 – Allocate joint estimated tax payments",
+            "(Form IT-201, line 75; Form IT-203, line 65) ............................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_32",
+          "line_id": "4b",
+          "label": "4b Estimated tax payments (including estimated tax paid by nonresidents on the sale or transfer of real property, estimated tax paid by nonresidents on the gain from the sale of shares of stock in a cooperative housing corporation, and estimated tax paid on your behalf by a partnership or corporation) and amount paid with extension Form IT-370 – Allocate joint estimated tax payments (Form IT-201, line 75; Form IT-203, line 65) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "estimated_tax_payments",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4b Estimated tax payments (including estimated tax paid by",
+            "nonresidents on the sale or transfer of real property, estimated tax",
+            "paid by nonresidents on the gain from the sale of shares of stock",
+            "in a cooperative housing corporation, and estimated tax paid on",
+            "your behalf by a partnership or corporation) and amount paid with",
+            "extension Form IT-370 – Allocate joint estimated tax payments",
+            "(Form IT-201, line 75; Form IT-203, line 65) ............................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_33",
+          "line_id": "4c",
+          "label": "4c Total prepayments (add lines 4a and 4b) - a – Allocated to nonobligated spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_prepayments_nonobligated_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "nonobligated_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4c Total prepayments (add lines 4a and 4b) ............................................",
+            "a – Allocated to",
+            "nonobligated spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_34",
+          "line_id": "4c",
+          "label": "4c Total prepayments (add lines 4a and 4b) - b – Allocated to other spouse",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_prepayments_other_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4c Total prepayments (add lines 4a and 4b) ............................................",
+            "b – Allocated to",
+            "other spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_35",
+          "line_id": "4c",
+          "label": "4c Total prepayments (add lines 4a and 4b) - c – Amount shown on joint return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_prepayments",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "joint",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4c Total prepayments (add lines 4a and 4b) ............................................",
+            "c – Amount shown",
+            "on joint return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_36",
+          "line_id": null,
+          "label": "Paid preparer must complete (see instr.) - Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "preparer.date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "▼  Paid preparer must complete (see instr.)  ▼",
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_37",
+          "line_id": null,
+          "label": "Preparer's NYTPRIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_nytprin",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Preparer’s NYTPRIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_38",
+          "line_id": null,
+          "label": "Preparer's PTIN or SSN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_ptin_or_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "alphanumeric_only",
+          "evidence": [
+            "Preparer’s PTIN or SSN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_39",
+          "line_id": null,
+          "label": "Firm's name (or yours, if self-employed)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_firm_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Firm’s name (or yours, if self-employed)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_40",
+          "line_id": null,
+          "label": "Address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_address_line_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_41",
+          "line_id": null,
+          "label": "Address (line 2)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_address_line_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_42",
+          "line_id": null,
+          "label": "Email:",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Email:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_43",
+          "line_id": null,
+          "label": "Employer identification number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "preparer_ein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Employer identification number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_44",
+          "line_id": null,
+          "label": "NYTPRIN excl. code",
+          "value_type": "text",
+          "mode": "calculated",
+          "semantic_id": "it280_preparer_nytprin_exclusion_code",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "NYTPRIN",
+            "excl. code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_45",
+          "line_id": null,
+          "label": "Date",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "nonobligated_spouse_signature_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Nonobligated spouse’s signature",
+            "Date"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_46",
+          "line_id": null,
+          "label": "Daytime phone number (area code)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "daytime_phone_number.area_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "area_code",
+          "format": "digits_only",
+          "evidence": [
+            "Daytime phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_47",
+          "line_id": null,
+          "label": "Daytime phone number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "daytime_phone_number.local_number",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "local_number",
+          "format": "default",
+          "evidence": [
+            "Daytime phone number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_48",
+          "line_id": null,
+          "label": "Nonobligated spouse’s email address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "nonobligated_spouse_email",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Nonobligated spouse’s email address"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_17",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_17\",\"line_id\":\"1c\",\"label\":\"1c Total income (add lines 1a and 1b) - a – Allocated to nonobligated spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"nonobligated_spouse\",\"evidence\":[\"1c Total income (add lines 1a and 1b) .....................................................\",\"a – Allocated to\",\"nonobligated spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_18",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_18\",\"line_id\":\"1c\",\"label\":\"1c Total income (add lines 1a and 1b) - b – Allocated to other spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_spouse\",\"evidence\":[\"1c Total income (add lines 1a and 1b) .....................................................\",\"b – Allocated to\",\"other spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_33",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_33\",\"line_id\":\"4c\",\"label\":\"4c Total prepayments (add lines 4a and 4b) - a – Allocated to nonobligated spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_prepayments\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"nonobligated_spouse\",\"evidence\":[\"4c Total prepayments (add lines 4a and 4b) ............................................\",\"a – Allocated to\",\"nonobligated spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_prepayments'"
+    },
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_34",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_34\",\"line_id\":\"4c\",\"label\":\"4c Total prepayments (add lines 4a and 4b) - b – Allocated to other spouse\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_prepayments\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_spouse\",\"evidence\":[\"4c Total prepayments (add lines 4a and 4b) ............................................\",\"b – Allocated to\",\"other spouse\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'total_prepayments'"
+    },
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_19",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_19\",\"line_id\":\"1c\",\"label\":\"1c Total income (add lines 1a and 1b) - c – Amount shown on joint return\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"total_income\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"joint\",\"evidence\":[\"1c Total income (add lines 1a and 1b) .....................................................\",\"c – Amount shown\",\"on joint return\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'total_income'"
+    },
+    {
+      "field_id": "ny.source_documents.it280_2025_fill_in.page_2.field_44",
+      "page": 2,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it280_2025_fill_in.page_2.field_44\",\"line_id\":null,\"label\":\"NYTPRIN excl. code\",\"value_type\":\"text\",\"mode\":\"calculated\",\"semantic_id\":\"preparer_nytprin_exclusion_code\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"NYTPRIN\",\"excl. code\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'preparer_nytprin_exclusion_code'"
+    }
+  ]
+}

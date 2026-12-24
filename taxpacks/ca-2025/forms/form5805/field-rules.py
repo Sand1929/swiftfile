@@ -102,7 +102,7 @@ def penalty_waiver_explanation_line_1(context):
     evidence = [embedded('Explanation Line 1 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')]
     if waiver_yes != 'yes':
         return no_value(evidence=[embedded('Explanation Line 1 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
-    explanation = fact(context, 'ca.form5805.penalty_waiver_explanation.line_1', type='text', label='Explanation of penalty waiver request (line 1)', description='Explain why you are requesting a waiver of the estimated tax penalty (line 1 of 2).')
+    explanation = fact(context, 'penalty_waiver_explanation.line_1', type='text', label='Explanation of penalty waiver request (line 1)', description='Explain why you are requesting a waiver of the estimated tax penalty (line 1 of 2).')
     if explanation is None:
         return no_value(evidence=[embedded('Explanation Line 1 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
     return value(explanation, evidence=[embedded('Explanation Line 1 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
@@ -113,7 +113,7 @@ def penalty_waiver_explanation_line_2(context):
     evidence = [embedded('Explanation Line 2 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')]
     if waiver_yes != 'yes':
         return no_value(evidence=[embedded('Explanation Line 2 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
-    explanation = fact(context, 'ca.form5805.penalty_waiver_explanation.line_2', type='text', label='Explanation of penalty waiver request (line 2)', description='Additional explanation for your estimated tax penalty waiver request (line 2 of 2, if needed).')
+    explanation = fact(context, 'penalty_waiver_explanation.line_2', type='text', label='Explanation of penalty waiver request (line 2)', description='Additional explanation for your estimated tax penalty waiver request (line 2 of 2, if needed).')
     if explanation is None:
         return no_value(evidence=[embedded('Explanation Line 2 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
     return value(explanation, evidence=[embedded('Explanation Line 2 of 2 . Limit of approximately 120 characters.'), embedded('provide an explanation below'), instruction('ca.source_documents.2025_5805_instructions.section_0004', 'Check the "Yes" box on form FTB 5805, Part I, Question 1, and in the space provided, explain why you are\nrequesting a waiver of the estimated penalty.')])
@@ -510,7 +510,7 @@ def withholding_taxes(context):
     if return_form_type == "form_540nr":
         line_81 = fact(
             context,
-            "ca.form540nr.ca_income_tax_withheld",
+            "ca_income_tax_withheld",
             type="money",
             label="California income tax withheld (Form 540NR, line 81)",
             description="California income tax withheld reported on 2025 Form 540NR, line 81",
@@ -865,7 +865,7 @@ def short_method_withholding_taxes(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -973,7 +973,7 @@ def short_method_estimated_tax_payments(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -1095,7 +1095,7 @@ def short_method_total_payments(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -1202,7 +1202,7 @@ def short_method_total_underpayment(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -1315,7 +1315,7 @@ def short_method_underpayment_multiplied(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -1426,7 +1426,7 @@ def short_method_early_payment_reduction(context):
     if payment_made_late is True:
         return no_value(evidence=[short_method_disqual])
     if return_form == "form_540nr":
-        fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+        fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     else:
         fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
     if fy_end is not None and fy_end.strip() != "":
@@ -1623,7 +1623,7 @@ def underpayment_penalty(context):
     use_regular_method = (q2_yes == "yes") or (q3_yes == "yes")
     if not use_regular_method:
         if return_form == "form_540nr":
-            fy_end = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+            fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
         else:
             fy_end = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
         if fy_end is not None and fy_end.strip() != "":
@@ -3977,7 +3977,7 @@ def annualized_taxable_income_period_1(context):
         estate_source = embedded("Estates or Trusts, enter -0- here, skip to line 9,")
         return value(line_3, evidence=[source, estate_source, col, period])
     line_8 = field(context, "ca.source_documents.2025_5805.page_3.field_29", type="money", blank="zero")
-    return value(line_3 - line_8, evidence=[source, col, period])
+    return value(max(dollars(0), line_3 - line_8), evidence=[source, col, period])
 
 
 @field_rule(
@@ -4007,7 +4007,7 @@ def annualized_taxable_income_period_2(context):
         estate_source = embedded("Estates or Trusts, enter -0- here, skip to line 9,")
         return value(line_3, evidence=[source, estate_source, col, period])
     line_8 = field(context, "ca.source_documents.2025_5805.page_3.field_30", type="money", blank="zero")
-    return value(line_3 - line_8, evidence=[source, col, period])
+    return value(max(dollars(0), line_3 - line_8), evidence=[source, col, period])
 
 
 @field_rule(
@@ -4037,7 +4037,7 @@ def annualized_taxable_income_period_3(context):
         estate_source = embedded("Estates or Trusts, enter -0- here, skip to line 9,")
         return value(line_3, evidence=[source, estate_source, col, period])
     line_8 = field(context, "ca.source_documents.2025_5805.page_3.field_31", type="money", blank="zero")
-    return value(line_3 - line_8, evidence=[source, col, period])
+    return value(max(dollars(0), line_3 - line_8), evidence=[source, col, period])
 
 
 @field_rule(
@@ -4067,7 +4067,7 @@ def annualized_taxable_income_period_4(context):
         estate_source = embedded("Estates or Trusts, enter -0- here, skip to line 9,")
         return value(line_3, evidence=[source, estate_source, col, period])
     line_8 = field(context, "ca.source_documents.2025_5805.page_3.field_32", type="money", blank="zero")
-    return value(line_3 - line_8, evidence=[source, col, period])
+    return value(max(dollars(0), line_3 - line_8), evidence=[source, col, period])
 
 @field_rule(
     target="ca.source_documents.2025_5805.page_3.field_37",

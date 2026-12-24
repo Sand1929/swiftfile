@@ -1,0 +1,4365 @@
+{
+  "form_id": "ny.formit182",
+  "document_id": "ny.source_documents.it182_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Identifying number as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_identifying_number",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Identifying number as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_3",
+          "line_id": "1a",
+          "label": "Activities with net income from Part IV, column (a)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "rental_real_estate_total_net_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Activities with net income from Part IV, column (a)......................................... 1a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_4",
+          "line_id": "1b",
+          "label": "Activities with net loss from Part IV, column (b)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "rental_real_estate_total_net_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b Activities with net loss from Part IV, column (b).............................................. 1b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_5",
+          "line_id": "1c",
+          "label": "Prior years unallowed losses from Part IV, column (c) (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "rental_real_estate_total_prior_year_unallowed_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c Prior years unallowed losses from Part IV, column (c) (see instructions).......... 1c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_6",
+          "line_id": "1d",
+          "label": "Add lines 1a, 1b, and 1c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "passive_rental_real_estate_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1d Add lines 1a, 1b, and 1c............................................................................................................................ 1d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_7",
+          "line_id": "2a",
+          "label": "Activities with net income from Part V, column (a)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "other_passive_activity_total_net_income",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2a Activities with net income from Part V, column (a).......................................... 2a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_8",
+          "line_id": "2b",
+          "label": "Activities with net loss from Part V, column (b)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "other_passive_activity_total_net_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2b Activities with net loss from Part V, column (b)............................................... 2b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_9",
+          "line_id": "2c",
+          "label": "Prior years unallowed losses from Part V, column (c) (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "other_passive_activity_total_prior_year_unallowed_loss",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2c Prior years unallowed losses from Part V, column (c) (see instructions)........... 2c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_10",
+          "line_id": "2d",
+          "label": "Add lines 2a, 2b, and 2c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activities_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2d Add lines 2a, 2b, and 2c............................................................................................................................ 2d"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_11",
+          "line_id": "3",
+          "label": "Add lines 1d and 2d and subtract any prior year unallowed CRD (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_passive_activity_income_or_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Add lines 1d and 2d and subtract any prior year unallowed CRD (see instructions). Note: If this line is zero or more, stop here and",
+            "submit this form with your return; all losses are allowed, including any prior year unallowed losses",
+            "entered on line 1c or 2c. Report the losses on the forms and schedules normally used.......................",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_12",
+          "line_id": "4",
+          "label": "Enter the smaller of the loss on line 1d or the loss on line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_smaller_loss_line_1d_or_line_3",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Enter the smaller of the loss on line 1d or the loss on line 3.....................................................................",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_13",
+          "line_id": "5",
+          "label": "Enter 150,000 (if married filing separately, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_phaseout_threshold",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Enter 150,000 (if married filing separately, see instructions)..................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_14",
+          "line_id": "6",
+          "label": "Enter federal modified adjusted gross income, but not less than zero (see instr.)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "federal_modified_adjusted_gross_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Enter federal modified adjusted gross income, but not less than zero (see instr.).",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_15",
+          "line_id": "7",
+          "label": "Subtract line 6 from line 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_phaseout_excess",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Subtract line 6 from line 5...............................................................................",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_16",
+          "line_id": "8",
+          "label": "Multiply line 7 by 50% (.5). Do not enter more than 25,000. (If married filing separately, filing status , see instr.)..",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_special_allowance_calculated",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Multiply line 7 by 50% (.5). Do not enter more than 25,000. (If married filing separately, filing status , see instr.)..",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_17",
+          "line_id": "9",
+          "label": "Enter the smaller of line 4 or line 8 (if line 3 includes any CRD, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_special_allowance_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "9 Enter the smaller of line 4 or line 8 (if line 3 includes any CRD, see instructions) ...........................................",
+            "9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_18",
+          "line_id": "10",
+          "label": "Add the income, if any, from lines 1a and 2a and enter the total",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "passive_activities_total_gains_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Add the income, if any, from lines 1a and 2a and enter the total............................................................... 10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_1.field_19",
+          "line_id": "11",
+          "label": "Total losses allowed from all passive activities for this year. (Add lines 9 and 10. See the instructions to find out how to report the losses on your return.)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "passive_activities_total_losses_allowed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Total losses allowed from all passive activities for this year. (Add lines 9 and 10. See the",
+            "instructions to find out how to report the losses on your return.)....................................................................... 11"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_1",
+          "line_id": null,
+          "label": "Part IV Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_activity_description.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "default",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_2",
+          "line_id": null,
+          "label": "Part IV Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_acquisition_date.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_3",
+          "line_id": null,
+          "label": "Part IV Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_sale_date.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_4",
+          "line_id": null,
+          "label": "Part IV Current year (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_income.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_5",
+          "line_id": null,
+          "label": "Part IV Current year (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_loss.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_6",
+          "line_id": null,
+          "label": "Part IV Prior years (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_prior_year_unallowed_loss.rental_real_estate_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_7",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_1_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_8",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_1_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_9",
+          "line_id": null,
+          "label": "Part IV Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_activity_description.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "default",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_10",
+          "line_id": null,
+          "label": "Part IV Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_acquisition_date.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_11",
+          "line_id": null,
+          "label": "Part IV Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_sale_date.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_12",
+          "line_id": null,
+          "label": "Part IV Current year (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_income.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_13",
+          "line_id": null,
+          "label": "Part IV Current year (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_loss.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_14",
+          "line_id": null,
+          "label": "Part IV Prior years (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_prior_year_unallowed_loss.rental_real_estate_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_15",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_2_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_16",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_2_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_17",
+          "line_id": null,
+          "label": "Part IV Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_activity_description.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "default",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_18",
+          "line_id": null,
+          "label": "Part IV Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_acquisition_date.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_19",
+          "line_id": null,
+          "label": "Part IV Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_sale_date.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_20",
+          "line_id": null,
+          "label": "Part IV Current year (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_income.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_21",
+          "line_id": null,
+          "label": "Part IV Current year (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_loss.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_22",
+          "line_id": null,
+          "label": "Part IV Prior years (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_prior_year_unallowed_loss.rental_real_estate_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_23",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_3_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_24",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_3_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_25",
+          "line_id": null,
+          "label": "Part IV Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_activity_description.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "default",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_26",
+          "line_id": null,
+          "label": "Part IV Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_acquisition_date.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_27",
+          "line_id": null,
+          "label": "Part IV Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_sale_date.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_28",
+          "line_id": null,
+          "label": "Part IV Current year (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_income.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_29",
+          "line_id": null,
+          "label": "Part IV Current year (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_loss.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_30",
+          "line_id": null,
+          "label": "Part IV Prior years (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_prior_year_unallowed_loss.rental_real_estate_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_31",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_4_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_32",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_4_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_33",
+          "line_id": null,
+          "label": "Part IV Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_activity_description.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "default",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_34",
+          "line_id": null,
+          "label": "Part IV Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_acquisition_date.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_35",
+          "line_id": null,
+          "label": "Part IV Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_sale_date.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_36",
+          "line_id": null,
+          "label": "Part IV Current year (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_income.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_37",
+          "line_id": null,
+          "label": "Part IV Current year (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_current_year_net_loss.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_38",
+          "line_id": null,
+          "label": "Part IV Prior years (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "rental_real_estate_prior_year_unallowed_loss.rental_real_estate_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_39",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_5_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_40",
+          "line_id": null,
+          "label": "Part IV Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_activity_5_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "rental_real_estate_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_41",
+          "line_id": null,
+          "label": "Part IV Totals. Enter on Part I, lines 1a, 1b, and 1c (a) Net income (line 1a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_total_net_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Totals. Enter on Part I, lines 1a, 1b, and 1c....................",
+            "(a)",
+            "Net income",
+            "(line 1a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_42",
+          "line_id": null,
+          "label": "Part IV Totals. Enter on Part I, lines 1a, 1b, and 1c (b) Net loss (line 1b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_total_net_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Totals. Enter on Part I, lines 1a, 1b, and 1c....................",
+            "(b)",
+            "Net loss",
+            "(line 1b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_43",
+          "line_id": null,
+          "label": "Part IV Totals. Enter on Part I, lines 1a, 1b, and 1c (c) Unallowed loss (line 1c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "rental_real_estate_total_prior_year_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)",
+            "Totals. Enter on Part I, lines 1a, 1b, and 1c....................",
+            "(c)",
+            "Unallowed",
+            "loss (line 1c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_44",
+          "line_id": null,
+          "label": "Part V Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_description.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_45",
+          "line_id": null,
+          "label": "Part V Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_acquisition_date.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_46",
+          "line_id": null,
+          "label": "Part V Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_sale_date.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_47",
+          "line_id": null,
+          "label": "Part V Current year (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_income.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_48",
+          "line_id": null,
+          "label": "Part V Current year (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_loss.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_49",
+          "line_id": null,
+          "label": "Part V Prior years (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_prior_year_unallowed_loss.other_passive_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_50",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_1_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_51",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_1_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_52",
+          "line_id": null,
+          "label": "Part V Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_description.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_53",
+          "line_id": null,
+          "label": "Part V Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_acquisition_date.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_54",
+          "line_id": null,
+          "label": "Part V Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_sale_date.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_55",
+          "line_id": null,
+          "label": "Part V Current year (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_income.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_56",
+          "line_id": null,
+          "label": "Part V Current year (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_loss.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_57",
+          "line_id": null,
+          "label": "Part V Prior years (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_prior_year_unallowed_loss.other_passive_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_58",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_2_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_59",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_2_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_60",
+          "line_id": null,
+          "label": "Part V Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_description.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_61",
+          "line_id": null,
+          "label": "Part V Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_acquisition_date.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_62",
+          "line_id": null,
+          "label": "Part V Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_sale_date.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_63",
+          "line_id": null,
+          "label": "Part V Current year (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_income.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_64",
+          "line_id": null,
+          "label": "Part V Current year (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_loss.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_65",
+          "line_id": null,
+          "label": "Part V Prior years (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_prior_year_unallowed_loss.other_passive_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_66",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_3_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_67",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_3_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_68",
+          "line_id": null,
+          "label": "Part V Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_description.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_69",
+          "line_id": null,
+          "label": "Part V Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_acquisition_date.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_70",
+          "line_id": null,
+          "label": "Part V Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_sale_date.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_71",
+          "line_id": null,
+          "label": "Part V Current year (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_income.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_72",
+          "line_id": null,
+          "label": "Part V Current year (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_loss.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_73",
+          "line_id": null,
+          "label": "Part V Prior years (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_prior_year_unallowed_loss.other_passive_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_74",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_4_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_75",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_4_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_76",
+          "line_id": null,
+          "label": "Part V Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_description.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "default",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_77",
+          "line_id": null,
+          "label": "Part V Date of acquisition",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_acquisition_date.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "acquisition"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_78",
+          "line_id": null,
+          "label": "Part V Date of sale",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_sale_date.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Date of",
+            "sale"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_79",
+          "line_id": null,
+          "label": "Part V Current year (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_income.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_80",
+          "line_id": null,
+          "label": "Part V Current year (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_current_year_net_loss.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Current year",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_81",
+          "line_id": null,
+          "label": "Part V Prior years (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_passive_activity_prior_year_unallowed_loss.other_passive_activity_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Prior years",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_82",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (d) Gain",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_5_overall_gain",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(d)",
+            "Gain"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_83",
+          "line_id": null,
+          "label": "Part V Overall gain or loss (e) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_5_overall_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "other_passive_activity_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Overall gain or loss",
+            "(e)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_84",
+          "line_id": null,
+          "label": "Part V Totals. Enter on Part I, lines 2a, 2b, and 2c (a) Net income (line 2a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_total_net_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Totals. Enter on Part I, lines 2a, 2b, and 2c....................",
+            "(a)",
+            "Net income",
+            "(line 2a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_85",
+          "line_id": null,
+          "label": "Part V Totals. Enter on Part I, lines 2a, 2b, and 2c (b) Net loss (line 2b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_total_net_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Totals. Enter on Part I, lines 2a, 2b, and 2c....................",
+            "(b)",
+            "Net loss",
+            "(line 2b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_86",
+          "line_id": null,
+          "label": "Part V Totals. Enter on Part I, lines 2a, 2b, and 2c (c) Unallowed loss (line 2c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "other_passive_activity_total_prior_year_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part V – For Part I, lines 2a, 2b, and 2c (see instructions)",
+            "Totals. Enter on Part I, lines 2a, 2b, and 2c....................",
+            "(c)",
+            "Unallowed",
+            "loss (line 2c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_87",
+          "line_id": null,
+          "label": "Part VI Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_description.special_allowance_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_88",
+          "line_id": null,
+          "label": "Part VI Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_form_or_schedule.special_allowance_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "default",
+          "evidence": [
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_89",
+          "line_id": null,
+          "label": "Part VI (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_loss.special_allowance_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_90",
+          "line_id": null,
+          "label": "Part VI (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_1_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "default",
+          "evidence": [
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_91",
+          "line_id": null,
+          "label": "Part VI (c) Special Allowance",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_1_special_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(c)",
+            "Special",
+            "Allowance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_92",
+          "line_id": null,
+          "label": "Part VI (d) Subtract column (c) from column (a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_1_remaining_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(d)",
+            "Subtract column (c)",
+            "from column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_93",
+          "line_id": null,
+          "label": "Part VI Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_description.special_allowance_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_94",
+          "line_id": null,
+          "label": "Part VI Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_form_or_schedule.special_allowance_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_95",
+          "line_id": null,
+          "label": "Part VI (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_loss.special_allowance_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_96",
+          "line_id": null,
+          "label": "Part VI (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_2_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_97",
+          "line_id": null,
+          "label": "Part VI (c) Special Allowance",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_2_special_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(c)",
+            "Special",
+            "Allowance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_98",
+          "line_id": null,
+          "label": "Part VI (d) Subtract column (c) from column (a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_2_remaining_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(d)",
+            "Subtract column (c)",
+            "from column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_99",
+          "line_id": null,
+          "label": "Part VI Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_description.special_allowance_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_100",
+          "line_id": null,
+          "label": "Part VI Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_form_or_schedule.special_allowance_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_101",
+          "line_id": null,
+          "label": "Part VI (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_loss.special_allowance_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_102",
+          "line_id": null,
+          "label": "Part VI (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_3_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_103",
+          "line_id": null,
+          "label": "Part VI (c) Special Allowance",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_3_special_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(c)",
+            "Special",
+            "Allowance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_104",
+          "line_id": null,
+          "label": "Part VI (d) Subtract column (c) from column (a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_3_remaining_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)",
+            "(d)",
+            "Subtract column (c)",
+            "from column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_105",
+          "line_id": null,
+          "label": "Part VI Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_description.special_allowance_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "default",
+          "evidence": [
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_106",
+          "line_id": null,
+          "label": "Part VI Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_form_or_schedule.special_allowance_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "default",
+          "evidence": [
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_107",
+          "line_id": null,
+          "label": "Part VI (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "special_allowance_activity_loss.special_allowance_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_108",
+          "line_id": null,
+          "label": "Part VI (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_4_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "default",
+          "evidence": [
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_109",
+          "line_id": null,
+          "label": "Part VI (c) Special Allowance",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_4_special_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(c)",
+            "Special",
+            "Allowance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_110",
+          "line_id": null,
+          "label": "Part VI (d) Subtract column (c) from column (a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_activity_4_remaining_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "special_allowance_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(d)",
+            "Subtract column (c)",
+            "from column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_111",
+          "line_id": null,
+          "label": "Part VI Totals (a) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_total_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals...................................................................................",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_112",
+          "line_id": null,
+          "label": "Part VI Totals (c) Special Allowance",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_total_special_allowance",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals...................................................................................",
+            "(c)",
+            "Special",
+            "Allowance"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_113",
+          "line_id": null,
+          "label": "Part VI Totals (d) Subtract column (c) from column (a)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "special_allowance_total_remaining_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals...................................................................................",
+            "(d)",
+            "Subtract column (c)",
+            "from column (a)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_114",
+          "line_id": null,
+          "label": "Part VII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_description.unallowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_115",
+          "line_id": null,
+          "label": "Part VII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_form_or_schedule.unallowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_116",
+          "line_id": null,
+          "label": "Part VII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_loss.unallowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_117",
+          "line_id": null,
+          "label": "Part VII (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_1_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_118",
+          "line_id": null,
+          "label": "Part VII (c) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_1_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(c)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_119",
+          "line_id": null,
+          "label": "Part VII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_description.unallowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_120",
+          "line_id": null,
+          "label": "Part VII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_form_or_schedule.unallowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_121",
+          "line_id": null,
+          "label": "Part VII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_loss.unallowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_122",
+          "line_id": null,
+          "label": "Part VII (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_2_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_123",
+          "line_id": null,
+          "label": "Part VII (c) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_2_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(c)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_124",
+          "line_id": null,
+          "label": "Part VII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_description.unallowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_125",
+          "line_id": null,
+          "label": "Part VII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_form_or_schedule.unallowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_126",
+          "line_id": null,
+          "label": "Part VII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_loss.unallowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_127",
+          "line_id": null,
+          "label": "Part VII (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_3_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_128",
+          "line_id": null,
+          "label": "Part VII (c) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_3_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(c)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_129",
+          "line_id": null,
+          "label": "Part VII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_description.unallowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_130",
+          "line_id": null,
+          "label": "Part VII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_form_or_schedule.unallowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_131",
+          "line_id": null,
+          "label": "Part VII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unallowed_loss_activity_loss.unallowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_132",
+          "line_id": null,
+          "label": "Part VII (b) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_4_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(b)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_133",
+          "line_id": null,
+          "label": "Part VII (c) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_activity_4_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "unallowed_loss_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(c)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_134",
+          "line_id": null,
+          "label": "Part VII Totals",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "Totals......................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_135",
+          "line_id": null,
+          "label": "Part VII Totals (a) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_total_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(a)",
+            "Loss",
+            "Totals......................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_136",
+          "line_id": null,
+          "label": "Part VII Totals (c) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "unallowed_loss_total_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VII – Allocation of unallowed losses (see instructions)",
+            "(c)",
+            "Unallowed loss",
+            "Totals......................................................."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_1",
+          "line_id": null,
+          "label": "Part VIII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_description.allowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_2",
+          "line_id": null,
+          "label": "Part VIII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_form_or_schedule.allowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_1",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_3",
+          "line_id": null,
+          "label": "Part VIII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_loss.allowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_4",
+          "line_id": null,
+          "label": "Part VIII (b) Unallowed loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_unallowed_loss.allowed_loss_activity_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(b)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_5",
+          "line_id": null,
+          "label": "Part VIII (c) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_activity_1_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(c)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_6",
+          "line_id": null,
+          "label": "Part VIII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_description.allowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_7",
+          "line_id": null,
+          "label": "Part VIII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_form_or_schedule.allowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_2",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_8",
+          "line_id": null,
+          "label": "Part VIII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_loss.allowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_9",
+          "line_id": null,
+          "label": "Part VIII (b) Unallowed loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_unallowed_loss.allowed_loss_activity_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(b)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_10",
+          "line_id": null,
+          "label": "Part VIII (c) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_activity_2_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(c)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_11",
+          "line_id": null,
+          "label": "Part VIII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_description.allowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_12",
+          "line_id": null,
+          "label": "Part VIII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_form_or_schedule.allowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_3",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_13",
+          "line_id": null,
+          "label": "Part VIII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_loss.allowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_14",
+          "line_id": null,
+          "label": "Part VIII (b) Unallowed loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_unallowed_loss.allowed_loss_activity_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(b)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_15",
+          "line_id": null,
+          "label": "Part VIII (c) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_activity_3_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(c)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_16",
+          "line_id": null,
+          "label": "Part VIII Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_description.allowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Name of activity/property",
+            "description and address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_17",
+          "line_id": null,
+          "label": "Part VIII Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_form_or_schedule.allowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_4",
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Form or schedule",
+            "and line number",
+            "to be reported on"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_18",
+          "line_id": null,
+          "label": "Part VIII (a) Loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_loss.allowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_19",
+          "line_id": null,
+          "label": "Part VIII (b) Unallowed loss",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "allowed_loss_activity_unallowed_loss.allowed_loss_activity_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(b)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_20",
+          "line_id": null,
+          "label": "Part VIII (c) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_activity_4_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "allowed_loss_activity_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "(c)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_21",
+          "line_id": null,
+          "label": "Part VIII Totals",
+          "value_type": "text",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Totals......................................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_22",
+          "line_id": null,
+          "label": "Part VIII Totals (a) Loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_total_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Totals.......................................................",
+            "(a)",
+            "Loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_23",
+          "line_id": null,
+          "label": "Part VIII Totals (b) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_total_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Totals.......................................................",
+            "(b)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_24",
+          "line_id": null,
+          "label": "Part VIII Totals (c) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "allowed_loss_total_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part VIII – Allowed losses (see instructions)",
+            "Totals.......................................................",
+            "(c)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_25",
+          "line_id": null,
+          "label": "Part IX Name of activity/property description and address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_description",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Part IX – Activities with losses reported on two or more different forms or schedules (see instructions)",
+            "Name of activity/property description and address:"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_26",
+          "line_id": null,
+          "label": "Part IX Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_form_or_schedule.multiple_forms_form_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "default",
+          "evidence": [
+            "Part IX – Activities with losses reported on two or more different forms or schedules (see instructions)",
+            "Form or schedule and line number to be",
+            "reported on (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_27",
+          "line_id": "1a",
+          "label": "Part IX 1a Net loss plus prior year unallowed loss from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_loss_plus_prior_unallowed.multiple_forms_form_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Part IX – Activities with losses reported on two or more different forms or schedules (see instructions)",
+            "1a Net loss plus prior year unallowed loss",
+            "from form or schedule................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_28",
+          "line_id": "1b",
+          "label": "Part IX 1b Net income from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_income.multiple_forms_form_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b Net income from form or schedule"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_29",
+          "line_id": "1c",
+          "label": "Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_1_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(b)",
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_30",
+          "line_id": "1c",
+          "label": "Part IX 1c (c) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_1_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "default",
+          "evidence": [
+            "(c)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_31",
+          "line_id": "1c",
+          "label": "Part IX 1c (d) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_1_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(d)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_32",
+          "line_id": "1c",
+          "label": "Part IX 1c (e) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_1_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(e)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_33",
+          "line_id": null,
+          "label": "Part IX Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_form_or_schedule.multiple_forms_form_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "default",
+          "evidence": [
+            "Form or schedule and line number to be",
+            "reported on (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_34",
+          "line_id": "1a",
+          "label": "Part IX 1a Net loss plus prior year unallowed loss from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_loss_plus_prior_unallowed.multiple_forms_form_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Net loss plus prior year unallowed loss",
+            "from form or schedule................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_35",
+          "line_id": "1b",
+          "label": "Part IX 1b Net income from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_income.multiple_forms_form_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b Net income from form or schedule ............."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_36",
+          "line_id": "1c",
+          "label": "Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_2_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(b)",
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank........"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_37",
+          "line_id": "1c",
+          "label": "Part IX 1c (c) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_2_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "default",
+          "evidence": [
+            "(c)",
+            "Ratio",
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank........"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_38",
+          "line_id": "1c",
+          "label": "Part IX 1c (d) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_2_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(d)",
+            "Unallowed",
+            "loss",
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank........"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_39",
+          "line_id": "1c",
+          "label": "Part IX 1c (e) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_2_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(e)",
+            "Allowed",
+            "loss",
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank........"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_40",
+          "line_id": null,
+          "label": "Part IX Form or schedule and line number to be reported on",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_form_or_schedule.multiple_forms_form_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "default",
+          "evidence": [
+            "Form or schedule and line number to be",
+            "reported on (see instructions):"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_41",
+          "line_id": "1a",
+          "label": "Part IX 1a Net loss plus prior year unallowed loss from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_loss_plus_prior_unallowed.multiple_forms_form_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1a Net loss plus prior year unallowed loss",
+            "from form or schedule................................."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_42",
+          "line_id": "1b",
+          "label": "Part IX 1b Net income from form or schedule",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "multiple_forms_activity_net_income.multiple_forms_form_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1b Net income from form or schedule"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_43",
+          "line_id": "1c",
+          "label": "Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_3_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1c Subtract line 1b from line 1a. If zero or less, leave blank........",
+            "(b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_44",
+          "line_id": "1c",
+          "label": "Part IX 1c (c) Ratio",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_3_ratio",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "default",
+          "evidence": [
+            "(c)",
+            "Ratio"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_45",
+          "line_id": "1c",
+          "label": "Part IX 1c (d) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_3_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(d)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_46",
+          "line_id": "1c",
+          "label": "Part IX 1c (e) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_activity_3_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "multiple_forms_form_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "(e)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_47",
+          "line_id": null,
+          "label": "Part IX Totals (b)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_total_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals.............................................................................................",
+            "(b)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_48",
+          "line_id": null,
+          "label": "Part IX Totals (d) Unallowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_total_unallowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals.............................................................................................",
+            "(d)",
+            "Unallowed",
+            "loss"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_49",
+          "line_id": null,
+          "label": "Part IX Totals (e) Allowed loss",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "multiple_forms_total_allowed_loss",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Totals.............................................................................................",
+            "(e)",
+            "Allowed",
+            "loss"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_5",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_5\",\"line_id\":null,\"label\":\"Part VIII (c) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowed_loss_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"allowed_loss_activity_1\",\"evidence\":[\"Part VIII – Allowed losses (see instructions)\",\"(c)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'allowed_loss_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_10",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_10\",\"line_id\":null,\"label\":\"Part VIII (c) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowed_loss_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"allowed_loss_activity_2\",\"evidence\":[\"Part VIII – Allowed losses (see instructions)\",\"(c)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'allowed_loss_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_15",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_15\",\"line_id\":null,\"label\":\"Part VIII (c) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowed_loss_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"allowed_loss_activity_3\",\"evidence\":[\"Part VIII – Allowed losses (see instructions)\",\"(c)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'allowed_loss_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_20",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_20\",\"line_id\":null,\"label\":\"Part VIII (c) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"allowed_loss_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"allowed_loss_activity_4\",\"evidence\":[\"Part VIII – Allowed losses (see instructions)\",\"(c)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'allowed_loss_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_32",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_32\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (e) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_1\",\"evidence\":[\"(e)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_39",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_39\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (e) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_2\",\"evidence\":[\"(e)\",\"Allowed\",\"loss\",\"1c Subtract line 1b from line 1a. If zero or less, leave blank........\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_46",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_46\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (e) Allowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_allowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_3\",\"evidence\":[\"(e)\",\"Allowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_allowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_29",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_29\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_1\",\"evidence\":[\"(b)\",\"1c Subtract line 1b from line 1a. If zero or less, leave blank\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_36",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_36\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_2\",\"evidence\":[\"(b)\",\"1c Subtract line 1b from line 1a. If zero or less, leave blank........\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_43",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_43\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (b) Subtract line 1b from line 1a. If zero or less, leave blank\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_3\",\"evidence\":[\"1c Subtract line 1b from line 1a. If zero or less, leave blank........\",\"(b)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_30",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_30\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (c) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_1\",\"evidence\":[\"(c)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_37",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_37\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (c) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_2\",\"evidence\":[\"(c)\",\"Ratio\",\"1c Subtract line 1b from line 1a. If zero or less, leave blank........\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_44",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_44\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (c) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_3\",\"evidence\":[\"(c)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_31",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_31\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (d) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_1\",\"evidence\":[\"(d)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_38",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_38\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (d) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_2\",\"evidence\":[\"(d)\",\"Unallowed\",\"loss\",\"1c Subtract line 1b from line 1a. If zero or less, leave blank........\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_45",
+      "page": 3,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_45\",\"line_id\":\"1c\",\"label\":\"Part IX 1c (d) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"multiple_forms_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"multiple_forms_form_3\",\"evidence\":[\"(d)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'multiple_forms_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_50",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_50\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_1\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_58",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_58\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_2\",\"evidence\":[\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_66",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_66\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_3\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_74",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_74\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_4\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_82",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_82\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_5\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_51",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_51\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_1\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_59",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_59\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_2\",\"evidence\":[\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_67",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_67\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_3\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_75",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_75\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_4\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_83",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_83\",\"line_id\":null,\"label\":\"Part V Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"other_passive_activity_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"other_passive_activity_5\",\"evidence\":[\"Part V – For Part I, lines 2a, 2b, and 2c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'other_passive_activity_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_7",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_7\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_1\",\"evidence\":[\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_15",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_15\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_2\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_23",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_23\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_3\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_31",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_31\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_4\",\"evidence\":[\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_39",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_39\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (d) Gain\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_gain\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_5\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(d)\",\"Gain\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_gain'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_8",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_8\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_1\",\"evidence\":[\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_16",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_16\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_2\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_24",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_24\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_3\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_32",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_32\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_4\",\"evidence\":[\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_40",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_40\",\"line_id\":null,\"label\":\"Part IV Overall gain or loss (e) Loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"rental_real_estate_overall_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"rental_real_estate_5\",\"evidence\":[\"Part IV – For Part I, lines 1a, 1b, and 1c (see instructions)\",\"Overall gain or loss\",\"(e)\",\"Loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'rental_real_estate_overall_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_90",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_90\",\"line_id\":null,\"label\":\"Part VI (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_1\",\"evidence\":[\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_96",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_96\",\"line_id\":null,\"label\":\"Part VI (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_2\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_102",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_102\",\"line_id\":null,\"label\":\"Part VI (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_3\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_108",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_108\",\"line_id\":null,\"label\":\"Part VI (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_4\",\"evidence\":[\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_92",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_92\",\"line_id\":null,\"label\":\"Part VI (d) Subtract column (c) from column (a)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_remaining_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_1\",\"evidence\":[\"(d)\",\"Subtract column (c)\",\"from column (a)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_remaining_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_98",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_98\",\"line_id\":null,\"label\":\"Part VI (d) Subtract column (c) from column (a)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_remaining_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_2\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(d)\",\"Subtract column (c)\",\"from column (a)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_remaining_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_104",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_104\",\"line_id\":null,\"label\":\"Part VI (d) Subtract column (c) from column (a)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_remaining_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_3\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(d)\",\"Subtract column (c)\",\"from column (a)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_remaining_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_110",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_110\",\"line_id\":null,\"label\":\"Part VI (d) Subtract column (c) from column (a)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_remaining_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_4\",\"evidence\":[\"(d)\",\"Subtract column (c)\",\"from column (a)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_remaining_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_91",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_91\",\"line_id\":null,\"label\":\"Part VI (c) Special Allowance\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_special_allowance\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_1\",\"evidence\":[\"(c)\",\"Special\",\"Allowance\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_special_allowance'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_97",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_97\",\"line_id\":null,\"label\":\"Part VI (c) Special Allowance\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_special_allowance\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_2\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(c)\",\"Special\",\"Allowance\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_special_allowance'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_103",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_103\",\"line_id\":null,\"label\":\"Part VI (c) Special Allowance\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_special_allowance\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_3\",\"evidence\":[\"Part VI – Use this Part if an amount is shown on Part II, line 9 (see instructions)\",\"(c)\",\"Special\",\"Allowance\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_special_allowance'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_109",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_109\",\"line_id\":null,\"label\":\"Part VI (c) Special Allowance\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"special_allowance_activity_special_allowance\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"special_allowance_activity_4\",\"evidence\":[\"(c)\",\"Special\",\"Allowance\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'special_allowance_activity_special_allowance'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_117",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_117\",\"line_id\":null,\"label\":\"Part VII (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_1\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_122",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_122\",\"line_id\":null,\"label\":\"Part VII (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_2\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_127",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_127\",\"line_id\":null,\"label\":\"Part VII (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_3\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_132",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_132\",\"line_id\":null,\"label\":\"Part VII (b) Ratio\",\"value_type\":\"rate\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_ratio\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_4\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(b)\",\"Ratio\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_ratio'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_118",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_118\",\"line_id\":null,\"label\":\"Part VII (c) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_1\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(c)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_123",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_123\",\"line_id\":null,\"label\":\"Part VII (c) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_2\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(c)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_128",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_128\",\"line_id\":null,\"label\":\"Part VII (c) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_3\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(c)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_133",
+      "page": 2,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_133\",\"line_id\":null,\"label\":\"Part VII (c) Unallowed loss\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"unallowed_loss_activity_unallowed_loss\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"unallowed_loss_activity_4\",\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"(c)\",\"Unallowed\",\"loss\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'unallowed_loss_activity_unallowed_loss'"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_2.field_134",
+      "page": 2,
+      "code": "instruction_mapping_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_2.field_134\",\"line_id\":null,\"label\":\"Part VII Totals\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":null,\"binding\":\"unresolved\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Part VII – Allocation of unallowed losses (see instructions)\",\"Totals.......................................................\"],\"reason\":\"Extraneous fillable field placed in column 2 of the Part VII Totals row with no visible label or tax reporting function.\"}",
+      "message": "Instruction evidence corrected an unresolved field mapping"
+    },
+    {
+      "field_id": "ny.source_documents.it182_2025_fill_in.page_3.field_21",
+      "page": 3,
+      "code": "instruction_mapping_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it182_2025_fill_in.page_3.field_21\",\"line_id\":null,\"label\":\"Part VIII Totals\",\"value_type\":\"text\",\"mode\":\"user_entry\",\"semantic_id\":null,\"binding\":\"unresolved\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Part VIII – Allowed losses (see instructions)\",\"Totals.......................................................\"],\"reason\":\"Unused fillable cell in Part VIII totals row under Form or schedule column\"}",
+      "message": "Instruction evidence corrected an unresolved field mapping"
+    }
+  ]
+}

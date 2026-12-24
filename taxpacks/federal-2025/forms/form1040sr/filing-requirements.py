@@ -41,6 +41,28 @@ def form1040sr_filing_requirement(context):
             ],
         )
 
+    chart_c_ev = instruction(
+        "federal.source_documents.i1040gi.section_0018",
+        "You must file a return if any of the conditions below apply for 2025.",
+    )
+    se_net_earnings = semantic_value(context, "total_net_earnings_from_self_employment", type="money", blank="zero")
+    church_income = fact(context, "church_employee_income", type="money", label="Church employee income from Form W-2") or dollars(0)
+    sched2_part1 = semantic_value(context, "total_tax_part_1", type="money", blank="zero")
+    sched2_part2 = semantic_value(context, "total_other_taxes", type="money", blank="zero")
+    hsa_dist = semantic_value(context, "hsa_net_distributions", type="money", blank="zero")
+    if (
+        se_net_earnings >= dollars(400)
+        or church_income >= dollars(108.28)
+        or sched2_part1 > dollars(0)
+        or sched2_part2 > dollars(0)
+        or hsa_dist > dollars(0)
+    ):
+        return outcome(
+            "must_file",
+            reason="You must file a return because a Chart C condition applies (self-employment earnings, church employee income, Schedule 2 tax, or HSA distribution).",
+            evidence=[chart_c_ev],
+        )
+
     has_chart_c = fact(
         context,
         "has_chart_c_obligation",
@@ -51,12 +73,7 @@ def form1040sr_filing_requirement(context):
         return outcome(
             "must_file",
             reason="You must file a return because at least one condition in Chart C applies.",
-            evidence=[
-                instruction(
-                    "federal.source_documents.i1040gi.section_0018",
-                    "You must file a return if any of the conditions below apply for 2025.",
-                )
-            ],
+            evidence=[chart_c_ev],
         )
 
     claimed_dependent = fact(
@@ -79,12 +96,13 @@ def form1040sr_filing_requirement(context):
             type="money",
             label="Taxpayer's earned income",
         ) or dollars(0))
-        gross = (fact(
+        gross_fact = fact(
             context,
             "gross_income",
             type="money",
             label="Your gross income",
-        ) or dollars(0))
+        )
+        gross = max(gross_fact if gross_fact is not None else dollars(0), earned + unearned)
         taxpayer_blind = fact(
             context,
             "taxpayer_is_blind",

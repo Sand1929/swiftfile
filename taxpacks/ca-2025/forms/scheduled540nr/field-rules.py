@@ -7,9 +7,9 @@ def schedule_d_540nr_taxpayer_name(context):
     filing_status = choice(context, 'filing_status', label='Filing status', options={'single': 'Single', 'married_filing_jointly': 'Married/RDP filing jointly', 'married_filing_separately': 'Married/RDP filing separately', 'head_of_household': 'Head of household', 'qualifying_surviving_spouse': 'Qualifying surviving spouse/RDP'})
     if filing_status == 'married_filing_jointly':
         spouse_first = fact(context, 'spouse_first_name', type='text', label="Spouse's/RDP's first name")
-        spouse_middle = fact(context, 'ca.form540nr.spouse.middle_initial', type='text', label="Spouse's/RDP's middle initial")
+        spouse_middle = fact(context, 'spouse.middle_initial', type='text', label="Spouse's/RDP's middle initial")
         spouse_last = fact(context, 'spouse_last_name', type='text', label="Spouse's/RDP's last name")
-        spouse_suffix = fact(context, 'ca.form540nr.spouse.suffix', type='text', label="Spouse's/RDP's suffix")
+        spouse_suffix = fact(context, 'spouse.suffix', type='text', label="Spouse's/RDP's suffix")
         spouse_name = ''
         if spouse_first is not None and spouse_first != '':
             spouse_name = spouse_first
@@ -1173,7 +1173,7 @@ def schedule_d_540nr_line_9_allowable_loss(context):
 def schedule_d_540nr_line_10_federal_gain_or_loss(context):
     federal_gain_or_loss = fact(
         context,
-        "capital_gain_or_loss_federal_amount",
+        "capital_gain_or_loss_federal",
         type="money",
         label="Federal capital gain or (loss)",
         description="Gain or (loss) from federal Form 1040 or 1040-SR, line 7a. Enter a loss as a negative number.",

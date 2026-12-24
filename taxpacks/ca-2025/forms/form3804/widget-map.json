@@ -2,12 +2,12 @@
   "schema_version": 1,
   "form_id": "ca.form3804",
   "document_id": "ca.source_documents.2025_3804",
-  "template_pdf_sha256": "2b040f2a8d35fb5ef716097c2fc0c2b391db3ae43353f3034ba40ce28021bdf3",
+  "template_pdf_sha256": "a479ed751ee59aea4c2f51157b4bd58e2177521ddd0a849fffbb16a8d0397ec7",
   "widgets": {
     "ca.source_documents.2025_3804.page_1.field_1": {
       "page": 1,
       "widget_index": 1,
-      "pdf_field_name": "Electing Qualified P T E Business name (as shown on tax return)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_1",
       "pdf_field_type": "Text",
       "rect": [
         35.986,
@@ -17,13 +17,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_10": {
       "page": 1,
       "widget_index": 10,
-      "pdf_field_name": "Line 1. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_10",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -33,45 +37,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_11": {
       "page": 1,
       "widget_index": 11,
-      "pdf_field_name": "Line 1. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_11",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         234.398,
         428.65,
         240.767
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_12": {
       "page": 1,
       "widget_index": 12,
-      "pdf_field_name": "Line 1. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_12",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.798,
         234.398,
         489.085,
         240.787
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_13": {
       "page": 1,
       "widget_index": 13,
-      "pdf_field_name": "Line 1. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_13",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -81,13 +97,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_14": {
       "page": 1,
       "widget_index": 14,
-      "pdf_field_name": "Line 1. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_14",
       "pdf_field_type": "Text",
       "rect": [
         478.261,
@@ -97,13 +117,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_15": {
       "page": 1,
       "widget_index": 15,
-      "pdf_field_name": "Line 1. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_15",
       "pdf_field_type": "Text",
       "rect": [
         478.261,
@@ -113,13 +137,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_16": {
       "page": 1,
       "widget_index": 16,
-      "pdf_field_name": "Line 2. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_16",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -129,13 +157,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_17": {
       "page": 1,
       "widget_index": 17,
-      "pdf_field_name": "Line 2. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_17",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -145,13 +177,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_18": {
       "page": 1,
       "widget_index": 18,
-      "pdf_field_name": "Line 2. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_18",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -161,61 +197,77 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_19": {
       "page": 1,
       "widget_index": 19,
-      "pdf_field_name": "Line 2. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_19",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.356,
         300.166,
         428.656,
         306.534
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_2": {
       "page": 1,
       "widget_index": 2,
-      "pdf_field_name": "Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_2",
+      "pdf_field_type": "CheckBox",
       "rect": [
         430.641,
         87.859,
         436.955,
         94.254
       ],
-      "on_state": "Federal#20Employer#20Identification#20Number.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_20": {
       "page": 1,
       "widget_index": 20,
-      "pdf_field_name": "Line 2. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_20",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.804,
         300.166,
         489.084,
         306.534
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_21": {
       "page": 1,
       "widget_index": 21,
-      "pdf_field_name": "Line 2. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_21",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -225,13 +277,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_22": {
       "page": 1,
       "widget_index": 22,
-      "pdf_field_name": "Line 2. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_22",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -241,13 +297,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_23": {
       "page": 1,
       "widget_index": 23,
-      "pdf_field_name": "Line 2. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_23",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -257,13 +317,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_24": {
       "page": 1,
       "widget_index": 24,
-      "pdf_field_name": "Line 3. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_24",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -273,13 +337,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_25": {
       "page": 1,
       "widget_index": 25,
-      "pdf_field_name": "Line 3. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_25",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -289,13 +357,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_26": {
       "page": 1,
       "widget_index": 26,
-      "pdf_field_name": "Line 3. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_26",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -305,45 +377,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_27": {
       "page": 1,
       "widget_index": 27,
-      "pdf_field_name": "Line 3. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_27",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         366.276,
         428.65,
         372.627
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_28": {
       "page": 1,
       "widget_index": 28,
-      "pdf_field_name": "Line 3. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_28",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.805,
         366.259,
         489.103,
         372.637
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_29": {
       "page": 1,
       "widget_index": 29,
-      "pdf_field_name": "Line 3. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_29",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -353,29 +437,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_3": {
       "page": 1,
       "widget_index": 3,
-      "pdf_field_name": "Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_3",
+      "pdf_field_type": "CheckBox",
       "rect": [
         461.466,
         87.859,
         467.76,
         94.254
       ],
-      "on_state": "California#20corporation#20number.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ca_corp_no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_30": {
       "page": 1,
       "widget_index": 30,
-      "pdf_field_name": "Line 3. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_30",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -385,13 +477,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_31": {
       "page": 1,
       "widget_index": 31,
-      "pdf_field_name": "Line 3. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_31",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -401,13 +497,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_32": {
       "page": 1,
       "widget_index": 32,
-      "pdf_field_name": "Line 4. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_32",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -417,13 +517,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_33": {
       "page": 1,
       "widget_index": 33,
-      "pdf_field_name": "Line 4. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_33",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -433,13 +537,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_34": {
       "page": 1,
       "widget_index": 34,
-      "pdf_field_name": "Line 4. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_34",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -449,45 +557,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_35": {
       "page": 1,
       "widget_index": 35,
-      "pdf_field_name": "Line 4. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_35",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         432.284,
         428.65,
         438.645
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_36": {
       "page": 1,
       "widget_index": 36,
-      "pdf_field_name": "Line 4. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_36",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.788,
         432.284,
         489.1,
         438.645
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_37": {
       "page": 1,
       "widget_index": 37,
-      "pdf_field_name": "Line 4. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_37",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -497,13 +617,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_38": {
       "page": 1,
       "widget_index": 38,
-      "pdf_field_name": "Line 4. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_38",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -513,13 +637,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_39": {
       "page": 1,
       "widget_index": 39,
-      "pdf_field_name": "Line 4. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_39",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -529,29 +657,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_4": {
       "page": 1,
       "widget_index": 4,
-      "pdf_field_name": "Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_4",
+      "pdf_field_type": "CheckBox",
       "rect": [
         514.961,
         87.859,
         521.263,
         94.254
       ],
-      "on_state": "California#20Secretary#20of#20State#20#28S#20O#20S#29#20file#20number.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ca_sos_file_no",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_40": {
       "page": 1,
       "widget_index": 40,
-      "pdf_field_name": "Line 5. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_40",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -561,13 +697,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_41": {
       "page": 1,
       "widget_index": 41,
-      "pdf_field_name": "Line 5. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_41",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -577,13 +717,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_42": {
       "page": 1,
       "widget_index": 42,
-      "pdf_field_name": "Line 5. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_42",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -593,45 +737,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_43": {
       "page": 1,
       "widget_index": 43,
-      "pdf_field_name": "Line 5. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_43",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         498.266,
         428.65,
         504.641
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_44": {
       "page": 1,
       "widget_index": 44,
-      "pdf_field_name": "Line 5. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_44",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.791,
         498.266,
         489.099,
         504.641
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_45": {
       "page": 1,
       "widget_index": 45,
-      "pdf_field_name": "Line 5. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_45",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -641,13 +797,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_46": {
       "page": 1,
       "widget_index": 46,
-      "pdf_field_name": "Line 5. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_46",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -657,13 +817,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_47": {
       "page": 1,
       "widget_index": 47,
-      "pdf_field_name": "Line 5. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_47",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -673,13 +837,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_48": {
       "page": 1,
       "widget_index": 48,
-      "pdf_field_name": "Line 6. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_48",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -689,13 +857,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_49": {
       "page": 1,
       "widget_index": 49,
-      "pdf_field_name": "Line 6. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_49",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -705,13 +877,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_5": {
       "page": 1,
       "widget_index": 5,
-      "pdf_field_name": "F E I N, C A Corporation number, C A S O S file number (12 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_5",
       "pdf_field_type": "Text",
       "rect": [
         428.272,
@@ -721,13 +897,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_50": {
       "page": 1,
       "widget_index": 50,
-      "pdf_field_name": "Line 6. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_50",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -737,45 +917,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_51": {
       "page": 1,
       "widget_index": 51,
-      "pdf_field_name": "Line 6. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_51",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         564.272,
         428.65,
         570.616
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_52": {
       "page": 1,
       "widget_index": 52,
-      "pdf_field_name": "Line 6. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_52",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.791,
         564.272,
         489.112,
         570.606
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_53": {
       "page": 1,
       "widget_index": 53,
-      "pdf_field_name": "Line 6. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_53",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -785,13 +977,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_54": {
       "page": 1,
       "widget_index": 54,
-      "pdf_field_name": "Line 6. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_54",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -801,13 +997,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_55": {
       "page": 1,
       "widget_index": 55,
-      "pdf_field_name": "Line 6. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_55",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -817,13 +1017,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_56": {
       "page": 1,
       "widget_index": 56,
-      "pdf_field_name": "Line 7. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_56",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -833,13 +1037,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_57": {
       "page": 1,
       "widget_index": 57,
-      "pdf_field_name": "Line 7. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_57",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -849,13 +1057,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_58": {
       "page": 1,
       "widget_index": 58,
-      "pdf_field_name": "Line 7. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_58",
       "pdf_field_type": "Text",
       "rect": [
         257.364,
@@ -865,29 +1077,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_59": {
       "page": 1,
       "widget_index": 59,
-      "pdf_field_name": "Line 7. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_59",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.342,
         630.269,
         428.65,
         636.627
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_6": {
       "page": 1,
       "widget_index": 6,
-      "pdf_field_name": "Part I, Line 1. Total qualified net income from all qualified taxpayers (combine all box a amounts from the Schedule of Qualified Taxpayers below, Side 2, and any additional pages)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_6",
       "pdf_field_type": "Text",
       "rect": [
         478.252,
@@ -897,29 +1117,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_60": {
       "page": 1,
       "widget_index": 60,
-      "pdf_field_name": "Line 7. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_60",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.784,
         630.269,
         489.098,
         636.627
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_61": {
       "page": 1,
       "widget_index": 61,
-      "pdf_field_name": "Line 7. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_61",
       "pdf_field_type": "Text",
       "rect": [
         432.266,
@@ -929,13 +1157,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_62": {
       "page": 1,
       "widget_index": 62,
-      "pdf_field_name": "Line 7. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_62",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -945,13 +1177,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_63": {
       "page": 1,
       "widget_index": 63,
-      "pdf_field_name": "Line 7. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_63",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -961,13 +1197,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_7": {
       "page": 1,
       "widget_index": 7,
-      "pdf_field_name": "Line 3. Multiply line 1 by line 2. This is the total amount of elective tax. Enter the result here and on Form 100S, line 29; or Form 565, line 25; or Form 568, line 4. See instructions",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_7",
       "pdf_field_type": "Text",
       "rect": [
         478.252,
@@ -977,13 +1217,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_8": {
       "page": 1,
       "widget_index": 8,
-      "pdf_field_name": "Part II, Line 1. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_8",
       "pdf_field_type": "Text",
       "rect": [
         66.593,
@@ -993,13 +1237,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_1.field_9": {
       "page": 1,
       "widget_index": 9,
-      "pdf_field_name": "Line 1. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_1.field_9",
       "pdf_field_type": "Text",
       "rect": [
         228.844,
@@ -1009,13 +1257,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_1": {
       "page": 2,
       "widget_index": 1,
-      "pdf_field_name": "Electing Qualified P T E Name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_1",
       "pdf_field_type": "Text",
       "rect": [
         143.986,
@@ -1025,13 +1277,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_10": {
       "page": 2,
       "widget_index": 10,
-      "pdf_field_name": "Line 8. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_10",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -1041,13 +1297,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_11": {
       "page": 2,
       "widget_index": 11,
-      "pdf_field_name": "Line 9. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_11",
       "pdf_field_type": "Text",
       "rect": [
         66.6642,
@@ -1057,13 +1317,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_12": {
       "page": 2,
       "widget_index": 12,
-      "pdf_field_name": "Line 9. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_12",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1073,13 +1337,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_13": {
       "page": 2,
       "widget_index": 13,
-      "pdf_field_name": "Line 9. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_13",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1089,45 +1357,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_14": {
       "page": 2,
       "widget_index": 14,
-      "pdf_field_name": "Line 9. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_14",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         174.705,
         428.65,
         181.066
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_15": {
       "page": 2,
       "widget_index": 15,
-      "pdf_field_name": "Line 9. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_15",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.793,
         174.705,
         489.084,
         181.066
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_16": {
       "page": 2,
       "widget_index": 16,
-      "pdf_field_name": "Line 9. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_16",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -1137,13 +1417,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_17": {
       "page": 2,
       "widget_index": 17,
-      "pdf_field_name": "Line 9. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_17",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -1153,13 +1437,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_18": {
       "page": 2,
       "widget_index": 18,
-      "pdf_field_name": "Line 9. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_18",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -1169,13 +1457,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_19": {
       "page": 2,
       "widget_index": 19,
-      "pdf_field_name": "Line 10. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_19",
       "pdf_field_type": "Text",
       "rect": [
         66.6752,
@@ -1185,13 +1477,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_2": {
       "page": 2,
       "widget_index": 2,
-      "pdf_field_name": "Electing Qualified P T E ID Number",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_2",
       "pdf_field_type": "Text",
       "rect": [
         459.0,
@@ -1201,13 +1497,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_20": {
       "page": 2,
       "widget_index": 20,
-      "pdf_field_name": "Line 10. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_20",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1217,13 +1517,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_21": {
       "page": 2,
       "widget_index": 21,
-      "pdf_field_name": "Line 10. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_21",
       "pdf_field_type": "Text",
       "rect": [
         257.342,
@@ -1233,45 +1537,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_22": {
       "page": 2,
       "widget_index": 22,
-      "pdf_field_name": "Line 10. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_22",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         240.802,
         428.65,
         247.163
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_23": {
       "page": 2,
       "widget_index": 23,
-      "pdf_field_name": "Line 10. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_23",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.785,
         240.802,
         489.079,
         247.163
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_24": {
       "page": 2,
       "widget_index": 24,
-      "pdf_field_name": "Line 10. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_24",
       "pdf_field_type": "Text",
       "rect": [
         431.926,
@@ -1281,13 +1597,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_25": {
       "page": 2,
       "widget_index": 25,
-      "pdf_field_name": "Line 10. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_25",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -1297,13 +1617,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_26": {
       "page": 2,
       "widget_index": 26,
-      "pdf_field_name": "Line 10. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_26",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -1313,13 +1637,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_27": {
       "page": 2,
       "widget_index": 27,
-      "pdf_field_name": "Line 11. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_27",
       "pdf_field_type": "Text",
       "rect": [
         66.708,
@@ -1329,13 +1657,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_28": {
       "page": 2,
       "widget_index": 28,
-      "pdf_field_name": "Line 11. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_28",
       "pdf_field_type": "Text",
       "rect": [
         229.352,
@@ -1345,13 +1677,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_29": {
       "page": 2,
       "widget_index": 29,
-      "pdf_field_name": "Line 11. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_29",
       "pdf_field_type": "Text",
       "rect": [
         257.318,
@@ -1361,13 +1697,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_3": {
       "page": 2,
       "widget_index": 3,
-      "pdf_field_name": "Line 8. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_3",
       "pdf_field_type": "Text",
       "rect": [
         66.6587,
@@ -1377,45 +1717,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_30": {
       "page": 2,
       "widget_index": 30,
-      "pdf_field_name": "Line 11. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_30",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.349,
         306.809,
         428.65,
         313.163
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_31": {
       "page": 2,
       "widget_index": 31,
-      "pdf_field_name": "Line 11. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_31",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.786,
         306.809,
         489.093,
         313.163
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_32": {
       "page": 2,
       "widget_index": 32,
-      "pdf_field_name": "Line 11. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_32",
       "pdf_field_type": "Text",
       "rect": [
         431.917,
@@ -1425,13 +1777,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_33": {
       "page": 2,
       "widget_index": 33,
-      "pdf_field_name": "Line 11. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_33",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -1441,13 +1797,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_34": {
       "page": 2,
       "widget_index": 34,
-      "pdf_field_name": "Line 11. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_34",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -1457,13 +1817,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_35": {
       "page": 2,
       "widget_index": 35,
-      "pdf_field_name": "Line 12. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_35",
       "pdf_field_type": "Text",
       "rect": [
         66.6423,
@@ -1473,13 +1837,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_36": {
       "page": 2,
       "widget_index": 36,
-      "pdf_field_name": "Line 12. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_36",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1489,13 +1857,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_37": {
       "page": 2,
       "widget_index": 37,
-      "pdf_field_name": "Line 12. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_37",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1505,45 +1877,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_38": {
       "page": 2,
       "widget_index": 38,
-      "pdf_field_name": "Line 12. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_38",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         372.809,
         428.65,
         379.157
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_39": {
       "page": 2,
       "widget_index": 39,
-      "pdf_field_name": "Line 12. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_39",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.792,
         372.809,
         489.1,
         379.157
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_4": {
       "page": 2,
       "widget_index": 4,
-      "pdf_field_name": "Line 8. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_4",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1553,13 +1937,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_40": {
       "page": 2,
       "widget_index": 40,
-      "pdf_field_name": "Line 12. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_40",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -1569,13 +1957,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_41": {
       "page": 2,
       "widget_index": 41,
-      "pdf_field_name": "Line 12. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_41",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -1585,13 +1977,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_42": {
       "page": 2,
       "widget_index": 42,
-      "pdf_field_name": "Line 12. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_42",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -1601,13 +1997,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_43": {
       "page": 2,
       "widget_index": 43,
-      "pdf_field_name": "Line 13. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_43",
       "pdf_field_type": "Text",
       "rect": [
         66.6752,
@@ -1617,13 +2017,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_44": {
       "page": 2,
       "widget_index": 44,
-      "pdf_field_name": "Line 13. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_44",
       "pdf_field_type": "Text",
       "rect": [
         229.319,
@@ -1633,13 +2037,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_45": {
       "page": 2,
       "widget_index": 45,
-      "pdf_field_name": "Line 13. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_45",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1649,45 +2057,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_46": {
       "page": 2,
       "widget_index": 46,
-      "pdf_field_name": "Line 13. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_46",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         438.8,
         428.65,
         445.155
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_47": {
       "page": 2,
       "widget_index": 47,
-      "pdf_field_name": "Line 13. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_47",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.797,
         438.8,
         489.111,
         445.155
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_48": {
       "page": 2,
       "widget_index": 48,
-      "pdf_field_name": "Line 13. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_48",
       "pdf_field_type": "Text",
       "rect": [
         431.926,
@@ -1697,13 +2117,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_49": {
       "page": 2,
       "widget_index": 49,
-      "pdf_field_name": "Line 13. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_49",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -1713,13 +2137,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_5": {
       "page": 2,
       "widget_index": 5,
-      "pdf_field_name": "Line 8. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_5",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1729,13 +2157,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_50": {
       "page": 2,
       "widget_index": 50,
-      "pdf_field_name": "Line 13. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_50",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -1745,13 +2177,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_51": {
       "page": 2,
       "widget_index": 51,
-      "pdf_field_name": "Line 14. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_51",
       "pdf_field_type": "Text",
       "rect": [
         66.708,
@@ -1761,13 +2197,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_52": {
       "page": 2,
       "widget_index": 52,
-      "pdf_field_name": "Line 14. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_52",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1777,13 +2217,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_53": {
       "page": 2,
       "widget_index": 53,
-      "pdf_field_name": "Line 14. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_53",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1793,45 +2237,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_54": {
       "page": 2,
       "widget_index": 54,
-      "pdf_field_name": "Line 14. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_54",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         504.9,
         428.65,
         511.268
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_55": {
       "page": 2,
       "widget_index": 55,
-      "pdf_field_name": "Line 14. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_55",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.806,
         504.9,
         489.104,
         511.268
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_56": {
       "page": 2,
       "widget_index": 56,
-      "pdf_field_name": "Line 14. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_56",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -1841,13 +2297,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_57": {
       "page": 2,
       "widget_index": 57,
-      "pdf_field_name": "Line 14. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_57",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -1857,13 +2317,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_58": {
       "page": 2,
       "widget_index": 58,
-      "pdf_field_name": "Line 14. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_58",
       "pdf_field_type": "Text",
       "rect": [
         478.255,
@@ -1873,13 +2337,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_59": {
       "page": 2,
       "widget_index": 59,
-      "pdf_field_name": "Line 15. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_59",
       "pdf_field_type": "Text",
       "rect": [
         66.708,
@@ -1889,29 +2357,37 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_6": {
       "page": 2,
       "widget_index": 6,
-      "pdf_field_name": "Line 8. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_6",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         108.951,
         428.65,
         115.308
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_60": {
       "page": 2,
       "widget_index": 60,
-      "pdf_field_name": "Line 15. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_60",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -1921,13 +2397,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_61": {
       "page": 2,
       "widget_index": 61,
-      "pdf_field_name": "Line 15. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_61",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -1937,45 +2417,57 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_62": {
       "page": 2,
       "widget_index": 62,
-      "pdf_field_name": "Line 15. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_62",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         570.79,
         428.65,
         577.158
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_63": {
       "page": 2,
       "widget_index": 63,
-      "pdf_field_name": "Line 15. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_63",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.806,
         570.79,
         489.1,
         577.158
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_64": {
       "page": 2,
       "widget_index": 64,
-      "pdf_field_name": "Line 15. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_64",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -1985,13 +2477,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_65": {
       "page": 2,
       "widget_index": 65,
-      "pdf_field_name": "Line 15. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_65",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -2001,13 +2497,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_66": {
       "page": 2,
       "widget_index": 66,
-      "pdf_field_name": "Line 15. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_66",
       "pdf_field_type": "Text",
       "rect": [
         478.248,
@@ -2017,13 +2517,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_67": {
       "page": 2,
       "widget_index": 67,
-      "pdf_field_name": "Line 16. First name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_67",
       "pdf_field_type": "Text",
       "rect": [
         66.708,
@@ -2033,13 +2537,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_68": {
       "page": 2,
       "widget_index": 68,
-      "pdf_field_name": "Line 16. Initial",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_68",
       "pdf_field_type": "Text",
       "rect": [
         229.36,
@@ -2049,13 +2557,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 1,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_69": {
       "page": 2,
       "widget_index": 69,
-      "pdf_field_name": "Line 16. Last name",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_69",
       "pdf_field_type": "Text",
       "rect": [
         257.367,
@@ -2065,61 +2577,77 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_7": {
       "page": 2,
       "widget_index": 7,
-      "pdf_field_name": "Line 8. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_7",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.794,
         108.951,
         489.074,
         115.308
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_70": {
       "page": 2,
       "widget_index": 70,
-      "pdf_field_name": "Line 16. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_70",
+      "pdf_field_type": "CheckBox",
       "rect": [
         422.369,
         636.9,
         428.65,
         643.254
       ],
-      "on_state": "S#20S#20N#20or#20I#20T#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "ssn_or_itin",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_71": {
       "page": 2,
       "widget_index": 71,
-      "pdf_field_name": "Line 16. Select Entity type",
-      "pdf_field_type": "RadioButton",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_71",
+      "pdf_field_type": "CheckBox",
       "rect": [
         482.785,
         636.91,
         489.086,
         643.254
       ],
-      "on_state": "F#20E#20I#20N.",
+      "on_state": "Yes",
       "off_state": "Off",
+      "option": "fein",
+      "choice_values": [],
       "max_len": null,
-      "read_only": false
+      "read_only": false,
+      "format": "default",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_72": {
       "page": 2,
       "widget_index": 72,
-      "pdf_field_name": "Line 16. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_72",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -2129,13 +2657,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_73": {
       "page": 2,
       "widget_index": 73,
-      "pdf_field_name": "Line 16. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_73",
       "pdf_field_type": "Text",
       "rect": [
         478.261,
@@ -2145,13 +2677,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_74": {
       "page": 2,
       "widget_index": 74,
-      "pdf_field_name": "Line 16. (b) Elective tax credit amount (Multiply box a by 9.3% and enter the result.)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_74",
       "pdf_field_type": "Text",
       "rect": [
         478.261,
@@ -2161,13 +2697,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_8": {
       "page": 2,
       "widget_index": 8,
-      "pdf_field_name": "Line 8. S S N or I T I N, F E I N (9 digits)",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_8",
       "pdf_field_type": "Text",
       "rect": [
         431.942,
@@ -2177,13 +2717,17 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 9,
-      "read_only": false
+      "read_only": false,
+      "format": "digits_only",
+      "source_field_id": null
     },
     "ca.source_documents.2025_3804.page_2.field_9": {
       "page": 2,
       "widget_index": 9,
-      "pdf_field_name": "Line 8. (a) Sum of pro-rata or distributive share and guaranteed payments included in qualified net income",
+      "pdf_field_name": "ca.source_documents.2025_3804.page_2.field_9",
       "pdf_field_type": "Text",
       "rect": [
         478.241,
@@ -2193,8 +2737,12 @@
       ],
       "on_state": null,
       "off_state": null,
+      "option": null,
+      "choice_values": [],
       "max_len": 12,
-      "read_only": false
+      "read_only": false,
+      "format": "rounded_dollars",
+      "source_field_id": null
     }
   }
 }

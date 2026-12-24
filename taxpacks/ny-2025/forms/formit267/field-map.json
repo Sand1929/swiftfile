@@ -1,0 +1,392 @@
+{
+  "form_id": "ny.formit267",
+  "document_id": "ny.source_documents.it267_2025_fill_in",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_2",
+          "line_id": null,
+          "label": "Your Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Your Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_3",
+          "line_id": null,
+          "label": "Purchase - A Date equipment placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_system_date_placed_in_service.purchase",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "purchase",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Purchase",
+            "A",
+            "Date equipment",
+            "placed in service (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_4",
+          "line_id": null,
+          "label": "Purchase - B Qualified expenditures (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_system_qualified_expenditures",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "purchase",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase",
+            "B",
+            "Qualified expenditures",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_5",
+          "line_id": null,
+          "label": "Purchase - C Column B x 25% (0.25) this amount is limited (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_system_purchase_tentative_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "purchase",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Purchase",
+            "C",
+            "Column B x 25% (0.25) this amount",
+            "is limited (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_6",
+          "line_id": null,
+          "label": "Lease - A Date equipment placed in service (mmddyyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_system_date_placed_in_service.lease",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "lease",
+          "format": "date_mmddyyyy",
+          "evidence": [
+            "Lease",
+            "A",
+            "Date equipment placed",
+            "in service (mmddyyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_7",
+          "line_id": null,
+          "label": "Lease - B Qualified lease payments (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_system_qualified_lease_payments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "lease",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Lease",
+            "B",
+            "Qualified lease payments",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_8",
+          "line_id": null,
+          "label": "Lease - C Column B x 25% (0.25) this amount is limited (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_system_lease_tentative_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "lease",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Lease",
+            "C",
+            "Column B x 25% (0.25) this",
+            "amount is limited",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_9",
+          "line_id": null,
+          "label": "Lease - D Amount from column B paid in current tax year (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_system_lease_payments_paid_current_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "lease",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Lease",
+            "D",
+            "Amount from column B",
+            "paid in current tax year",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_10",
+          "line_id": null,
+          "label": "Lease - E Limitation (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_system_lease_credit_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "lease",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Lease",
+            "E",
+            "Limitation",
+            "(see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_11",
+          "line_id": "1",
+          "label": "1 Current year credit (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_credit_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Current year credit (see instructions).......................................................................................................",
+            "1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_12",
+          "line_id": "2",
+          "label": "2 Enter the carryover credit from last year’s Form IT-267, line 10",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "geothermal_credit_carryover_prior_year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Enter the carryover credit from last year’s Form IT-267, line 10...........................................................",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_13",
+          "line_id": "3",
+          "label": "3 Geothermal energy system credit (add lines 1 and 2)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_credit_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Geothermal energy system credit (add lines 1 and 2).............................................................................",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_14",
+          "line_id": "4",
+          "label": "4 Tax due before credits (see instructions)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "tax_due_before_credits",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 Tax due before credits (see instructions) ................................................................................................",
+            "4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_15",
+          "line_id": "5",
+          "label": "5 Other credits that you applied before this credit (see instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "other_credits_applied_before_credit",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Other credits that you applied before this credit (see instructions) .........................................................",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_16",
+          "line_id": "6",
+          "label": "6 Subtract line 5 from line 4",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_tax_less_other_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Subtract line 5 from line 4 ....................................................................................................................",
+            "6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_17",
+          "line_id": "7",
+          "label": "7 Enter the lesser of line 3 (or your portion of line 3) or line 6 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_credit_applied_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Enter the lesser of line 3 (or your portion of line 3) or line 6 (see instructions) .......................................",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_18",
+          "line_id": "8",
+          "label": "8 Subtract line 7 from line 3 (or your portion of line 3; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_credit_remaining",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "8 Subtract line 7 from line 3 (or your portion of line 3; see instructions) ........................................................",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_19",
+          "line_id": "10",
+          "label": "10 Amount of credit available for carryover to next year (subtract line 9 from line 8)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "geothermal_credit_carryover_available_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "10 Amount of credit available for carryover to next year (subtract line 9 from line 8) ....................................",
+            "10"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_5",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it267_2025_fill_in.page_1.field_5\",\"line_id\":null,\"label\":\"Purchase - C Column B x 25% (0.25) this amount is limited (see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"geothermal_system_tentative_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"purchase\",\"evidence\":[\"Purchase\",\"C\",\"Column B x 25% (0.25) this amount\",\"is limited (see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'geothermal_system_tentative_credit'"
+    },
+    {
+      "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_8",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it267_2025_fill_in.page_1.field_8\",\"line_id\":null,\"label\":\"Lease - C Column B x 25% (0.25) this amount is limited (see instructions)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"geothermal_system_tentative_credit\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"lease\",\"evidence\":[\"Lease\",\"C\",\"Column B x 25% (0.25) this\",\"amount is limited\",\"(see instructions)\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'geothermal_system_tentative_credit'"
+    },
+    {
+      "field_id": "ny.source_documents.it267_2025_fill_in.page_1.field_16",
+      "page": 1,
+      "code": "semantic_collision_corrected",
+      "evidence": "{\"field_id\":\"ny.source_documents.it267_2025_fill_in.page_1.field_16\",\"line_id\":\"6\",\"label\":\"6 Subtract line 5 from line 4\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"tax_less_other_credits\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6 Subtract line 5 from line 4 ....................................................................................................................\",\"6\"],\"reason\":null}",
+      "message": "Gemini corrected cross-form semantic collision 'tax_less_other_credits'"
+    }
+  ]
+}

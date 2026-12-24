@@ -16,6 +16,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Child’s name as shown on return"
           ],
@@ -32,6 +33,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Child’s SSN or ITIN",
             "Attach ONLY to the child’s Form 540 or Form 540NR."
@@ -49,6 +51,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s name (first, initial, and last). (Caution: See instructions before completing.)"
           ],
@@ -65,6 +68,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "Parent’s SSN or ITIN"
           ],
@@ -81,6 +85,7 @@
           "group_id": "parent_filing_status",
           "option": "single",
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s filing status (check one):",
             "Single"
@@ -98,6 +103,7 @@
           "group_id": "parent_filing_status",
           "option": "married_rdp_filing_jointly",
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s filing status (check one):",
             "Married/RDP filing jointly"
@@ -115,6 +121,7 @@
           "group_id": "parent_filing_status",
           "option": "married_rdp_filing_separately",
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s filing status (check one):",
             "Married/RDP filing separately"
@@ -132,6 +139,7 @@
           "group_id": "parent_filing_status",
           "option": "head_of_household",
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s filing status (check one):",
             "Head of household"
@@ -149,6 +157,7 @@
           "group_id": "parent_filing_status",
           "option": "qualifying_surviving_spouse_rdp",
           "component": null,
+          "format": "default",
           "evidence": [
             "Parent’s filing status (check one):",
             "Qualifying surviving spouse/RDP"
@@ -166,6 +175,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Enter the child’s unearned income"
           ],
@@ -182,6 +192,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 If the child did not itemize deductions on Form 540 or Form 540NR, enter $2,700. If the child itemized",
             "deductions, see instructions",
@@ -200,6 +211,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "3 Subtract line 2 from line 1. If zero or less, stop here; do not complete the rest of this form but attach",
             "it to the child’s return",
@@ -218,6 +230,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Enter the child’s taxable income from Form 540, line 19 or total taxable income from Form 540NR, line 19",
             "4"
@@ -235,6 +248,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "5 Net unearned income. Enter the smaller of line 3 or line 4. If zero or less, stop here; do not complete",
             "the rest of this form but attach it to the child’s return",
@@ -253,6 +267,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Enter the parent’s taxable income from Form 540, line 19; or total taxable income",
             "from Form 540NR, line 19. If zero or less, enter",
@@ -272,6 +287,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7 Enter the total net unearned income, if any, from form(s) FTB 3800, line 5, of all other children of the",
             "parent identified above. Do not include the amount from line 5 above. See instructions.",
@@ -290,6 +306,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8 Add line 5 through line 7",
             "8"
@@ -307,6 +324,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "9 Enter the tax on the amount on line 8 based on the parent’s filing status. Use the tax table or tax rate schedules",
             "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
@@ -325,6 +343,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Enter the parent’s tax from Form 540, line 31. See instructions for Form 540NR filers.",
             "Do not include any tax from form FTB 3803"
@@ -342,6 +361,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "11 Subtract line 10 from line 9. If you did not enter an amount on line 7, then enter the amount from",
             "line 11 on line 13 and skip line 12a and line 12b",
@@ -360,6 +380,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "12 a Add line 5 and line 7",
             "12a"
@@ -377,6 +398,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rate_decimal",
           "evidence": [
             "b Divide line 5 by line 12a. Enter the result as a decimal (rounded to four places)",
             "12b .____ ____ ____ ____"
@@ -394,6 +416,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "13 Multiply line 11 by the decimal amount on line 12b",
             "13"
@@ -411,6 +434,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "14 Subtract line 5 from line 4",
             "14"
@@ -428,6 +452,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "15 Enter the tax on the amount on line 14 based on the child’s filing status. Use the tax table or tax rate schedules",
             "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
@@ -446,6 +471,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "16 Add line 13 and line 15",
             "16"
@@ -463,6 +489,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "17 Enter the tax on the amount on line 4 based on the child’s filing status. Use the tax table or tax rate schedules",
             "found in the 2025 instructions for Form 540. See instructions for Form 540NR filers",
@@ -481,6 +508,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "18 Compare the amounts on line 16 and line 17. Enter the larger of the two amounts here and on the child’s",
             "Form 540, line 31. Also, check the box labeled “FTB 3800” on the child’s tax return.",

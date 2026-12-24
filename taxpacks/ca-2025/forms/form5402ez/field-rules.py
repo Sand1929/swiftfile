@@ -62,7 +62,7 @@ def primary_taxpayer_ssn_or_itin(context):
 def spouse_first_name(context):
     first_name = fact(
         context,
-        "first_name.spouse",
+        "spouse_first_name",
         type="text",
         label="If joint tax return, spouse’s/RDP’s first name",
     )
@@ -72,7 +72,7 @@ def spouse_first_name(context):
 def spouse_middle_initial(context):
     middle_initial = fact(
         context,
-        "middle_initial.spouse",
+        "spouse.middle_initial",
         type="text",
         label="Initial",
     )
@@ -82,7 +82,7 @@ def spouse_middle_initial(context):
 def spouse_last_name(context):
     last_name = fact(
         context,
-        "last_name.spouse",
+        "spouse_last_name",
         type="text",
         label="Last name",
     )
@@ -265,7 +265,7 @@ def primary_taxpayer_prior_name(context):
 def spouse_prior_name(context):
     prior_name = fact(
         context,
-        "prior_name.spouse",
+        "spouse.prior_name",
         type="text",
         label="Spouse’s/RDP’s prior last name",
         description="Last name only from your spouse’s/RDP’s 2024 tax return, if they filed under a different last name.",
@@ -3306,7 +3306,7 @@ def organ_donor_election_primary_taxpayer(context):
 def organ_donor_election_spouse(context):
     elected = fact(
         context,
-        "organ_donor_election.spouse",
+        "spouse.organ_donor_election",
         type="boolean",
         label="Organ Donor Election - Spouse/RDP (if joint tax return)",
     )

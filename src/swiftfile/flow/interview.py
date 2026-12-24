@@ -404,6 +404,8 @@ def _should_suppress_from_interview_entry(
     jurisdiction: str,
     has_refund: bool,
 ) -> bool:
+    if entry.visibility != "normal":
+        return True
     if entry.requires_refund and not has_refund:
         return True
     if entry.requires_dependents and len(model.dependents) == 0:
@@ -415,6 +417,25 @@ def _should_suppress_from_interview_entry(
                 return True
         elif actual != entry.depends_on.equals:
             return True
+    for cond in entry.hidden_when:
+        if cond.context_flag == "has_us_address":
+            flag_val = model.address is not None and bool(model.address.state)
+            if cond.equals is not None and flag_val is bool(cond.equals):
+                return True
+        elif cond.context_flag == "has_spouse":
+            flag_val = model.spouse is not None
+            if cond.equals is not None and flag_val is bool(cond.equals):
+                return True
+        elif cond.input_id is not None:
+            actual = (
+                model.filing_status.value
+                if cond.input_id == "filing_status" and model.filing_status is not None
+                else _manual_value(model, jurisdiction, cond.input_id)
+            )
+            if cond.equals is not None and actual == cond.equals:
+                return True
+            if cond.in_values and actual in cond.in_values:
+                return True
     return False
 
 

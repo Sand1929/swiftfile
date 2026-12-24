@@ -1,0 +1,59 @@
+{
+  "form_id": "ma.scheduleedip",
+  "values": [
+    {
+      "id": "tentative_credit_cep_ceep_cmrp",
+      "type": "money",
+      "field_id": "ma.source_documents.2025_schedule_edip.page_1.field_19",
+      "form_id": null,
+      "line_id": null,
+      "label": null
+    },
+    {
+      "id": "credit_allowable_cep_ceep_cmrp",
+      "type": "money",
+      "field_id": "ma.source_documents.2025_schedule_edip.page_1.field_21",
+      "form_id": null,
+      "line_id": null,
+      "label": null
+    },
+    {
+      "id": "tentative_credit_certified_job_creation_projects",
+      "type": "money",
+      "field_id": "ma.source_documents.2025_schedule_edip.page_1.field_24",
+      "form_id": null,
+      "line_id": null,
+      "label": null
+    },
+    {
+      "id": "credit_allowable_certified_job_creation_projects",
+      "type": "money",
+      "field_id": "ma.source_documents.2025_schedule_edip.page_1.field_26",
+      "form_id": null,
+      "line_id": null,
+      "label": null
+    },
+    {
+      "id": "total_credit_available",
+      "type": "money",
+      "field_id": "ma.source_documents.2025_schedule_edip.page_1.field_27",
+      "form_id": null,
+      "line_id": null,
+      "label": null
+    }
+  ],
+  "row_rules": [
+    {
+      "collection": "ma.schedulecms.section_1_rows",
+      "function_name": "schedule_edip_cms_section_1_rows",
+      "form_id": "ma.scheduleedip",
+      "columns": []
+    },
+    {
+      "collection": "ma.schedulecms.section_2_rows",
+      "function_name": "schedule_edip_cms_section_2_rows",
+      "form_id": "ma.scheduleedip",
+      "columns": []
+    }
+  ]
+}

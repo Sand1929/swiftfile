@@ -1,0 +1,599 @@
+{
+  "form_id": "va.form760f",
+  "document_id": "va.source_documents.2025_form_760f",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_1",
+          "line_id": null,
+          "label": "Calendar Year 2025 or taxable year beginning",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxable_year_begin_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "month_day",
+          "format": "default",
+          "evidence": [
+            "Calendar Year 2025 or taxable year beginning",
+            ", 2025 and ending"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_2",
+          "line_id": null,
+          "label": "taxable year ending month and day",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxable_year_end_date.month_day",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "month_day",
+          "format": "default",
+          "evidence": [
+            ", 2025 and ending",
+            ","
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_3",
+          "line_id": null,
+          "label": "taxable year ending year",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxable_year_end_date.year",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "year",
+          "format": "date_yyyy",
+          "evidence": [
+            ","
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_4",
+          "line_id": null,
+          "label": "First Name, Middle Initial and Last Name (of Both if Joint) - OR - Name of Estate or Trust",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "First Name, Middle Initial and Last Name (of Both if Joint) - OR - Name of Estate or Trust"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_5",
+          "line_id": null,
+          "label": "Your Social Security Number or FEIN",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn_or_fein",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Your Social Security Number or FEIN"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_6",
+          "line_id": null,
+          "label": "If Estate or Trust, Name and Title of Fiduciary",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "fiduciary_name_and_title",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "If Estate or Trust, Name and Title of Fiduciary"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_7",
+          "line_id": "1",
+          "label": "1. Exception 1 – 2024 Virginia Income Tax (Form 760 filers use the net tax amount from Line 19)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exception_1_prior_year_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "1. Exception 1 – 2024 Virginia Income Tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_8",
+          "line_id": "1",
+          "label": "1. Exception 1 – 2024 Virginia Income Tax (Form 760 filers use the net tax amount from Line 19) (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "1. Exception 1 – 2024 Virginia Income Tax"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_9",
+          "line_id": "2",
+          "label": "2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "exception_2_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_10",
+          "line_id": "2",
+          "label": "2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_11",
+          "line_id": "3",
+          "label": "3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax Adjustment and Tax Credits",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_tax_liability_after_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "Adjustment and Tax Credits. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_12",
+          "line_id": "3",
+          "label": "3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax Adjustment and Tax Credits (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "Adjustment and Tax Credits. See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_13",
+          "line_id": "4",
+          "label": "4. Enter 66 2/3% (.667) of the Amount on Line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "two_thirds_current_year_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "4. Enter 66 and thirdsand thirdsand thirds% (.667) of the Amount on Line 3",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_14",
+          "line_id": "4",
+          "label": "4. Enter 66 2/3% (.667) of the Amount on Line 3 (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "4. Enter 66 and thirdsand thirdsand thirds% (.667) of the Amount on Line 3",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_15",
+          "line_id": "5",
+          "label": "5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_tax_liability_after_credits.dollars",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits",
+            "5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_16",
+          "line_id": "5",
+          "label": "5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits (cents)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_tax_liability_after_credits.cents",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_17",
+          "line_id": "6",
+          "label": "6. Enter the Amount from Line 4 or Line 5, Whichever is Less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "required_annual_payment",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "6. Enter the Amount from Line 4 or Line 5, Whichever is Less",
+            "6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_18",
+          "line_id": "6",
+          "label": "6. Enter the Amount from Line 4 or Line 5, Whichever is Less (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "6. Enter the Amount from Line 4 or Line 5, Whichever is Less",
+            "6."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_19",
+          "line_id": "7",
+          "label": "7. Enter the Amount of Tax Withheld and/or the Amount of Estimated Tax Paid or Credited by January 15, 2026",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "tax_withheld_and_estimated_payments.dollars",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "7. Enter the Amount of Tax Withheld and/or the Amount of Estimated Tax Paid or Credited by",
+            "January 15, 2026",
+            "7."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_20",
+          "line_id": "7",
+          "label": "7. Enter the Amount of Tax Withheld and/or the Amount of Estimated Tax Paid or Credited by January 15, 2026 (cents)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "tax_withheld_and_estimated_payments.cents",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "January 15, 2026"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_21",
+          "line_id": "8",
+          "label": "8. Underpayment of Estimated Tax (Subtract the amount on Line 7 from the amount on Line 6)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "underpayment_of_estimated_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "8. Underpayment of Estimated Tax",
+            "(Subtract the amount on Line 7 from the amount on Line 6)",
+            "8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_22",
+          "line_id": "8",
+          "label": "8. Underpayment of Estimated Tax (Subtract the amount on Line 7 from the amount on Line 6) (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "8. Underpayment of Estimated Tax",
+            "(Subtract the amount on Line 7 from the amount on Line 6)",
+            "8."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_23",
+          "line_id": "9",
+          "label": "9. Amount of Underpayment From Line 8",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "underpayment_of_estimated_tax",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "9. Amount of Underpayment From Line 8",
+            "9."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_24",
+          "line_id": "9",
+          "label": "9. Amount of Underpayment From Line 8 (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "9. Amount of Underpayment From Line 8",
+            "9."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_25",
+          "line_id": "10",
+          "label": "10. Number of Days After January 15, 2026, Through the Date the Amount on Line 9 Was Paid or May 1, 2026, Whichever is Earlier (If May 1 is earlier, enter 106)",
+          "value_type": "whole_number",
+          "mode": "user_entry",
+          "semantic_id": "underpayment_days_subject_to_interest",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10. Number of Days After January 15, 2026, Through the Date the Amount on Line 9 Was Paid or",
+            "May 1, 2026, Whichever is Earlier",
+            "(If May 1 is earlier, enter 106)",
+            "10."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_26",
+          "line_id": "11",
+          "label": "11. Multiply Line 10 by the Daily Interest Rate of .00025 (9% per annum)",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "underpayment_interest_rate_factor",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "11. Multiply Line 10 by the Daily Interest Rate of .00025 (9% per annum)",
+            "11.",
+            "%"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_27",
+          "line_id": "12",
+          "label": "12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11 (See instructions on back)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "addition_to_tax_balance_due",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "dollars",
+          "format": "whole_dollars",
+          "evidence": [
+            "12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11",
+            "(See instructions on back)",
+            "12."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_form_760f.page_1.field_28",
+          "line_id": "12",
+          "label": "12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11 (See instructions on back) (cents)",
+          "value_type": "money",
+          "mode": "informational",
+          "semantic_id": null,
+          "binding": "informational",
+          "group_id": null,
+          "option": null,
+          "component": "cents",
+          "format": "cents_2digit",
+          "evidence": [
+            "12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11",
+            "(See instructions on back)",
+            "12."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_28",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_28\",\"line_id\":\"12\",\"label\":\"12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11 (See instructions on back) (cents)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"addition_to_tax_balance_due\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"12. Addition to Tax Balance Due – Multiply the Amount on Line 9 by Line 11\",\"(See instructions on back)\",\"12.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'addition_to_tax_balance_due'"
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_18",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_18\",\"line_id\":\"6\",\"label\":\"6. Enter the Amount from Line 4 or Line 5, Whichever is Less (cents)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"required_annual_payment\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"6. Enter the Amount from Line 4 or Line 5, Whichever is Less\",\"6.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'required_annual_payment'"
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_14",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_14\",\"line_id\":\"4\",\"label\":\"4. Enter 66 2/3% (.667) of the Amount on Line 3 (cents)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"two_thirds_current_year_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"4. Enter 66 and thirdsand thirdsand thirds% (.667) of the Amount on Line 3\",\"4.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'two_thirds_current_year_tax'"
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_22",
+      "page": 1,
+      "code": "duplicate_output_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_22\",\"line_id\":\"8\",\"label\":\"8. Underpayment of Estimated Tax (Subtract the amount on Line 7 from the amount on Line 6) (cents)\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"underpayment_of_estimated_tax\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"8. Underpayment of Estimated Tax\",\"(Subtract the amount on Line 7 from the amount on Line 6)\",\"8.\"],\"reason\":null}",
+      "message": "Gemini corrected duplicated output semantic ID 'underpayment_of_estimated_tax'"
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_11\",\"line_id\":\"3\",\"label\":\"3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax Adjustment and Tax Credits. See instructions. (If $150 or less, you are not required to file Form 760F)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income_tax_liability_after_credits.dollars\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dollars\",\"evidence\":[\"3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax\",\"Adjustment and Tax Credits. See instructions.\",\"(If $150 or less, you are not required to file Form 760F)\",\"3.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions compute Line 3 directly from the return: Form 760 tax less the total of Lines 23 through 25. The same rule applies to Form 760PY and Form 763. Every component is published in the package:\n- Form 760 Line 18 net tax: `net_amount_of_tax`.\n- Line 23 low-income or earned income credit: `credit_for_low_income_individuals_or_earned_income_credit`.\n- Line 24 other-state credit: `total_credit` (Schedule OSC).\n- Line 25 Schedule CR credits: `total_current_year_credits`.\n- Form 760PY: `total_tax`, `credit_amount_low_income_or_eic`.\n- Form 763: `nonresident_income_tax`, `low_income_credit.credit_amount`.\nAsking the taxpayer can contradict the computed return. That changes the $150 test, the Line 4 amount (.667 of Line 3), and therefore Lines 6, 8 and 12."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_12\",\"line_id\":\"3\",\"label\":\"3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax Adjustment and Tax Credits. See instructions. (If $150 or less, you are not required to file Form 760F) (cents)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income_tax_liability_after_credits.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"3. Enter the Amount of Your 2025 Virginia Income Tax Liability After the Spouse Tax\",\"Adjustment and Tax Credits. See instructions.\",\"(If $150 or less, you are not required to file Form 760F)\",\"3.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions compute Line 3 directly from the return: Form 760 tax less the total of Lines 23 through 25. The same rule applies to Form 760PY and Form 763. Every component is published in the package:\n- Form 760 Line 18 net tax: `net_amount_of_tax`.\n- Line 23 low-income or earned income credit: `credit_for_low_income_individuals_or_earned_income_credit`.\n- Line 24 other-state credit: `total_credit` (Schedule OSC).\n- Line 25 Schedule CR credits: `total_current_year_credits`.\n- Form 760PY: `total_tax`, `credit_amount_low_income_or_eic`.\n- Form 763: `nonresident_income_tax`, `low_income_credit.credit_amount`.\nAsking the taxpayer can contradict the computed return. That changes the $150 test, the Line 4 amount (.667 of Line 3), and therefore Lines 6, 8 and 12."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_7\",\"line_id\":\"1\",\"label\":\"1. Exception 1 – 2024 Virginia Income Tax (Form 760 filers use the net tax amount from Line 19)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"exception_1_prior_year_tax.dollars\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dollars\",\"evidence\":[\"1. Exception 1 – 2024 Virginia Income Tax\",\"(Form 760 filers use the net tax amount from Line 19)\",\"1.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions define Exception 1 against the 2024 tax minus the Spouse Tax Adjustment, low-income credit, other-state credit and Schedule CR credits. Line 5 asks for the same 2024 income tax liability after the Spouse Tax Adjustment and credits. Lines 1 and 5 are separate free entries, so they can disagree. Line 9 tests the exception against Line 1 while Line 6 uses Line 5, so contradictory answers can void or impose the addition to tax inconsistently. Line 1 should come from Line 5 once the remaining Exception 1 conditions are confirmed: the 2024 return showed a tax liability and covered a 12-month period."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_8\",\"line_id\":\"1\",\"label\":\"1. Exception 1 – 2024 Virginia Income Tax (Form 760 filers use the net tax amount from Line 19) (cents)\",\"value_type\":\"whole_number\",\"mode\":\"user_entry\",\"semantic_id\":\"exception_1_prior_year_tax.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"1. Exception 1 – 2024 Virginia Income Tax\",\"(Form 760 filers use the net tax amount from Line 19)\",\"1.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The instructions define Exception 1 against the 2024 tax minus the Spouse Tax Adjustment, low-income credit, other-state credit and Schedule CR credits. Line 5 asks for the same 2024 income tax liability after the Spouse Tax Adjustment and credits. Lines 1 and 5 are separate free entries, so they can disagree. Line 9 tests the exception against Line 1 while Line 6 uses Line 5, so contradictory answers can void or impose the addition to tax inconsistently. Line 1 should come from Line 5 once the remaining Exception 1 conditions are confirmed: the 2024 return showed a tax liability and covered a 12-month period."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_16\",\"line_id\":\"5\",\"label\":\"5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits (cents)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"prior_year_tax_liability_after_credits.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"5. Enter 2024 Income Tax Liability After the Spouse Tax Adjustment and Tax Credits\",\"5.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): field_16 (Line 5 cents) and field_20 (Line 7 cents) are mapped and asked as money, with a description saying to enter 0 to 99. Lines 6, 8 and 9 then pass them through cents(), treating them as a count of cents. An answer of 45 entered as money means $45, so the parts are interpreted inconsistently and Line 6 and Line 8 can be misstated. Lines 1 and 2 already ask their cents parts as whole numbers."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_20\",\"line_id\":\"7\",\"label\":\"7. Enter the Amount of Tax Withheld and/or the Amount of Estimated Tax Paid or Credited by January 15, 2026 (cents)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"tax_withheld_and_estimated_payments.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"7. Enter the Amount of Tax Withheld and/or the Amount of Estimated Tax Paid or Credited by\",\"January 15, 2026\",\"7.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): field_16 (Line 5 cents) and field_20 (Line 7 cents) are mapped and asked as money, with a description saying to enter 0 to 99. Lines 6, 8 and 9 then pass them through cents(), treating them as a count of cents. An answer of 45 entered as money means $45, so the parts are interpreted inconsistently and Line 6 and Line 8 can be misstated. Lines 1 and 2 already ask their cents parts as whole numbers."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_9\",\"line_id\":\"2\",\"label\":\"2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"exception_2_tax.dollars\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"dollars\",\"evidence\":[\"2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions\",\"2.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part I instructs taxpayers to complete the appropriate exception line only if they meet Exception 1 or Exception 2, and Line 2 instructions state that you qualify for Exception 2 only if your Line 7 withholding and timely estimated payments equal or exceed your 2024 tax recomputed using 2025 rates and exemptions. Unlike Line 1 (which is calculated and returns no_value unless Line 7 equals or exceeds Line 5), Line 2 (field_9 and field_10) is mapped as direct user_entry, so entering a recomputed 2024 tax amount prints on Line 2 even when Line 7 is smaller and Exception 2 is not met."
+    },
+    {
+      "field_id": "va.source_documents.2025_form_760f.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_form_760f.page_1.field_10\",\"line_id\":\"2\",\"label\":\"2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions (cents)\",\"value_type\":\"whole_number\",\"mode\":\"user_entry\",\"semantic_id\":\"exception_2_tax.cents\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"cents\",\"evidence\":[\"2. Exception 2 – Estimated Tax Based on 2024 Income Using 2025 Rates and Exemptions\",\"2.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Part I instructs taxpayers to complete the appropriate exception line only if they meet Exception 1 or Exception 2, and Line 2 instructions state that you qualify for Exception 2 only if your Line 7 withholding and timely estimated payments equal or exceed your 2024 tax recomputed using 2025 rates and exemptions. Unlike Line 1 (which is calculated and returns no_value unless Line 7 equals or exceeds Line 5), Line 2 (field_9 and field_10) is mapped as direct user_entry, so entering a recomputed 2024 tax amount prints on Line 2 even when Line 7 is smaller and Exception 2 is not met."
+    }
+  ]
+}

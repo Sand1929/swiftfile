@@ -1,0 +1,221 @@
+{
+  "form_id": "ma.schedulex",
+  "document_id": "ma.source_documents.2025_schedule_x",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.first",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer.name.last",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_5",
+          "line_id": "1",
+          "label": "Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_x.taxable_alimony_received",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_6",
+          "line_id": "2",
+          "label": "Taxable IRA/Keogh and Roth IRA conversion distributions (from worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_x.taxable_ira_keogh_distributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2",
+            "Taxable IRA/Keogh and Roth IRA conversion distributions (from worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_7",
+          "line_id": "3",
+          "label": "Other gambling winnings (sources other than Massachusetts state lottery). Not less than 0",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_x.other_gambling_winnings",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 Other gambling winnings (sources other than Massachusetts state lottery). Not less than 0",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_8",
+          "line_id": "4",
+          "label": "Fees and other 5.0% income. See instructions. Not less than 0.",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_x.fees_and_other_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4",
+            "Fees and other 5.0% income. See instructions. Not less than 0."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_9",
+          "line_id": "5",
+          "label": "PFML taxable distributions. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_x.pfml_taxable_distributions",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5",
+            "PFML taxable distributions. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_10",
+          "line_id": "6",
+          "label": "Excess business loss adjustment. See instructions",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "schedule_x.excess_business_loss_adjustment",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Excess business loss adjustment. See instructions"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_x.page_1.field_11",
+          "line_id": "7",
+          "label": "Total other 5.0% income. Add lines 1 through 6. Not less than 0. Enter here and on Form 1, line 9 or Form 1-NR/PY, line 11",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "schedule_x.total_other_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7",
+            "Total other 5.0% income. Add lines 1 through 6. Not less than 0. Enter here and on Form 1,",
+            "line 9 or Form 1-NR/PY, line 11"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_x.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_x.page_1.field_5\",\"line_id\":\"1\",\"label\":\"Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"schedule_x.taxable_alimony_received\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1\",\"Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Both Schedule X, line 1 ('full-and part-year residents only') and the Form 1-NR/PY instructions ('Line 1. Taxable Alimony Received (part-year residents only)') exclude nonresidents from reporting taxable alimony received. Because field_5 is mapped as an unconditional user_entry input, a pure nonresident filing Form 1-NR/PY who completes Schedule X for other Massachusetts-source income is asked for taxable alimony received and, if entered, has it included in Schedule X, line 7 and taxed on Form 1-NR/PY, line 11."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_x.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_x.page_1.field_5\",\"line_id\":\"1\",\"label\":\"Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions.\",\"value_type\":\"money\",\"mode\":\"calculated\",\"semantic_id\":\"schedule_x.taxable_alimony_received\",\"binding\":\"output\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Taxable alimony received (from U.S. return; full-and part-year residents only.) See instructions.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (rule_returns_a_fact): Schedule X line 1 ('Taxable alimony received (from U.S. return; full-and part-year residents only.)') is a taxpayer entry taken from U.S. Form 1040, Schedule 1, line 2a (for part-year residents, the amount received while a Massachusetts resident), and no federal Form 1040 Schedule 1 is part of this package. The field is misclassified in the field map as mode 'calculated' / binding 'output' instead of mode 'user_entry' / binding 'input'."
+    }
+  ]
+}

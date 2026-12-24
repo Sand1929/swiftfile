@@ -1,0 +1,6651 @@
+{
+  "schema_version": 1,
+  "jurisdiction": "ma",
+  "tax_year": 2025,
+  "bindings": {
+    "abandoned_building_renovation_deduction": {
+      "op": "user_question"
+    },
+    "accounting_method": {
+      "op": "user_question"
+    },
+    "accounting_method_other_description": {
+      "op": "user_question"
+    },
+    "additional_adjustments_to_income": {
+      "op": "user_question"
+    },
+    "additional_tax_on_installment_sales": {
+      "op": "user_question"
+    },
+    "adjustments_to_income_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "adjustments_to_income_other_spouse": {
+      "op": "user_question"
+    },
+    "adoption_exemption_amount": {
+      "op": "user_question"
+    },
+    "advertising_expense": {
+      "op": "user_question"
+    },
+    "alimony_paid_while_nonresident": {
+      "op": "user_question"
+    },
+    "allowable_prior_year_suspended_pal": {
+      "op": "user_question"
+    },
+    "amended_return_overpayment_from_original_return": {
+      "op": "user_question"
+    },
+    "amended_return_payments_made_with_original_return": {
+      "op": "user_question"
+    },
+    "annualized_income_installment_method_elected": {
+      "op": "user_question"
+    },
+    "approving_authority_name": {
+      "op": "user_question"
+    },
+    "authorized_credit_limit_eacc_award_cep_ceep_cmrp": {
+      "op": "user_question"
+    },
+    "auto_and_travel_expense": {
+      "op": "user_question"
+    },
+    "bad_debts_from_sales_or_services": {
+      "op": "user_question"
+    },
+    "bank_interest_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "bank_interest_nonresident_period": {
+      "op": "user_question"
+    },
+    "bank_interest_resident_period": {
+      "op": "user_question"
+    },
+    "bank_interest_total_modified": {
+      "op": "user_question"
+    },
+    "betterment_amount": {
+      "op": "user_question"
+    },
+    "betterment_interest_rate": {
+      "op": "user_question"
+    },
+    "betterment_municipality_name": {
+      "op": "user_question"
+    },
+    "betterment_repayment_years": {
+      "op": "user_question"
+    },
+    "business_address_city": {
+      "op": "user_question"
+    },
+    "business_address_foreign_country": {
+      "op": "user_question"
+    },
+    "business_address_foreign_postal_code": {
+      "op": "user_question"
+    },
+    "business_address_foreign_province": {
+      "op": "user_question"
+    },
+    "business_address_state": {
+      "op": "user_question"
+    },
+    "business_address_street": {
+      "op": "user_question"
+    },
+    "business_address_zip": {
+      "op": "user_question"
+    },
+    "business_ein": {
+      "op": "user_question"
+    },
+    "business_expenses_us_schedule_1_line_12": {
+      "op": "user_question"
+    },
+    "business_meals_100_percent_expenses": {
+      "op": "user_question"
+    },
+    "business_meals_50_percent_expenses": {
+      "op": "user_question"
+    },
+    "business_meals_80_percent_dot_expenses": {
+      "op": "user_question"
+    },
+    "business_name": {
+      "op": "user_question"
+    },
+    "business_number_of_employees": {
+      "op": "user_question"
+    },
+    "business_profession_income_loss_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "business_profession_income_loss_nonresident_period": {
+      "op": "user_question"
+    },
+    "business_profession_income_loss_resident_period": {
+      "op": "user_question"
+    },
+    "business_profession_income_loss_total_modified": {
+      "op": "user_question"
+    },
+    "business_profession_product_service": {
+      "op": "user_question"
+    },
+    "business_use_of_home_expenses": {
+      "op": "field",
+      "path": "federal.semantic_values.expenses_for_business_use_of_home",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule C Expenses for Business Use of Home"
+    },
+    "car_and_truck_expenses": {
+      "op": "user_question"
+    },
+    "carryover_credit_available_prior_year_1": {
+      "op": "user_question"
+    },
+    "carryover_credit_available_prior_year_2": {
+      "op": "user_question"
+    },
+    "carryover_losses_prior_years": {
+      "op": "user_question"
+    },
+    "certain_capital_gains_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "certain_capital_gains_nonresident_period": {
+      "op": "user_question"
+    },
+    "certain_capital_gains_resident_period": {
+      "op": "user_question"
+    },
+    "certain_capital_gains_total_modified": {
+      "op": "user_question"
+    },
+    "certain_gambling_losses_deduction_nonresident_period": {
+      "op": "user_question"
+    },
+    "certain_gambling_losses_deduction_resident_period": {
+      "op": "user_question"
+    },
+    "certificate_number": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_1": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_10": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_11": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_12": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_13": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_14": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_15": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_16": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_17": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_18": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_19": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_2": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_3": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_4": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_5": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_6": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_7": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_8": {
+      "op": "user_question"
+    },
+    "certificate_number.recapture_9": {
+      "op": "user_question"
+    },
+    "certificate_of_compliance_date": {
+      "op": "user_question"
+    },
+    "charitable_contributions_deduction_nonresident_period": {
+      "op": "user_question"
+    },
+    "charitable_contributions_deduction_resident_period": {
+      "op": "user_question"
+    },
+    "city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer City"
+    },
+    "claim_of_right_deduction_nonresident_period": {
+      "op": "user_question"
+    },
+    "claim_of_right_deduction_resident_period": {
+      "op": "user_question"
+    },
+    "claim_of_right_repayment_paid": {
+      "op": "user_question"
+    },
+    "claimed_small_business_energy_sales_tax_exemption": {
+      "op": "user_question"
+    },
+    "cleaning_and_maintenance_expense": {
+      "op": "user_question"
+    },
+    "closing_inventory_valuation_method": {
+      "op": "user_question"
+    },
+    "co_owners_or_condominium_info.line_1": {
+      "op": "user_question"
+    },
+    "co_owners_or_condominium_info.line_2": {
+      "op": "user_question"
+    },
+    "co_owners_or_condominium_info.line_3": {
+      "op": "user_question"
+    },
+    "college_tuition_insurer_reimbursements": {
+      "op": "user_question"
+    },
+    "college_tuition_payments": {
+      "op": "user_question"
+    },
+    "college_tuition_scholarships_grants_aid": {
+      "op": "user_question"
+    },
+    "commissions_and_fees": {
+      "op": "user_question"
+    },
+    "commissions_expense": {
+      "op": "user_question"
+    },
+    "contract_labor": {
+      "op": "user_question"
+    },
+    "controlling_business_name": {
+      "op": "user_question"
+    },
+    "controlling_business_tin": {
+      "op": "user_question"
+    },
+    "cost_basis_qualified_property": {
+      "op": "user_question"
+    },
+    "cost_of_labor": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_available_or_balance.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_certificate_number.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_1": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_10": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_11": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_12": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_13": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_14": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_15": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_16": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_17": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_18": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_19": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_2": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_3": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_4": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_5": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_6": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_7": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_8": {
+      "op": "user_question"
+    },
+    "credit_never_used_amount.recapture_9": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_period_end_date.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_received.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_shared_this_year.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_source_id.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_source_id.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_taken_this_year.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_type.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_1": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_10": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_11": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_12": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_13": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_14": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_15": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_16": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_17": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_18": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_19": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_2": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_3": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_4": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_5": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_6": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_7": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_8": {
+      "op": "user_question"
+    },
+    "credit_type.recapture_9": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "credit_type.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "credits_against_tax_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "credits_against_tax_other_spouse": {
+      "op": "user_question"
+    },
+    "deductible_alimony_paid_from_us_form_1040_schedule_1": {
+      "op": "user_question"
+    },
+    "deductible_alimony_paid_resident_period": {
+      "op": "user_question"
+    },
+    "deductible_alimony_paid_total_before_adjustments": {
+      "op": "user_question"
+    },
+    "deductible_rental_real_estate_loss": {
+      "op": "user_question"
+    },
+    "deductions_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "deductions_other_spouse": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_1": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_10": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_2": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_3": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_4": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_5": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_6": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_7": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_8": {
+      "op": "user_question"
+    },
+    "dependent_middle_initial.dependent_9": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_1": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_10": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_2": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_3": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_4": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_5": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_6": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_7": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_8": {
+      "op": "user_question"
+    },
+    "dependent_qualifying_child_eic.dependent_9": {
+      "op": "user_question"
+    },
+    "dependents_count": {
+      "op": "count",
+      "doc": "dependents",
+      "filter": "all",
+      "gt": null,
+      "as_yes_no": false
+    },
+    "depletion_expense": {
+      "op": "user_question"
+    },
+    "depreciation_and_section_179_deduction": {
+      "op": "user_question"
+    },
+    "depreciation_or_depletion_expense": {
+      "op": "user_question"
+    },
+    "disclosed_line_number": {
+      "op": "user_question"
+    },
+    "disclosed_return_type": {
+      "op": "user_question"
+    },
+    "disclosed_schedule": {
+      "op": "user_question"
+    },
+    "disclosure_statement": {
+      "op": "user_question"
+    },
+    "eacc_authorized_credit_rate": {
+      "op": "user_question"
+    },
+    "eacc_authorized_credit_rate_new_jobs": {
+      "op": "user_question"
+    },
+    "eacc_authorized_current_year_credit_post_2017": {
+      "op": "user_question"
+    },
+    "edip_certificate_issued_on_or_after_nov_20_2024": {
+      "op": "user_question"
+    },
+    "edip_certificate_number": {
+      "op": "user_question"
+    },
+    "edip_nonrefundable_credit_taken": {
+      "op": "user_question"
+    },
+    "elect_m8379": {
+      "op": "user_question"
+    },
+    "employee_benefit_programs": {
+      "op": "user_question"
+    },
+    "employer_student_loan_repayment_assistance_irc_221": {
+      "op": "user_question"
+    },
+    "entity_ein": {
+      "op": "user_question"
+    },
+    "entity_fein": {
+      "op": "user_question"
+    },
+    "entity_type": {
+      "op": "user_question"
+    },
+    "estate_trust_adjustments_to_5_percent_income": {
+      "op": "user_question"
+    },
+    "estate_trust_deduction_or_loss": {
+      "op": "user_question"
+    },
+    "estate_trust_income_taxed_from_form_2": {
+      "op": "user_question"
+    },
+    "estate_trust_interest_and_dividends_in_line_9": {
+      "op": "user_question"
+    },
+    "estate_trust_other_income": {
+      "op": "user_question"
+    },
+    "estate_trust_passive_deduction_or_loss_allowed": {
+      "op": "user_question"
+    },
+    "estate_trust_passive_income": {
+      "op": "user_question"
+    },
+    "estimated_tax.expected_withholding": {
+      "op": "user_question"
+    },
+    "estimated_tax.first_voucher_due_date": {
+      "op": "user_question"
+    },
+    "estimated_tax.fiscal_year_start_month": {
+      "op": "user_question"
+    },
+    "estimated_tax.is_fiscal_year": {
+      "op": "user_question"
+    },
+    "estimated_tax.limited_income_credit": {
+      "op": "user_question"
+    },
+    "estimated_tax.make_voluntary_payments": {
+      "op": "user_question"
+    },
+    "estimated_tax.other_credits": {
+      "op": "user_question"
+    },
+    "estimated_tax.prior_year_overpayment_applied": {
+      "op": "user_question"
+    },
+    "estimated_tax.taxable_12_percent_income": {
+      "op": "user_question"
+    },
+    "estimated_tax.taxable_5_percent_income": {
+      "op": "user_question"
+    },
+    "estimated_tax.taxable_8_5_percent_income": {
+      "op": "user_question"
+    },
+    "estimated_tax.taxable_long_term_capital_gains": {
+      "op": "user_question"
+    },
+    "estimated_tax_paid_and_tax_withheld.installment_a": {
+      "op": "user_question"
+    },
+    "estimated_tax_paid_and_tax_withheld.installment_b": {
+      "op": "user_question"
+    },
+    "estimated_tax_paid_and_tax_withheld.installment_c": {
+      "op": "user_question"
+    },
+    "estimated_tax_paid_and_tax_withheld.installment_d": {
+      "op": "user_question"
+    },
+    "estimated_tax_payments": {
+      "op": "user_question"
+    },
+    "exception_payments_and_withholding_equal_or_exceed_prior_year_tax": {
+      "op": "user_question"
+    },
+    "exception_qualified_farmer_or_fisherman": {
+      "op": "user_question"
+    },
+    "exception_resident_twelve_months_no_tax_liability_prior_year": {
+      "op": "user_question"
+    },
+    "excluded_interest_and_dividends": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box3_us_savings_bonds_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3 U.S. Treasury interest (MA subtraction)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "executor_city": {
+      "op": "user_question"
+    },
+    "executor_designation": {
+      "op": "user_question"
+    },
+    "executor_name": {
+      "op": "user_question"
+    },
+    "executor_state": {
+      "op": "user_question"
+    },
+    "executor_street_address": {
+      "op": "user_question"
+    },
+    "executor_zip_code": {
+      "op": "user_question"
+    },
+    "exempt_under_tax_treaty_nonresident_period": {
+      "op": "user_question"
+    },
+    "exempt_under_tax_treaty_resident_period": {
+      "op": "user_question"
+    },
+    "exemptions_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "exemptions_other_spouse": {
+      "op": "user_question"
+    },
+    "family_size": {
+      "op": "user_question"
+    },
+    "farming_income_loss_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "farming_income_loss_nonresident_period": {
+      "op": "user_question"
+    },
+    "farming_income_loss_resident_period": {
+      "op": "user_question"
+    },
+    "farming_income_loss_total_modified": {
+      "op": "user_question"
+    },
+    "federal_adjusted_gross_income": {
+      "op": "field",
+      "path": "federal.semantic_values.adjusted_gross_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Adjusted Gross Income"
+    },
+    "federal_earned_income_credit": {
+      "op": "field",
+      "path": "federal.semantic_values.earned_income_credit",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Earned income credit"
+    },
+    "filed_joint_federal_return": {
+      "op": "user_question"
+    },
+    "filed_joint_with_spouse_debt": {
+      "op": "user_question"
+    },
+    "filing_status": {
+      "op": "map_choice",
+      "path": "filing_status",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "head_of_household",
+        "qualifying_surviving_spouse": "head_of_household"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
+    },
+    "firefighter_police_officer_excludible_income_from_form_w2": {
+      "op": "user_question"
+    },
+    "fiscal_year_beginning_date": {
+      "op": "user_question"
+    },
+    "fiscal_year_ending_date": {
+      "op": "user_question"
+    },
+    "form_2_taxes_paid_to_other_jurisdictions_credit": {
+      "op": "user_question"
+    },
+    "form_2_total_tax": {
+      "op": "user_question"
+    },
+    "form_planned_to_file": {
+      "op": "map_choice",
+      "path": "state_residency.MA",
+      "mapping": {
+        "full_year": "form_1",
+        "part_year": "form_1_nr_py",
+        "nonresident": "form_1_nr_py"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
+    },
+    "full_compliance_compliance_or_payment_date.unit_1": {
+      "op": "user_question"
+    },
+    "full_compliance_compliance_or_payment_date.unit_2": {
+      "op": "user_question"
+    },
+    "full_compliance_compliance_or_payment_date.unit_3": {
+      "op": "user_question"
+    },
+    "full_compliance_inspector_license_number.unit_1": {
+      "op": "user_question"
+    },
+    "full_compliance_inspector_license_number.unit_2": {
+      "op": "user_question"
+    },
+    "full_compliance_inspector_license_number.unit_3": {
+      "op": "user_question"
+    },
+    "full_compliance_measures_cost.unit_1": {
+      "op": "user_question"
+    },
+    "full_compliance_measures_cost.unit_2": {
+      "op": "user_question"
+    },
+    "full_compliance_measures_cost.unit_3": {
+      "op": "user_question"
+    },
+    "full_compliance_unit_address.unit_1": {
+      "op": "user_question"
+    },
+    "full_compliance_unit_address.unit_2": {
+      "op": "user_question"
+    },
+    "full_compliance_unit_address.unit_3": {
+      "op": "user_question"
+    },
+    "gross_receipts_or_sales": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_nec",
+          "fields": [
+            "box1_nonemployee_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Nonemployee compensation"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "has_prior_year_unallowed_loss_or_unreimbursed_expenses": {
+      "op": "user_question"
+    },
+    "has_suspended_pal_related_to_schedule": {
+      "op": "user_question"
+    },
+    "health_savings_accounts_from_us_form_1040_schedule_1": {
+      "op": "field",
+      "path": "federal.semantic_values.hsa_deduction_amount",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 8889 HSA deduction"
+    },
+    "health_savings_accounts_total_before_adjustments": {
+      "op": "field",
+      "path": "federal.semantic_values.hsa_deduction_amount",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal HSA deduction amount"
+    },
+    "hud_grant_or_rebate_for_energy_property": {
+      "op": "user_question"
+    },
+    "human_organ_donation_lodging_expenses": {
+      "op": "user_question"
+    },
+    "human_organ_donation_lost_wages": {
+      "op": "user_question"
+    },
+    "human_organ_donation_travel_expenses": {
+      "op": "user_question"
+    },
+    "impairment_related_work_expenses_us_schedule_a_line_16": {
+      "op": "user_question"
+    },
+    "incapacitated_firefighter_police_income_nonresident_period": {
+      "op": "user_question"
+    },
+    "incapacitated_firefighter_police_income_resident_period": {
+      "op": "user_question"
+    },
+    "income_exempt_under_us_tax_treaty_from_form_w2_or_1042_s": {
+      "op": "user_question"
+    },
+    "income_not_included_lines_1_to_6": {
+      "op": "user_question"
+    },
+    "income_not_included_lines_1_to_6_is_loss": {
+      "op": "user_question"
+    },
+    "income_reported_on_w2_statutory_employee": {
+      "op": "user_question"
+    },
+    "insurance_expense": {
+      "op": "user_question"
+    },
+    "insurance_other_than_health": {
+      "op": "user_question"
+    },
+    "interest_amount": {
+      "op": "user_question"
+    },
+    "interest_and_dividends_effectively_connected": {
+      "op": "user_question"
+    },
+    "interest_and_dividends_excluded_amount": {
+      "op": "user_question"
+    },
+    "interest_and_dividends_from_passive_activities": {
+      "op": "user_question"
+    },
+    "interest_dividends_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "interest_dividends_nonresident_period": {
+      "op": "user_question"
+    },
+    "interest_dividends_resident_period": {
+      "op": "user_question"
+    },
+    "interest_dividends_total_modified": {
+      "op": "user_question"
+    },
+    "interest_from_ma_banks_included_in_line_8": {
+      "op": "user_question"
+    },
+    "interest_or_dividend_reported_on_us_schedule_c": {
+      "op": "user_question"
+    },
+    "interest_other_than_ma_banks_and_dividends_included_in_line_8": {
+      "op": "user_question"
+    },
+    "interim_control_compliance_or_payment_date.unit_1": {
+      "op": "user_question"
+    },
+    "interim_control_compliance_or_payment_date.unit_2": {
+      "op": "user_question"
+    },
+    "interim_control_compliance_or_payment_date.unit_3": {
+      "op": "user_question"
+    },
+    "interim_control_measures_cost.unit_1": {
+      "op": "user_question"
+    },
+    "interim_control_measures_cost.unit_2": {
+      "op": "user_question"
+    },
+    "interim_control_measures_cost.unit_3": {
+      "op": "user_question"
+    },
+    "interim_control_risk_assessor_license_number.unit_1": {
+      "op": "user_question"
+    },
+    "interim_control_risk_assessor_license_number.unit_2": {
+      "op": "user_question"
+    },
+    "interim_control_risk_assessor_license_number.unit_3": {
+      "op": "user_question"
+    },
+    "interim_control_unit_address.unit_1": {
+      "op": "user_question"
+    },
+    "interim_control_unit_address.unit_2": {
+      "op": "user_question"
+    },
+    "interim_control_unit_address.unit_3": {
+      "op": "user_question"
+    },
+    "inventory_at_beginning_of_year": {
+      "op": "user_question"
+    },
+    "inventory_at_end_of_year": {
+      "op": "user_question"
+    },
+    "inventory_beginning_differs_from_prior_closing": {
+      "op": "user_question"
+    },
+    "inventory_valuation_method_change": {
+      "op": "user_question"
+    },
+    "investment_at_risk": {
+      "op": "user_question"
+    },
+    "investment_not_at_risk": {
+      "op": "user_question"
+    },
+    "is_amended_return": {
+      "op": "const",
+      "value": false,
+      "when_present": null
+    },
+    "is_amended_return_bba_partnership_audit": {
+      "op": "user_question"
+    },
+    "is_betterment_loan_issued": {
+      "op": "user_question"
+    },
+    "is_custodial_parent_released_claim_to_exemption": {
+      "op": "user_question"
+    },
+    "is_dor_discussion_with_preparer_allowed": {
+      "op": "user_question"
+    },
+    "is_federal_amendment": {
+      "op": "user_question"
+    },
+    "is_joint_filing_exemption_spouses_under_8000": {
+      "op": "user_question"
+    },
+    "is_lessor_or_lessee": {
+      "op": "user_question"
+    },
+    "is_name_changed_spouse": {
+      "op": "user_question"
+    },
+    "is_name_changed_taxpayer": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_1": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_10": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_11": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_12": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_13": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_2": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_3": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_4": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_5": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_6": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_7": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_8": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_credit_9": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_19": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "is_non_expiring.non_refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "is_noncustodial_parent": {
+      "op": "user_question"
+    },
+    "is_nonresident_qualifying_for_rental_deduction": {
+      "op": "user_question"
+    },
+    "is_not_using_same_filing_status_on_federal_return": {
+      "op": "filing_status_differs",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "head_of_household",
+        "qualifying_surviving_spouse": "head_of_household"
+      }
+    },
+    "is_other_jurisdiction_change": {
+      "op": "user_question"
+    },
+    "is_paid_preparer_self_employed": {
+      "op": "user_question"
+    },
+    "is_preparer_electronic_filing_opt_out": {
+      "op": "user_question"
+    },
+    "is_qualified_farmer_or_fisherman": {
+      "op": "user_question"
+    },
+    "is_qualifying_for_earned_income_credit_mfs_exception": {
+      "op": "user_question"
+    },
+    "is_short_term_rental": {
+      "op": "user_question"
+    },
+    "is_subsidized_loan_issued": {
+      "op": "user_question"
+    },
+    "is_underpayment_penalty_exception": {
+      "op": "user_question"
+    },
+    "is_veteran_spouse": {
+      "op": "user_question"
+    },
+    "is_veteran_taxpayer": {
+      "op": "user_question"
+    },
+    "items_withdrawn_for_personal_use": {
+      "op": "user_question"
+    },
+    "joint_refund_applied_to_joint_debt": {
+      "op": "user_question"
+    },
+    "jury_duty_and_other_deductions_nonresident_period": {
+      "op": "user_question"
+    },
+    "jury_duty_and_other_deductions_resident_period": {
+      "op": "user_question"
+    },
+    "landlord_name_and_address": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2019": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2020": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2021": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2022": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2023": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_carryover_available.2024": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_pass_through": {
+      "op": "user_question"
+    },
+    "lead_paint_credit_prior_year_unused": {
+      "op": "user_question"
+    },
+    "lead_paint_other_credits_applied_before_lp": {
+      "op": "user_question"
+    },
+    "legal_and_professional_fees_expense": {
+      "op": "user_question"
+    },
+    "legal_and_professional_services": {
+      "op": "user_question"
+    },
+    "lessee_is_eligible_for_credit": {
+      "op": "user_question"
+    },
+    "lessor_operates_equine_boarding_business": {
+      "op": "user_question"
+    },
+    "lessor_or_lessee": {
+      "op": "user_question"
+    },
+    "liable_for_past_due_ma_tax": {
+      "op": "user_question"
+    },
+    "limit_authorized_credit_eacc_award_job_creation": {
+      "op": "user_question"
+    },
+    "living_quarters_status": {
+      "op": "user_question"
+    },
+    "long_term_capital_gains_effectively_connected": {
+      "op": "user_question"
+    },
+    "long_term_capital_gains_from_passive_activities": {
+      "op": "user_question"
+    },
+    "long_term_capital_gains_losses_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "long_term_capital_gains_losses_resident_period": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_a": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_b": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_c": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_d": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_e": {
+      "op": "user_question"
+    },
+    "long_term_gain_installment_sales_1996_through_2002_col_f": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_10": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_10_is_loss": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_11": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_11_is_loss": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_12": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_12_is_loss": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_13_or_1040_line_7": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_9": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_line_9_is_loss": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_lines_8a_8b": {
+      "op": "user_question"
+    },
+    "long_term_gain_loss_us_lines_8a_8b_is_loss": {
+      "op": "user_question"
+    },
+    "long_term_gains_collectibles_pre_1996_installment_sales_amount": {
+      "op": "user_question"
+    },
+    "lottery_winnings_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "lottery_winnings_nonresident_period": {
+      "op": "user_question"
+    },
+    "lottery_winnings_resident_period": {
+      "op": "user_question"
+    },
+    "lottery_winnings_total_modified": {
+      "op": "user_question"
+    },
+    "ma_adjustments_amount": {
+      "op": "user_question"
+    },
+    "ma_adjustments_is_loss": {
+      "op": "user_question"
+    },
+    "ma_long_term_capital_gains_losses_form_4797": {
+      "op": "user_question"
+    },
+    "ma_long_term_capital_gains_losses_form_4797_is_loss": {
+      "op": "user_question"
+    },
+    "ma_prior_year_carryover_losses_amount": {
+      "op": "user_question"
+    },
+    "made_payments_requiring_1099": {
+      "op": "user_question"
+    },
+    "made_tax_payments": {
+      "op": "user_question"
+    },
+    "management_fees_expense": {
+      "op": "user_question"
+    },
+    "massachusetts_adjustments": {
+      "op": "user_question"
+    },
+    "massachusetts_adjustments_is_loss": {
+      "op": "user_question"
+    },
+    "massachusetts_composite_income_tax_paid": {
+      "op": "user_question"
+    },
+    "massachusetts_differences": {
+      "op": "user_question"
+    },
+    "massachusetts_income_tax_withheld_w2": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "Box 17 MA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "massachusetts_prepaid_tuition_or_529_contributions": {
+      "op": "user_question"
+    },
+    "massachusetts_short_term_capital_gains": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "positive_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "short"
+          },
+          "label": "Short-term capital gains"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "massachusetts_short_term_capital_losses": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "positive_loss",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "short"
+          },
+          "label": "Short-term capital losses"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "massachusetts_taxable_bank_interest": {
+      "op": "user_question"
+    },
+    "massachusetts_taxable_pensions_annuities": {
+      "op": "user_question"
+    },
+    "massachusetts_wages_from_w2": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": "box1_wages",
+          "where": {
+            "state": "MA"
+          },
+          "label": "Box 16 MA Wages"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "materially_participated_in_business": {
+      "op": "user_question"
+    },
+    "materials_and_supplies": {
+      "op": "user_question"
+    },
+    "medical_dental_exemption_amount": {
+      "op": "field",
+      "path": "federal.semantic_values.deductible_medical_and_dental_expenses",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule A medical and dental expenses"
+    },
+    "medical_savings_account_from_us_form_1040_schedule_1": {
+      "op": "user_question"
+    },
+    "medical_savings_account_total_before_adjustments": {
+      "op": "user_question"
+    },
+    "miscellaneous_income_cash_public_assistance": {
+      "op": "user_question"
+    },
+    "mortgage_interest_expense": {
+      "op": "user_question"
+    },
+    "mortgage_interest_paid_to_financial_institutions": {
+      "op": "user_question"
+    },
+    "moving_expenses_armed_forces_from_us_form_1040_schedule_1": {
+      "op": "user_question"
+    },
+    "moving_expenses_armed_forces_government_payments": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.box12_items",
+          "fields": [
+            "amount"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "code": "P"
+          },
+          "label": "Form W-2, Box 12, code P"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "moving_expenses_armed_forces_nonresident_period": {
+      "op": "user_question"
+    },
+    "moving_expenses_armed_forces_resident_period": {
+      "op": "user_question"
+    },
+    "moving_expenses_armed_forces_transportation_and_storage": {
+      "op": "user_question"
+    },
+    "moving_expenses_armed_forces_travel_and_lodging": {
+      "op": "user_question"
+    },
+    "name_or_address_changed_since_prior_year": {
+      "op": "user_question"
+    },
+    "net_farm_rental_income_or_loss": {
+      "op": "user_question"
+    },
+    "non_massachusetts_source_income_from_us_form_1040": {
+      "op": "user_question"
+    },
+    "nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "nondebtor_spouse_signature_date": {
+      "op": "user_question"
+    },
+    "nonpassive_income": {
+      "op": "user_question"
+    },
+    "nonpassive_loss": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_basis": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_inside_massachusetts": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_nonworking_days": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_other_basis_description": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_outside_massachusetts": {
+      "op": "user_question"
+    },
+    "nonresident_apportionment_total_income_being_apportioned": {
+      "op": "user_question"
+    },
+    "number_of_new_jobs_created": {
+      "op": "user_question"
+    },
+    "office_expense": {
+      "op": "user_question"
+    },
+    "operated_sole_proprietorship_with_income_or_deductions": {
+      "op": "user_question"
+    },
+    "opt_for_optional_5_85_tax_rate": {
+      "op": "user_question"
+    },
+    "ordinary_dividends": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box1a_ordinary_dividends"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Ordinary dividends"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "original_credit_amount.recapture_1": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_10": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_11": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_12": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_13": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_14": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_15": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_16": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_17": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_18": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_19": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_2": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_3": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_4": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_5": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_6": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_7": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_8": {
+      "op": "user_question"
+    },
+    "original_credit_amount.recapture_9": {
+      "op": "user_question"
+    },
+    "other_costs": {
+      "op": "user_question"
+    },
+    "other_credits_applied_before_energy_credit": {
+      "op": "user_question"
+    },
+    "other_credits_applied_before_farming_and_fisheries_credit": {
+      "op": "user_question"
+    },
+    "other_credits_applied_before_septic_credit": {
+      "op": "user_question"
+    },
+    "other_expenses": {
+      "op": "field",
+      "path": "federal.semantic_values.total_other_expenses",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule C Total Other Expenses"
+    },
+    "other_income": {
+      "op": "user_question"
+    },
+    "other_income_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "other_income_nonresident_period": {
+      "op": "user_question"
+    },
+    "other_income_resident_period": {
+      "op": "user_question"
+    },
+    "other_income_total_modified": {
+      "op": "user_question"
+    },
+    "other_interest_and_dividends": {
+      "op": "user_question"
+    },
+    "other_interest_expense": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_1": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_10": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_11": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_12": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_13": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_14": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_15": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_16": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_17": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_18": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_19": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_2": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_20": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_21": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_22": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_23": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_24": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_25": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_26": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_27": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_28": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_29": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_3": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_30": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_31": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_32": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_4": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_5": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_6": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_7": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_8": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_income_amount_9": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_1": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_10": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_11": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_12": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_13": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_14": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_15": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_16": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_17": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_18": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_19": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_2": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_20": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_21": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_22": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_23": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_24": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_25": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_26": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_27": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_28": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_29": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_3": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_30": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_31": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_32": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_4": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_5": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_6": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_7": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_8": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_postal_code_9": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_1": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_10": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_11": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_12": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_13": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_14": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_15": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_16": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_17": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_18": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_19": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_2": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_20": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_21": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_22": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_23": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_24": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_25": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_26": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_27": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_28": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_29": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_3": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_30": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_31": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_32": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_4": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_5": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_6": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_7": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_8": {
+      "op": "user_question"
+    },
+    "other_jurisdiction_tax_due_9": {
+      "op": "user_question"
+    },
+    "overpayment_applied_to_estimated_tax": {
+      "op": "user_question"
+    },
+    "ownership_or_costs_paid_percentage": {
+      "op": "user_question"
+    },
+    "paid_preparer_ein": {
+      "op": "user_question"
+    },
+    "paid_preparer_name": {
+      "op": "user_question"
+    },
+    "paid_preparer_phone_number": {
+      "op": "user_question"
+    },
+    "paid_preparer_signature_date": {
+      "op": "user_question"
+    },
+    "paid_preparer_ssn_or_ptin": {
+      "op": "user_question"
+    },
+    "part_1_qualifying_property_cost": {
+      "op": "user_question"
+    },
+    "part_2_adjusted_basis_qualifying_property": {
+      "op": "user_question"
+    },
+    "part_2_days_leased_tax_year": {
+      "op": "user_question"
+    },
+    "part_2_days_useful_life": {
+      "op": "user_question"
+    },
+    "part_3_unused_credit_prior_years": {
+      "op": "user_question"
+    },
+    "part_year_nonresident_excluded_interest_and_dividends": {
+      "op": "user_question"
+    },
+    "part_year_nonresident_excluded_short_term_gains": {
+      "op": "user_question"
+    },
+    "part_year_nonresident_short_term_capital_losses": {
+      "op": "user_question"
+    },
+    "part_year_nonresidents_adjustments": {
+      "op": "user_question"
+    },
+    "part_year_nonresidents_adjustments_is_loss": {
+      "op": "user_question"
+    },
+    "part_year_residency_days": {
+      "op": "user_question"
+    },
+    "part_year_residency_end_date": {
+      "op": "field",
+      "path": "state_residency_end.MA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Massachusetts residency dates"
+    },
+    "part_year_residency_start_date": {
+      "op": "field",
+      "path": "state_residency_start.MA",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Massachusetts residency dates"
+    },
+    "passive_income": {
+      "op": "user_question"
+    },
+    "passive_loss_allowed": {
+      "op": "user_question"
+    },
+    "pay_extension_online": {
+      "op": "user_question"
+    },
+    "pay_tax_due_online": {
+      "op": "user_question"
+    },
+    "payment_date_or_tax_due_date.installment_a": {
+      "op": "user_question"
+    },
+    "payment_date_or_tax_due_date.installment_b": {
+      "op": "user_question"
+    },
+    "payment_date_or_tax_due_date.installment_c": {
+      "op": "user_question"
+    },
+    "payment_date_or_tax_due_date.installment_d": {
+      "op": "user_question"
+    },
+    "payment_period_end_date": {
+      "op": "user_question"
+    },
+    "penalty_amount": {
+      "op": "user_question"
+    },
+    "penalty_early_savings_withdrawal_from_us_form_1040_schedule_1": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box2_early_withdrawal_penalty"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1099-INT, Box 2"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "penalty_early_savings_withdrawal_nonresident_period": {
+      "op": "user_question"
+    },
+    "penalty_early_savings_withdrawal_resident_period": {
+      "op": "user_question"
+    },
+    "pension_and_profit_sharing_plans": {
+      "op": "user_question"
+    },
+    "pensions_annuities_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "pensions_annuities_nonresident_period": {
+      "op": "user_question"
+    },
+    "pensions_annuities_resident_period": {
+      "op": "user_question"
+    },
+    "pensions_annuities_total_modified": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_1": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_10": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_11": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_12": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_13": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_14": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_15": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_16": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_17": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_18": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_19": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_2": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_3": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_4": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_5": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_6": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_7": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_8": {
+      "op": "user_question"
+    },
+    "period_end_date.recapture_9": {
+      "op": "user_question"
+    },
+    "preparer.dor_may_discuss_with_preparer": {
+      "op": "user_question"
+    },
+    "preparer.ein": {
+      "op": "user_question"
+    },
+    "preparer.is_self_employed": {
+      "op": "user_question"
+    },
+    "preparer.name": {
+      "op": "user_question"
+    },
+    "preparer.phone_number": {
+      "op": "user_question"
+    },
+    "preparer.signature_date": {
+      "op": "user_question"
+    },
+    "preparer.ssn_or_ptin": {
+      "op": "user_question"
+    },
+    "preparer_ssn": {
+      "op": "user_question"
+    },
+    "primary_first_name": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary First Name"
+    },
+    "primary_last_name": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary Last Name"
+    },
+    "primary_middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary Middle Initial"
+    },
+    "primary_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary SSN"
+    },
+    "principal_business_code": {
+      "op": "user_question"
+    },
+    "principal_residence_assessed_value": {
+      "op": "user_question"
+    },
+    "principal_residence_city": {
+      "op": "user_question"
+    },
+    "principal_residence_land_exceeds_one_acre": {
+      "op": "user_question"
+    },
+    "principal_residence_multi_use_or_multi_family": {
+      "op": "user_question"
+    },
+    "principal_residence_state": {
+      "op": "user_question"
+    },
+    "principal_residence_street_address": {
+      "op": "user_question"
+    },
+    "principal_residence_zip": {
+      "op": "user_question"
+    },
+    "principal_residence_zip_code": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer Zip Code"
+    },
+    "prior_interim_control_credit.unit_1": {
+      "op": "user_question"
+    },
+    "prior_interim_control_credit.unit_2": {
+      "op": "user_question"
+    },
+    "prior_interim_control_credit.unit_3": {
+      "op": "user_question"
+    },
+    "prior_short_term_unused_losses": {
+      "op": "user_question"
+    },
+    "prior_year_overpayment_applied": {
+      "op": "user_question"
+    },
+    "prior_years_energy_credit_taken": {
+      "op": "user_question"
+    },
+    "project_type": {
+      "op": "user_question"
+    },
+    "property_activity_type": {
+      "op": "user_question"
+    },
+    "property_city": {
+      "op": "user_question"
+    },
+    "property_description_or_address": {
+      "op": "user_question"
+    },
+    "property_state": {
+      "op": "user_question"
+    },
+    "property_street_address": {
+      "op": "user_question"
+    },
+    "property_zip_code": {
+      "op": "user_question"
+    },
+    "proprietor_first_name": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary filer first name"
+    },
+    "proprietor_last_name": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary filer last name"
+    },
+    "proprietor_middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary filer middle initial"
+    },
+    "proprietor_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary filer SSN"
+    },
+    "purchases": {
+      "op": "user_question"
+    },
+    "qualified_contributory_pension_income_nonresident_period": {
+      "op": "user_question"
+    },
+    "qualified_contributory_pension_income_other_state_from_form_1099_r": {
+      "op": "user_question"
+    },
+    "qualified_contributory_pension_income_resident_period": {
+      "op": "user_question"
+    },
+    "qualified_massachusetts_rent_paid": {
+      "op": "user_question"
+    },
+    "qualified_performing_arts_expenses_nonresident_period": {
+      "op": "user_question"
+    },
+    "qualified_performing_arts_expenses_resident_period": {
+      "op": "user_question"
+    },
+    "qualifying_abandoned_building_renovation_costs": {
+      "op": "user_question"
+    },
+    "qualifying_charitable_contributions_us_schedule_a_line_14": {
+      "op": "field",
+      "path": "federal.semantic_values.total_charitable_contributions",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule A Line 14 (Charitable Contributions)"
+    },
+    "qualifying_ma_gambling_and_sports_wagering_losses": {
+      "op": "user_question"
+    },
+    "qualifying_ma_gambling_and_sports_wagering_winnings": {
+      "op": "user_question"
+    },
+    "received_income": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "reduction_in_balance_for_refund.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "refund_direct_deposit_account_number": {
+      "op": "user_question"
+    },
+    "refund_direct_deposit_account_type": {
+      "op": "user_question"
+    },
+    "refund_direct_deposit_routing_number": {
+      "op": "user_question"
+    },
+    "refund_requested_in_nondebtor_spouse_name_only": {
+      "op": "user_question"
+    },
+    "refundable_credit": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_1": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_10": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_11": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_12": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_13": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_14": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_15": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_16": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_17": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_18": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_19": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_2": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_3": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_4": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_5": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_6": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_7": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_8": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_credit_9": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_1": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_10": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_11": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_12": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_13": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_14": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_15": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_16": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_17": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_18": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_2": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_3": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_4": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_5": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_6": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_7": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_8": {
+      "op": "user_question"
+    },
+    "refundable_credit_taken.refundable_k1_credit_9": {
+      "op": "user_question"
+    },
+    "remic_excess_inclusion": {
+      "op": "user_question"
+    },
+    "remic_income": {
+      "op": "user_question"
+    },
+    "remic_taxable_income_or_loss": {
+      "op": "user_question"
+    },
+    "rent_or_lease_other_business_property": {
+      "op": "user_question"
+    },
+    "rent_or_lease_vehicles_machinery_and_equipment": {
+      "op": "user_question"
+    },
+    "rental_property_personal_use_exceeded_limit": {
+      "op": "user_question"
+    },
+    "rental_royalty_income_loss_nonresident_mass_source": {
+      "op": "user_question"
+    },
+    "rental_royalty_income_loss_nonresident_period": {
+      "op": "user_question"
+    },
+    "rental_royalty_income_loss_resident_period": {
+      "op": "user_question"
+    },
+    "rental_royalty_income_loss_total_modified": {
+      "op": "user_question"
+    },
+    "rents_received": {
+      "op": "user_question"
+    },
+    "repairs_and_maintenance_expense": {
+      "op": "user_question"
+    },
+    "repairs_expense": {
+      "op": "user_question"
+    },
+    "request_extension": {
+      "op": "user_question"
+    },
+    "residency_status": {
+      "op": "map_choice",
+      "path": "state_residency.MA",
+      "mapping": {
+        "part_year": "part_year_resident",
+        "nonresident": "nonresident"
+      },
+      "dependent_single_override": null,
+      "default": "part_year_resident",
+      "when_present": null
+    },
+    "return.amended.overpayment_from_original_return": {
+      "op": "user_question"
+    },
+    "return.amended.payments_made_with_original_return": {
+      "op": "user_question"
+    },
+    "return.child_and_family_tax_credit.dependents_count": {
+      "op": "count",
+      "doc": "dependents",
+      "filter": "all",
+      "gt": null,
+      "as_yes_no": false
+    },
+    "return.direct_deposit.account_number": {
+      "op": "user_question"
+    },
+    "return.direct_deposit.account_type": {
+      "op": "user_question"
+    },
+    "return.direct_deposit.routing_number": {
+      "op": "user_question"
+    },
+    "return.earned_income_credit.federal_amount": {
+      "op": "field",
+      "path": "federal.semantic_values.earned_income_credit",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Earned income credit"
+    },
+    "return.earned_income_credit.is_mfs_exception_qualified": {
+      "op": "user_question"
+    },
+    "return.earned_income_credit.qualifying_children_count": {
+      "op": "count",
+      "doc": "dependents",
+      "filter": "ctc_qualifying_child",
+      "gt": null,
+      "as_yes_no": false
+    },
+    "return.exemptions.adoption": {
+      "op": "user_question"
+    },
+    "return.exemptions.medical_dental": {
+      "op": "field",
+      "path": "federal.semantic_values.deductible_medical_and_dental_expenses",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule A medical and dental expenses deduction"
+    },
+    "return.farming_income": {
+      "op": "field",
+      "path": "federal.semantic_values.net_farm_profit_or_loss",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule F net farm profit or loss"
+    },
+    "return.farming_income_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.net_farm_profit_or_loss",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule F net farm loss indicator"
+    },
+    "return.federal_agi_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.adjusted_gross_income",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Adjusted Gross Income"
+    },
+    "return.federal_total_income": {
+      "op": "field",
+      "path": "federal.semantic_values.total_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Total income"
+    },
+    "return.federal_total_income_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.total_income",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Total income"
+    },
+    "return.filing_status_differs_from_federal": {
+      "op": "filing_status_differs",
+      "mapping": {
+        "single": "single",
+        "married_filing_jointly": "married_filing_jointly",
+        "married_filing_separately": "married_filing_separately",
+        "head_of_household": "head_of_household",
+        "qualifying_surviving_spouse": "head_of_household"
+      }
+    },
+    "return.has_other_massachusetts_credits": {
+      "op": "user_question"
+    },
+    "return.interest_due": {
+      "op": "user_question"
+    },
+    "return.is_amended": {
+      "op": "const",
+      "value": false,
+      "when_present": null
+    },
+    "return.is_amended_bba_partnership_audit": {
+      "op": "user_question"
+    },
+    "return.is_amended_federal": {
+      "op": "user_question"
+    },
+    "return.is_amended_other_jurisdiction_change": {
+      "op": "user_question"
+    },
+    "return.is_filing_schedule_d_is": {
+      "op": "user_question"
+    },
+    "return.is_filing_schedule_fci": {
+      "op": "user_question"
+    },
+    "return.is_filing_schedule_tds": {
+      "op": "user_question"
+    },
+    "return.is_mfs_joint_filing_exemption_under_8000": {
+      "op": "user_question"
+    },
+    "return.is_optional_5_85_tax_rate_elected": {
+      "op": "user_question"
+    },
+    "return.is_reporting_digital_assets": {
+      "op": "user_question"
+    },
+    "return.massachusetts_bank_interest": {
+      "op": "user_question"
+    },
+    "return.massachusetts_state_lottery_winnings": {
+      "op": "user_question"
+    },
+    "return.mfs_rental_deduction_spousal_consent": {
+      "op": "user_question"
+    },
+    "return.mfs_spouse_rental_deduction_claimed": {
+      "op": "user_question"
+    },
+    "return.opt_out_of_preparer_efile": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_change_date": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.five_percent_canadian_foreign_tax_credit": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.five_percent_income_subject_to_tax": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.five_percent_tax_due": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_b_canadian_foreign_tax_credit": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_b_income_subject_to_tax": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_b_tax_due": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_d_canadian_foreign_tax_credit": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_d_income_subject_to_tax": {
+      "op": "user_question"
+    },
+    "return.other_jurisdiction_credit.schedule_d_tax_due": {
+      "op": "user_question"
+    },
+    "return.overpayment_applied_to_next_year_estimated_tax": {
+      "op": "user_question"
+    },
+    "return.payments_made_with_extension": {
+      "op": "user_question"
+    },
+    "return.penalty_due": {
+      "op": "user_question"
+    },
+    "return.prior_year_overpayment_applied_to_estimated_tax": {
+      "op": "user_question"
+    },
+    "return.qualified_rent_paid": {
+      "op": "user_question"
+    },
+    "return.taxable_pensions_annuities": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_r",
+          "fields": [
+            "box2a_taxable_amount"
+          ],
+          "expr": "fields",
+          "fallback_field": "box1_gross_distribution",
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 2a Taxable IRA/pension distributions"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "return.underpayment_penalty_m2210_exception": {
+      "op": "user_question"
+    },
+    "return.unemployment_compensation": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_g",
+          "fields": [
+            "box1_unemployment_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Unemployment compensation"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "return.use_tax.credit_for_tax_paid_other_jurisdictions": {
+      "op": "user_question"
+    },
+    "return.use_tax.elect_safe_harbor": {
+      "op": "user_question"
+    },
+    "return.use_tax.other_state_tax_credit": {
+      "op": "user_question"
+    },
+    "return.use_tax.other_state_tax_credit_1000_or_more": {
+      "op": "user_question"
+    },
+    "return.use_tax.purchases_1000_or_more": {
+      "op": "user_question"
+    },
+    "return.use_tax.taxable_purchases": {
+      "op": "user_question"
+    },
+    "return.use_tax.use_safe_harbor": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.endangered_wildlife_conservation": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.homeless_animal_prevention_and_care": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.massachusetts_military_family_relief": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.massachusetts_public_health_hiv_and_hepatitis_fund": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.massachusetts_us_olympic": {
+      "op": "user_question"
+    },
+    "return.voluntary_contributions.organ_transplant": {
+      "op": "user_question"
+    },
+    "return.withholding.w2": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box17_state_income_tax"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "Box 17 MA Tax Withheld"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "returns_and_allowances": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_1": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_10": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_11": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_12": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_13": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_14": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_15": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_16": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_17": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_18": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_19": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_2": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_3": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_4": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_5": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_6": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_7": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_8": {
+      "op": "user_question"
+    },
+    "revised_credit_amount.recapture_9": {
+      "op": "user_question"
+    },
+    "royalties_received": {
+      "op": "user_question"
+    },
+    "schedule_b_capital_gains_effectively_connected": {
+      "op": "user_question"
+    },
+    "schedule_b_capital_gains_from_passive_activities": {
+      "op": "user_question"
+    },
+    "schedule_c_abandoned_building_renovation_deduction": {
+      "op": "user_question"
+    },
+    "schedule_c_allowable_limited_loss": {
+      "op": "user_question"
+    },
+    "schedule_cb.betterment_or_special_assessment_paid": {
+      "op": "user_question"
+    },
+    "schedule_cb.claim_circuit_breaker_credit": {
+      "op": "user_question"
+    },
+    "schedule_cb.community_includes_water_sewer_debt_in_property_tax": {
+      "op": "user_question"
+    },
+    "schedule_cb.excess_acreage_land_value": {
+      "op": "user_question"
+    },
+    "schedule_cb.excess_acreage_total_acres": {
+      "op": "user_question"
+    },
+    "schedule_cb.excess_acreage_total_property_value": {
+      "op": "user_question"
+    },
+    "schedule_cb.excess_acreage_total_real_estate_tax_paid": {
+      "op": "user_question"
+    },
+    "schedule_cb.has_long_term_capital_gains_or_distributions": {
+      "op": "user_question"
+    },
+    "schedule_cb.late_real_estate_tax_interest_paid": {
+      "op": "user_question"
+    },
+    "schedule_cb.part_year_nonresident_period_income": {
+      "op": "user_question"
+    },
+    "schedule_cb.principal_residence_real_estate_taxes_paid_records": {
+      "op": "user_question"
+    },
+    "schedule_cb.real_estate_tax_abatement_or_exemption": {
+      "op": "user_question"
+    },
+    "schedule_cb.received_rent_subsidy": {
+      "op": "user_question"
+    },
+    "schedule_cb.rented_from_tax_exempt_entity": {
+      "op": "user_question"
+    },
+    "schedule_cb.unreported_passthrough_income": {
+      "op": "user_question"
+    },
+    "schedule_cb.us_schedule_d_line_10_gains_only": {
+      "op": "user_question"
+    },
+    "schedule_cb.us_schedule_d_line_11_gains_only": {
+      "op": "user_question"
+    },
+    "schedule_cb.us_schedule_d_line_12_gains_only": {
+      "op": "user_question"
+    },
+    "schedule_cb.us_schedule_d_line_9_gains_only": {
+      "op": "user_question"
+    },
+    "schedule_cb.us_schedule_d_lines_8a_8b_gains_only": {
+      "op": "user_question"
+    },
+    "schedule_cb.water_and_sewer_use_charges_paid": {
+      "op": "user_question"
+    },
+    "schedule_x.excess_business_loss_adjustment": {
+      "op": "user_question"
+    },
+    "schedule_x.fees_and_other_income": {
+      "op": "user_question"
+    },
+    "schedule_x.other_gambling_winnings": {
+      "op": "user_question"
+    },
+    "schedule_x.pfml_taxable_distributions": {
+      "op": "user_question"
+    },
+    "schedule_x.taxable_alimony_received": {
+      "op": "user_question"
+    },
+    "schedulee2_entity_name": {
+      "op": "user_question"
+    },
+    "schedulee2_entity_type": {
+      "op": "user_question"
+    },
+    "schedulee2_pte_excise_credit_claimed": {
+      "op": "user_question"
+    },
+    "schedulee3_entity_name": {
+      "op": "user_question"
+    },
+    "schedulee3_pte_excise_credit_claimed": {
+      "op": "user_question"
+    },
+    "section_179_expense_deduction": {
+      "op": "user_question"
+    },
+    "self_employed_health_insurance_from_us_form_1040_schedule_1": {
+      "op": "field",
+      "path": "federal.semantic_values.self_employed_health_insurance_deduction",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule 1 Line 17 (Self-employed health insurance deduction)"
+    },
+    "self_employed_health_insurance_nonresident_period": {
+      "op": "user_question"
+    },
+    "self_employed_health_insurance_resident_period": {
+      "op": "user_question"
+    },
+    "septic_credit_carryover_available.2020": {
+      "op": "user_question"
+    },
+    "septic_credit_carryover_available.2021": {
+      "op": "user_question"
+    },
+    "septic_credit_carryover_available.2022": {
+      "op": "user_question"
+    },
+    "septic_credit_carryover_available.2023": {
+      "op": "user_question"
+    },
+    "septic_credit_carryover_available.2024": {
+      "op": "user_question"
+    },
+    "septic_expenditure_actual_cost.row_1": {
+      "op": "user_question"
+    },
+    "septic_expenditure_actual_cost.row_2": {
+      "op": "user_question"
+    },
+    "septic_expenditure_actual_cost.row_3": {
+      "op": "user_question"
+    },
+    "septic_expenditure_actual_cost.row_4": {
+      "op": "user_question"
+    },
+    "septic_expenditure_actual_cost.row_5": {
+      "op": "user_question"
+    },
+    "septic_expenditure_date_paid.row_1": {
+      "op": "user_question"
+    },
+    "septic_expenditure_date_paid.row_2": {
+      "op": "user_question"
+    },
+    "septic_expenditure_date_paid.row_3": {
+      "op": "user_question"
+    },
+    "septic_expenditure_date_paid.row_4": {
+      "op": "user_question"
+    },
+    "septic_expenditure_date_paid.row_5": {
+      "op": "user_question"
+    },
+    "septic_expenditure_description.row_1": {
+      "op": "user_question"
+    },
+    "septic_expenditure_description.row_2": {
+      "op": "user_question"
+    },
+    "septic_expenditure_description.row_3": {
+      "op": "user_question"
+    },
+    "septic_expenditure_description.row_4": {
+      "op": "user_question"
+    },
+    "septic_expenditure_description.row_5": {
+      "op": "user_question"
+    },
+    "septic_grants_or_reimbursements": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2020": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2021": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2022": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2023": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2024": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_days_issued.2025": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2020": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2021": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2022": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2023": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2024": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_loan_outstanding.2025": {
+      "op": "user_question"
+    },
+    "septic_interest_subsidy_total_interest_paid": {
+      "op": "user_question"
+    },
+    "short_term_business_property_gain": {
+      "op": "user_question"
+    },
+    "short_term_business_property_loss": {
+      "op": "user_question"
+    },
+    "soc_sec_medicare_retirement_spouse_nonresident_period": {
+      "op": "user_question"
+    },
+    "soc_sec_medicare_retirement_spouse_resident_period": {
+      "op": "user_question"
+    },
+    "soc_sec_medicare_retirement_taxpayer_nonresident_period": {
+      "op": "user_question"
+    },
+    "soc_sec_medicare_retirement_taxpayer_resident_period": {
+      "op": "user_question"
+    },
+    "social_security_benefits_before_medicare": {
+      "op": "user_question"
+    },
+    "solar_wind_energy_property_cost": {
+      "op": "user_question"
+    },
+    "spouse.commuter.ez_pass_tolls_paid": {
+      "op": "user_question"
+    },
+    "spouse.commuter.other_qualified_commuting_costs_paid": {
+      "op": "user_question"
+    },
+    "spouse.date_of_death": {
+      "op": "user_question"
+    },
+    "spouse.has_name_changed": {
+      "op": "user_question"
+    },
+    "spouse.ira_keogh.previously_taxed_contributions": {
+      "op": "user_question"
+    },
+    "spouse.ira_keogh.prior_year_distributions": {
+      "op": "user_question"
+    },
+    "spouse.ira_keogh.qualified_charitable_distributions": {
+      "op": "user_question"
+    },
+    "spouse.ira_keogh.total_distributions": {
+      "op": "user_question"
+    },
+    "spouse.is_age_65_or_over": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "age_65_or_older",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse.is_deceased": {
+      "op": "user_question"
+    },
+    "spouse.is_nonresident_alien": {
+      "op": "user_question"
+    },
+    "spouse.is_qualifying_veteran": {
+      "op": "user_question"
+    },
+    "spouse.is_under_age_18": {
+      "op": "user_question"
+    },
+    "spouse.name.first": {
+      "op": "field",
+      "path": "spouse.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse.name.last": {
+      "op": "field",
+      "path": "spouse.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse.name.middle_initial": {
+      "op": "field",
+      "path": "spouse.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse.pfml.actual_contributions": {
+      "op": "user_question"
+    },
+    "spouse.pfml.has_1099_misc_withholding": {
+      "op": "user_question"
+    },
+    "spouse.pfml.has_two_or_more_w2_employers": {
+      "op": "user_question"
+    },
+    "spouse.pfml.is_self_employed_opt_in": {
+      "op": "user_question"
+    },
+    "spouse.pfml.net_1099_misc_income": {
+      "op": "user_question"
+    },
+    "spouse.pfml.self_employed_opt_in_net_income": {
+      "op": "user_question"
+    },
+    "spouse.pfml.w2_income": {
+      "op": "user_question"
+    },
+    "spouse.signature_date": {
+      "op": "user_question"
+    },
+    "spouse.social_security_medicare_retirement_deduction": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box4_social_security_tax_withheld",
+            "box6_medicare_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "spouse"
+          },
+          "label": "Box 4 & Box 6 FICA withheld (spouse)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "spouse.state_election_campaign_fund_contribution": {
+      "op": "user_question"
+    },
+    "spouse_appeal_penalty": {
+      "op": "user_question"
+    },
+    "spouse_authorize_dor_share_health_connector": {
+      "op": "user_question"
+    },
+    "spouse_certificate_of_exemption_number": {
+      "op": "user_question"
+    },
+    "spouse_claiming_religious_exemption": {
+      "op": "user_question"
+    },
+    "spouse_commuter_ezpass_tolls": {
+      "op": "user_question"
+    },
+    "spouse_commuter_qualifying_costs": {
+      "op": "user_question"
+    },
+    "spouse_date_of_birth": {
+      "op": "field",
+      "path": "spouse.date_of_birth",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_denied_subsidized_coverage_ineligible": {
+      "op": "user_question"
+    },
+    "spouse_employer_lowest_monthly_premium": {
+      "op": "user_question"
+    },
+    "spouse_employer_offered_affordable_min_value_individual_plan": {
+      "op": "user_question"
+    },
+    "spouse_employer_offered_free_mcc_insurance": {
+      "op": "user_question"
+    },
+    "spouse_employer_offered_mcc_insurance": {
+      "op": "user_question"
+    },
+    "spouse_employer_student_loan_repayment_assistance_irc_221": {
+      "op": "user_question"
+    },
+    "spouse_enrolled_mcc_masshealth": {
+      "op": "user_question"
+    },
+    "spouse_enrolled_mcc_medicare": {
+      "op": "user_question"
+    },
+    "spouse_enrolled_mcc_military": {
+      "op": "user_question"
+    },
+    "spouse_enrolled_mcc_other": {
+      "op": "user_question"
+    },
+    "spouse_enrolled_mcc_private_insurance": {
+      "op": "user_question"
+    },
+    "spouse_first_name": {
+      "op": "field",
+      "path": "spouse.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_fourth_health_insurance_company_name": {
+      "op": "user_question"
+    },
+    "spouse_fourth_health_insurance_subscriber_number": {
+      "op": "user_question"
+    },
+    "spouse_health_insurance_company_name_1": {
+      "op": "user_question"
+    },
+    "spouse_health_insurance_company_name_2": {
+      "op": "user_question"
+    },
+    "spouse_health_insurance_subscriber_number_1": {
+      "op": "user_question"
+    },
+    "spouse_health_insurance_subscriber_number_2": {
+      "op": "user_question"
+    },
+    "spouse_is_blind": {
+      "op": "field",
+      "path": "spouse.is_blind",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_last_name": {
+      "op": "field",
+      "path": "spouse.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_mcc_covered_april": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_august": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_december": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_february": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_january": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_july": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_june": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_march": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_may": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_november": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_october": {
+      "op": "user_question"
+    },
+    "spouse_mcc_covered_september": {
+      "op": "user_question"
+    },
+    "spouse_mcc_enrolled_period": {
+      "op": "user_question"
+    },
+    "spouse_middle_initial": {
+      "op": "field",
+      "path": "spouse.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_name": {
+      "op": "field",
+      "path": "spouse",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": "spouse",
+      "source_doc_type": "profile",
+      "source_label": "Spouse's full name"
+    },
+    "spouse_not_legally_residing_in_us_while_uninsured": {
+      "op": "user_question"
+    },
+    "spouse_obtained_certificate_of_exemption": {
+      "op": "user_question"
+    },
+    "spouse_received_medical_health_care": {
+      "op": "user_question"
+    },
+    "spouse_ssn": {
+      "op": "field",
+      "path": "spouse.tin_formatted",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Spouse profile"
+    },
+    "spouse_third_health_insurance_company_name": {
+      "op": "user_question"
+    },
+    "spouse_third_health_insurance_subscriber_number": {
+      "op": "user_question"
+    },
+    "started_or_acquired_business_during_tax_year": {
+      "op": "user_question"
+    },
+    "state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer State"
+    },
+    "state_election_campaign_fund_spouse": {
+      "op": "user_question"
+    },
+    "state_election_campaign_fund_taxpayer": {
+      "op": "user_question"
+    },
+    "statement_number": {
+      "op": "user_question"
+    },
+    "street_address": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer Street Address"
+    },
+    "student_loan_interest_from_us_form_1040_schedule_1": {
+      "op": "field",
+      "path": "federal.semantic_values.student_loan_interest_deduction",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule 1 Student Loan Interest Deduction"
+    },
+    "subsidized_loan_amount": {
+      "op": "user_question"
+    },
+    "subsidized_loan_interest_rate": {
+      "op": "user_question"
+    },
+    "subsidized_loan_participating_lender": {
+      "op": "user_question"
+    },
+    "subsidized_loan_term_months": {
+      "op": "user_question"
+    },
+    "supplies_expense": {
+      "op": "user_question"
+    },
+    "tax_liability_prior_year_after_credits": {
+      "op": "user_question"
+    },
+    "tax_payments_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "tax_payments_other_spouse": {
+      "op": "user_question"
+    },
+    "tax_period_begin_date": {
+      "op": "user_question"
+    },
+    "tax_period_end_date": {
+      "op": "user_question"
+    },
+    "tax_year_begin_date": {
+      "op": "user_question"
+    },
+    "tax_year_beginning_date": {
+      "op": "user_question"
+    },
+    "tax_year_end_date": {
+      "op": "user_question"
+    },
+    "tax_year_ending_date": {
+      "op": "user_question"
+    },
+    "tax_year_of_expected_refund": {
+      "op": "user_question"
+    },
+    "taxable_eight_point_five_percent_income_period.installment_a": {
+      "op": "user_question"
+    },
+    "taxable_eight_point_five_percent_income_period.installment_b": {
+      "op": "user_question"
+    },
+    "taxable_eight_point_five_percent_income_period.installment_c": {
+      "op": "user_question"
+    },
+    "taxable_eight_point_five_percent_income_period.installment_d": {
+      "op": "user_question"
+    },
+    "taxable_five_percent_income_period.installment_a": {
+      "op": "user_question"
+    },
+    "taxable_five_percent_income_period.installment_b": {
+      "op": "user_question"
+    },
+    "taxable_five_percent_income_period.installment_c": {
+      "op": "user_question"
+    },
+    "taxable_five_percent_income_period.installment_d": {
+      "op": "user_question"
+    },
+    "taxable_qualified_small_business_stock_gains_included_in_line_24": {
+      "op": "user_question"
+    },
+    "taxable_twelve_percent_income_period.installment_a": {
+      "op": "user_question"
+    },
+    "taxable_twelve_percent_income_period.installment_b": {
+      "op": "user_question"
+    },
+    "taxable_twelve_percent_income_period.installment_c": {
+      "op": "user_question"
+    },
+    "taxable_twelve_percent_income_period.installment_d": {
+      "op": "user_question"
+    },
+    "taxes_and_licenses_expense": {
+      "op": "user_question"
+    },
+    "taxes_expense": {
+      "op": "user_question"
+    },
+    "taxes_paid_to_other_jurisdictions_credit": {
+      "op": "user_question"
+    },
+    "taxes_withheld_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "taxes_withheld_other_spouse": {
+      "op": "user_question"
+    },
+    "taxpayer.address.foreign_country": {
+      "op": "user_question"
+    },
+    "taxpayer.address.foreign_postal_code": {
+      "op": "user_question"
+    },
+    "taxpayer.address.foreign_province": {
+      "op": "user_question"
+    },
+    "taxpayer.claims_farming_and_fisheries_credit": {
+      "op": "user_question"
+    },
+    "taxpayer.claims_lead_paint_credit": {
+      "op": "user_question"
+    },
+    "taxpayer.claims_septic_credit": {
+      "op": "user_question"
+    },
+    "taxpayer.commuter.ez_pass_tolls_paid": {
+      "op": "user_question"
+    },
+    "taxpayer.commuter.other_qualified_commuting_costs_paid": {
+      "op": "user_question"
+    },
+    "taxpayer.date_of_death": {
+      "op": "user_question"
+    },
+    "taxpayer.edip.claiming_current_year_credit": {
+      "op": "user_question"
+    },
+    "taxpayer.edip.is_authorized_by_eacc": {
+      "op": "user_question"
+    },
+    "taxpayer.edip.is_solely_k1_allocation": {
+      "op": "user_question"
+    },
+    "taxpayer.had_more_than_two_health_insurance_carriers": {
+      "op": "user_question"
+    },
+    "taxpayer.has_credit_recapture_calculation": {
+      "op": "user_question"
+    },
+    "taxpayer.has_estate_trust_remic_or_farm_income": {
+      "op": "user_question"
+    },
+    "taxpayer.has_farming_fisheries_qualifying_property_or_carryover": {
+      "op": "user_question"
+    },
+    "taxpayer.has_installment_sales_1996_to_2002": {
+      "op": "user_question"
+    },
+    "taxpayer.has_long_term_capital_gains_or_losses": {
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [
+            "proceeds"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "long"
+          },
+          "label": "Long-term 1099-B lots"
+        },
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box2a_capital_gain_distributions"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "1099-DIV Box 2a capital gain distributions"
+        }
+      ],
+      "gt_amount": 0,
+      "lt_sum": null,
+      "default": false
+    },
+    "taxpayer.has_name_changed": {
+      "op": "user_question"
+    },
+    "taxpayer.has_partnership_or_s_corporation_income": {
+      "op": "user_question"
+    },
+    "taxpayer.has_rental_real_estate_or_royalty_income": {
+      "op": "user_question"
+    },
+    "taxpayer.has_rental_royalty_or_pass_through_income": {
+      "op": "user_question"
+    },
+    "taxpayer.has_start_up_corporation_stock_sale": {
+      "op": "user_question"
+    },
+    "taxpayer.ira_keogh.previously_taxed_contributions": {
+      "op": "user_question"
+    },
+    "taxpayer.ira_keogh.prior_year_distributions": {
+      "op": "user_question"
+    },
+    "taxpayer.ira_keogh.qualified_charitable_distributions": {
+      "op": "user_question"
+    },
+    "taxpayer.ira_keogh.total_distributions": {
+      "op": "user_question"
+    },
+    "taxpayer.is_age_65_or_over": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "age_65_or_older",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.is_custodial_parent_released_claim_to_exemption": {
+      "op": "user_question"
+    },
+    "taxpayer.is_deceased": {
+      "op": "user_question"
+    },
+    "taxpayer.is_dependent_of_another_taxpayer": {
+      "op": "field",
+      "path": "primary_filer.can_be_claimed_as_dependent",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.is_full_year_resident": {
+      "op": "field",
+      "path": "state_residency.MA",
+      "transform": "is_full_year_resident",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Massachusetts residency"
+    },
+    "taxpayer.is_massachusetts_residential_property_owner": {
+      "op": "user_question"
+    },
+    "taxpayer.is_noncustodial_parent": {
+      "op": "user_question"
+    },
+    "taxpayer.is_primarily_engaged_in_agriculture_or_fishing": {
+      "op": "user_question"
+    },
+    "taxpayer.is_qualifying_veteran": {
+      "op": "user_question"
+    },
+    "taxpayer.is_under_age_18": {
+      "op": "user_question"
+    },
+    "taxpayer.massachusetts_gross_income": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": "box1_wages",
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA W-2 wages"
+        },
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box1_interest_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Interest (excl. U.S. Treasury)"
+        },
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box1a_ordinary_dividends",
+            "box2a_capital_gain_distributions"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Dividends & capital gain distributions"
+        },
+        {
+          "doc": "1099_g",
+          "fields": [
+            "box1_unemployment_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Unemployment compensation"
+        },
+        {
+          "doc": "1099_nec",
+          "fields": [
+            "box1_nonemployee_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Nonemployee compensation"
+        },
+        {
+          "doc": "1099_r",
+          "fields": [
+            "box2a_taxable_amount"
+          ],
+          "expr": "fields",
+          "fallback_field": "box1_gross_distribution",
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable IRA/pension distributions"
+        },
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "positive_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Capital gains"
+        }
+      ],
+      "default_zero": true,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer.massachusetts_source_income": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "W-2 MA state wages"
+        },
+        {
+          "doc": "1099_int.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-INT MA income"
+        },
+        {
+          "doc": "1099_div.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-DIV MA income"
+        },
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-G MA income"
+        },
+        {
+          "doc": "1099_nec.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-NEC MA income"
+        },
+        {
+          "doc": "1099_r.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-R MA income"
+        }
+      ],
+      "default_zero": true,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer.name.first": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer first name"
+    },
+    "taxpayer.name.last": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer last name"
+    },
+    "taxpayer.name.middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer.occupies_property_as_principal_residence": {
+      "op": "user_question"
+    },
+    "taxpayer.part_year_resident_less_than_three_months": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.actual_contributions": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.has_1099_misc_withholding": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.has_two_or_more_w2_employers": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.is_self_employed_opt_in": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.net_1099_misc_income": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.self_employed_opt_in_net_income": {
+      "op": "user_question"
+    },
+    "taxpayer.pfml.w2_income": {
+      "op": "user_question"
+    },
+    "taxpayer.signature_date": {
+      "op": "user_question"
+    },
+    "taxpayer.social_security_medicare_retirement_deduction": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box4_social_security_tax_withheld",
+            "box6_medicare_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "owner": "primary"
+          },
+          "label": "Box 4 & Box 6 FICA withheld (taxpayer)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer.state_election_campaign_fund_contribution": {
+      "op": "user_question"
+    },
+    "taxpayer.total_income_all_sources": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "W-2 wages"
+        },
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box1_interest_income",
+            "box3_us_savings_bonds_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable interest"
+        },
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box1a_ordinary_dividends",
+            "box2a_capital_gain_distributions"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Dividends & capital gain distributions"
+        },
+        {
+          "doc": "1099_g",
+          "fields": [
+            "box1_unemployment_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Unemployment compensation"
+        },
+        {
+          "doc": "1099_nec",
+          "fields": [
+            "box1_nonemployee_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Nonemployee compensation"
+        },
+        {
+          "doc": "1099_r",
+          "fields": [
+            "box2a_taxable_amount"
+          ],
+          "expr": "fields",
+          "fallback_field": "box1_gross_distribution",
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable IRA/pension distributions"
+        },
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "positive_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Capital gains"
+        }
+      ],
+      "default_zero": true,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "taxpayer_address_city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_address_state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_address_street": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_address_zip": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_appeal_penalty": {
+      "op": "user_question"
+    },
+    "taxpayer_authorize_dor_share_health_connector": {
+      "op": "user_question"
+    },
+    "taxpayer_can_be_claimed_as_dependent": {
+      "op": "field",
+      "path": "primary_filer.can_be_claimed_as_dependent",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_certificate_of_exemption_number": {
+      "op": "user_question"
+    },
+    "taxpayer_city": {
+      "op": "field",
+      "path": "address.city",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_claiming_religious_exemption": {
+      "op": "user_question"
+    },
+    "taxpayer_commuter_ezpass_tolls": {
+      "op": "user_question"
+    },
+    "taxpayer_commuter_qualifying_costs": {
+      "op": "user_question"
+    },
+    "taxpayer_date_of_birth": {
+      "op": "field",
+      "path": "primary_filer.date_of_birth",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_denied_subsidized_coverage_ineligible": {
+      "op": "user_question"
+    },
+    "taxpayer_email": {
+      "op": "user_question"
+    },
+    "taxpayer_employer_lowest_monthly_premium": {
+      "op": "user_question"
+    },
+    "taxpayer_employer_offered_affordable_min_value_individual_plan": {
+      "op": "user_question"
+    },
+    "taxpayer_employer_offered_free_mcc_insurance": {
+      "op": "user_question"
+    },
+    "taxpayer_employer_offered_mcc_insurance": {
+      "op": "user_question"
+    },
+    "taxpayer_enrolled_mcc_masshealth": {
+      "op": "user_question"
+    },
+    "taxpayer_enrolled_mcc_medicare": {
+      "op": "user_question"
+    },
+    "taxpayer_enrolled_mcc_military": {
+      "op": "user_question"
+    },
+    "taxpayer_enrolled_mcc_other": {
+      "op": "user_question"
+    },
+    "taxpayer_enrolled_mcc_private_insurance": {
+      "op": "user_question"
+    },
+    "taxpayer_fein": {
+      "op": "user_question"
+    },
+    "taxpayer_first_name": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_first_name.occurrence_1": {
+      "op": "field",
+      "path": "primary_filer.first_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer first name"
+    },
+    "taxpayer_first_name_initial": {
+      "op": "user_question"
+    },
+    "taxpayer_fourth_health_insurance_company_name": {
+      "op": "user_question"
+    },
+    "taxpayer_fourth_health_insurance_subscriber_number": {
+      "op": "user_question"
+    },
+    "taxpayer_health_insurance_company_name_1": {
+      "op": "user_question"
+    },
+    "taxpayer_health_insurance_company_name_2": {
+      "op": "user_question"
+    },
+    "taxpayer_health_insurance_subscriber_number_1": {
+      "op": "user_question"
+    },
+    "taxpayer_health_insurance_subscriber_number_2": {
+      "op": "user_question"
+    },
+    "taxpayer_id": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer SSN or ITIN"
+    },
+    "taxpayer_identification_number": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Primary taxpayer SSN/ITIN"
+    },
+    "taxpayer_is_blind": {
+      "op": "field",
+      "path": "primary_filer.is_blind",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_last_name": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_last_name.occurrence_1": {
+      "op": "field",
+      "path": "primary_filer.last_name",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer last name"
+    },
+    "taxpayer_massachusetts_county_of_residency": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_april": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_august": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_december": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_february": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_january": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_july": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_june": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_march": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_may": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_november": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_october": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_covered_september": {
+      "op": "user_question"
+    },
+    "taxpayer_mcc_enrolled_period": {
+      "op": "user_question"
+    },
+    "taxpayer_middle_initial": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_middle_initial.occurrence_1": {
+      "op": "field",
+      "path": "primary_filer.middle_initial",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer middle initial"
+    },
+    "taxpayer_name": {
+      "op": "field",
+      "path": "primary_filer",
+      "transform": "full_name",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_not_legally_residing_in_us_while_uninsured": {
+      "op": "user_question"
+    },
+    "taxpayer_obtained_certificate_of_exemption": {
+      "op": "user_question"
+    },
+    "taxpayer_phone": {
+      "op": "user_question"
+    },
+    "taxpayer_phone_number": {
+      "op": "user_question"
+    },
+    "taxpayer_received_medical_health_care": {
+      "op": "user_question"
+    },
+    "taxpayer_ssn": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer profile"
+    },
+    "taxpayer_ssn.occurrence_1": {
+      "op": "field",
+      "path": "primary_filer.tin_formatted",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer SSN"
+    },
+    "taxpayer_state": {
+      "op": "field",
+      "path": "address.state",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "taxpayer_street_address": {
+      "op": "field",
+      "path": "address.line1",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Mailing address"
+    },
+    "taxpayer_third_health_insurance_company_name": {
+      "op": "user_question"
+    },
+    "taxpayer_third_health_insurance_subscriber_number": {
+      "op": "user_question"
+    },
+    "taxpayer_zip": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "ZIP code"
+    },
+    "taxpayer_zip_code": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Home address"
+    },
+    "total_credits_period.installment_a": {
+      "op": "user_question"
+    },
+    "total_credits_period.installment_b": {
+      "op": "user_question"
+    },
+    "total_credits_period.installment_c": {
+      "op": "user_question"
+    },
+    "total_credits_period.installment_d": {
+      "op": "user_question"
+    },
+    "total_federal_income": {
+      "op": "field",
+      "path": "federal.semantic_values.total_income",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Total income"
+    },
+    "total_federal_income_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.total_income",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Form 1040 Total income"
+    },
+    "total_income_nondebtor_spouse": {
+      "op": "user_question"
+    },
+    "total_income_other_spouse": {
+      "op": "user_question"
+    },
+    "total_interest_income": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_int",
+          "fields": [
+            "box1_interest_income",
+            "box3_us_savings_bonds_interest",
+            "box8_tax_exempt_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Total interest income"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "total_rent_paid": {
+      "op": "user_question"
+    },
+    "travel_expense": {
+      "op": "user_question"
+    },
+    "type_of_business": {
+      "op": "user_question"
+    },
+    "type_of_real_estate": {
+      "op": "user_question"
+    },
+    "undergraduate_student_loan_interest_paid": {
+      "op": "user_question"
+    },
+    "undergraduate_student_loan_interest_total_before_adjustments": {
+      "op": "user_question"
+    },
+    "unemployment_compensation_nonresident_mass_source": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_g.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "Massachusetts unemployment compensation (nonresident source)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "unemployment_compensation_nonresident_period": {
+      "op": "user_question"
+    },
+    "unemployment_compensation_resident_period": {
+      "op": "user_question"
+    },
+    "unemployment_compensation_total_modified": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_g",
+          "fields": [
+            "box1_unemployment_compensation"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Total unemployment compensation from Form 1099-G"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "unlawful_discrimination_claims_total_before_adjustments": {
+      "op": "user_question"
+    },
+    "untaxed_pensions_annuities_ira_keogh_distributions": {
+      "op": "user_question"
+    },
+    "unused_energy_credit_carryover_2022": {
+      "op": "user_question"
+    },
+    "unused_energy_credit_carryover_2023": {
+      "op": "user_question"
+    },
+    "unused_energy_credit_carryover_2024": {
+      "op": "user_question"
+    },
+    "us_schedule_1_line_24h_unlawful_discrimination_fees": {
+      "op": "user_question"
+    },
+    "us_schedule_1_line_8s_medicaid_waiver_payments": {
+      "op": "user_question"
+    },
+    "us_schedule_1_other_line_9a_qualified_deductions": {
+      "op": "user_question"
+    },
+    "us_schedule_d_line_10_amount": {
+      "op": "field",
+      "path": "federal.semantic_values.long_term_totals_box_f_or_l_gain_or_loss",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule D Line 10 (Box F or L)"
+    },
+    "us_schedule_d_line_10_is_loss": {
+      "op": "field",
+      "path": "federal.semantic_values.long_term_totals_box_f_or_l_gain_or_loss",
+      "transform": "is_negative",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal Schedule D Line 10 Gain or Loss Is Negative"
+    },
+    "us_schedule_d_line_11_amount": {
+      "op": "user_question"
+    },
+    "us_schedule_d_line_11_is_loss": {
+      "op": "user_question"
+    },
+    "us_schedule_d_line_12_amount": {
+      "op": "user_question"
+    },
+    "us_schedule_d_line_12_is_loss": {
+      "op": "user_question"
+    },
+    "us_schedule_d_line_13_or_1040_line_7a_amount": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_div",
+          "fields": [
+            "box2a_capital_gain_distributions"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 2a Capital gain distributions"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "us_schedule_d_line_9_amount": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "net_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "long",
+            "basis_reported_to_irs": false
+          },
+          "label": "Long-term unreported-basis gain/loss"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": true,
+      "split_part": null
+    },
+    "us_schedule_d_line_9_is_loss": {
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "net_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "long",
+            "basis_reported_to_irs": false
+          },
+          "label": "Long-term unreported-basis gain/loss"
+        }
+      ],
+      "gt_amount": null,
+      "lt_sum": 0,
+      "default": false
+    },
+    "us_schedule_d_lines_8a_and_8b_amount": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "net_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "long",
+            "basis_reported_to_irs": true
+          },
+          "label": "Long-term basis-reported gain/loss"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": true,
+      "split_part": null
+    },
+    "us_schedule_d_lines_8a_and_8b_is_loss": {
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_b.lots",
+          "fields": [],
+          "expr": "net_gain",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "term": "long",
+            "basis_reported_to_irs": true
+          },
+          "label": "Long-term basis-reported gain/loss"
+        }
+      ],
+      "gt_amount": null,
+      "lt_sum": 0,
+      "default": false
+    },
+    "utilities_expense": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_endangered_wildlife": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_homeless_animal_prevention_care": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_military_family_relief": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_organ_transplant": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_public_health_hiv_hepatitis": {
+      "op": "user_question"
+    },
+    "voluntary_contribution_us_olympic": {
+      "op": "user_question"
+    },
+    "wages_expense": {
+      "op": "user_question"
+    },
+    "wages_salaries_tips": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Wages"
+        }
+      ],
+      "default_zero": true,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "wages_salaries_tips_nonresident_mass_source": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2.state_rows",
+          "fields": [
+            "box16_state_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "Massachusetts W-2 state wages (nonresident source)"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "wages_salaries_tips_nonresident_period": {
+      "op": "user_question"
+    },
+    "wages_salaries_tips_resident_period": {
+      "op": "user_question"
+    },
+    "wages_salaries_tips_total_modified": {
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "w2",
+          "fields": [
+            "box1_wages"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Total wages from Form W-2"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
+    },
+    "withholding_1099_payer_id_1": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_id_2": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_id_3": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_id_4": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_name_1": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_name_2": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_name_3": {
+      "op": "user_question"
+    },
+    "withholding_1099_payer_name_4": {
+      "op": "user_question"
+    },
+    "withholding_1099_tax_withheld_1": {
+      "op": "user_question"
+    },
+    "withholding_1099_tax_withheld_2": {
+      "op": "user_question"
+    },
+    "withholding_1099_tax_withheld_3": {
+      "op": "user_question"
+    },
+    "withholding_1099_tax_withheld_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_1": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_10": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_11": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_12": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_13": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_14": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_2": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_3": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_5": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_6": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_7": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_8": {
+      "op": "user_question"
+    },
+    "withholding_continuation_category_9": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_1": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_10": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_11": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_12": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_13": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_14": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_2": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_3": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_5": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_6": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_7": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_8": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_id_9": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_1": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_10": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_11": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_12": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_13": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_14": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_2": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_3": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_5": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_6": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_7": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_8": {
+      "op": "user_question"
+    },
+    "withholding_continuation_payer_name_9": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_1": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_10": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_11": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_12": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_13": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_14": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_2": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_3": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_5": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_6": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_7": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_8": {
+      "op": "user_question"
+    },
+    "withholding_continuation_source_9": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_1": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_10": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_11": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_12": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_13": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_14": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_2": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_3": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_4": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_5": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_6": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_7": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_8": {
+      "op": "user_question"
+    },
+    "withholding_continuation_tax_withheld_9": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_id_1": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_id_2": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_id_3": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_id_4": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_name_1": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_name_2": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_name_3": {
+      "op": "user_question"
+    },
+    "withholding_nrw_payer_name_4": {
+      "op": "user_question"
+    },
+    "withholding_nrw_tax_withheld_1": {
+      "op": "user_question"
+    },
+    "withholding_nrw_tax_withheld_2": {
+      "op": "user_question"
+    },
+    "withholding_nrw_tax_withheld_3": {
+      "op": "user_question"
+    },
+    "withholding_nrw_tax_withheld_4": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_id_1": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_id_2": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_id_3": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_id_4": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_name_1": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_name_2": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_name_3": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_payer_name_4": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_tax_withheld_1": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_tax_withheld_2": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_tax_withheld_3": {
+      "op": "user_question"
+    },
+    "withholding_w2g_k1_tax_withheld_4": {
+      "op": "user_question"
+    },
+    "zip_code": {
+      "op": "field",
+      "path": "address.postal_code",
+      "transform": "identity",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "profile",
+      "source_label": "Taxpayer ZIP Code"
+    }
+  },
+  "indexed_bindings": [
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_first_name.dependent_1",
+        "dependent_first_name.dependent_2",
+        "dependent_first_name.dependent_3",
+        "dependent_first_name.dependent_4",
+        "dependent_first_name.dependent_5",
+        "dependent_first_name.dependent_6",
+        "dependent_first_name.dependent_7",
+        "dependent_first_name.dependent_8",
+        "dependent_first_name.dependent_9",
+        "dependent_first_name.dependent_10"
+      ],
+      "field": "first_name",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_last_name.dependent_1",
+        "dependent_last_name.dependent_2",
+        "dependent_last_name.dependent_3",
+        "dependent_last_name.dependent_4",
+        "dependent_last_name.dependent_5",
+        "dependent_last_name.dependent_6",
+        "dependent_last_name.dependent_7",
+        "dependent_last_name.dependent_8",
+        "dependent_last_name.dependent_9",
+        "dependent_last_name.dependent_10"
+      ],
+      "field": "last_name",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_ssn.dependent_1",
+        "dependent_ssn.dependent_2",
+        "dependent_ssn.dependent_3",
+        "dependent_ssn.dependent_4",
+        "dependent_ssn.dependent_5",
+        "dependent_ssn.dependent_6",
+        "dependent_ssn.dependent_7",
+        "dependent_ssn.dependent_8",
+        "dependent_ssn.dependent_9",
+        "dependent_ssn.dependent_10"
+      ],
+      "field": "tin_formatted",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_relationship.dependent_1",
+        "dependent_relationship.dependent_2",
+        "dependent_relationship.dependent_3",
+        "dependent_relationship.dependent_4",
+        "dependent_relationship.dependent_5",
+        "dependent_relationship.dependent_6",
+        "dependent_relationship.dependent_7",
+        "dependent_relationship.dependent_8",
+        "dependent_relationship.dependent_9",
+        "dependent_relationship.dependent_10"
+      ],
+      "field": "relationship",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_date_of_birth.dependent_1",
+        "dependent_date_of_birth.dependent_2",
+        "dependent_date_of_birth.dependent_3",
+        "dependent_date_of_birth.dependent_4",
+        "dependent_date_of_birth.dependent_5",
+        "dependent_date_of_birth.dependent_6",
+        "dependent_date_of_birth.dependent_7",
+        "dependent_date_of_birth.dependent_8",
+        "dependent_date_of_birth.dependent_9",
+        "dependent_date_of_birth.dependent_10"
+      ],
+      "field": "date_of_birth",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "dependents",
+      "slot_targets": [
+        "dependent_disabled.dependent_1",
+        "dependent_disabled.dependent_2",
+        "dependent_disabled.dependent_3",
+        "dependent_disabled.dependent_4",
+        "dependent_disabled.dependent_5",
+        "dependent_disabled.dependent_6",
+        "dependent_disabled.dependent_7",
+        "dependent_disabled.dependent_8",
+        "dependent_disabled.dependent_9",
+        "dependent_disabled.dependent_10"
+      ],
+      "field": "is_disabled",
+      "transform": "identity"
+    }
+  ]
+}

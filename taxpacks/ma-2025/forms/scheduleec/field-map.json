@@ -1,0 +1,605 @@
+{
+  "form_id": "ma.scheduleec",
+  "document_id": "ma.source_documents.2025_schedule_ec",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Massachusetts Form 1 or 1-NR/PY",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Massachusetts Form 1 or 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_3",
+          "line_id": null,
+          "label": "Address of principal residence in Massachusetts (do not enter PO box)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Address of principal residence in Massachusetts (do not enter PO box)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_4",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_5",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_6",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "principal_residence_zip_code",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "zip_5",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_7",
+          "line_id": "1",
+          "label": "Cost of renewable solar and/or wind energy property installed in your principal Massachusetts residence in 2025. Enclose a statement describing the nature of the expenditures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "solar_wind_energy_property_cost",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "1 Cost of renewable solar and/or wind energy property installed in your principal Massachusetts residence in",
+            "2025. Enclose a statement describing the nature of the expenditures.. . . . . . . . . . . . . . . . . . . . . . 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_8",
+          "line_id": "2",
+          "label": "Enter any U.S. HUD grant or rebate for such expenditures",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hud_grant_or_rebate_for_energy_property",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "2 Enter any U.S. HUD grant or rebate for such expenditures. . . . . . . . . . . . . . . . . . . . . . . . . . 2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_9",
+          "line_id": "3",
+          "label": "Net 2025 expenditures. Subtract line 2 from line 1. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "net_energy_property_expenditures",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "3 Net 2025 expenditures. Subtract line 2 from line 1. Not less than 0 . . . . . . . . . . . . . . . . . . . . . . . 3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_10",
+          "line_id": "4",
+          "label": "Enter 15% of line 3",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_property_tentative_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "4 Enter 15% of line 3. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_11",
+          "line_id": "5b",
+          "label": "5b Total prior years credit taken by taxpayer for this principal residence",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_years_energy_credit_taken",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5b Total prior years credit taken by taxpayer for this principal residence . . . . . . . . . . . . . . . . . . . . . 5b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_12",
+          "line_id": "5c",
+          "label": "5c Subtract line 5b from line 5a. Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "remaining_energy_credit_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "5c Subtract line 5b from line 5a. Not less than 0. . . . . . . . . . . . . . . . . . . . . . . . 5c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_13",
+          "line_id": "6",
+          "label": "6 2025 Massachusetts Energy Credit. Enter line 4 or line 5c, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "6 2025 Massachusetts Energy Credit. Enter line 4 or line 5c, whichever is less. . . . . . . . . . . . . . . . . . . 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_14",
+          "line_id": "7a",
+          "label": "7a Enter 2022 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unused_energy_credit_carryover_2022",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7a Enter 2022 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c). . . . . . . . . . . . 7a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_15",
+          "line_id": "7b",
+          "label": "7b Enter 2023 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unused_energy_credit_carryover_2023",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7b Enter 2023 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c). . . . . . . . . . . . 7b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_16",
+          "line_id": "7c",
+          "label": "7c Enter 2024 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "unused_energy_credit_carryover_2024",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "7c Enter 2024 unused Massachusetts Energy Credit (from 2024 Schedule EC, line 11, col. c). . . . . . . . . . . . 7c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_17",
+          "line_id": "8",
+          "label": "8 Massachusetts Energy Credit available this year. Add lines 6, 7a, 7b and 7c",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "8 Massachusetts Energy Credit available this year. Add lines 6, 7a, 7b and 7c. . . . . . . . . . . . . . . . . . . 8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_18",
+          "line_id": "9",
+          "label": "9 Total tax from Form 1, line 28 or Form 1-NR/PY, line 32 less Limited Income Credit, and/or Credit for Taxes Paid to Other Jurisdictions, and/or certain other credits, if any (see instructions). Not less than 0",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "tax_limitation_for_energy_credit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "9 Total tax from Form 1, line 28 or Form 1-NR/PY, line 32 less Limited Income Credit, and/or Credit for Taxes",
+            "Paid to Other Jurisdictions, and/or certain other credits, if any (see instructions). Not less than 0 . . . . . . . . . . . . . . . . . . . .9"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_19",
+          "line_id": "10",
+          "label": "10 Massachusetts Energy Credit allowable this year. Enter the smaller of line 8 or line 9 here and on the Credit Manager Schedule. Not more than $1,000",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "10 Massachusetts Energy Credit allowable this year. Enter the smaller of line 8 or line 9 here and on the Credit Manager Schedule.",
+            "Not more than $1,000. You must enclose Schedule EC with your return. Failure to do so will result in this",
+            "credit being disallowed on your tax return and an adjustment of your reported tax . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_20",
+          "line_id": "11",
+          "label": "2023 Unused credits from prior years and current year credit (2024 Sch EC, line 11, 2023 col c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_available_two_years_prior",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2023 (2024 Sch EC, line 11, 2023 col c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_21",
+          "line_id": "11",
+          "label": "2023 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_used_two_years_prior",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2023"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_22",
+          "line_id": "11",
+          "label": "2023 Unused credit available. Subtract col. b from col. a. Amount for 2026",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_remaining_two_years_prior",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2023",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a",
+            "Amount",
+            "For",
+            "2023",
+            "2026"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_23",
+          "line_id": "11",
+          "label": "2024 Unused credits from prior years and current year credit (2024 Sch EC, line 11, 2024 col c)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_available_prior_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2024 (2024 Sch EC, line 11, 2024 col c)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_24",
+          "line_id": "11",
+          "label": "2024 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_used_prior_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2024"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_25",
+          "line_id": "11",
+          "label": "2024 Unused credit available. Subtract col. b from col. a. Amount for 2026-2027",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_remaining_prior_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2024",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a",
+            "Amount",
+            "For",
+            "2024",
+            "2026-2027"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_26",
+          "line_id": "11",
+          "label": "2025 Current year credit (2025 Sch. EC, line 6)",
+          "value_type": "money",
+          "mode": "copied",
+          "semantic_id": "energy_credit_current_year",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "and current year credit",
+            "2025",
+            "(2025 Sch. EC, line 6)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_27",
+          "line_id": "11",
+          "label": "2025 Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_used_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "b. Portion used",
+            "this year",
+            "2025"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_28",
+          "line_id": "11",
+          "label": "2025 Unused credit available. Subtract col. b from col. a. Amount for 2026-2028",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_remaining_current_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "2025",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a",
+            "Amount",
+            "For",
+            "2025",
+            "2026-2028"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_29",
+          "line_id": "12",
+          "label": "12 Totals a. Unused credits from prior years and current year credit",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_available_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12",
+            "Totals",
+            "a. Unused credits from prior years",
+            "and current year credit"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_30",
+          "line_id": "12",
+          "label": "12 Totals b. Portion used this year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_used_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12",
+            "Totals",
+            "b. Portion used",
+            "this year"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_31",
+          "line_id": "12",
+          "label": "12 Totals c. Unused credit available. Subtract col. b from col. a",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "energy_credit_carryover_remaining_total",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "12",
+            "Totals",
+            "c. Unused credit",
+            "available",
+            "Subtract col.",
+            "b from col. a"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_ec.page_1.field_20\",\"line_id\":\"11\",\"label\":\"2023 Unused credits from prior years and current year credit (2024 Sch EC, line 11, 2023 col c)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"energy_credit_carryover_available_two_years_prior\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2023\",\"evidence\":[\"11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.\",\"a. Unused credits from prior years\",\"and current year credit\",\"2023\",\"(2024 Sch EC, line 11, 2023 col c)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 7b asks for the 2023 unused credit, and line 11's 2023 col. a row asks for the same number. Both labels print the same source: 2024 Schedule EC, line 11, col. c, 2023 row. Likewise line 7c and the 2024 row of line 11 col. a both ask for the 2024 unused credit. Yet field_20 and field_23 are separate user_entry questions (energy_credit_carryover_available_two_years_prior / _prior_year). The taxpayer is asked each carryover twice, and the answers can contradict. If they differ, line 8 (credit available) and the line 11/12 carryover columns use inconsistent amounts. That misstates line 12 col. c, the carryover reported for 2026–2028."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_ec.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_ec.page_1.field_23\",\"line_id\":\"11\",\"label\":\"2024 Unused credits from prior years and current year credit (2024 Sch EC, line 11, 2024 col c)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"energy_credit_carryover_available_prior_year\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":\"2024\",\"evidence\":[\"11 Complete only if line 8 is more than line 10, or if you have unused credits from prior years.\",\"a. Unused credits from prior years\",\"and current year credit\",\"2024\",\"(2024 Sch EC, line 11, 2024 col c)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 7b asks for the 2023 unused credit, and line 11's 2023 col. a row asks for the same number. Both labels print the same source: 2024 Schedule EC, line 11, col. c, 2023 row. Likewise line 7c and the 2024 row of line 11 col. a both ask for the 2024 unused credit. Yet field_20 and field_23 are separate user_entry questions (energy_credit_carryover_available_two_years_prior / _prior_year). The taxpayer is asked each carryover twice, and the answers can contradict. If they differ, line 8 (credit available) and the line 11/12 carryover columns use inconsistent amounts. That misstates line 12 col. c, the carryover reported for 2026–2028."
+    }
+  ]
+}

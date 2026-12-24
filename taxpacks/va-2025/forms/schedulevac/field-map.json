@@ -1,0 +1,1079 @@
+{
+  "form_id": "va.schedulevac",
+  "document_id": "va.source_documents.2025_schedule_vac",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_3",
+          "line_id": "A",
+          "label": "Overpayment Balance Available",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "overpayment_balance_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "A Overpayment Balance Available",
+            "Enter the overpayment amount computed on your return less the amount credited\nto estimated tax for next year. The total contribution amount in Section B below may\nnot exceed this amount."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_4",
+          "line_id": "1",
+          "label": "Program Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "program_type_code.program_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_5",
+          "line_id": "1",
+          "label": "Beneficiary’s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_last_name.program_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Beneficiary’s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_6",
+          "line_id": "1",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contribution_amount.program_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_1",
+          "format": "rounded_dollars",
+          "evidence": [
+            "1.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_7",
+          "line_id": "1",
+          "label": "Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.program_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_1",
+          "format": "default",
+          "evidence": [
+            "1.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_8",
+          "line_id": "1",
+          "label": "Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "routing_number.program_1",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_1",
+          "format": "digits_only",
+          "evidence": [
+            "1.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_9",
+          "line_id": "2",
+          "label": "Program Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "program_type_code.program_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_10",
+          "line_id": "2",
+          "label": "Beneficiary’s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_last_name.program_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Beneficiary’s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_11",
+          "line_id": "2",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contribution_amount.program_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "2.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_12",
+          "line_id": "2",
+          "label": "Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.program_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_2",
+          "format": "default",
+          "evidence": [
+            "2.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_13",
+          "line_id": "2",
+          "label": "Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "routing_number.program_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_2",
+          "format": "digits_only",
+          "evidence": [
+            "2.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_14",
+          "line_id": "3",
+          "label": "Program Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "program_type_code.program_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_15",
+          "line_id": "3",
+          "label": "Beneficiary’s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_last_name.program_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Beneficiary’s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_16",
+          "line_id": "3",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contribution_amount.program_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "3.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_17",
+          "line_id": "3",
+          "label": "Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.program_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_3",
+          "format": "default",
+          "evidence": [
+            "3.",
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_18",
+          "line_id": "3",
+          "label": "Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "routing_number.program_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_3",
+          "format": "digits_only",
+          "evidence": [
+            "3.",
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_19",
+          "line_id": "4",
+          "label": "Program Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "program_type_code.program_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_20",
+          "line_id": "4",
+          "label": "Beneficiary’s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_last_name.program_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_4",
+          "format": "default",
+          "evidence": [
+            "4.",
+            "Beneficiary’s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_21",
+          "line_id": "4",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contribution_amount.program_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "4.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_22",
+          "line_id": "4",
+          "label": "Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.program_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_4",
+          "format": "default",
+          "evidence": [
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_23",
+          "line_id": "4",
+          "label": "Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "routing_number.program_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_4",
+          "format": "digits_only",
+          "evidence": [
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_24",
+          "line_id": "5",
+          "label": "Program Type",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "program_type_code.program_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Program Type"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_25",
+          "line_id": "5",
+          "label": "Beneficiary’s Last Name",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "beneficiary_last_name.program_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Beneficiary’s Last Name"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_26",
+          "line_id": "5",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "contribution_amount.program_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_27",
+          "line_id": "5",
+          "label": "Account Number (For CollegeAmerica or ABLEAmerica, contact your financial advisor)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "account_number.program_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_5",
+          "format": "default",
+          "evidence": [
+            "Account Number",
+            "(For CollegeAmerica or ABLEAmerica, contact your financial advisor)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_28",
+          "line_id": "5",
+          "label": "Routing Number (Required for CollegeAmerica or ABLEAmerica Only)",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "routing_number.program_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "program_5",
+          "format": "digits_only",
+          "evidence": [
+            "Routing Number",
+            "(Required for CollegeAmerica or ABLEAmerica Only)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_29",
+          "line_id": "6",
+          "label": "If contributing to more than 5 accounts, use the supplemental Schedule VACS and fill in this oval.",
+          "value_type": "boolean",
+          "mode": "calculated",
+          "semantic_id": "schedule_vacs_attached",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "30. If contributing to more than 5 accounts, use the supplemental Schedule VACS"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_1.field_30",
+          "line_id": "6",
+          "label": "Total Amount. Enter the total contribution amount for all Commonwealth Savers accounts here and on Form 760, Line 30; Form 760PY, Line 30; or Form 763, Line 30.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_commonwealth_savers_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6.",
+            "Total Amount. Enter the total contribution amount for all Commonwealth Savers",
+            "accounts here and on Form 760, Line 30; Form 760PY, Line 30; or Form 763, Line",
+            "30."
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_3",
+          "line_id": "1",
+          "label": "A Overpayment balance available. Enter the overpayment amount computed on your return less the amount credited to estimated tax for next year and the amount of Commonwealth Savers contributions from Section I. The total of Lines 2 through 7 below may not exceed this amount. 1.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "voluntary_contributions_overpayment_balance_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "A Overpayment balance available. Enter the overpayment amount computed",
+            "on your return less the amount credited to estimated tax for next year and the",
+            "amount of Commonwealth Savers contributions from Section I. The total of",
+            "Lines 2 through 7 below may not exceed this amount.",
+            "1."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_4",
+          "line_id": "2",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "B Voluntary Contributions to be made from your refund.",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_5",
+          "line_id": "2",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_2",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_2",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Contribution Amount",
+            "B Voluntary Contributions to be made from your refund.",
+            "2."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_6",
+          "line_id": "3",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_7",
+          "line_id": "3",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_3",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_3",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Contribution Amount",
+            "3."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_8",
+          "line_id": "4",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "default",
+          "evidence": [
+            "Code",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_9",
+          "line_id": "4",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_4",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_4",
+          "format": "rounded_dollars",
+          "evidence": [
+            "Contribution Amount",
+            "4."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_10",
+          "line_id": "5",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "default",
+          "evidence": [
+            "5.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_11",
+          "line_id": "5",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_5",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_5",
+          "format": "rounded_dollars",
+          "evidence": [
+            "5.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_12",
+          "line_id": "6",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_6",
+          "format": "default",
+          "evidence": [
+            "6.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_13",
+          "line_id": "6",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_6",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_6",
+          "format": "rounded_dollars",
+          "evidence": [
+            "6.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_14",
+          "line_id": "7",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_7",
+          "format": "default",
+          "evidence": [
+            "7.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_15",
+          "line_id": "7",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_7",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_7",
+          "format": "rounded_dollars",
+          "evidence": [
+            "7.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_16",
+          "line_id": "8",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_8",
+          "format": "default",
+          "evidence": [
+            "8.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_17",
+          "line_id": "8",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_8",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_8",
+          "format": "rounded_dollars",
+          "evidence": [
+            "8.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_18",
+          "line_id": "9",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_9",
+          "format": "default",
+          "evidence": [
+            "9.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_19",
+          "line_id": "9",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_9",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_9",
+          "format": "rounded_dollars",
+          "evidence": [
+            "9.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_20",
+          "line_id": "10",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_10",
+          "format": "default",
+          "evidence": [
+            "10.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_21",
+          "line_id": "10",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_10",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_10",
+          "format": "rounded_dollars",
+          "evidence": [
+            "10.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_22",
+          "line_id": "11",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_11",
+          "format": "default",
+          "evidence": [
+            "11.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_23",
+          "line_id": "11",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_11",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_11",
+          "format": "rounded_dollars",
+          "evidence": [
+            "11.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_24",
+          "line_id": "12",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_12",
+          "format": "default",
+          "evidence": [
+            "12.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_25",
+          "line_id": "12",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_12",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_12",
+          "format": "rounded_dollars",
+          "evidence": [
+            "12.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_26",
+          "line_id": "13",
+          "label": "Code",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_code.contribution_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_13",
+          "format": "default",
+          "evidence": [
+            "13.",
+            "Code"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_27",
+          "line_id": "13",
+          "label": "Contribution Amount",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "voluntary_contribution_amount.contribution_13",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "contribution_13",
+          "format": "rounded_dollars",
+          "evidence": [
+            "13.",
+            "Contribution Amount"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_vac.page_2.field_28",
+          "line_id": "14",
+          "label": "D Total Voluntary Contributions (add the contribution amounts on Lines 2 through 13). Enter this amount here and on Line 31 of Form 760, Line 31 of Form 760PY, or Line 31 of Form 763.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_voluntary_contributions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "D Total Voluntary Contributions (add the contribution amounts on Lines",
+            "14.",
+            "2 through 13). Enter this amount here and on Line 31 of Form 760,",
+            "Line 31 of Form 760PY, or Line 31 of Form 763."
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_vac.page_1.field_29",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_vac.page_1.field_29\",\"line_id\":\"6\",\"label\":\"If contributing to more than 5 accounts, use the supplemental Schedule VACS and fill in this oval.\",\"value_type\":\"boolean\",\"mode\":\"user_entry\",\"semantic_id\":\"schedule_vacs_attached\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"If contributing to more than 5 accounts, use the supplemental Schedule VACS\",\"and fill in this oval.\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 6 says to fill in the oval when contributing to more than 5 accounts using the supplemental Schedule VACS. The line 6 total rule (field_30) already reads the Schedule VACS total ('savings_program_contributions.total_amount'), so the package knows whether VACS is used. The rule instead asks a separate yes/no question, and the answer can contradict the computed total. The oval could be left blank while VACS contributions are added to line 6, or filled in when no VACS amounts exist."
+    }
+  ]
+}

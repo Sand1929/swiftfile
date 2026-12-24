@@ -1,0 +1,3271 @@
+{
+  "form_id": "va.schedulecr",
+  "document_id": "va.source_documents.2025_schedule_cr",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_3",
+          "line_id": "1A",
+          "label": "Enter the total tax computed on your return less the total of Spouse Tax Adjustment, Credit for Low-Income Individuals or the nonrefundable Virginia Earned Income Credit that may be claimed on Form 760PY or Form 763, and Credit for Tax Paid to Another State. The maximum nonrefundable credits allowable in Section 2, Line 1A may not exceed this amount.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "nonrefundable_credits_maximum_allowable_amount",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Enter the total tax computed on your return less the total of Spouse Tax Adjustment, Credit",
+            "for Low-Income Individuals or the nonrefundable Virginia Earned Income Credit that may be",
+            "claimed on Form 760PY or Form 763, and Credit for Tax Paid to Another State. The maximum",
+            "nonrefundable credits allowable in Section 2, Line 1A may not exceed this amount..................... 1A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_4",
+          "line_id": "2A",
+          "label": "Credit allowable this year (see instructions).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "enterprise_zone_act_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year (see instructions). ................................................................................2A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_5",
+          "line_id": "3A",
+          "label": "Authorized amount of Neighborhood Assistance Act Credit",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "neighborhood_assistance_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Authorized amount of Neighborhood Assistance Act Credit.........................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_6",
+          "line_id": "3B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "neighborhood_assistance_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_7",
+          "line_id": "3C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "neighborhood_assistance_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B.......................................................................................... C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_8",
+          "line_id": "3D",
+          "label": "Credit allowable this year: Line C or balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "neighborhood_assistance_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Line C or balance of maximum credit",
+            "available, whichever is less................................................................................................................3D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_9",
+          "line_id": "3E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only if within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "neighborhood_assistance_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D (applicable only if",
+            "within 5-year carryover period).......................................................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_10",
+          "line_id": "4A",
+          "label": "Enter 20% of qualifying recyclable equipment cost",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_tentative",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter 20% of qualifying recyclable equipment cost.......................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_11",
+          "line_id": "4B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "B",
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_12",
+          "line_id": "4C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "C",
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_13",
+          "line_id": "4D",
+          "label": "Enter 40% of tax per return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_tax_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "D",
+            "Enter 40% of tax per return.............................................................................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_14",
+          "line_id": "4E",
+          "label": "Maximum Recyclable Materials Processing Equipment Credit. Line C or Line D, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_maximum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "E",
+            "Maximum Recyclable Materials Processing Equipment Credit. .....................",
+            "Line C or Line D, whichever is less.................................................................E __________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_15",
+          "line_id": "4F",
+          "label": "Credit allowable this year: Line E or balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "F",
+            "Credit allowable this year: Line E or balance of maximum credit",
+            "available, whichever is less.................................................................................................................4F"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_16",
+          "line_id": "4G",
+          "label": "Carryover credit to next year: Line C less Line F (applicable only if within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "recyclable_materials_processing_equipment_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "G",
+            "Carryover credit to next year: Line C less Line F (applicable only if",
+            "within 10-year carryover period).....................................................................G___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_17",
+          "line_id": "5B",
+          "label": "Carryover credit from prior year(s) (enclose computation)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "conservation_tillage_equipment_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "B",
+            "Carryover credit from prior year(s) (enclose computation) ...........................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_18",
+          "line_id": "5C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "conservation_tillage_equipment_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "C",
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_19",
+          "line_id": "5D",
+          "label": "Credit allowable this year: Line C or balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "conservation_tillage_equipment_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "D",
+            "Credit allowable this year: Line C or balance of maximum credit",
+            "available, whichever is less................................................................................................................5D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_20",
+          "line_id": "5E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only if within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "conservation_tillage_equipment_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "E",
+            "Carryover credit to next year: Line C less Line D (applicable only if",
+            "within 5-year carryover period).......................................................................E __________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_21",
+          "line_id": "6B",
+          "label": "Carryover credit from prior year(s) (enclose computation)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "precision_fertilizer_and_pesticide_application_equipment_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s) (enclose computation)............................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_22",
+          "line_id": "6C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "precision_fertilizer_and_pesticide_application_equipment_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_23",
+          "line_id": "6D",
+          "label": "Credit allowable this year: Line C or balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "precision_fertilizer_and_pesticide_application_equipment_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Line C or balance of maximum credit",
+            "available, whichever is less............................................................................................................... 6D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_1.field_24",
+          "line_id": "6E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only if within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "precision_fertilizer_and_pesticide_application_equipment_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D (applicable only if",
+            "within 5-year carryover period).......................................................................E___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_3",
+          "line_id": "7D",
+          "label": "Enter 20% of the purchase or lease price paid during the year for qualified vehicle emissions testing equipment",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_emissions_testing_equipment_credit_tentative",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter 20% of the purchase or lease price paid during the year for",
+            "qualified vehicle emissions testing equipment...............................................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_4",
+          "line_id": "7E",
+          "label": "Carryover credit from prior year(s) (enclose computation)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "vehicle_emissions_testing_equipment_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s) (enclose computation)............................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_5",
+          "line_id": "7F",
+          "label": "Add Lines D and E",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "vehicle_emissions_testing_equipment_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines D and E........................................................................................... F___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_6",
+          "line_id": "7G",
+          "label": "Credit allowable this year: Line F or balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "vehicle_emissions_testing_equipment_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Line F or balance of maximum credit",
+            "available, whichever is less............................................................................................................... 7G"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_7",
+          "line_id": "7H",
+          "label": "Carryover credit to next year: Line F less Line G (applicable only if within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "vehicle_emissions_testing_equipment_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line F less Line G (applicable only",
+            "if within 5-year carryover period)....................................................................H___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_8",
+          "line_id": "8A",
+          "label": "Current credit amount authorized by the Department of Taxation (include all expansions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "major_business_facility_job_tax_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Current credit amount authorized by the Department of Taxation",
+            "(include all expansions)...................................................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_9",
+          "line_id": "8B",
+          "label": "Carryover credit from prior years (include all expansions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "major_business_facility_job_tax_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior years (include all expansions)............................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_10",
+          "line_id": "8C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_business_facility_job_tax_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_11",
+          "line_id": "8D",
+          "label": "Credit allowable this year: Line C or the balance of the maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_business_facility_job_tax_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Line C or the balance of the maximum\ncredit available, whichever is less..................................................................................................... 8D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_12",
+          "line_id": "8E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only if within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_business_facility_job_tax_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D\n(applicable only if within 10-year carryover period).......................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_13",
+          "line_id": "9A",
+          "label": "Qualifying taxable income on which the tax in the foreign country is based (See instructions)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_source_retirement_income_credit_foreign_qualifying_taxable_income",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Qualifying taxable income on which the tax in the foreign\ncountry is based (See instructions)................................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_14",
+          "line_id": "9B",
+          "label": "Virginia taxable income (See instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_source_retirement_income_credit_virginia_taxable_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Virginia taxable income (See instructions).....................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_15",
+          "line_id": "9C",
+          "label": "Enter name of country",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "foreign_source_retirement_income_credit_foreign_country_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter name of country:_ ____________________________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_16",
+          "line_id": "9C",
+          "label": "Qualifying tax paid to the foreign country",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "foreign_source_retirement_income_credit_foreign_tax_paid",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Qualifying tax paid to the foreign country.",
+            ".......C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_17",
+          "line_id": "9D",
+          "label": "Virginia income tax (See instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_source_retirement_income_credit_virginia_income_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Virginia income tax (See instructions)............................................................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_18",
+          "line_id": "9E",
+          "label": "Income percentage. Divide Line A by Line B. Compute to one decimal place, not to exceed 100%. For example, 0.3163 becomes 31.6%",
+          "value_type": "rate",
+          "mode": "calculated",
+          "semantic_id": "foreign_source_retirement_income_credit_income_percentage",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Income percentage. Divide Line A by Line B. Compute to one decimal\nplace, not to exceed 100%. For example, 0.3163 becomes 31.6%..............E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_19",
+          "line_id": "9F",
+          "label": "Multiply Line D by Line E",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_source_retirement_income_credit_prorated_virginia_tax",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Multiply Line D by Line E................................................................................. F___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_20",
+          "line_id": "9G",
+          "label": "Credit allowable this year: Enter the lesser of Line C or Line F, not to exceed the balance of maximum credit available",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "foreign_source_retirement_income_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the lesser of Line C or Line F,\nnot to exceed the balance of maximum credit available.................................................................. 9G"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_21",
+          "line_id": "10A",
+          "label": "Enter the amount of eligible expenses",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "historic_rehabilitation_credit_eligible_expenses",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the amount of eligible expenses...........................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_22",
+          "line_id": "10B",
+          "label": "Multiply the amount on Line A by 25%",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "historic_rehabilitation_credit_tentative",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Multiply the amount on Line A by 25%...........................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_23",
+          "line_id": "10C",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "historic_rehabilitation_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_24",
+          "line_id": "10D",
+          "label": "Add Lines B and C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "historic_rehabilitation_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines B and C...........................................................................................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_25",
+          "line_id": "10E",
+          "label": "Credit allowable this year: Enter the amount from Line D or the balance of maximum credit available, whichever is less. Each credit holder cannot claim more than $7.5 million",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "historic_rehabilitation_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line D or the",
+            "balance of maximum credit available, whichever is less. Each credit",
+            "holder cannot claim more than $7.5 million.....................................................................................10E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_2.field_26",
+          "line_id": "10F",
+          "label": "Carryover credit to next year: Line D less Line E. (applicable only within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "historic_rehabilitation_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line D less",
+            "Line E. (applicable only within 10-year carryover period)............................. F___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_3",
+          "line_id": "11A",
+          "label": "Credit amount authorized by the Department of Taxation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_authorized_amount_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "SPOUSE",
+            "A\tCredit amount authorized by the",
+            "Department of Taxation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_4",
+          "line_id": "11A",
+          "label": "Credit amount authorized by the Department of Taxation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_authorized_amount_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "YOU",
+            "A\tCredit amount authorized by the",
+            "Department of Taxation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_5",
+          "line_id": "11B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_carryover_prior_years_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "SPOUSE",
+            "B\tCarryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_6",
+          "line_id": "11B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_carryover_prior_years_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "YOU",
+            "B\tCarryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_7",
+          "line_id": "11C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_total_available_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "SPOUSE",
+            "C\tAdd Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_8",
+          "line_id": "11C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_total_available_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 11\t- QUALIFIED EQUITY AND SUBORDINATED DEBT INVESTMENTS TAX CREDIT",
+            "YOU",
+            "C\tAdd Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_9",
+          "line_id": "11D",
+          "label": "Your credit: Enter the amount from Line C, YOU column or the balance of maximum credit available, whichever is less (not to exceed $50,000 per taxpayer)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_allowable_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "D\tCredit(s) allowable this year:",
+            "Your credit: Enter the amount from Line C, YOU column or the",
+            "balance of maximum credit available, whichever is less (not to exceed",
+            "$50,000 per taxpayer)...................................................................................................Your credit 11D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_10",
+          "line_id": "11E",
+          "label": "Spouse’s credit: Enter the amount from Line C, SPOUSE column or the balance of maximum credit available, whichever is less (not to exceed $50,000 per taxpayer)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_allowable_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "E\tSpouse’s credit: Enter the amount from Line C, SPOUSE column or the",
+            "balance of maximum credit available, whichever is less (not to exceed",
+            "$50,000 per taxpayer)...........................................................................................Spouse’s credit 11E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_11",
+          "line_id": "11F",
+          "label": "Carryover credit to next year: Line C less Line D and/or Line E (applicable only within 15-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_carryover_to_next_year_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SPOUSE",
+            "F\tCarryover credit to next year:\n\tLine C less Line D and/or Line E (applicable\n\tonly within 15-year carryover period).........................__________________ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_12",
+          "line_id": "11F",
+          "label": "Carryover credit to next year: Line C less Line D and/or Line E (applicable only within 15-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "qualified_equity_subordinated_debt_investments_credit_carryover_to_next_year_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "YOU",
+            "F\tCarryover credit to next year:\n\tLine C less Line D and/or Line E (applicable\n\tonly within 15-year carryover period).........................__________________ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_13",
+          "line_id": "13A",
+          "label": "Enter 50% of the purchase price paid during the taxable year for equipment used exclusively for burning waste motor oil at your facility",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "waste_motor_oil_burning_equipment_credit_tentative",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "A\tEnter 50% of the purchase price paid during the taxable year for\n\tequipment used exclusively for burning waste motor oil at your facility........A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_14",
+          "line_id": "13B",
+          "label": "Credit allowable this year: Enter the amount from Line A, up to $5,000 (not to exceed balance of maximum credit available)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "waste_motor_oil_burning_equipment_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "B\tCredit allowable this year: Enter the amount from Line A, up to . 00\n\t$5,000 (not to exceed balance of maximum credit available)....................................................... 13B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_15",
+          "line_id": "15A",
+          "label": "Enter the amount of Biodiesel and Green Diesel Fuels Tax Credit authorized by the Virginia Department of Taxation or the amount transferred to you in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_authorized_or_transferred_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "A\t.Enter the amount of Biodiesel and Green Diesel Fuels Tax Credit authorized\n\tby the Virginia Department of Taxation or the amount transferred to you\n\tin the current year............................................................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_16",
+          "line_id": "15B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "B\tCarryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_17",
+          "line_id": "15C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "C\tAdd Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_18",
+          "line_id": "15D",
+          "label": "Enter the total credit transferred to others in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_transferred_to_others",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "D\tEnter the total credit transferred to others in the current year.......................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_19",
+          "line_id": "15E",
+          "label": "Subtract Line D from Line C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_net_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "E\tSubtract Line D from Line C............................................................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_20",
+          "line_id": "15F",
+          "label": "Credit allowable this year: Enter the amount from Line E or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "F\tCredit allowable this year: Enter the amount from Line E . 00\n\tor the balance of maximum credit available, whichever is less..................................................... 15F"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_21",
+          "line_id": "15G",
+          "label": "Carryover credit to next year: Line E less Line F (applicable only within 3-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "biodiesel_and_green_diesel_fuels_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line E less Line F",
+            "(applicable only within 3-year carryover period)............................................G___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_22",
+          "line_id": "16A",
+          "label": "Enter the amount of the Livable Home Tax Credit authorized by the Department of Housing and Community Development",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "livable_home_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the amount of the Livable Home Tax Credit authorized by the",
+            "Department of Housing and Community Development.................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_23",
+          "line_id": "16B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "livable_home_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_24",
+          "line_id": "16C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "livable_home_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B ..........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_25",
+          "line_id": "16D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "livable_home_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less.................................................... 16D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_3.field_26",
+          "line_id": "16E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 7-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "livable_home_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 7-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_3",
+          "line_id": "17A",
+          "label": "Enter the amount of Riparian Waterway Buffer Tax Credit authorized by the Virginia Department of Forestry",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "riparian_waterway_buffer_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the amount of Riparian Waterway Buffer Tax Credit",
+            "authorized by the Virginia Department of Forestry........................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_4",
+          "line_id": "17B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "riparian_waterway_buffer_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_5",
+          "line_id": "17C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "riparian_waterway_buffer_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_6",
+          "line_id": "17D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "riparian_waterway_buffer_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less......................................................17D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_7",
+          "line_id": "17E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "riparian_waterway_buffer_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_8",
+          "line_id": "18A",
+          "label": "Credit amount authorized or the amount transferred to you and/or spouse in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_authorized_or_transferred_amount_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "SPOUSE",
+            "Credit amount authorized or the amount",
+            "transferred to you and/or spouse in the",
+            "current year..................................................................__________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_9",
+          "line_id": "18A",
+          "label": "Credit amount authorized or the amount transferred to you and/or spouse in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_authorized_or_transferred_amount_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "YOU",
+            "Credit amount authorized or the amount",
+            "transferred to you and/or spouse in the",
+            "current year..................................................................__________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_10",
+          "line_id": "18B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_carryover_prior_years_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "SPOUSE",
+            "Carryover credit from prior year(s).............................. _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_11",
+          "line_id": "18B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_carryover_prior_years_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "YOU",
+            "Carryover credit from prior year(s).............................. _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_12",
+          "line_id": "18C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_total_available_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "SPOUSE",
+            "Add Lines A and B....................................................... _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_13",
+          "line_id": "18C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_total_available_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "YOU",
+            "Add Lines A and B....................................................... _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_14",
+          "line_id": "18D",
+          "label": "Total credit transferred to others in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_transferred_to_others_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "SPOUSE",
+            "Total credit transferred to others in",
+            "the current year............................................................ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_15",
+          "line_id": "18D",
+          "label": "Total credit transferred to others in the current year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "land_preservation_credit_transferred_to_others_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "YOU",
+            "Total credit transferred to others in",
+            "the current year............................................................ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_16",
+          "line_id": "18E",
+          "label": "Subtract Line D from Line C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_net_available_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "SPOUSE",
+            "Subtract Line D from Line C........................................ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_17",
+          "line_id": "18E",
+          "label": "Subtract Line D from Line C",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_net_available_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "YOU",
+            "Subtract Line D from Line C........................................ _________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_18",
+          "line_id": "18F",
+          "label": "Your credit: Enter the amount from Line E, YOU column or the balance of maximum credit available, whichever is less (not to exceed the limitation for each taxpayer). See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_allowable_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "Credit(s) allowable this year:",
+            "Your credit: Enter the amount from Line E, YOU column",
+            "or the balance of maximum credit available, whichever is less (not to exceed",
+            "the limitation for each taxpayer). See instructions....................................................... Your credit 18F"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_19",
+          "line_id": "18G",
+          "label": "Spouse’s credit: Enter the amount from Line E, SPOUSE column or the balance of maximum credit available, whichever is less (not to exceed the limitation for each taxpayer). See instructions",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_allowable_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "PART 18 - LAND PRESERVATION TAX CREDIT",
+            "Spouse’s credit: Enter the amount from Line E, SPOUSE column",
+            "or the balance of maximum credit available, whichever is less (not to exceed",
+            "the limitation for each taxpayer). See instructions...............................................Spouse’s credit 18G"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_20",
+          "line_id": "18H",
+          "label": "Carryover credit to next year: Line E less Line F and/or Line G (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_carryover_to_next_year_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line E less",
+            "Line F and/or Line G (see instructions).......................__________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_21",
+          "line_id": "18H",
+          "label": "Carryover credit to next year: Line E less Line F and/or Line G (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "land_preservation_credit_carryover_to_next_year_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line E less",
+            "Line F and/or Line G (see instructions).......................__________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_22",
+          "line_id": "19A",
+          "label": "Enter the amount of credit authorized by the Department of Housing and Community Development",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "communities_of_opportunity_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the amount of credit authorized by the",
+            "Department of Housing and Community Development.................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_23",
+          "line_id": "19B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "communities_of_opportunity_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_24",
+          "line_id": "19C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "communities_of_opportunity_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_25",
+          "line_id": "19D",
+          "label": "Credit allowable this year: Enter amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "communities_of_opportunity_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter amount from Line C or",
+            "the balance of maximum credit available, whichever is less........................................................ 19D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_26",
+          "line_id": "19E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "communities_of_opportunity_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_27",
+          "line_id": "20B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "green_and_alternative_energy_job_creation_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_28",
+          "line_id": "20C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "green_and_alternative_energy_job_creation_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_29",
+          "line_id": "20D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "green_and_alternative_energy_job_creation_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less.....................................................20D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_30",
+          "line_id": "20E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "green_and_alternative_energy_job_creation_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D\n(applicable only within 5-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_31",
+          "line_id": "21A",
+          "label": "Enter the total eligible credit amount authorized by the Department of Taxation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farm_wineries_and_vineyards_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the total eligible credit amount authorized by\nthe Department of Taxation.............................................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_32",
+          "line_id": "21B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "farm_wineries_and_vineyards_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_33",
+          "line_id": "21C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "farm_wineries_and_vineyards_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_34",
+          "line_id": "21D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "farm_wineries_and_vineyards_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C\nor the balance of maximum credit available, whichever is less......................................................21D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_4.field_35",
+          "line_id": "21E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "farm_wineries_and_vineyards_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D\n(applicable only within 10-year carryover period)..........................................E___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_3",
+          "line_id": "22B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "international_trade_facility_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_4",
+          "line_id": "22C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "international_trade_facility_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_5",
+          "line_id": "22D",
+          "label": "Enter 50% of tax owed this taxable year",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "international_trade_facility_credit_tax_limit",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter 50% of tax owed this taxable year........................................................D___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_6",
+          "line_id": "22E",
+          "label": "Maximum International Trade Facility Tax Credit: Enter the mount from Line C or Line D, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "international_trade_facility_credit_maximum",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Maximum International Trade Facility Tax Credit: Enter the",
+            "mount from Line C or Line D, whichever is less.............................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_7",
+          "line_id": "22F",
+          "label": "Credit allowable this year: Enter the amount from Line E or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "international_trade_facility_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line E",
+            "or the balance of maximum credit available, whichever is less......................................................22F"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_8",
+          "line_id": "22G",
+          "label": "Carryover credit to next year: Line C less Line F (applicable only within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "international_trade_facility_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line F",
+            "(applicable only within 10-year carryover period)..........................................G___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_9",
+          "line_id": "23B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "port_volume_increase_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_10",
+          "line_id": "23C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "port_volume_increase_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_11",
+          "line_id": "23E",
+          "label": "Line C less Line D",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "port_volume_increase_credit_net_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Line C less Line D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_12",
+          "line_id": "23F",
+          "label": "Credit allowable this year: Enter the amount from Line E or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "port_volume_increase_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line E",
+            "or the balance of maximum credit available, whichever is less",
+            "23F"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_13",
+          "line_id": "23G",
+          "label": "Carryover credit to next year: Line E less Line F (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "port_volume_increase_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line E less Line F",
+            "(applicable only within 5-year carryover period)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_14",
+          "line_id": "24B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "barge_and_rail_usage_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_15",
+          "line_id": "24C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "barge_and_rail_usage_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_16",
+          "line_id": "24D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "barge_and_rail_usage_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less",
+            "24D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_17",
+          "line_id": "24E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "barge_and_rail_usage_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_18",
+          "line_id": "26A",
+          "label": "Enter the total eligible credit amount authorized by the Department of Education",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "education_improvement_scholarships_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the total eligible credit amount authorized by",
+            "the Department of Education"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_19",
+          "line_id": "26B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "education_improvement_scholarships_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_20",
+          "line_id": "26C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "education_improvement_scholarships_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_21",
+          "line_id": "26D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "education_improvement_scholarships_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less.....................................................26D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_5.field_22",
+          "line_id": "26E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "education_improvement_scholarships_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_3",
+          "line_id": "27B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "major_research_and_development_expenses_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_4",
+          "line_id": "27C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_research_and_development_expenses_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_5",
+          "line_id": "27D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less. This amount cannot be more than 75% of the tax on your return",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_research_and_development_expenses_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C or the balance",
+            "of maximum credit available, whichever is less. This amount cannot be",
+            "more than 75% of the tax on your return........................................................................................27D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_6",
+          "line_id": "27E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 10-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "major_research_and_development_expenses_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 10-year carryover period)..........................................E___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_7",
+          "line_id": "28A",
+          "label": "Enter the total eligible credit amount authorized by the Department of Taxation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "food_donation_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the total eligible credit amount authorized by",
+            "the Department of Taxation.............................................................................A___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_8",
+          "line_id": "28B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "food_donation_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_9",
+          "line_id": "28C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "food_donation_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_10",
+          "line_id": "28D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "food_donation_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less.....................................................28D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_11",
+          "line_id": "28E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "food_donation_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_12",
+          "line_id": "30A",
+          "label": "Enter the total eligible credit amount authorized by the Department of Taxation",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "worker_training_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the total eligible credit amount authorized by",
+            "the Department of Taxation"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_13",
+          "line_id": "30B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "worker_training_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_14",
+          "line_id": "30C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worker_training_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_15",
+          "line_id": "30D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worker_training_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_16",
+          "line_id": "30E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 3-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "worker_training_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 3-year carryover period)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_17",
+          "line_id": "31A",
+          "label": "Enter the total eligible credit amount authorized by the Virginia Housing Development Authority",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "virginia_housing_opportunity_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Enter the total eligible credit amount authorized by",
+            "the Virginia Housing Development Authority"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_18",
+          "line_id": "31B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "virginia_housing_opportunity_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_19",
+          "line_id": "31C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "virginia_housing_opportunity_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_20",
+          "line_id": "31D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "virginia_housing_opportunity_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_21",
+          "line_id": "31E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "virginia_housing_opportunity_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)...........................................E__________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_22",
+          "line_id": "32B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "hardwood_initiative_credit_carryover_prior_years",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit from prior year(s)..................................................................B___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_23",
+          "line_id": "32C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hardwood_initiative_credit_total_available",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Add Lines A and B...........................................................................................C___________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_24",
+          "line_id": "32D",
+          "label": "Credit allowable this year: Enter the amount from Line C or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hardwood_initiative_credit_allowable",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Credit allowable this year: Enter the amount from Line C",
+            "or the balance of maximum credit available, whichever is less ................................................... 32D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_6.field_25",
+          "line_id": "32E",
+          "label": "Carryover credit to next year: Line C less Line D (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "hardwood_initiative_credit_carryover_to_next_year",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Carryover credit to next year: Line C less Line D",
+            "(applicable only within 5-year carryover period)............................................E___________________"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_3",
+          "line_id": "33A",
+          "label": "Credit amount authorized by the Department of Taxation, not exceeding $300 per individual per tax year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "firearm_safety_device_credit_authorized_amount_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "A",
+            "Credit amount authorized by the Department\nof Taxation, not exceeding $300 per individual\nper tax year",
+            "SPOUSE"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_4",
+          "line_id": "33A",
+          "label": "Credit amount authorized by the Department of Taxation, not exceeding $300 per individual per tax year",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "firearm_safety_device_credit_authorized_amount_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "A",
+            "Credit amount authorized by the Department\nof Taxation, not exceeding $300 per individual\nper tax year",
+            "YOU"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_5",
+          "line_id": "33B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "firearm_safety_device_credit_carryover_prior_years_spouse",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Carryover credit from prior year(s)",
+            "SPOUSE"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_6",
+          "line_id": "33B",
+          "label": "Carryover credit from prior year(s)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "firearm_safety_device_credit_carryover_prior_years_taxpayer",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "B",
+            "Carryover credit from prior year(s)",
+            "YOU"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_7",
+          "line_id": "33C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_total_available_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "C",
+            "Add Lines A and B",
+            "SPOUSE"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_8",
+          "line_id": "33C",
+          "label": "Add Lines A and B",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_total_available_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "C",
+            "Add Lines A and B",
+            "YOU"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_9",
+          "line_id": "33D",
+          "label": "Credit(s) allowable this year: Your credit: Enter the amount from Line C, YOU column or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_allowable_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "rounded_dollars",
+          "evidence": [
+            "D",
+            "Credit(s) allowable this year:\nYour credit: Enter the amount from Line C, YOU column or the\nbalance of maximum credit available, whichever is less",
+            "Your credit 33D"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_10",
+          "line_id": "33E",
+          "label": "Spouse’s credit: Enter the amount from Line C, SPOUSE column or the balance of maximum credit available, whichever is less",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_allowable_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "rounded_dollars",
+          "evidence": [
+            "E",
+            "Spouse’s credit: Enter the amount from Line C, SPOUSE column or the\nbalance of maximum credit available, whichever is less",
+            "Spouse’s credit 33E"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_11",
+          "line_id": "33F",
+          "label": "Carryover credit to next year: Line C less Line D and/or Line E (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_carryover_to_next_year_spouse",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "spouse",
+          "format": "default",
+          "evidence": [
+            "F",
+            "Carryover credit to next year:",
+            "Line C less Line D and/or Line E (applicable",
+            "only within 5-year carryover period).......................... _ _______________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_12",
+          "line_id": "33F",
+          "label": "Carryover credit to next year: Line C less Line D and/or Line E (applicable only within 5-year carryover period)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firearm_safety_device_credit_carryover_to_next_year_taxpayer",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": "taxpayer",
+          "format": "default",
+          "evidence": [
+            "F",
+            "Carryover credit to next year:",
+            "Line C less Line D and/or Line E (applicable",
+            "only within 5-year carryover period).......................... _ _______________",
+            "_ ________________"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_13",
+          "line_id": "1A",
+          "label": "Add Lines 2A, 3D, 4F, 5D, 6D, 7G, 8D, 9G, 10E, 11D, 11E, 13B, 15F, 16D, 17D, 18F, 18G, 19D, 20D, 21D, 22F, 23F, 24D, 26D, 27D, 28D, 30D, 31D, 32D, 33D and 33E (if you claimed more than the maximum allowed nonrefundable credits, see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_nonrefundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "A",
+            "Add Lines 2A, 3D, 4F, 5D, 6D, 7G, 8D, 9G, 10E, 11D, 11E, 13B, 15F, 16D, 17D, 18F,",
+            "18G, 19D, 20D, 21D, 22F, 23F, 24D, 26D, 27D, 28D, 30D, 31D, 32D, 33D and 33E",
+            "(if you claimed more than the maximum allowed nonrefundable credits,",
+            "see instructions).................................................................................................................................. 1A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_14",
+          "line_id": "2A",
+          "label": "Enter amount of credit authorized by the Virginia Film Office within the Virginia Tourism Authority",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "motion_picture_production_credit_authorized_amount",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "A",
+            "Enter amount of credit authorized by the Virginia Film Office",
+            "within the Virginia Tourism Authority..................................................................................................2A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_7.field_15",
+          "line_id": "3A",
+          "label": "Total Credit allowable this year: (not to exceed $75,000)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "agricultural_best_management_practices_credit_allowable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "A",
+            "Total Credit allowable this year: (not to exceed $75,000)....................................................3A"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "fields": [
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_1",
+          "line_id": null,
+          "label": "Name(s) as shown on Virginia return",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "taxpayer_name",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name(s) as shown on Virginia return"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_2",
+          "line_id": null,
+          "label": "Social Security Number",
+          "value_type": "text",
+          "mode": "copied",
+          "semantic_id": "primary_ssn",
+          "binding": "copy",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security Number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_3",
+          "line_id": "5A",
+          "label": "Credit allowable this year: enter credit amount authorized by the department (not to exceed $17,500)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "conservation_tillage_and_precision_agriculture_equipment_credit_allowable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "PART 5 - CONSERVATION TILLAGE AND PRECISION AGRICULTURE EQUIPMENT TAX CREDIT",
+            "Credit allowable this year: enter credit amount authorized by the department",
+            "(not to exceed $17,500)......................................................................................................................5A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_4",
+          "line_id": "6A",
+          "label": "Credit allowable this year: enter credit amount from Form 502 Schedule VK-1",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "pass_through_entity_elective_tax_payment_credit_allowable",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "PART 6 - PASS-THROUGH ENTITY ELECTIVE TAX PAYMENT CREDIT",
+            "Credit allowable this year: enter credit amount from Form 502 Schedule VK-1..........................6A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_5",
+          "line_id": "1A",
+          "label": "Add Section 3, Line 2A, Line 3A, Line 5A and Line 6A",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_refundable_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "SECTION 4 - TOTAL REFUNDABLE CREDITS",
+            "PART 1 - TOTAL REFUNDABLE CREDITS",
+            "Add Section 3, Line 2A, Line 3A, Line 5A and Line 6A.................................................................... 1A"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "va.source_documents.2025_schedule_cr.page_8.field_6",
+          "line_id": "1A",
+          "label": "Total credits allowable this year. Enter the total of Section 2, Line 1A and Section 4, Part 1 - Line 1A here and on Line 25 of Form 760, Line 25 of Form 760PY, or Line 25 of Form 763",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_current_year_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "SECTION 5 - TOTAL CURRENT YEAR CREDITS",
+            "PART 1 - TOTAL CURRENT YEAR CREDITS",
+            "Total credits allowable this year. Enter the total of Section 2, Line 1A",
+            "and Section 4, Part 1 - Line 1A here and on Line 25 of Form 760, Line 25 of",
+            "Form 760PY, or Line 25 of Form 763................................................................................................. 1A"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "va.source_documents.2025_schedule_cr.page_2.field_17",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_cr.page_2.field_17\",\"line_id\":\"9D\",\"label\":\"Virginia income tax (See instructions)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"virginia_income_tax\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Virginia income tax (See instructions)............................................................D___________________\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 9D (Virginia income tax) is mapped as copy/copied, but its rule calls fact('virginia_income_tax'). It asks the taxpayer to type in an amount the return already computes, and no package form publishes the semantic ID 'virginia_income_tax'. The credit is for Virginia residents, whose tax is on Form 760 Line 16 ('tax_amount') or Form 760PY Line 18 ('total_tax'). A typed amount can contradict the return and change Lines 9F and 9G."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_cr.page_2.field_14",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_cr.page_2.field_14\",\"line_id\":\"9B\",\"label\":\"Virginia taxable income (See instructions)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"virginia_taxable_income\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Virginia taxable income (See instructions).....................................................B___________________\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 9B (Foreign Source Retirement Income Tax Credit — Virginia taxable income) is mapped as copy/copied and unconditionally copies full joint 'virginia_taxable_income' on Form 760 or sums 'part_year_virginia_taxable_income' and 'spouse_virginia_taxable_income' on Form 760PY. The Schedule CR instructions specifically require that if you filed separately in the foreign country but file jointly in Virginia, you must enter only the Virginia taxable income attributable to the filer whose income was taxed by the foreign country. Similarly, on Form 760PY Filing Status 4 (Married Filing Separately on This Combined Return), Column A and Column B belong to separate spouses and must not be unconditionally summed. Using combined taxable income overstates the denominator on Line 9B and understates the income percentage (Line 9E) and credit (Line 9G). Line 9B also populates even when Part 9 is unused."
+    },
+    {
+      "field_id": "va.source_documents.2025_schedule_cr.page_2.field_17",
+      "page": 2,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"va.source_documents.2025_schedule_cr.page_2.field_17\",\"line_id\":\"9D\",\"label\":\"Virginia income tax (See instructions)\",\"value_type\":\"money\",\"mode\":\"copied\",\"semantic_id\":\"tax_amount\",\"binding\":\"copy\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Virginia income tax (See instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 9D (Foreign Source Retirement Income Tax Credit — Virginia income tax) is mapped as copy/copied to 'tax_amount' (Form 760 Line 16) rather than 'net_amount_of_tax' (Form 760 Line 18, after Spouse Tax Adjustment). For joint Form 760 filers claiming the Spouse Tax Adjustment, using Line 16 overstates Line 9D, Line 9F (prorated Virginia tax), and potentially the credit on Line 9G. In addition, on Form 760PY Filing Status 4, Line 9D unconditionally returns combined 'total_tax' rather than the tax ('income_tax' or 'spouse_income_tax') corresponding to the filer whose taxable income is entered on Line 9B, and Line 9D populates even when Part 9 is unused."
+    }
+  ]
+}

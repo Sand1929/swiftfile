@@ -1,0 +1,636 @@
+{
+  "form_id": "ma.scheduley",
+  "document_id": "ma.source_documents.2025_schedule_y",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_1",
+          "line_id": null,
+          "label": "FIRST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_first_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "FIRST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_2",
+          "line_id": null,
+          "label": "M.I.",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_middle_initial",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "M.I."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_3",
+          "line_id": null,
+          "label": "LAST NAME",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_last_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "LAST NAME"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_4",
+          "line_id": null,
+          "label": "SOCIAL SECURITY NUMBER",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "primary_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "SOCIAL SECURITY NUMBER"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_5",
+          "line_id": "2",
+          "label": "Penalty on early savings withdrawal (from U.S. return). (Nonresidents and part-year residents, this deduction must be related to income reported on Form 1-NR/PY)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "penalty_early_savings_withdrawal_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2",
+            "Penalty on early savings withdrawal (from U.S. return). (Nonresidents and part-year residents,",
+            "this deduction must be related to income reported on Form 1-NR/PY)",
+            "2"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_6",
+          "line_id": "3",
+          "label": "Amount of deductible alimony paid (from U.S. return; see instructions). Part-year residents, enter the amount paid while a Massachusetts resident; nonresidents, multiply alimony paid by line 14g of Form 1-NR/PY.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_alimony_paid",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3",
+            "Amount of deductible alimony paid (from U.S. return; see instructions). Part-year residents, enter the amount paid",
+            "while a Massachusetts resident; nonresidents, multiply alimony paid by line 14g of Form 1-NR/PY.",
+            "3"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_7",
+          "line_id": "4a",
+          "label": "Income received by a firefighter or police officer excludible under MGL ch 41, § 111F included in Form 1, line 3 or Form 1-NR/PY, line 5.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "firefighter_police_officer_excludible_income",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4",
+            "a. Income received by a firefighter or police officer excludible under MGL ch 41, § 111F included in Form 1, line 3 or",
+            "Form 1-NR/PY, line 5.",
+            "4a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_8",
+          "line_id": "4b",
+          "label": "Income exempt under U.S. tax treaty included in Form 1, line 3 or Form 1-NR/PY, line 5.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_exempt_under_us_tax_treaty",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Income exempt under U.S. tax treaty included in Form 1, line 3 or Form 1-NR/PY, line 5.",
+            "4b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_9",
+          "line_id": "5",
+          "label": "Moving expenses for members of the Armed Forces (from U.S. return; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "moving_expenses_armed_forces_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5",
+            "Moving expenses for members of the Armed Forces (from U.S. return; see instructions)",
+            "5"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_10",
+          "line_id": "6",
+          "label": "Medical savings account deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "medical_savings_account_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6",
+            "Medical savings account deduction",
+            ". 6"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_11",
+          "line_id": "7",
+          "label": "Self-employed health insurance deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "self_employed_health_insurance_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Self-employed health insurance deduction (see instructions)",
+            "7"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_12",
+          "line_id": "8",
+          "label": "Health savings accounts deduction.",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "health_savings_accounts_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Health savings accounts deduction.",
+            "8"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_13",
+          "line_id": "9a",
+          "label": "Certain qualified deductions from U.S. Form 1040 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_qualified_deductions_from_us_form_1040",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "a. Certain qualified deductions from U.S. Form 1040 (see instructions)",
+            "9a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_14",
+          "line_id": "9b",
+          "label": "Certain business expenses from U.S. Form 1040 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_business_expenses_from_us_form_1040",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Certain business expenses from U.S. Form 1040 (see instructions)",
+            "9b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_15",
+          "line_id": "9c",
+          "label": "Charitable contributions deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "charitable_contributions_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "c. Charitable contributions deduction (see instructions)",
+            "9c"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_16",
+          "line_id": "10",
+          "label": "Student loan interest deduction (only if not claiming the same expenses in line 12).",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_interest_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Student loan interest deduction (only if not claiming the same expenses in line 12).",
+            "10"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_17",
+          "line_id": "11",
+          "label": "College Tuition Deduction (full-year residents only; from worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "college_tuition_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "College Tuition Deduction (full-year residents only; from worksheet)",
+            "11"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_18",
+          "line_id": "12",
+          "label": "Undergraduate student loan interest deduction (only if not claiming the same expenses in line 10; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "undergraduate_student_loan_interest_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Undergraduate student loan interest deduction (only if not claiming the same expenses in",
+            "line 10; see instructions)",
+            "12"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_19",
+          "line_id": "13",
+          "label": "Deductible amount of qualified contributory pension income from another state or political subdivision included in Form 1, line 4 or Form 1-NR/PY, line 6 (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "deductible_qualified_contributory_pension_income_other_state",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Deductible amount of qualified contributory pension income from another state or political",
+            "subdivision included in Form 1, line 4 or Form 1-NR/PY, line 6 (see instructions)",
+            "13"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_20",
+          "line_id": "14",
+          "label": "Claim of right deduction",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "claim_of_right_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Claim of right deduction",
+            "14"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_21",
+          "line_id": "15",
+          "label": "Commuter deduction (from worksheet)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "commuter_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "15",
+            "Commuter deduction (from worksheet)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_22",
+          "line_id": "16",
+          "label": "Human organ donation deduction (full-year residents only; see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "human_organ_donation_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "16",
+            "Human organ donation deduction (full-year residents only; see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_23",
+          "line_id": "17",
+          "label": "Certain gambling losses (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "certain_gambling_losses_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "17",
+            "Certain gambling losses (see instructions)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_24",
+          "line_id": "18a",
+          "label": "Prepaid tuition or college savings program deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "prepaid_tuition_or_college_savings_program_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "18",
+            "a. Prepaid tuition or college savings program deduction (see instructions)",
+            "18a"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_25",
+          "line_id": "18b",
+          "label": "Student loan repayment assistance deduction (see instructions)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "student_loan_repayment_assistance_deduction",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "b. Student loan repayment assistance deduction (see instructions)",
+            "18b"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_schedule_y.page_1.field_26",
+          "line_id": "19",
+          "label": "Total other deductions. Add lines 1 through 18. Enter here and on Form 1, line 15 or Form 1-NR/PY, line 19",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_other_deductions",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "19",
+            "Total other deductions. Add lines 1 through 18. Enter here and on Form 1, line 15 or Form",
+            "1-NR/PY, line 19"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_17",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_17\",\"line_id\":\"11\",\"label\":\"College Tuition Deduction (full-year residents only; from worksheet)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"college_tuition_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"College Tuition Deduction (full-year residents only; from worksheet)\",\"11\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 11 is mapped as a raw user_entry input, bypassing both the mandatory Schedule Y, Line 11 Worksheet and the full-year resident restriction. Per the printed form and 2025 Form 1 instructions (p. 22), only full-year residents are eligible, and the deduction equals net qualified undergraduate tuition (tuition paid minus scholarships/grants/financial aid minus Form 1098-T box 10 insurer reimbursements) minus 25% of Massachusetts AGI (Form 1, Line 27 Massachusetts AGI Worksheet line 7), or $0 if net tuition is zero or does not exceed 25% of Massachusetts AGI. Allowing raw entry lets nonresidents and part-year residents claim an ineligible deduction and fails to compute the 25%-of-AGI floor."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_21\",\"line_id\":\"15\",\"label\":\"Commuter deduction (from worksheet)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"commuter_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"15\",\"Commuter deduction (from worksheet)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 15 is mapped as a raw user_entry input instead of calculating the Schedule Y, Line 15 Worksheet. Under both Form 1 (p. 23) and Form 1-NR/PY (p. 29) instructions, only expenses exceeding $150 per individual qualify, capped at $750 per individual; married couples filing jointly must compute separate worksheets for each spouse (no transferring excess between spouses, up to $1,500 combined). For Form 1-NR/PY filers, Line 15 Worksheet line 7 further requires multiplying line 6 by Form 1-NR/PY line 14g (nonresidents) or line 3 (part-year residents), and dual-status filers must enter Schedule R/NR Part 2, Section B, line 15 col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_24",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_24\",\"line_id\":\"18a\",\"label\":\"Prepaid tuition or college savings program deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"prepaid_tuition_or_college_savings_program_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"18\",\"a. Prepaid tuition or college savings program deduction (see instructions)\",\"18a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 18a is mapped as an uncapped user_entry input. Per 2025 Form 1 instructions (p. 24) and Form 1-NR/PY instructions (p. 30), the deduction is capped at $1,000 for Single, Married Filing Separately, and Head of Household filers and $2,000 for Married Filing Jointly filers. In addition, Form 1-NR/PY requires multiplying the capped allowable amount by Form 1-NR/PY line 14g for nonresidents and by Form 1-NR/PY line 3 for part-year residents, while dual-status filers must use Schedule R/NR Part 2, Section B, line 18a col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_16",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_16\",\"line_id\":\"10\",\"label\":\"Student loan interest deduction (only if not claiming the same expenses in line 12).\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_interest_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Student loan interest deduction (only if not claiming the same expenses in line 12).\",\"10\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 10 is mapped as an uncapped user_entry input. Per 2025 Form 1 instructions (p. 22) and Form 1-NR/PY instructions (p. 28), the deduction from U.S. Form 1040, Schedule 1, line 21 cannot exceed $2,500. For Form 1-NR/PY filers, nonresidents must multiply that capped amount by Form 1-NR/PY line 14g, part-year residents must multiply it by Form 1-NR/PY line 3, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 10 col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_12",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_12\",\"line_id\":\"8\",\"label\":\"Health savings accounts deduction.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"health_savings_accounts_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Health savings accounts deduction.\",\"8\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 8 is mapped as a raw user_entry input that passes through the full HSA deduction on all returns. Per 2025 Form 1-NR/PY instructions (p. 27), nonresidents must multiply U.S. Form 1040, Schedule 1, line 13 by Form 1-NR/PY line 14g, part-year residents must multiply it by Form 1-NR/PY line 3, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 8 col. e. Omitting proration overstates this common deduction for nonresident and part-year resident taxpayers."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_15",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_15\",\"line_id\":\"9c\",\"label\":\"Charitable contributions deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"charitable_contributions_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"c. Charitable contributions deduction (see instructions)\",\"9c\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 9c is mapped as a raw user_entry input that passes through the full charitable deduction on all returns. Per 2025 Form 1-NR/PY instructions (p. 28), part-year residents must multiply their qualifying federal charitable contribution amount (U.S. Schedule A line 14, or what would have been entered if itemizing, excluding household goods and used clothing) by Form 1-NR/PY line 3, nonresidents must multiply it by Form 1-NR/PY line 14g, and dual-status filers must enter Schedule R/NR Part 2, Section A, line 9c col. c."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_6",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_6\",\"line_id\":\"3\",\"label\":\"Amount of deductible alimony paid (from U.S. return; see instructions). Part-year residents, enter the amount paid while a Massachusetts resident; nonresidents, multiply alimony paid by line 14g of Form 1-NR/PY.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"deductible_alimony_paid\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"3\",\"Amount of deductible alimony paid (from U.S. return; see instructions). Part-year residents, enter the amount paid\",\"while a Massachusetts resident; nonresidents, multiply alimony paid by line 14g of Form 1-NR/PY.\",\"3\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 3 is mapped as a raw user_entry input. The printed form and 2025 Form 1-NR/PY instructions (p. 27) state that nonresidents must multiply deductible alimony paid (U.S. Form 1040, Schedule 1, line 19a) by Form 1-NR/PY line 14g, part-year residents deduct only the amount paid while a Massachusetts resident, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 3 col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_9",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_9\",\"line_id\":\"5\",\"label\":\"Moving expenses for members of the Armed Forces (from U.S. return; see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"moving_expenses_armed_forces_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5\",\"Moving expenses for members of the Armed Forces (from U.S. return; see instructions)\",\"5\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 5 is mapped as a raw user_entry input. While Form 1 filers enter U.S. Form 1040, Schedule 1, line 14, Form 1-NR/PY instructions (p. 27) require completing the Schedule Y, Line 5 Worksheet (transportation/storage + travel/lodging excluding meals, minus government reimbursements from Form W-2 box 12 code P not in box 16, returning 0 if reimbursements exceed expenses) for moves to or from Massachusetts, and dual-status filers must use Schedule R/NR Part 2, Section A, line 5 col. c."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_10",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_10\",\"line_id\":\"6\",\"label\":\"Medical savings account deduction\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"medical_savings_account_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"6\",\"Medical savings account deduction\",\". 6\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 6 is mapped as a raw user_entry input. Per 2025 Form 1-NR/PY instructions (p. 27), nonresidents must multiply the Medical Savings Account deduction included in U.S. Form 1040, Schedule 1, line 23 ('MSA') by Form 1-NR/PY line 14g, part-year residents must multiply it by Form 1-NR/PY line 3, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 6 col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_13",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_13\",\"line_id\":\"9a\",\"label\":\"Certain qualified deductions from U.S. Form 1040 (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_qualified_deductions_from_us_form_1040\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"a. Certain qualified deductions from U.S. Form 1040 (see instructions)\",\"9a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 9a is mapped as a raw user_entry input. Per 2025 Form 1-NR/PY instructions (p. 15 and p. 38-39), nonresidents must prorate the deduction for attorney's fees and court costs involving certain unlawful discrimination claims by Form 1-NR/PY line 14g (and only if directly related to Massachusetts income on line 12), while dual-status filers adjust line 9a across both Schedule R/NR Part 2, Section A, line 9a col. c and Section B, line 9a col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_14",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_14\",\"line_id\":\"9b\",\"label\":\"Certain business expenses from U.S. Form 1040 (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_business_expenses_from_us_form_1040\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b. Certain business expenses from U.S. Form 1040 (see instructions)\",\"9b\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 9b is mapped as a raw user_entry input. Both Form 1 instructions (p. 22) and Form 1-NR/PY instructions (p. 27) explicitly state: 'No deduction is allowed to a taxpayer who files a joint federal income tax return unless a MA joint return is also filed. MGL, ch 62, § 2(d)(2).' In addition, dual-status Form 1-NR/PY filers must enter Schedule R/NR Part 2, Section A, line 9b col. c."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_18",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_18\",\"line_id\":\"12\",\"label\":\"Undergraduate student loan interest deduction (only if not claiming the same expenses in line 10; see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"undergraduate_student_loan_interest_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Undergraduate student loan interest deduction (only if not claiming the same expenses in\",\"line 10; see instructions)\",\"12\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 12 is mapped as a raw user_entry input. Per 2025 Form 1-NR/PY instructions (p. 28), nonresidents must multiply qualifying undergraduate student loan interest paid by Form 1-NR/PY line 14g, part-year residents must multiply it by Form 1-NR/PY line 3, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 12 col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_22",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_22\",\"line_id\":\"16\",\"label\":\"Human organ donation deduction (full-year residents only; see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"human_organ_donation_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"16\",\"Human organ donation deduction (full-year residents only; see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 16 is mapped as an unconstrained user_entry input. The printed form specifies '(full-year residents only; see instructions)', and the 2025 Form 1 instructions (p. 23) state that an individual who is a nonresident of Massachusetts for all or part of the taxable year is not eligible, and that deductible expenses consist of travel expenses, lodging expenses, and lost wages not to exceed $10,000."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_23",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_23\",\"line_id\":\"17\",\"label\":\"Certain gambling losses (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"certain_gambling_losses_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"17\",\"Certain gambling losses (see instructions)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 17 is mapped as a raw user_entry input without capping losses at qualifying Massachusetts winnings. Per 2025 Form 1 instructions (p. 23-24) and Form 1-NR/PY instructions (p. 29-30), deductible gambling and sports wagering losses from Massachusetts licensed casinos (MGL ch 23K), racing/simulcasting licensees, and licensed Massachusetts sports wagering operators (MGL ch 23N) may not exceed aggregate winnings from those qualifying Massachusetts sources included in gross income for the calendar year. In addition, dual-status Form 1-NR/PY filers must enter Schedule R/NR Part 2, Section A, line 17 col. c."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_25",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_25\",\"line_id\":\"18b\",\"label\":\"Student loan repayment assistance deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"student_loan_repayment_assistance_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b. Student loan repayment assistance deduction (see instructions)\",\"18b\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 18b is mapped as a raw user_entry input. Per 2025 Form 1 instructions (p. 24) and Form 1-NR/PY instructions (p. 30), employees may deduct only the amount of employer-provided student loan repayment assistance that exceeds the $5,250 federal exclusion. Furthermore, Form 1-NR/PY instructions (p. 7 and p. 15) require prorating line 18b by Form 1-NR/PY line 3 for part-year residents and by Form 1-NR/PY line 14g for nonresidents, and dual-status filers must enter Schedule R/NR Part 2, Section B, line 18b col. e."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_5",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_5\",\"line_id\":\"2\",\"label\":\"Penalty on early savings withdrawal (from U.S. return). (Nonresidents and part-year residents, this deduction must be related to income reported on Form 1-NR/PY)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"penalty_early_savings_withdrawal_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2\",\"Penalty on early savings withdrawal (from U.S. return). (Nonresidents and part-year residents,\",\"this deduction must be related to income reported on Form 1-NR/PY)\",\"2\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 2 asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 2 col. c already computes penalty_early_savings_withdrawal_total and directs the taxpayer to enter that amount on Schedule Y, line 2."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_7\",\"line_id\":\"4a\",\"label\":\"Income received by a firefighter or police officer excludible under MGL ch 41, § 111F included in Form 1, line 3 or Form 1-NR/PY, line 5.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"firefighter_police_officer_excludible_income\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"4\",\"a. Income received by a firefighter or police officer excludible under MGL ch 41, § 111F included in Form 1, line 3 or\",\"Form 1-NR/PY, line 5.\",\"4a\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 4a asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 4a col. c already computes incapacitated_firefighter_police_income_total and directs the taxpayer to enter it on Schedule Y, line 4a."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_8",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_8\",\"line_id\":\"4b\",\"label\":\"Income exempt under U.S. tax treaty included in Form 1, line 3 or Form 1-NR/PY, line 5.\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income_exempt_under_us_tax_treaty\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"b. Income exempt under U.S. tax treaty included in Form 1, line 3 or Form 1-NR/PY, line 5.\",\"4b\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 4b asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 4b col. c already computes exempt_under_tax_treaty_total and directs the taxpayer to enter it on Schedule Y, line 4b."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_11",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_11\",\"line_id\":\"7\",\"label\":\"Self-employed health insurance deduction (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"self_employed_health_insurance_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Self-employed health insurance deduction (see instructions)\",\"7\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 7 asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 7 col. c already computes self_employed_health_insurance_total and directs the taxpayer to enter it on Schedule Y, line 7."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_19",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_19\",\"line_id\":\"13\",\"label\":\"Deductible amount of qualified contributory pension income from another state or political subdivision included in Form 1, line 4 or Form 1-NR/PY, line 6 (see instructions)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"deductible_qualified_contributory_pension_income_other_state\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Deductible amount of qualified contributory pension income from another state or political\",\"subdivision included in Form 1, line 4 or Form 1-NR/PY, line 6 (see instructions)\",\"13\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 13 asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 13 col. c already computes qualified_contributory_pension_income_total and directs the taxpayer to enter it on Schedule Y, line 13."
+    },
+    {
+      "field_id": "ma.source_documents.2025_schedule_y.page_1.field_20",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_schedule_y.page_1.field_20\",\"line_id\":\"14\",\"label\":\"Claim of right deduction\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"claim_of_right_deduction\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Claim of right deduction\",\"14\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Schedule Y line 14 asks the taxpayer directly with fact(...) even when filing Form 1-NR/PY as both a nonresident and a part-year resident, in which case Schedule R/NR Part 2, Section A, line 14 col. c already computes claim_of_right_deduction_total and directs the taxpayer to enter it on Schedule Y, line 14."
+    }
+  ]
+}

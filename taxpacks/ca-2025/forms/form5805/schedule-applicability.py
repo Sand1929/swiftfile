@@ -59,7 +59,7 @@ def form5805_applicability(context):
         else:
             interest = dollars(0)
         line1 = max(dollars(0), l63 - l41) + l71 + l72 + interest
-        w81 = fact(context, "ca.form540nr.ca_income_tax_withheld", type="money", label="California income tax withheld (Form 540NR, line 81)")
+        w81 = fact(context, "ca_income_tax_withheld", type="money", label="California income tax withheld (Form 540NR, line 81)")
         w83 = fact(context, "ca.form540nr.withholding_form_592b_593", type="money", label="Withholding from Form 592-B and/or Form 593 (Form 540NR, line 83)")
         line3 = (w81 if w81 is not None else dollars(0)) + (w83 if w83 is not None else dollars(0))
         ca_agi_2025 = semantic_value(context, "adjusted_gross_income_ca_amount", type="money")
@@ -131,7 +131,7 @@ def form5805_applicability(context):
     use_regular_method = made_late_payment is True
     if not use_regular_method:
         if form_type == "form_540nr":
-            fy_end_dec = fact(context, "ca.form540nr.fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
+            fy_end_dec = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
         else:
             fy_end_dec = fact(context, "fiscal_year_end_month", type="text", label="Fiscal year filers only: Enter month of year end: month")
         if fy_end_dec is not None and fy_end_dec.strip() != "":

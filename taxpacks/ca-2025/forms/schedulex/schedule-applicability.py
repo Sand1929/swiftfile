@@ -39,7 +39,7 @@ def schedule_x_requirement(context):
     if is_form540nr_active:
         is_amended = fact(
             context,
-            "ca.form540nr.is_amended_return",
+            "is_amended_return",
             type="boolean",
             label="Check here if this is an AMENDED return.",
         )

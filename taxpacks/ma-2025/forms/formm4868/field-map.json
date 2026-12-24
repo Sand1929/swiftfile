@@ -1,0 +1,403 @@
+{
+  "form_id": "ma.formm4868",
+  "document_id": "ma.source_documents.2025_form_m_4868",
+  "pages": [
+    {
+      "page": 1,
+      "fields": [
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_1",
+          "line_id": null,
+          "label": "For the year January 1–December 31, 2025 or other taxable year beginning",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_beginning_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "For the year January 1–December 31, 2025 or other taxable year beginning"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_2",
+          "line_id": null,
+          "label": "ending",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "fiscal_year_ending_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "ending"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_3",
+          "line_id": "1",
+          "label": "1 Total tax you expect to owe for 2025 (Form 1, lines 28 and 34 (if applicable); Form 1-NR/PY, lines 32 and 38 (if applicable)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_tax_expected",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "1 Total tax you expect to owe for 2025 (Form 1, lines 28 and 34 (if applicable); Form 1-NR/PY, lines 32 and 38 (if applicable)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_4",
+          "line_id": "2",
+          "label": "2 Massachusetts income tax withheld from Form 1, lines 38, 49 and 50, if applicable); Form 1-NR/PY, lines 42, 53 and 54 (if applicable)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "income_tax_withheld",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "2 Massachusetts income tax withheld from Form 1, lines 38, 49 and 50, if applicable);",
+            "Form 1-NR/PY, lines 42, 53 and 54 (if applicable)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_5",
+          "line_id": "3",
+          "label": "3 2024 overpayment applied to your 2025 estimated tax (do not enter 2024 refund)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "prior_year_overpayment_applied",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "3 2024 overpayment applied to your 2025 estimated tax (do not enter 2024 refund)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_6",
+          "line_id": "4",
+          "label": "4 2025 Massachusetts estimated tax payments (do not include amount in line 3)",
+          "value_type": "money",
+          "mode": "user_entry",
+          "semantic_id": "estimated_tax_payments",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "4 2025 Massachusetts estimated tax payments (do not include amount in line 3)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_7",
+          "line_id": "5",
+          "label": "5 Credits (see Form 1, lines 29 through 31 and 43 through 47; Form 1-NR/PY, lines 33 through 35 and 47 through 51)",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "5 Credits (see Form 1, lines 29 through 31 and 43 through 47; Form 1-NR/PY, lines 33 through 35 and 47 through 51)."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_8",
+          "line_id": "6",
+          "label": "6 Total. Add lines 2 through 5",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "total_payments_and_credits",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "6 Total. Add lines 2 through 5."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_9",
+          "line_id": "7",
+          "label": "7 Amount due. Subtract line 6 from line 1; not less than “0”",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amount_due",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "7 Amount due. Subtract line 6 from line 1; not less than “0”."
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_10",
+          "line_id": null,
+          "label": "Payment for period end date (mm/dd/yyyy)",
+          "value_type": "date",
+          "mode": "user_entry",
+          "semantic_id": "payment_period_end_date",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "date_mm_dd_yyyy",
+          "evidence": [
+            "Payment for period end date (mm/dd/yyyy)"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_11",
+          "line_id": null,
+          "label": "Name of taxpayer",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_12",
+          "line_id": null,
+          "label": "Social Security number",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security",
+            "number"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_13",
+          "line_id": null,
+          "label": "Name of taxpayer’s spouse",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_name",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Name of taxpayer’s spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_14",
+          "line_id": null,
+          "label": "Social Security number of taxpayer’s spouse",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "spouse_ssn",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "digits_only",
+          "evidence": [
+            "Social Security",
+            "number of taxpayer’s spouse"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_15",
+          "line_id": null,
+          "label": "Type of form you plan to file Form 1",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "form_planned_to_file",
+          "option": "form_1",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of form you plan to file",
+            "Form 1"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_16",
+          "line_id": null,
+          "label": "Type of form you plan to file Form 1-NR/PY",
+          "value_type": "choice",
+          "mode": "choice",
+          "semantic_id": "form_planned_to_file",
+          "binding": "choice_option",
+          "group_id": "form_planned_to_file",
+          "option": "form_1_nr_py",
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Type of form you plan to file",
+            "Form 1-NR/PY"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_17",
+          "line_id": null,
+          "label": "Mailing address",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_street_address",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Mailing address"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_18",
+          "line_id": null,
+          "label": "City/Town",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_city",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "City/Town"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_19",
+          "line_id": null,
+          "label": "State",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_state",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "State"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_20",
+          "line_id": null,
+          "label": "Zip",
+          "value_type": "text",
+          "mode": "user_entry",
+          "semantic_id": "taxpayer_zip",
+          "binding": "input",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "default",
+          "evidence": [
+            "Zip"
+          ],
+          "reason": null
+        },
+        {
+          "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_21",
+          "line_id": "",
+          "label": "Amount enclosed",
+          "value_type": "money",
+          "mode": "calculated",
+          "semantic_id": "amount_enclosed",
+          "binding": "output",
+          "group_id": null,
+          "option": null,
+          "component": null,
+          "format": "rounded_dollars",
+          "evidence": [
+            "Amount enclosed"
+          ],
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_3",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_m_4868.page_1.field_3\",\"line_id\":\"1\",\"label\":\"1 Total tax you expect to owe for 2025 (Form 1, lines 28 and 34 (if applicable); Form 1-NR/PY, lines 32 and 38 (if applicable)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"total_tax_expected\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"1 Total tax you expect to owe for 2025 (Form 1, lines 28 and 34 (if applicable); Form 1-NR/PY, lines 32 and 38 (if applicable)\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 1 is the total of Form 1 lines 28 and 34, or Form 1-NR/PY lines 32 and 38. The package computes and publishes all four amounts, but the rule asks the taxpayer with fact('total_tax_expected'). That answer can contradict the computed return, which misstates the line 7 amount due and the 80% payment requirement."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_7",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_m_4868.page_1.field_7\",\"line_id\":\"5\",\"label\":\"5 Credits (see Form 1, lines 29 through 31 and 43 through 47; Form 1-NR/PY, lines 33 through 35 and 47 through 51)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"total_credits\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"5 Credits (see Form 1, lines 29 through 31 and 43 through 47; Form 1-NR/PY, lines 33 through 35 and 47 through 51).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): Line 5 is the credits on Form 1 lines 29–31 and 43–47, or Form 1-NR/PY lines 33–35 and 47–51. The return publishes enough to compute this. Lines 43–47 are Form 1 line 48 (total_refundable_credits), and lines 47–51 are Form 1-NR/PY line 52. The credits actually allowed on lines 29–31 equal line 28 minus line 32; on Form 1-NR/PY, lines 33–35 equal line 32 minus line 36. Asking the taxpayer can contradict the computed return and changes line 7."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_21",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_m_4868.page_1.field_21\",\"line_id\":null,\"label\":\"Amount enclosed\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"amount_enclosed\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"Amount enclosed\",\"$\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (form_review): The worksheet requires the full line 7 tax due to be paid by the original due date, using the voucher if not paid online. The voucher's Amount enclosed is therefore the line 7 amount. Asking the taxpayer separately can produce a voucher that contradicts the computed amount due."
+    },
+    {
+      "field_id": "ma.source_documents.2025_form_m_4868.page_1.field_4",
+      "page": 1,
+      "code": "check_corrected",
+      "evidence": "{\"field_id\":\"ma.source_documents.2025_form_m_4868.page_1.field_4\",\"line_id\":\"2\",\"label\":\"2 Massachusetts income tax withheld from Form 1, lines 38, 49 and 50, if applicable); Form 1-NR/PY, lines 42, 53 and 54 (if applicable)\",\"value_type\":\"money\",\"mode\":\"user_entry\",\"semantic_id\":\"income_tax_withheld\",\"binding\":\"input\",\"group_id\":null,\"option\":null,\"component\":null,\"evidence\":[\"2 Massachusetts income tax withheld from Form 1, lines 38, 49 and 50, if applicable);\",\"Form 1-NR/PY, lines 42, 53 and 54 (if applicable).\"],\"reason\":null}",
+      "message": "Corrected by the checking agent (wiring_package_form_not_read): Form M-4868 line 2 instructs the taxpayer to enter Massachusetts income tax withheld from Form 1, lines 38, 49, and 50 (if applicable) or Form 1-NR/PY, lines 42, 53, and 54 (if applicable). Just like lines 1 and 5 of Form M-4868, line 2 should be a calculated output that reads the published withholding totals from Form 1 (return.withholding.total for line 38) or Form 1-NR/PY (total_massachusetts_income_tax_withheld for line 42), plus any applicable excess Paid Family Leave withholding (Form 1 line 49 / Form 1-NR/PY line 53) and nonresident real estate withholding from Schedule 62-WH (total_tax_withheld_nrw, Form 1 line 50 / Form 1-NR/PY line 54), rather than asking the taxpayer directly as a user_entry input."
+    }
+  ]
+}

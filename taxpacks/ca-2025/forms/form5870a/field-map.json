@@ -11,11 +11,12 @@
           "label": "Name(s) as shown on your tax return",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form5870a.taxpayer_name",
+          "semantic_id": "taxpayer_name",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name(s) as shown on your tax return"
           ],
@@ -27,11 +28,12 @@
           "label": "SSN or ITIN",
           "value_type": "text",
           "mode": "user_entry",
-          "semantic_id": "ca.form5870a.taxpayer_tin",
+          "semantic_id": "taxpayer_tin",
           "binding": "input",
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "SSN or ITIN"
           ],
@@ -48,6 +50,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Name of trust"
           ],
@@ -64,6 +67,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "FEIN"
           ],
@@ -80,6 +84,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Address of trust (number and street, apt., suite, PO box, or PMB no.)"
           ],
@@ -96,6 +101,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "City"
           ],
@@ -112,6 +118,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "State"
           ],
@@ -128,6 +135,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "digits_only",
           "evidence": [
             "ZIP code"
           ],
@@ -144,6 +152,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "Enter number of trusts from which you received",
             "accumulation distributions in this taxable year."
@@ -161,6 +170,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "1 Amount of current distribution that is considered distributed in earlier taxable years from Schedule J (541),",
             "1"
@@ -178,6 +188,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Taxes imposed on the trust on amounts from line 1 from Schedule J (541), line 30, column (b)"
           ],
@@ -194,6 +205,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "3 Total Add line 1 and line 2"
           ],
@@ -210,6 +222,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Tax-exempt interest included on line 3 from Schedule J (541), line 30, column (c)"
           ],
@@ -226,6 +239,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "5 Taxable part of line 3 Subtract line 4 from line 3"
           ],
@@ -242,6 +256,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "6 Number of trust’s earlier taxable years in which amounts on line 5 are considered distributed"
           ],
@@ -258,6 +273,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "7 Average annual amount considered distributed Divide line 1 by line 6"
           ],
@@ -274,6 +290,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "8 Multiply line 7 by 25% ( .25)"
           ],
@@ -290,6 +307,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "9 Number of trust’s earlier taxable years to be taken into account See instructions"
           ],
@@ -306,6 +324,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "10 Average amount for recomputing tax Divide line 5 by line 9 Enter here and in each column on line 13 below"
           ],
@@ -322,6 +341,7 @@
           "group_id": null,
           "option": null,
           "component": "preceding_year_1",
+          "format": "default",
           "evidence": [
             "11 Enter your taxable income before this distribution for the five immediately preceding taxable years:",
             "2024"
@@ -339,6 +359,7 @@
           "group_id": null,
           "option": null,
           "component": "preceding_year_2",
+          "format": "default",
           "evidence": [
             "11 Enter your taxable income before this distribution for the five immediately preceding taxable years:",
             "2023"
@@ -356,6 +377,7 @@
           "group_id": null,
           "option": null,
           "component": "preceding_year_3",
+          "format": "default",
           "evidence": [
             "11 Enter your taxable income before this distribution for the five immediately preceding taxable years:",
             "2022"
@@ -373,6 +395,7 @@
           "group_id": null,
           "option": null,
           "component": "preceding_year_4",
+          "format": "default",
           "evidence": [
             "11 Enter your taxable income before this distribution for the five immediately preceding taxable years:",
             "2021"
@@ -390,6 +413,7 @@
           "group_id": null,
           "option": null,
           "component": "preceding_year_5",
+          "format": "default",
           "evidence": [
             "11 Enter your taxable income before this distribution for the five immediately preceding taxable years:",
             "2020"
@@ -407,6 +431,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "date_yyyy",
           "evidence": [
             "eliminating the highest and lowest taxable income years"
           ],
@@ -423,6 +448,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "date_yyyy",
           "evidence": [
             "eliminating the highest and lowest taxable income years"
           ],
@@ -439,6 +465,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "date_yyyy",
           "evidence": [
             "eliminating the highest and lowest taxable income years"
           ],
@@ -455,6 +482,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "12 Enter the amounts and the years from line 11, eliminating the"
           ],
@@ -471,6 +499,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "12 Enter the amounts and the years from line 11, eliminating the"
           ],
@@ -487,6 +516,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "12 Enter the amounts and the years from line 11, eliminating the"
           ],
@@ -503,6 +533,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "13 Enter amount from line 10 in each column . . . . . . . .",
             "13",
@@ -521,6 +552,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "13 Enter amount from line 10 in each column . . . . . . . .",
             "13",
@@ -539,6 +571,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "13 Enter amount from line 10 in each column . . . . . . . .",
             "13",
@@ -557,6 +590,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "14 Recomputed taxable income Add line 12 and line 13 . . . .",
             "14",
@@ -575,6 +609,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "14 Recomputed taxable income Add line 12 and line 13 . . . .",
             "14",
@@ -593,6 +628,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "14 Recomputed taxable income Add line 12 and line 13 . . . .",
             "14",
@@ -611,6 +647,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "15 Tax on amounts on line 14",
             "(a)"
@@ -628,6 +665,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "15 Tax on amounts on line 14",
             "(b)"
@@ -645,6 +683,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "15 Tax on amounts on line 14",
             "(c)"
@@ -662,6 +701,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "16 Tax before credits on line 12 income",
             "(a)"
@@ -679,6 +719,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "16 Tax before credits on line 12 income",
             "(b)"
@@ -696,6 +737,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "16 Tax before credits on line 12 income",
             "(c)"
@@ -713,6 +755,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "17 Additional tax before credits Subtract line 16 from line 15",
             "(a)"
@@ -730,6 +773,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "17 Additional tax before credits Subtract line 16 from line 15",
             "(b)"
@@ -747,6 +791,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "17 Additional tax before credits Subtract line 16 from line 15",
             "(c)"
@@ -764,6 +809,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "18 Tax credit adjustment Attach schedule",
             "(a)"
@@ -781,6 +827,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "18 Tax credit adjustment Attach schedule",
             "(b)"
@@ -798,6 +845,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "18 Tax credit adjustment Attach schedule",
             "(c)"
@@ -815,6 +863,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "19 See instructions",
             "(a)"
@@ -832,6 +881,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "19 See instructions",
             "(b)"
@@ -849,6 +899,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "19 See instructions",
             "(c)"
@@ -866,6 +917,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "20 Alternative minimum tax adjustments",
             "(a)"
@@ -883,6 +935,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "20 Alternative minimum tax adjustments",
             "(b)"
@@ -900,6 +953,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "20 Alternative minimum tax adjustments",
             "(c)"
@@ -917,6 +971,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "21 Combine line 19 and line 20 . . . . . . . . . . . . . .",
             "21",
@@ -935,6 +990,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "21 Combine line 19 and line 20 . . . . . . . . . . . . . .",
             "21",
@@ -953,6 +1009,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "21 Combine line 19 and line 20 . . . . . . . . . . . . . .",
             "21",
@@ -971,6 +1028,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "22 Add column (a), column (b), and column (c) of line 21 . . . . . . . . . . . . . . . . . . . .",
             "22"
@@ -988,6 +1046,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "23 Divide the amount on line 22 by 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "23"
@@ -1005,6 +1064,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "24 Multiply the amount on line 23 by the number of taxable years on line 9 . . . . . . . . . . . . . . .",
             "24"
@@ -1022,6 +1082,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "Enter the amount from line 2"
           ],
@@ -1038,6 +1099,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "26 Partial tax attributable to the accumulation distribution Subtract line 25 from line 24 If zero or less, enter -0-",
             "See instructions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
@@ -1061,6 +1123,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "1 Income accumulated over five taxable years or more . . . . . . . . . . . . . . . . . . . . . . 1"
           ],
@@ -1077,6 +1140,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "2 Divide line 1 by six Enter here and on Schedules CA (540), Part I, Section B, line 8z, column C,",
             "or CA (540NR), Part II, Section B, line 8z, column C . . . . . . . . . . . . . . . . . . . . . . .",
@@ -1095,6 +1159,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.a",
           "option": "yes",
           "component": "a",
+          "format": "default",
           "evidence": [
             "(a)",
             "2024",
@@ -1114,6 +1179,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.a",
           "option": "no",
           "component": "a",
+          "format": "default",
           "evidence": [
             "(a)",
             "2024",
@@ -1134,6 +1200,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.b",
           "option": "yes",
           "component": "b",
+          "format": "default",
           "evidence": [
             "(b)",
             "2023",
@@ -1153,6 +1220,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.b",
           "option": "no",
           "component": "b",
+          "format": "default",
           "evidence": [
             "(b)",
             "2023",
@@ -1173,6 +1241,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.c",
           "option": "yes",
           "component": "c",
+          "format": "default",
           "evidence": [
             "(c)",
             "2022",
@@ -1192,6 +1261,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.c",
           "option": "no",
           "component": "c",
+          "format": "default",
           "evidence": [
             "(c)",
             "2022",
@@ -1212,6 +1282,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.d",
           "option": "yes",
           "component": "d",
+          "format": "default",
           "evidence": [
             "(d)",
             "2021",
@@ -1231,6 +1302,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.d",
           "option": "no",
           "component": "d",
+          "format": "default",
           "evidence": [
             "(d)",
             "2021",
@@ -1251,6 +1323,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.e",
           "option": "yes",
           "component": "e",
+          "format": "default",
           "evidence": [
             "3 Were you a resident or part-year resident? Check “Yes” or “No” for each year",
             "• Yes",
@@ -1270,6 +1343,7 @@
           "group_id": "ca.form5870a.part_2.section_a.line_3.e",
           "option": "no",
           "component": "e",
+          "format": "default",
           "evidence": [
             "(Answer “No” for nonresident years .)",
             "• No",
@@ -1289,6 +1363,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "4 Enter your taxable income before this distribution for the five immediately",
             "preceding years See instructions",
@@ -1308,6 +1383,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "4 Enter your taxable income before this distribution for the five immediately",
             "preceding years See instructions",
@@ -1327,6 +1403,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "4 Enter your taxable income before this distribution for the five immediately",
             "preceding years See instructions",
@@ -1346,6 +1423,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "4 Enter your taxable income before this distribution for the five immediately",
             "preceding years See instructions",
@@ -1365,6 +1443,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "4 Enter your taxable income before this distribution for the five immediately",
             "preceding years See instructions",
@@ -1384,6 +1463,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "For a capital gain distribution, see instructions",
             "(a)",
@@ -1402,6 +1482,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "For a capital gain distribution, see instructions",
             "(b)",
@@ -1420,6 +1501,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "For a capital gain distribution, see instructions",
             "(c)",
@@ -1438,6 +1520,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "For a capital gain distribution, see instructions",
             "(d)",
@@ -1456,6 +1539,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "For a capital gain distribution, see instructions",
             "(e)",
@@ -1474,6 +1558,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "6 Recomputed taxable income Add line 4 and line 5",
             "(a)",
@@ -1492,6 +1577,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "6 Recomputed taxable income Add line 4 and line 5",
             "(b)",
@@ -1510,6 +1596,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "6 Recomputed taxable income Add line 4 and line 5",
             "(c)",
@@ -1528,6 +1615,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "6 Recomputed taxable income Add line 4 and line 5",
             "(d)",
@@ -1546,6 +1634,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "6 Recomputed taxable income Add line 4 and line 5",
             "(e)",
@@ -1564,6 +1653,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "7 Tax on amounts on line 6",
             "(a)",
@@ -1582,6 +1672,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "7 Tax on amounts on line 6",
             "(b)",
@@ -1600,6 +1691,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "7 Tax on amounts on line 6",
             "(c)",
@@ -1618,6 +1710,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "7 Tax on amounts on line 6",
             "(d)",
@@ -1636,6 +1729,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "7 Tax on amounts on line 6",
             "(e)",
@@ -1654,6 +1748,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "8 Tax before credits on line 4 income",
             "(a)",
@@ -1672,6 +1767,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "8 Tax before credits on line 4 income",
             "(b)",
@@ -1690,6 +1786,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "8 Tax before credits on line 4 income",
             "(c)",
@@ -1708,6 +1805,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "8 Tax before credits on line 4 income",
             "(d)",
@@ -1726,6 +1824,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "8 Tax before credits on line 4 income",
             "(e)",
@@ -1744,6 +1843,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "9 Additional tax before credits Subtract line 8 from line 7",
             "(a)",
@@ -1762,6 +1862,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "9 Additional tax before credits Subtract line 8 from line 7",
             "(b)",
@@ -1780,6 +1881,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "9 Additional tax before credits Subtract line 8 from line 7",
             "(c)",
@@ -1798,6 +1900,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "9 Additional tax before credits Subtract line 8 from line 7",
             "(d)",
@@ -1816,6 +1919,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "9 Additional tax before credits Subtract line 8 from line 7",
             "(e)",
@@ -1834,6 +1938,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "10 Tax credit adjustment Attach schedule",
             "(a)",
@@ -1852,6 +1957,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "10 Tax credit adjustment Attach schedule",
             "(b)",
@@ -1870,6 +1976,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "10 Tax credit adjustment Attach schedule",
             "(c)",
@@ -1888,6 +1995,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "10 Tax credit adjustment Attach schedule",
             "(d)",
@@ -1906,6 +2014,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "10 Tax credit adjustment Attach schedule",
             "(e)",
@@ -1924,6 +2033,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "11 Subtract line 10 from line 9 See instructions",
             "(a)",
@@ -1942,6 +2052,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "11 Subtract line 10 from line 9 See instructions",
             "(b)",
@@ -1960,6 +2071,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "11 Subtract line 10 from line 9 See instructions",
             "(c)",
@@ -1978,6 +2090,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "11 Subtract line 10 from line 9 See instructions",
             "(d)",
@@ -1996,6 +2109,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "11 Subtract line 10 from line 9 See instructions",
             "(e)",
@@ -2014,6 +2128,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "12 Alternative minimum tax adjustments",
             "(a)",
@@ -2032,6 +2147,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "12 Alternative minimum tax adjustments",
             "(b)",
@@ -2050,6 +2166,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "12 Alternative minimum tax adjustments",
             "(c)",
@@ -2068,6 +2185,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "12 Alternative minimum tax adjustments",
             "(d)",
@@ -2086,6 +2204,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "12 Alternative minimum tax adjustments",
             "(e)",
@@ -2104,6 +2223,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "13 Add line 11 and line 12 . . . . . . . . . . . . . . . .",
             "13",
@@ -2123,6 +2243,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "13 Add line 11 and line 12 . . . . . . . . . . . . . . . .",
             "13",
@@ -2142,6 +2263,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "13 Add line 11 and line 12 . . . . . . . . . . . . . . . .",
             "13",
@@ -2161,6 +2283,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "13 Add line 11 and line 12 . . . . . . . . . . . . . . . .",
             "13",
@@ -2180,6 +2303,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "13 Add line 11 and line 12 . . . . . . . . . . . . . . . .",
             "13",
@@ -2199,6 +2323,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "14 Add line 13, column (a) through column (e) for all taxable years that you checked “Yes” on line 3 Enter here and on",
             "Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b See instructions . . . . . . . . . . . . . . . . . .",
@@ -2217,6 +2342,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "1 Income accumulated less than five taxable years . . . . . . . . . . . . . . . . . . . . . . . .",
             "1"
@@ -2234,6 +2360,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "a Enter the number of years the trust accumulated the amount on line 1 . . . . .",
             "2a"
@@ -2251,6 +2378,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "b Distribution year . . . . . . . . . . . . . . . . . . . .",
             "2b",
@@ -2269,6 +2397,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "default",
           "evidence": [
             "3 Add line 2a and line 2b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
             "3"
@@ -2286,6 +2415,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "4 Divide line 1 by line 3 Enter here and on Schedule CA (540), Part I, Section B, line 8z, column C,",
             "or Schedule CA (540NR), Part II, Section B, line 8z, column C . . . . . . . . . . . . . . . . . . . . . . . .",
@@ -2304,6 +2434,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.a",
           "option": "yes",
           "component": "a",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(a)",
@@ -2323,6 +2454,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.a",
           "option": "no",
           "component": "a",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(Answer “No” for nonresident years .)",
@@ -2343,6 +2475,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.b",
           "option": "yes",
           "component": "b",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(b)",
@@ -2362,6 +2495,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.b",
           "option": "no",
           "component": "b",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(Answer “No” for nonresident years .)",
@@ -2382,6 +2516,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.c",
           "option": "yes",
           "component": "c",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(c)",
@@ -2401,6 +2536,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.c",
           "option": "no",
           "component": "c",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(Answer “No” for nonresident years .)",
@@ -2421,6 +2557,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.d",
           "option": "yes",
           "component": "d",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(d)",
@@ -2440,6 +2577,7 @@
           "group_id": "ca.form5870a.part_2.section_b.line_5.d",
           "option": "no",
           "component": "d",
+          "format": "default",
           "evidence": [
             "5 Were you a resident or part-year resident? Check “Yes” or “No” for each year 5",
             "(Answer “No” for nonresident years .)",
@@ -2460,6 +2598,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "6 Enter your taxable income before this distribution for the number of",
             "preceding years entered on line 2a See instructions",
@@ -2479,6 +2618,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "6 Enter your taxable income before this distribution for the number of",
             "preceding years entered on line 2a See instructions",
@@ -2498,6 +2638,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "6 Enter your taxable income before this distribution for the number of",
             "preceding years entered on line 2a See instructions",
@@ -2517,6 +2658,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "6 Enter your taxable income before this distribution for the number of",
             "preceding years entered on line 2a See instructions",
@@ -2536,6 +2678,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "Enter the amount from line 4",
             "See instructions",
@@ -2555,6 +2698,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "Enter the amount from line 4",
             "See instructions",
@@ -2574,6 +2718,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "Enter the amount from line 4",
             "See instructions",
@@ -2593,6 +2738,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "Enter the amount from line 4",
             "See instructions",
@@ -2612,6 +2758,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "8 Recomputed taxable income Add line 6 and line 7",
             "(a)",
@@ -2630,6 +2777,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "8 Recomputed taxable income Add line 6 and line 7",
             "(b)",
@@ -2648,6 +2796,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "8 Recomputed taxable income Add line 6 and line 7",
             "(c)",
@@ -2666,6 +2815,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "8 Recomputed taxable income Add line 6 and line 7",
             "(d)",
@@ -2684,6 +2834,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "9 Tax on amounts on line 8",
             "(a)",
@@ -2702,6 +2853,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "9 Tax on amounts on line 8",
             "(b)",
@@ -2720,6 +2872,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "9 Tax on amounts on line 8",
             "(c)",
@@ -2738,6 +2891,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "9 Tax on amounts on line 8",
             "(d)",
@@ -2756,6 +2910,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "10 Tax before credits on line 6 income",
             "(a)",
@@ -2774,6 +2929,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "10 Tax before credits on line 6 income",
             "(b)",
@@ -2792,6 +2948,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "10 Tax before credits on line 6 income",
             "(c)",
@@ -2810,6 +2967,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "10 Tax before credits on line 6 income",
             "(d)",
@@ -2828,6 +2986,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "11 Additional tax before credits Subtract line 10 from line 9",
             "(a)",
@@ -2846,6 +3005,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "11 Additional tax before credits Subtract line 10 from line 9",
             "(b)",
@@ -2864,6 +3024,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "11 Additional tax before credits Subtract line 10 from line 9",
             "(c)",
@@ -2882,6 +3043,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "11 Additional tax before credits Subtract line 10 from line 9",
             "(d)",
@@ -2900,6 +3062,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "12 Tax credit adjustment Attach schedule",
             "(a)",
@@ -2918,6 +3081,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "12 Tax credit adjustment Attach schedule",
             "(b)",
@@ -2936,6 +3100,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "12 Tax credit adjustment Attach schedule",
             "(c)",
@@ -2954,6 +3119,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "12 Tax credit adjustment Attach schedule",
             "(d)",
@@ -2972,6 +3138,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "13 Subtract line 12 from line 11 See instructions",
             "(a)",
@@ -2990,6 +3157,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "13 Subtract line 12 from line 11 See instructions",
             "(b)",
@@ -3008,6 +3176,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "13 Subtract line 12 from line 11 See instructions",
             "(c)",
@@ -3026,6 +3195,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "13 Subtract line 12 from line 11 See instructions",
             "(d)",
@@ -3044,6 +3214,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "14 Alternative minimum tax adjustments",
             "(a)",
@@ -3062,6 +3233,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "14 Alternative minimum tax adjustments",
             "(b)",
@@ -3080,6 +3252,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "14 Alternative minimum tax adjustments",
             "(c)",
@@ -3098,6 +3271,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "14 Alternative minimum tax adjustments",
             "(d)",
@@ -3116,6 +3290,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "15 Add line 13 and line 14",
             "(a)",
@@ -3134,6 +3309,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "15 Add line 13 and line 14",
             "(b)",
@@ -3152,6 +3328,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "15 Add line 13 and line 14",
             "(c)",
@@ -3170,6 +3347,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "15 Add line 13 and line 14",
             "(d)",
@@ -3188,6 +3366,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "16 Add line 15, column (a) through column (d) for all taxable years that you checked “Yes” on line 5 Enter here and on",
             "Form 540, line 34; Form 540NR, line 41; or Form 541, line 21b See instructions",
@@ -3211,6 +3390,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section A, line 3"
           ],
@@ -3227,6 +3407,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section A, line 3"
           ],
@@ -3243,6 +3424,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section A, line 3"
           ],
@@ -3259,6 +3441,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section A, line 3"
           ],
@@ -3275,6 +3458,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section A, line 3"
           ],
@@ -3291,6 +3475,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section A, line 6",
             "(a)"
@@ -3308,6 +3493,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section A, line 6",
             "(b)"
@@ -3325,6 +3511,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section A, line 6",
             "(c)"
@@ -3342,6 +3529,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section A, line 6",
             "(d)"
@@ -3359,6 +3547,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section A, line 6",
             "(e)"
@@ -3376,6 +3565,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less, enter -0-",
             "(a)"
@@ -3393,6 +3583,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less, enter -0-",
             "(b)"
@@ -3410,6 +3601,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less, enter -0-",
             "(c)"
@@ -3427,6 +3619,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less, enter -0-",
             "(d)"
@@ -3444,6 +3637,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less, enter -0-",
             "(e)"
@@ -3461,6 +3655,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(a)"
@@ -3478,6 +3673,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(b)"
@@ -3495,6 +3691,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(c)"
@@ -3512,6 +3709,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(d)"
@@ -3529,6 +3727,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(e)"
@@ -3546,6 +3745,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "4 Behavioral Health Services Tax paid on taxable income before distribution",
             "(a)"
@@ -3563,6 +3763,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "4 Behavioral Health Services Tax paid on taxable income before distribution",
             "(b)"
@@ -3580,6 +3781,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "4 Behavioral Health Services Tax paid on taxable income before distribution",
             "(c)"
@@ -3597,6 +3799,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "4 Behavioral Health Services Tax paid on taxable income before distribution",
             "(d)"
@@ -3614,6 +3817,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "4 Behavioral Health Services Tax paid on taxable income before distribution",
             "(e)"
@@ -3631,6 +3835,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "5 Subtract line 4 from line 3",
             "(a)"
@@ -3648,6 +3853,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "5 Subtract line 4 from line 3",
             "(b)"
@@ -3665,6 +3871,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "5 Subtract line 4 from line 3",
             "(c)"
@@ -3682,6 +3889,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "5 Subtract line 4 from line 3",
             "(d)"
@@ -3699,6 +3907,7 @@
           "group_id": null,
           "option": null,
           "component": "e",
+          "format": "default",
           "evidence": [
             "5 Subtract line 4 from line 3",
             "(e)"
@@ -3716,6 +3925,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Add line 5, columns (a) through (e) Enter here and on Form 540, line 62;\tForm\t540NR, line 72; or",
             "Form 541, line 27 See instructions",
@@ -3734,6 +3944,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section B, line 5"
           ],
@@ -3750,6 +3961,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section B, line 5"
           ],
@@ -3766,6 +3978,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section B, line 5"
           ],
@@ -3782,6 +3995,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "date_yyyy",
           "evidence": [
             "List the tax year where you selected “Yes” to Part II, Section B, line 5"
           ],
@@ -3798,6 +4012,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section B, line 8",
             "(a)",
@@ -3816,6 +4031,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section B, line 8",
             "(b)",
@@ -3834,6 +4050,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section B, line 8",
             "(c)",
@@ -3852,6 +4069,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "1 Enter the recomputed taxable income from Part II, Section B, line 8",
             "(d)",
@@ -3870,6 +4088,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less enter -0-",
             "(a)"
@@ -3887,6 +4106,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less enter -0-",
             "(b)"
@@ -3904,6 +4124,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less enter -0-",
             "(c)"
@@ -3921,6 +4142,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "2 Subtract 1,000,000 from line 1 If zero or less enter -0-",
             "(d)"
@@ -3938,6 +4160,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(a)"
@@ -3955,6 +4178,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(b)"
@@ -3972,6 +4196,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(c)"
@@ -3989,6 +4214,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "3 Multiply line 2 by 1%",
             "(d)"
@@ -4006,6 +4232,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "(a)",
             "4 Behavioral Health Services Tax paid on taxable income before distribution"
@@ -4023,6 +4250,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "(b)",
             "4 Behavioral Health Services Tax paid on taxable income before distribution"
@@ -4040,6 +4268,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "(c)",
             "4 Behavioral Health Services Tax paid on taxable income before distribution"
@@ -4057,6 +4286,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "(d)",
             "4 Behavioral Health Services Tax paid on taxable income before distribution"
@@ -4074,6 +4304,7 @@
           "group_id": null,
           "option": null,
           "component": "a",
+          "format": "default",
           "evidence": [
             "(a)",
             "5 Subtract line 4 from line 3"
@@ -4091,6 +4322,7 @@
           "group_id": null,
           "option": null,
           "component": "b",
+          "format": "default",
           "evidence": [
             "(b)",
             "5 Subtract line 4 from line 3"
@@ -4108,6 +4340,7 @@
           "group_id": null,
           "option": null,
           "component": "c",
+          "format": "default",
           "evidence": [
             "(c)",
             "5 Subtract line 4 from line 3"
@@ -4125,6 +4358,7 @@
           "group_id": null,
           "option": null,
           "component": "d",
+          "format": "default",
           "evidence": [
             "(d)",
             "5 Subtract line 4 from line 3"
@@ -4142,6 +4376,7 @@
           "group_id": null,
           "option": null,
           "component": null,
+          "format": "rounded_dollars",
           "evidence": [
             "6 Add line 5, columns (a) through (d) Enter here and on Form 540, line 62; Form\t540NR, line 72; or",
             "Form 541, line 27 See instructions"

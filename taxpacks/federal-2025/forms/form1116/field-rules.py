@@ -1975,7 +1975,7 @@ def foreign_taxes_available_for_credit(context):
         blank="zero",
     )
     return value(
-        line_11 - line_12 + line_13,
+        max(dollars(0), line_11 - abs(line_12) + line_13),
         evidence=[
             embedded(
                 "Combine lines 11, 12, and 13. This is the total amount of foreign taxes available for credit ."
@@ -2307,10 +2307,10 @@ def foreign_tax_credit_for_category(context):
     if category == 'lump_sum_distributions':
         line_8 = field(context, "federal.source_documents.f1116.page_1.field_90", type="money", blank="zero")
         line_21 = field(context, "federal.source_documents.f1116.page_2.field_14", type="money", blank="zero")
-        return value(min(line_8, line_21), evidence=ev)
+        return value(max(dollars(0), min(line_8, line_21)), evidence=ev)
     line_14 = field(context, "federal.source_documents.f1116.page_2.field_7", type="money", blank="zero")
     line_23 = field(context, "federal.source_documents.f1116.page_2.field_16", type="money", blank="zero")
-    return value(min(line_14, line_23), evidence=ev)
+    return value(max(dollars(0), min(line_14, line_23)), evidence=ev)
 
 @field_rule(target='federal.source_documents.f1116.page_2.field_18', type='money', mode='copied')
 def credit_for_taxes_on_section_951a_category_income(context):
@@ -2419,23 +2419,22 @@ def reduction_of_credit_for_boycott_operations(context):
     provides="foreign_tax_credit",
 )
 def foreign_tax_credit_line_35(context):
-    line_33 = field(
+    ev = [
+        embedded(
+            "Subtract line 34 from line 33. This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040),"
+        )
+    ]
+    line_33_raw = field(
         context,
         "federal.source_documents.f1116.page_2.field_26",
         type="money",
-        blank="zero",
     )
+    if line_33_raw is None or line_33_raw <= dollars(0):
+        return no_value(evidence=ev)
     line_34 = field(
         context,
         "federal.source_documents.f1116.page_2.field_27",
         type="money",
         blank="zero",
     )
-    return value(
-        max(dollars(0), line_33 - line_34),
-        evidence=[
-            embedded(
-                "Subtract line 34 from line 33. This is your foreign tax credit. Enter here and on Schedule 3 (Form 1040),"
-            )
-        ],
-    )
+    return value(max(dollars(0), line_33_raw - line_34), evidence=ev)
