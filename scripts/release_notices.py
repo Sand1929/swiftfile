@@ -1,0 +1,123 @@
+"""Collect dependency notices from the locked macOS build inputs."""
+
+from __future__ import annotations
+
+import json
+import platform
+import subprocess
+import sysconfig
+from importlib import metadata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def license_files(directory: Path) -> list[Path]:
+    return sorted(
+        p
+        for p in directory.iterdir()
+        if p.is_file() and p.name.lower().startswith(("license", "copying", "notice", "copyright"))
+    )
+
+
+def main() -> None:
+    version = json.loads((ROOT / "src-tauri/tauri.conf.json").read_text())["version"]
+    manifest = [
+        f"SwiftFile {version} — Copyright (c) 2026 Sand1929",
+        "GNU AGPL v3 only. See LICENSE. Distributed without warranty.",
+        f"Source and build instructions: https://github.com/Sand1929/swiftfile/tree/v{version}",
+        "",
+        "Third-party components and build tools retain their respective licenses.",
+        "PyMuPDF and MuPDF (Artifex Software, Inc.) are used under GNU AGPL v3.",
+        "Their source archives are available alongside the installer:",
+        f"https://github.com/Sand1929/swiftfile/releases/tag/v{version}",
+        "",
+    ]
+    notices: dict[str, list[str]] = {}
+
+    def add(label: str, url: str, files: list[Path]) -> None:
+        manifest.append(f"{label} — {url}")
+        if not files:
+            raise ValueError(f"Missing license for {label}")
+        for path in files:
+            text = path.read_text(encoding="utf-8").strip()
+            notices.setdefault(text, []).append(label)
+
+    python = platform.python_version()
+    add(
+        f"CPython {python}",
+        f"https://www.python.org/ftp/python/{python}/Python-{python}.tgz",
+        [Path(sysconfig.get_path("stdlib")) / "LICENSE.txt"],
+    )
+    for line in (ROOT / "scripts/requirements-macos.txt").read_text().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        name, pinned = line.split("==")
+        package = metadata.distribution(name)
+        if package.version != pinned:
+            raise ValueError(f"Expected {line}, found {package.version}")
+        files = [
+            Path(f.locate())
+            for f in package.files or []
+            if f.name.lower().startswith(("license", "copying", "notice"))
+        ]
+        add(line, f"https://pypi.org/project/{name}/{pinned}/#files", files)
+
+    node = ROOT / "ui/node_modules"
+    lock = json.loads((ROOT / "ui/package-lock.json").read_text())
+    for key, info in lock["packages"].items():
+        if key and not info.get("dev"):
+            name = key.removeprefix("node_modules/")
+            add(f"{name} {info['version']}", info["resolved"], license_files(node / name))
+
+    cargo = json.loads(
+        subprocess.check_output(
+            [
+                "cargo",
+                "metadata",
+                "--format-version",
+                "1",
+                "--locked",
+                "--filter-platform",
+                "aarch64-apple-darwin",
+            ],
+            cwd=ROOT / "src-tauri",
+        )
+    )
+    crates = {p["name"]: Path(p["manifest_path"]).parent for p in cargo["packages"]}
+    # Some published crates omit the repository-level license. Use the matching
+    # sibling license or standard text and retain the authors' attribution.
+    shared = {
+        "alloc-stdlib": crates["alloc-no-stdlib"] / "LICENSE",
+        "tauri-plugin": crates["tauri"] / "LICENSE-MIT",
+        "selectors": crates["cssparser"] / "LICENSE",
+    }
+    for crate in cargo["packages"]:
+        if not crate["source"]:
+            continue
+        name, v = crate["name"], crate["version"]
+        files = license_files(Path(crate["manifest_path"]).parent)
+        if not files and name in shared:
+            files = [shared[name]]
+        label = f"{name} {v} ({crate['license']})"
+        if not files and (
+            name == "plist" or crate["repository"] == "https://github.com/madsmtm/objc2"
+        ):
+            authors = ", ".join(a.split(" <")[0] for a in crate["authors"])
+            label += f" — {authors}"
+            mit = (crates["tauri"] / "LICENSE-MIT").read_text().split("Permission is hereby", 1)[1]
+            notices.setdefault("MIT License\n\nPermission is hereby" + mit, []).append(label)
+            manifest.append(f"{label} — https://crates.io/api/v1/crates/{name}/{v}/download")
+            continue
+        add(label, f"https://crates.io/api/v1/crates/{name}/{v}/download", files)
+
+    output = ROOT / "dist/THIRD-PARTY-NOTICES.txt"
+    output.parent.mkdir(exist_ok=True)
+    with output.open("w", encoding="utf-8") as out:
+        out.write("\n".join(manifest) + "\n")
+        for text, labels in notices.items():
+            out.write("\n\n" + "\n".join(labels) + "\n\n" + text + "\n")
+
+
+if __name__ == "__main__":
+    main()

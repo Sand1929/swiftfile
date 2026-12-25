@@ -195,6 +195,19 @@ export function App() {
           >
             5. Review &amp; File
           </button>
+          <details className="license-info">
+            <summary>License &amp; source</summary>
+            <p>SwiftFile © 2026 Sand1929</p>
+            <p>
+              You may redistribute and modify SwiftFile under the GNU Affero General Public
+              License, version 3 only. SwiftFile comes without warranty.
+            </p>
+            <p>
+              See LICENSE in the source tree or the app’s Resources folder for the full terms.
+              Source and notices are available at:
+            </p>
+            <code>https://github.com/Sand1929/swiftfile/releases</code>
+          </details>
         </nav>
 
         <main className="content">
