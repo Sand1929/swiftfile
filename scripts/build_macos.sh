@@ -19,7 +19,9 @@ bash scripts/build_desktop.sh app
 app=src-tauri/target/release/bundle/macos/SwiftFile.app
 # Keep PyInstaller's signature on the engine so its own Python library can load.
 cmp "src-tauri/binaries/swiftfile-engine-$arch-apple-darwin" "$app/Contents/MacOS/swiftfile-engine"
-lipo -verify_arch "${arch/aarch64/arm64}" "$app/Contents/MacOS/swiftfile-desktop"
+for binary in swiftfile-desktop swiftfile-engine; do
+  lipo "$app/Contents/MacOS/$binary" -verify_arch "${arch/aarch64/arm64}"
+done
 cmp LICENSE "$app/Contents/Resources/LICENSE"
 cmp dist/THIRD-PARTY-NOTICES.txt "$app/Contents/Resources/THIRD-PARTY-NOTICES.txt"
 codesign --force --sign - --options runtime "$app"
