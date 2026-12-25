@@ -23,6 +23,12 @@ pub fn run() {
             let taxpack_dir = std::env::var("SWIFTFILE_TAXPACK_DIR")
                 .map(PathBuf::from)
                 .unwrap_or_else(|_| {
+                    // Incremental Tauri builds can leave removed files in the resource copy.
+                    let source = repo_root.join("taxpacks");
+                    if tauri::is_dev() && source.is_dir() {
+                        return source;
+                    }
+
                     let bundled = app
                         .path()
                         .resource_dir()
@@ -31,7 +37,7 @@ pub fn run() {
                     if bundled.is_dir() {
                         bundled
                     } else {
-                        repo_root.join("taxpacks")
+                        source
                     }
                 });
 

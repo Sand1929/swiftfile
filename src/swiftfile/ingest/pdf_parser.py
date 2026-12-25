@@ -11,21 +11,10 @@ from typing import Any
 import pymupdf
 
 from swiftfile.ingest.models import IngestionResult, ParsedDocumentCandidate, SupportedDocType
+from swiftfile.ingest.w2_parser import parse_w2
 
 _MIN_TEXT_CHARS_FOR_DIGITAL_PDF = 25
 _MONEY_RE = re.compile(r"\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{2})?|[0-9]+(?:\.[0-9]{2})?)")
-_EIN_RE = re.compile(r"\b(\d{2}-\d{7})\b")
-_STATE_ROW_RE = re.compile(
-    r"\b(CA|NY|MA|VA|MD|TX|WA|FL|IL|PA|NJ|OH|GA|NC|MI|CO|AZ|OR|MN|UT|NV)\b"
-    r"[^\n]{0,40}?"
-    r"\$?\s*([0-9]{1,3}(?:,[0-9]{3})*\.[0-9]{2})"
-    r"[^\n]{0,25}?"
-    r"\$?\s*([0-9]{1,3}(?:,[0-9]{3})*\.[0-9]{2})"
-)
-_BOX12_RE = re.compile(
-    r"(?:box\s*12[a-d]?|12[a-d])\s*[:\-]?\s*\b([A-Z]{1,2})\b\s+\$?\s*([0-9,]+(?:\.[0-9]{2})?)",
-    re.IGNORECASE,
-)
 
 
 def _money_str_to_cents(raw: str) -> int:
@@ -49,7 +38,7 @@ def _extract_after(text: str, patterns: tuple[str, ...]) -> int | None:
 
 def _classify_pdf_text(text: str) -> SupportedDocType:
     upper = text.upper()
-    if "FORM W-2" in upper or "WAGE AND TAX STATEMENT" in upper:
+    if re.search(r"\bFORM\s+W-2\b|\bWAGE\s+AND\s+TAX\s+STATEMENT\b", upper):
         return "w2"
     if "1099-INT" in upper or "INTEREST INCOME" in upper:
         return "1099_int"
@@ -61,132 +50,9 @@ def _classify_pdf_text(text: str) -> SupportedDocType:
         return "1099_g"
     if "1099-R" in upper or "DISTRIBUTIONS FROM PENSIONS" in upper:
         return "1099_r"
+    if re.search(r"\bW-2\b", upper) and "WAGES" in upper:
+        return "w2"
     return "unknown"
-
-
-def _extract_w2(text: str, filer_id: str) -> ParsedDocumentCandidate:
-    warnings: list[str] = []
-    extracted: list[str] = []
-
-    ein_match = _EIN_RE.search(text)
-    employer_ein = ein_match.group(1) if ein_match else "00-0000000"
-    if ein_match:
-        extracted.append("employer_ein")
-    else:
-        warnings.append("Employer EIN (Box b) could not be detected; please enter it manually.")
-
-    emp_match = re.search(
-        r"(?:Employer['’]s\s+name(?:,\s*address[^\n]*)?)\s*[:\n]+\s*([A-Za-z0-9][^\n]{2,70})",
-        text,
-        re.IGNORECASE,
-    )
-    employer_name = emp_match.group(1).strip() if emp_match else "Imported Employer"
-    if emp_match:
-        extracted.append("employer_name")
-    else:
-        warnings.append("Employer name (Box c) could not be confidently extracted; verify Box c.")
-
-    box_specs: list[tuple[str, tuple[str, ...]]] = [
-        (
-            "box1_wages",
-            (
-                r"(?:1\s+Wages,\s*tips,\s*other\s+comp(?:ensation)?\.?|Box\s*1\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box2_federal_income_tax_withheld",
-            (
-                r"(?:2\s+Federal\s+income\s+tax\s+withheld|Box\s*2\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box3_social_security_wages",
-            (
-                r"(?:3\s+Social\s+security\s+wages|Box\s*3\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box4_social_security_tax_withheld",
-            (
-                r"(?:4\s+Social\s+security\s+tax\s+withheld|Box\s*4\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box5_medicare_wages",
-            (
-                r"(?:5\s+Medicare\s+wages\s+and\s+tips|Box\s*5\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box6_medicare_tax_withheld",
-            (
-                r"(?:6\s+Medicare\s+tax\s+withheld|Box\s*6\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-        (
-            "box10_dependent_care_benefits",
-            (
-                r"(?:10\s+Dependent\s+care\s+benefits|Box\s*10\b[^\n]*)([^\n]{0,60})",
-            ),
-        ),
-    ]
-
-    payload: dict[str, Any] = {
-        "id": f"w2_{uuid.uuid4().hex[:8]}",
-        "filer_id": filer_id,
-        "employer_name": employer_name,
-        "employer_ein": employer_ein,
-        "box1_wages": 0,
-        "box2_federal_income_tax_withheld": 0,
-        "box3_social_security_wages": 0,
-        "box4_social_security_tax_withheld": 0,
-        "box5_medicare_wages": None,
-        "box6_medicare_tax_withheld": 0,
-        "box10_dependent_care_benefits": 0,
-        "box12_items": [],
-        "box14_items": [],
-        "state_rows": [],
-    }
-
-    for field_name, patterns in box_specs:
-        cents = _extract_after(text, patterns)
-        if cents is not None:
-            payload[field_name] = cents
-            extracted.append(field_name)
-
-    for m in _BOX12_RE.finditer(text):
-        code = m.group(1).upper()
-        cents = _money_str_to_cents(m.group(2))
-        if cents > 0:
-            payload["box12_items"].append({"code": code, "amount": cents})
-    if payload["box12_items"]:
-        extracted.append("box12_items")
-
-    seen_states: set[str] = set()
-    for m in _STATE_ROW_RE.finditer(text):
-        st = m.group(1).upper()
-        if st in seen_states:
-            continue
-        seen_states.add(st)
-        payload["state_rows"].append(
-            {
-                "state": st,
-                "box16_state_wages": _money_str_to_cents(m.group(2)),
-                "box17_state_income_tax": _money_str_to_cents(m.group(3)),
-            }
-        )
-    if payload["state_rows"]:
-        extracted.append("state_rows")
-
-    if payload["box2_federal_income_tax_withheld"] > payload["box1_wages"] > 0:
-        warnings.append("Box 2 withholding exceeds Box 1 wages — double-check parsed boxes.")
-
-    return ParsedDocumentCandidate(
-        doc_type="w2",
-        payload=payload,
-        extracted_fields=tuple(extracted),
-        warnings=tuple(warnings),
-    )
 
 
 def _extract_1099_int(text: str, filer_id: str) -> ParsedDocumentCandidate:
@@ -338,8 +204,19 @@ def parse_digital_pdf(
         for idx in range(len(doc)):
             page = doc[idx]
             pages_text.append(page.get_text("text"))
+        full_text = "\n".join(pages_text)
+        doc_type = doc_hint or _classify_pdf_text(full_text)
+        if doc_type == "w2" or (doc_type == "unknown" and doc.is_form_pdf):
+            candidates = parse_w2(doc, pages_text, filer_id)
+            if candidates:
+                return IngestionResult(
+                    str(pdf_path),
+                    "pdf",
+                    False,
+                    candidates,
+                    tuple(dict.fromkeys(w for c in candidates for w in c.warnings)),
+                )
 
-    full_text = "\n".join(pages_text)
     non_ws_len = len("".join(full_text.split()))
     if non_ws_len < _MIN_TEXT_CHARS_FOR_DIGITAL_PDF:
         return IngestionResult(
@@ -355,15 +232,12 @@ def parse_digital_pdf(
             ),
         )
 
-    doc_type = doc_hint or _classify_pdf_text(full_text)
     if doc_type == "w2":
-        cand = _extract_w2(full_text, filer_id)
         return IngestionResult(
-            source_path=str(pdf_path),
-            file_kind="pdf",
-            is_scanned_pdf=False,
-            candidates=(cand,),
-            warnings=cand.warnings,
+            str(pdf_path),
+            "pdf",
+            False,
+            warnings=("No reliable W-2 fields found. Enter the document manually.",),
         )
     if doc_type == "1099_int":
         cand = _extract_1099_int(full_text, filer_id)

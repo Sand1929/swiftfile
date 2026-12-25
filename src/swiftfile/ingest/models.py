@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Literal
 
 SupportedDocType = Literal[
@@ -18,6 +18,21 @@ SupportedDocType = Literal[
 
 
 @dataclass(frozen=True)
+class FieldSource:
+    page: int  # 1-based
+    bbox: tuple[float, float, float, float] | None  # fractions of the displayed page
+
+
+FieldStatus = Literal["verified", "extracted", "blank", "missing", "conflict"]
+
+
+@dataclass(frozen=True)
+class FieldReview:
+    status: FieldStatus
+    sources: tuple[FieldSource, ...]
+
+
+@dataclass(frozen=True)
 class ParsedDocumentCandidate:
     """A candidate source document parsed from a user file awaiting side-by-side confirmation."""
 
@@ -25,6 +40,8 @@ class ParsedDocumentCandidate:
     payload: dict[str, Any]
     extracted_fields: tuple[str, ...] = ()
     warnings: tuple[str, ...] = ()
+    review: dict[str, FieldReview] = field(default_factory=dict)
+    tax_year: int | None = None
 
 
 @dataclass(frozen=True)

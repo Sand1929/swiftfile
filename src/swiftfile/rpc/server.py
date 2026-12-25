@@ -6,6 +6,7 @@ import base64
 import json
 import sys
 import tempfile
+from dataclasses import asdict
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
@@ -23,6 +24,7 @@ from swiftfile.export import (
 )
 from swiftfile.flow.interview import enrich_prompts, jurisdiction_has_refund
 from swiftfile.ingest import parse_document_file
+from swiftfile.ingest.pdf_layout import preview_page
 from swiftfile.model.taxpayer import TaxReturnInput
 from swiftfile.pipeline import ReturnEvaluationResult, evaluate_return
 from swiftfile.storage import open_encrypted_return, read_return_metadata, save_encrypted_return
@@ -222,6 +224,9 @@ class SwiftFileRpcServer:
             self.current_eval = evaluate_return(model, self.repository)
             return self._summary_payload(self.current_eval)
 
+        if method == "ingest.preview_page":
+            return preview_page(Path(str(params["path"])), int(params["page"]))
+
         if method == "ingest.parse_file":
             filer_id = str(params.get("filer_id") or "filer_1")
             ingest_res = parse_document_file(Path(str(params["path"])), filer_id=filer_id)
@@ -236,6 +241,8 @@ class SwiftFileRpcServer:
                         "payload": c.payload,
                         "extracted_fields": list(c.extracted_fields),
                         "warnings": list(c.warnings),
+                        "review": {key: asdict(value) for key, value in c.review.items()},
+                        "tax_year": c.tax_year,
                     }
                     for c in ingest_res.candidates
                 ],

@@ -319,6 +319,11 @@ export interface PortalGuidePayload {
   }[];
 }
 
+export interface FieldReview {
+  status: "verified" | "extracted" | "blank" | "missing" | "conflict";
+  sources: { page: number; bbox: [number, number, number, number] | null }[];
+}
+
 export interface IngestionPayload {
   source_path: string;
   file_kind: string;
@@ -329,5 +334,7 @@ export interface IngestionPayload {
     payload: Record<string, unknown>;
     extracted_fields: string[];
     warnings: string[];
+    review: Record<string, FieldReview>;
+    tax_year: number | null;
   }[];
 }

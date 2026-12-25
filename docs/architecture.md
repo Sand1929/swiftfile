@@ -200,14 +200,14 @@ Scanned/photo OCR is intentionally deferred to a later phase so v1 remains light
 
 1. **Box-Mirrored Manual Entry (Always Available):**
    - Editors mirror the physical box layout of W-2, 1099-INT, 1099-DIV, 1099-NEC, 1099-R, 1099-G, 1098, etc., with inline box tooltips and validation (e.g., SSN/EIN formatting, Box 2 ≤ Box 1 sanity check).
-2. **Deterministic Digital PDF Extraction (`src/swiftfile/ingest/pdf/`):**
-   - Uses PyMuPDF (`fitz`) locally to inspect text-selectable PDFs from payroll providers (ADP, Gusto, Workday, Rippling) and brokerages (Vanguard, Fidelity, Schwab, etc.).
-   - Classifies the document type from form headers and extracts box values via layout/anchor parsers.
-   - **Scanned PDF Detection:** If a PDF contains no extractable text layer, SwiftFile informs the user immediately and opens the PDF side-by-side next to the manual box-mirrored editor so they can transcribe it effortlessly without switching windows.
+2. **Deterministic Digital PDF Extraction (`src/swiftfile/ingest/`):**
+   - PyMuPDF reads local PDFs. W-2 extraction uses named form fields, the standard W-2 grid anchored on Boxes 1–3, or explicitly labeled text lines. Other PDF types use text extraction.
+   - W-2 copies are compared by employer, employee, control number, year and federal amounts when available. State copies can contribute additional rows. Field status and normalized page coordinates travel with the draft only. “Verified” means matching copies, not independent tax verification.
+   - **Scanned PDF Detection:** If the PDF has no usable text layer or recognized form fields, SwiftFile asks the user to enter the document manually.
 3. **Structured Brokerage Importers (`src/swiftfile/ingest/csv_txf.py`):**
    - Imports **TXF** (Tax Exchange Format) and **CSV** files for Form 1099-B / Form 8949 stock/ETF/crypto lots, plus supports IRS Category A/D summary entry when basis is reported with no adjustments.
 4. **Mandatory Verification Step:**
-   - Every imported document opens in a split-screen **Review & Confirm** view (PDF preview on the left via PDF.js, parsed boxes on the right with missing/unusual fields highlighted). Nothing is committed to `ReturnDocument` until the user confirms.
+   - W-2 review displays an in-memory PyMuPDF page image beside editable fields. Users can switch copies, zoom and locate the selected box. Missing required entries and conflicts must be resolved before confirmation. A known year mismatch blocks import. Other document types use the standard confirmation prompt.
 
 ---
 
@@ -276,6 +276,7 @@ Core RPC methods:
 - `return.new` / `return.open` / `return.save` / `return.close`
 - `return.update_profile` / `return.upsert_document` / `return.delete_document` / `return.set_facts` / `return.set_rows`
 - `ingest.parse_file` — parse digital PDF / CSV / TXF into candidate document(s)
+- `ingest.preview_page` — render one local PDF page (1-based) as a base64 PNG for review
 - `eval.summary` — active forms, refund/owed, unanswered prompts, diagnostics
 - `eval.get_form` / `eval.explain_field`
 - `export.preview_pdf` / `export.filing_packet`

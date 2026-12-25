@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
 import { dialogs, swiftfileApi } from "../ipc/client";
-import { GuardedInput } from "./GuardedInput";
-
-const isValidEin = (raw: string) => /^\d{2}-?\d{7}$/.test(raw.trim());
+import { W2Fields } from "./W2Fields";
+import { W2Review } from "./W2Review";
 import type {
   Form1099B,
   Form1099DIV,
@@ -85,10 +84,14 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
     }
   };
 
+  const dismissCandidate = (cand: IngestionPayload["candidates"][number]) => {
+    if (!importStatus) return;
+    const candidates = importStatus.candidates.filter((c) => c !== cand);
+    setImportStatus(candidates.length ? { ...importStatus, candidates } : null);
+  };
+
   const confirmCandidate = (cand: IngestionPayload["candidates"][number]) => {
-    if (cand.doc_type === "w2") {
-      onChange({ ...model, w2s: [...model.w2s, cand.payload as unknown as W2] });
-    } else if (cand.doc_type === "1099_int") {
+    if (cand.doc_type === "1099_int") {
       onChange({
         ...model,
         form1099_ints: [...model.form1099_ints, cand.payload as unknown as Form1099INT],
@@ -109,7 +112,7 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
         form1099_bs: [...model.form1099_bs, cand.payload as unknown as Form1099B],
       });
     }
-    setImportStatus(null);
+    dismissCandidate(cand);
   };
 
   const addBlankW2 = () => {
@@ -198,13 +201,20 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
                 <strong>Scanned PDF Detected:</strong> {importStatus.warnings.join(" ")}
               </div>
             )}
-            {!importStatus.is_scanned_pdf &&
+            {!importStatus.is_scanned_pdf && !importStatus.candidates.some((c) => c.doc_type === "w2") &&
               importStatus.warnings.map((w, i) => (
                 <div key={i} className="alert warning">
                   {w}
                 </div>
               ))}
-            {importStatus.candidates.map((cand, idx) => (
+            {importStatus.candidates.map((cand, idx) => cand.doc_type === "w2" ? (
+              <W2Review key={String(cand.payload.id)} candidate={cand} path={importStatus.source_path}
+                model={model} dismiss={() => dismissCandidate(cand)}
+                confirm={(w2) => {
+                  onChange({ ...model, w2s: [...model.w2s, w2] });
+                  dismissCandidate(cand);
+                }} />
+            ) : (
               <div key={idx} className="alert info">
                 <strong>Detected {cand.doc_type.toUpperCase()}</strong> — extracted fields:{" "}
                 <span className="mono">{cand.extracted_fields.join(", ") || "none"}</span>
@@ -232,19 +242,10 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
         </div>
 
         {model.w2s.map((w2, idx) => {
-          const caRow = w2.state_rows.find((r) => r.state === "CA") ?? {
-            state: "CA",
-            box16_state_wages: 0,
-            box17_state_income_tax: 0,
-          };
           const updateW2 = (patch: Partial<W2>) => {
             const next = [...model.w2s];
             next[idx] = { ...w2, ...patch };
             onChange({ ...model, w2s: next });
-          };
-          const updateCaRow = (patch: Partial<typeof caRow>) => {
-            const others = w2.state_rows.filter((r) => r.state !== "CA");
-            updateW2({ state_rows: [...others, { ...caRow, ...patch }] });
           };
 
           return (
@@ -256,63 +257,7 @@ export function DocumentsScreen({ model, onChange }: DocumentsScreenProps) {
                 marginTop: "0.9rem",
               }}
             >
-              <div className="grid-2">
-                <label className="field">
-                  Box c — Employer Name
-                  <input
-                    type="text"
-                    value={w2.employer_name}
-                    onChange={(e) => updateW2({ employer_name: e.target.value })}
-                  />
-                </label>
-                <label className="field">
-                  Box b — Employer EIN
-                  <GuardedInput
-                    value={w2.employer_ein}
-                    isValid={isValidEin}
-                    hint="Format: XX-XXXXXXX (9 digits)"
-                    placeholder="12-3456789"
-                    onValidChange={(val) => updateW2({ employer_ein: val })}
-                  />
-                </label>
-              </div>
-              <div className="grid-3" style={{ marginTop: "0.75rem" }}>
-                <label className="field">
-                  Box 1 — Wages, tips, other comp ($)
-                  <DollarInput
-                    cents={w2.box1_wages}
-                    onCentsChange={(v) => updateW2({ box1_wages: v })}
-                  />
-                </label>
-                <label className="field">
-                  Box 2 — Federal tax withheld ($)
-                  <DollarInput
-                    cents={w2.box2_federal_income_tax_withheld}
-                    onCentsChange={(v) => updateW2({ box2_federal_income_tax_withheld: v })}
-                  />
-                </label>
-                <label className="field">
-                  Box 10 — Dependent care ($)
-                  <DollarInput
-                    cents={w2.box10_dependent_care_benefits}
-                    onCentsChange={(v) => updateW2({ box10_dependent_care_benefits: v })}
-                  />
-                </label>
-                <label className="field">
-                  Box 16 — CA State Wages ($)
-                  <DollarInput
-                    cents={caRow.box16_state_wages}
-                    onCentsChange={(v) => updateCaRow({ box16_state_wages: v })}
-                  />
-                </label>
-                <label className="field">
-                  Box 17 — CA State Tax Withheld ($)
-                  <DollarInput
-                    cents={caRow.box17_state_income_tax}
-                    onCentsChange={(v) => updateCaRow({ box17_state_income_tax: v })}
-                  />
-                </label>
-              </div>
+              <W2Fields value={w2} change={updateW2} />
               <button
                 className="btn danger"
                 type="button"

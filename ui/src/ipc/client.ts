@@ -89,6 +89,9 @@ export const swiftfileApi = {
   parseDocumentFile: (path: string, filerId = "filer_1") =>
     rpcCall<IngestionPayload>("ingest.parse_file", { path, filer_id: filerId }),
 
+  previewImportPage: (path: string, page: number) =>
+    rpcCall<string>("ingest.preview_page", { path, page }),
+
   getForm: (jurisdiction: string, formId: string) =>
     rpcCall<FormDetailResult>("eval.get_form", { jurisdiction, form_id: formId }),
 
