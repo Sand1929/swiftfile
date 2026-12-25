@@ -41,9 +41,10 @@ pub fn run() {
                     }
                 });
 
+            let engine = format!("swiftfile-engine{}", std::env::consts::EXE_SUFFIX);
             let sidecar_bin = std::env::current_exe()
                 .ok()
-                .and_then(|exe| exe.parent().map(|dir| dir.join("swiftfile-engine")));
+                .map(|exe| exe.with_file_name(engine));
 
             app.manage(Arc::new(SidecarManager::new(
                 taxpack_dir,

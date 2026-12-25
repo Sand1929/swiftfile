@@ -73,6 +73,13 @@ impl SidecarManager {
             cmd.env("SWIFTFILE_TAXPACK_DIR", &self.taxpack_dir);
         }
 
+        #[cfg(windows)]
+        {
+            use std::os::windows::process::CommandExt;
+            // The engine uses pipes for JSON-RPC and needs no console window.
+            cmd.creation_flags(0x08000000); // CREATE_NO_WINDOW
+        }
+
         let mut child = cmd
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())

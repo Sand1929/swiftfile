@@ -33,23 +33,23 @@ In development mode:
 - Native OS file/folder dialogs are used for opening/saving encrypted `.swiftfile` returns, importing digital W-2/1099 PDF/CSV/TXF files, and exporting Filing Packets.
 
 ### 3. Build a Standalone Release Installer
-For the Apple Silicon release, install [uv](https://docs.astral.sh/uv/) and Python 3.12 in addition to the prerequisites above, then run:
+The **Desktop packages** workflow builds on native GitHub runners. Choose `all` for all platforms or a single target for a rebuild. Each job tests the packaged engine before uploading installer and SHA-256 artifacts. Publishing is a separate step.
+
+| Platform | Package | Build host |
+| --- | --- | --- |
+| macOS, Apple Silicon | ARM64 DMG | Apple Silicon Mac |
+| macOS, Intel | x86-64 DMG | Intel Mac with Homebrew `openssl@3` |
+| Windows x64 | NSIS installer | Windows with MSVC and WebView2 |
+| Linux x86-64 | DEB and RPM | Ubuntu 24.04 with WebKitGTK 4.1 |
+
+To build locally, use a fresh Python 3.12 virtual environment and a native Rust toolchain. The workflow lists the required Linux system packages. On Intel macOS, set `OPENSSL_DIR="$(brew --prefix openssl@3)"` and `OPENSSL_STATIC=1` in the environment before installing Python dependencies. On Windows run the script from Git Bash.
 
 ```bash
-bash scripts/build_macos.sh
+python -m pip install -r scripts/requirements-release.txt
+bash scripts/build_desktop.sh
 ```
 
-This uses `scripts/requirements-macos.txt`, `ui/package-lock.json`, and `src-tauri/Cargo.lock`. It writes the DMG, SHA-256 checksum, and third-party notices to `dist/`. The app is ad hoc signed and has no Apple notarization.
-
-For other platforms, install PyInstaller in the engine environment and run:
-
-```bash
-# 1. Bundle the Python engine + PyMuPDF into src-tauri/binaries/swiftfile-engine-<target-triple>
-python3 scripts/build_sidecar.py
-
-# 2. Build ui/dist, compile Rust release binary, and bundle sidecar + taxpacks/
-cargo tauri build --config src-tauri/tauri.release.conf.json
-```
+The build writes installers and third-party notices to `dist/`. Run `python scripts/check_package.py <installer>` to verify the packaged files, test a synthetic W-2 and return, and write the checksum. Windows installation tests run on disposable CI runners only. The Mac builds are ad hoc signed without Apple notarization; Windows and Linux builds are unsigned.
 
 ### 4. Updating or Adding TaxPacks (Maintainers)
 - **Core active TaxPacks** live unpacked in `taxpacks/<jurisdiction>-<tax_year>/` (SHA-256 verified by `taxpack.json`) for zero-setup development and diffable rule auditing in PRs.

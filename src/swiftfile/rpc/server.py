@@ -492,6 +492,10 @@ class SwiftFileRpcServer:
 
 
 def main() -> None:
+    # The desktop client always sends UTF-8, including on Windows with legacy code pages.
+    if sys.platform == "win32":
+        sys.stdin.reconfigure(encoding="utf-8")
+        sys.stdout.reconfigure(encoding="utf-8")
     SwiftFileRpcServer().serve_forever()
 
 

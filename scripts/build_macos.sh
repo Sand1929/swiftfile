@@ -1,20 +1,25 @@
 #!/bin/bash
-# Build the ad hoc signed Apple Silicon DMG without Finder automation.
+# Build a native, ad hoc signed DMG without Finder automation.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-[[ "$(uname -sm)" == "Darwin arm64" ]] || { echo "Requires an Apple Silicon Mac" >&2; exit 1; }
+[[ "$(uname -s)" == "Darwin" ]] || { echo "Requires macOS" >&2; exit 1; }
+arch=$(uname -m)
+if [[ "$arch" == arm64 ]]; then
+  arch=aarch64
+elif [[ "$arch" == x86_64 ]]; then
+  export OPENSSL_DIR="$(brew --prefix openssl@3)"
+  export OPENSSL_STATIC=1
+else
+  echo "Unsupported architecture: $arch" >&2
+  exit 1
+fi
 version=$(node -p "require('./src-tauri/tauri.conf.json').version")
-python=(uv run --isolated --no-project --python 3.12 --with-requirements scripts/requirements-macos.txt python)
-npm --prefix ui ci
-"${python[@]}" scripts/build_sidecar.py
-"${python[@]}" scripts/release_notices.py
-cargo tauri build --ci --bundles app --no-sign --config src-tauri/tauri.release.conf.json \
-  --config '{"bundle":{"resources":{"../dist/THIRD-PARTY-NOTICES.txt":"THIRD-PARTY-NOTICES.txt"}}}' \
-  -- --locked
+bash scripts/build_desktop.sh app
 
 app=src-tauri/target/release/bundle/macos/SwiftFile.app
 # Keep PyInstaller's signature on the engine so its own Python library can load.
-cmp src-tauri/binaries/swiftfile-engine-aarch64-apple-darwin "$app/Contents/MacOS/swiftfile-engine"
+cmp "src-tauri/binaries/swiftfile-engine-$arch-apple-darwin" "$app/Contents/MacOS/swiftfile-engine"
+lipo -verify_arch "${arch/aarch64/arm64}" "$app/Contents/MacOS/swiftfile-desktop"
 cmp LICENSE "$app/Contents/Resources/LICENSE"
 cmp dist/THIRD-PARTY-NOTICES.txt "$app/Contents/Resources/THIRD-PARTY-NOTICES.txt"
 codesign --force --sign - --options runtime "$app"
@@ -27,7 +32,7 @@ trap 'rm -rf "$stage"' EXIT
 ditto "$app" "$stage/SwiftFile.app"
 ln -s /Applications "$stage/Applications"
 cp LICENSE dist/THIRD-PARTY-NOTICES.txt "$stage/"
-dmg="SwiftFile_${version}_aarch64.dmg"
+dmg="SwiftFile_${version}_${arch}.dmg"
 hdiutil create -ov -srcfolder "$stage" -volname SwiftFile -fs HFS+ -format UDZO "dist/$dmg"
 hdiutil verify -quiet "dist/$dmg"
 cd dist

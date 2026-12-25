@@ -1,13 +1,18 @@
-"""Collect dependency notices from the locked macOS build inputs."""
+"""Collect notices from the locked build inputs for the native platform."""
 
 from __future__ import annotations
 
 import json
 import platform
 import subprocess
+import sys
 import sysconfig
 from importlib import metadata
 from pathlib import Path
+
+from packaging.requirements import Requirement
+
+from scripts.build_sidecar import detect_target_triple
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,7 +30,7 @@ def main() -> None:
     manifest = [
         f"SwiftFile {version} — Copyright (c) 2026 Sand1929",
         "GNU AGPL v3 only. See LICENSE. Distributed without warranty.",
-        f"Source and build instructions: https://github.com/Sand1929/swiftfile/tree/v{version}",
+        "Source and build instructions: see the platform links on the release page.",
         "",
         "Third-party components and build tools retain their respective licenses.",
         "PyMuPDF and MuPDF (Artifex Software, Inc.) are used under GNU AGPL v3.",
@@ -47,14 +52,25 @@ def main() -> None:
     add(
         f"CPython {python}",
         f"https://www.python.org/ftp/python/{python}/Python-{python}.tgz",
-        [Path(sysconfig.get_path("stdlib")) / "LICENSE.txt"],
+        [
+            f
+            for f in (
+                Path(sysconfig.get_path("stdlib")) / "LICENSE.txt",
+                Path(sys.base_prefix) / "LICENSE.txt",
+            )
+            if f.is_file()
+        ],
     )
-    for line in (ROOT / "scripts/requirements-macos.txt").read_text().splitlines():
+    for line in (ROOT / "scripts/requirements-release.txt").read_text().splitlines():
         if not line or line.startswith("#"):
             continue
-        name, pinned = line.split("==")
+        requirement = Requirement(line)
+        if requirement.marker and not requirement.marker.evaluate():
+            continue
+        name = requirement.name
         package = metadata.distribution(name)
-        if package.version != pinned:
+        pinned = package.version
+        if not requirement.specifier.contains(pinned):
             raise ValueError(f"Expected {line}, found {package.version}")
         files = [
             Path(f.locate())
@@ -79,7 +95,7 @@ def main() -> None:
                 "1",
                 "--locked",
                 "--filter-platform",
-                "aarch64-apple-darwin",
+                detect_target_triple(),
             ],
             cwd=ROOT / "src-tauri",
         )
@@ -100,11 +116,9 @@ def main() -> None:
         if not files and name in shared:
             files = [shared[name]]
         label = f"{name} {v} ({crate['license']})"
-        if not files and (
-            name == "plist" or crate["repository"] == "https://github.com/madsmtm/objc2"
-        ):
+        if not files and "MIT" in crate["license"]:
             authors = ", ".join(a.split(" <")[0] for a in crate["authors"])
-            label += f" — {authors}"
+            label += f" — {authors or name + ' contributors'}"
             mit = (crates["tauri"] / "LICENSE-MIT").read_text().split("Permission is hereby", 1)[1]
             notices.setdefault("MIT License\n\nPermission is hereby" + mit, []).append(label)
             manifest.append(f"{label} — https://crates.io/api/v1/crates/{name}/{v}/download")

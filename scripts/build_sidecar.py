@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import platform
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -13,6 +12,8 @@ from pathlib import Path
 def detect_target_triple() -> str:
     sys_name = platform.system().lower()
     machine = platform.machine().lower()
+    if machine not in {"arm64", "aarch64", "x86_64", "amd64"}:
+        raise ValueError(f"Unsupported architecture: {machine}")
     arch = "aarch64" if machine in {"arm64", "aarch64"} else "x86_64"
     if sys_name == "darwin":
         return f"{arch}-apple-darwin"
@@ -38,6 +39,8 @@ def main() -> None:
         "-m",
         "PyInstaller",
         "--onefile",
+        "--clean",
+        "--noconfirm",
         "--name",
         f"swiftfile-engine-{args.target}",
         "--paths",
@@ -52,7 +55,6 @@ def main() -> None:
     if not built.is_file():
         raise FileNotFoundError(f"Expected sidecar binary not found: {built}")
     print(f"Built Tauri sidecar: {built}", file=sys.stderr)
-    _ = shutil  # keep import clean if extended for cleanup
 
 
 if __name__ == "__main__":
