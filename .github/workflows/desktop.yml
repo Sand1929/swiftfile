@@ -44,7 +44,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev \
-            librsvg2-dev libssl-dev libxdo-dev patchelf rpm rpm2cpio cpio
+            librsvg2-dev libssl-dev libxdo-dev patchelf rpm libarchive-tools
       - name: Intel macOS build tools
         if: matrix.platform == 'macos-intel'
         run: |

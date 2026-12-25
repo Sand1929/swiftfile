@@ -123,14 +123,7 @@ def main() -> None:
             check_install(root)
         elif package.suffix == ".rpm":
             root.mkdir()
-            with subprocess.Popen(["rpm2cpio", package], stdout=subprocess.PIPE) as rpm:
-                subprocess.run(
-                    ["cpio", "-id", "--no-absolute-filenames"],
-                    cwd=root,
-                    stdin=rpm.stdout,
-                    check=True,
-                )
-                assert rpm.wait() == 0
+            subprocess.run(["bsdtar", "-xf", package, "-C", root], check=True)
             check_install(root)
         elif package.suffix == ".exe":
             # Only run the NSIS installer on a disposable Windows runner.
