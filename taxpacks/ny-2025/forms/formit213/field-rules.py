@@ -145,6 +145,10 @@ def child_credit_phaseout_amount(context):
 )
 def child_credit_final_amount(context):
     source = embedded("9 Subtract line 8 from line 5. This is your Empire State child credit (see instructions)")
+    line_1 = field(context, "ny.source_documents.it213_2025_fill_in.page_1.field_3", type="whole_number")
+    line_3 = field(context, "ny.source_documents.it213_2025_fill_in.page_1.field_5", type="whole_number")
+    if line_1 is None and line_3 is None:
+        return no_value(evidence=[source])
     line_5 = field(context, "ny.source_documents.it213_2025_fill_in.page_1.field_7", type="money", blank="zero")
     line_8 = field(context, "ny.source_documents.it213_2025_fill_in.page_1.field_10", type="money", blank="zero")
     return value(max(dollars(0), line_5 - line_8), evidence=[source])

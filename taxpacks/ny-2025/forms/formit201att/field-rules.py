@@ -946,7 +946,7 @@ def total_other_nonrefundable_carryover_credits(context):
         field(context, "ny.source_documents.it201att_2025_fill_in.page_1.field_38", type="text"),
         field(context, "ny.source_documents.it201att_2025_fill_in.page_1.field_40", type="text"),
     )
-    geo_already_entered = any(c == "658" for c in code_fields)
+    geo_already_entered = "658" in code_fields
     geo_addon = (
         geo_credit
         if (geo_credit is not None and geo_credit > dollars(0) and not geo_already_entered)

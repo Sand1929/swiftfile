@@ -1,5 +1,26 @@
 @decision_rule(target="md.form515", kind="filing")
 def form_515_filing_requirement(context):
+    nonresident = fact(context, "is_nonresident", type="boolean", label="Are you a nonresident of Maryland (or part-year resident with Maryland-source income while a nonresident)?")
+    md_wages = fact(context, "wages_salaries_tips_maryland", type="money", label="Wages, salaries, tips, etc. (Maryland)")
+    local_tax = choice(
+        context,
+        "resident_of_local_jurisdiction_imposing_tax_on_md_residents",
+        label="Resident of local jurisdiction imposing tax on Maryland residents",
+        options={"yes": "Yes", "no": "No"},
+    )
+    pa_local_tax = fact(context, "pa_jurisdiction_imposes_local_tax", type="boolean", label="Does your Pennsylvania local jurisdiction impose an income or earnings tax on Maryland residents?")
+    if not nonresident or md_wages is None or md_wages <= dollars(0) or (local_tax != "yes" and not pa_local_tax):
+        return outcome(
+            "not_applicable",
+            reason="Form 515 is for nonresidents paid for work in Maryland who live in a jurisdiction that taxes Maryland residents' earnings.",
+            evidence=[
+                instruction(
+                    "md.source_documents.2025_form_515.section_0007",
+                    "and must file this return if you are a nonresident of Maryland\nAND you received salary, wages or other compensation for per-\nsonal services performed in any county of Maryland or in Balti-\nmore City AND you lived in a jurisdiction that imposes a\nlocal income or earnings tax on Maryland residents",
+                )
+            ],
+        )
+
     taxes_withheld_in_error = fact(
         context,
         "maryland_taxes_withheld_in_error",

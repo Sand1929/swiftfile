@@ -2919,7 +2919,7 @@ def line_33_limited_income_credit(context):
     target="ma.source_documents.2025_form_1_nrpy.page_4.field_16",
     type="money",
     mode="calculated",
-    provides="return.taxes_paid_to_other_jurisdictions_credit",
+    provides="nrpy_taxes_paid_to_other_jurisdictions_credit",
 )
 def line_34_taxes_paid_to_other_jurisdictions_credit(context):
     is_nonresident = field(

@@ -14,9 +14,12 @@ def form760_filing_requirement(context):
         type="boolean",
         label="Were you a full-year Virginia resident for 2025 (or a part-year resident with all income from Virginia sources or received while a Virginia resident)?",
     )
-    if not is_resident:
+    if not is_resident and not (
+        fact(context, "is_part_year_resident", type="boolean", label="Were you (or your spouse, if filing jointly or combined) a part-year Virginia resident in 2025?")
+        and fact(context, "all_income_from_virginia_sources_or_while_va_resident", type="boolean", label="Was all of your 2025 income from Virginia sources or received while you were a Virginia resident?")
+    ):
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Form 760 is for Virginia residents; part-year residents and nonresidents file Form 760PY or Form 763.",
             evidence=[resident_cite],
         )

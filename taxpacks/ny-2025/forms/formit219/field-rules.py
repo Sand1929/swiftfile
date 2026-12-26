@@ -853,7 +853,7 @@ def it219_worksheet_b_line_6(context):
     ev = embedded("6 Multiply line 5 by .770")
     if line_5 is None:
         return no_value(evidence=[ev])
-    return value(line_5 * Decimal("0.77"), evidence=[ev])
+    return value(line_5 * 77 / 100, evidence=[ev])
 
 @field_rule(
     target="ny.source_documents.it219_2025_fill_in.page_2.field_10",
@@ -872,7 +872,7 @@ def it219_worksheet_b_line_7_credit_factor(context):
     )
     if line_6 is None:
         return no_value(evidence=[ev])
-    return value(Decimal("1.0") - line_6, evidence=[ev])
+    return value(1 - line_6, evidence=[ev])
 
 
 @field_rule(

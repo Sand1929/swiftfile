@@ -471,6 +471,8 @@ def schedule_b_line_7_interest_and_dividends_subtotal(context):
         "Line 7. Subtotal: Line 4 minus lines 5, 6a and 6b. Not less than 0."
     )
     subtotal = max(dollars(0), line_4 - line_5 - line_6a - line_6b)
+    if subtotal == dollars(0) and line_4 == dollars(0):
+        return no_value(evidence=[form_label])
     return value(subtotal, evidence=[form_label])
 
 @field_rule(
@@ -845,13 +847,16 @@ def schedule_b_total_taxable_capital_gains(context):
         blank="zero",
     )
     result = max(dollars(0), line_37 - line_38)
+    ev = [
+        embedded(
+            "Total taxable 8.5% and 12% capital gains. Subtract line 38 from line 37. Not less than 0. If no entry on Part 2,"
+        )
+    ]
+    if result == dollars(0) and line_37 == dollars(0):
+        return no_value(evidence=ev)
     return value(
         result,
-        evidence=[
-            embedded(
-                "Total taxable 8.5% and 12% capital gains. Subtract line 38 from line 37. Not less than 0. If no entry on Part 2,"
-            )
-        ],
+        evidence=ev,
     )
 
 @field_rule(
@@ -2009,7 +2014,10 @@ def schedule_b_adjusted_gross_interest_dividends_and_certain_capital_gains(
     source = embedded(
         "35 Adjusted gross interest, dividends and certain capital gains. Add lines 33 and 34 . . . . . . . . . . . . . . . ."
     )
-    return value(line_33 + line_34, evidence=[source])
+    total = line_33 + line_34
+    if total == dollars(0) and line_33 == dollars(0) and line_34 == dollars(0):
+        return no_value(evidence=[source])
+    return value(total, evidence=[source])
 
 
 @field_rule(
@@ -2147,9 +2155,14 @@ def schedule_b_adjusted_gross_interest_dividends_and_capital_gains_after_exempti
 
 @field_rule(target='ma.source_documents.2025_schedule_b.page_2.field_31', type='money', mode='calculated', provides='taxable_interest_and_dividends')
 def schedule_b_taxable_interest_and_dividends(context):
+    line_1 = field(context, 'ma.source_documents.2025_schedule_b.page_1.field_8', type='money')
+    line_2 = field(context, 'ma.source_documents.2025_schedule_b.page_1.field_9', type='money')
+    line_3 = field(context, 'ma.source_documents.2025_schedule_b.page_1.field_10', type='money')
     line_9 = field(context, 'ma.source_documents.2025_schedule_b.page_1.field_17', type='money', blank='zero')
     line_37 = field(context, 'ma.source_documents.2025_schedule_b.page_2.field_30', type='money', blank='zero')
     evidence = [embedded('If line 37 is greater than or equal to line 9, enter the amount from line 9 here and on Form 1, line 20'), embedded('or Form 1-NR/PY, line 24. If line 37 is less than line 9, enter the amount from line 37 here and on'), embedded('Form 1, line 20 or Form 1-NR/PY, line 24 . . . . . . . . . . . . . . . . . . . . . . . . . 38')]
+    if line_1 is None and line_2 is None and line_3 is None and line_9 <= dollars(0) and line_37 <= dollars(0):
+        return no_value(evidence=evidence)
     if line_37 >= line_9:
-        return value(line_9, evidence=[embedded('If line 37 is greater than or equal to line 9, enter the amount from line 9 here and on Form 1, line 20'), embedded('or Form 1-NR/PY, line 24. If line 37 is less than line 9, enter the amount from line 37 here and on'), embedded('Form 1, line 20 or Form 1-NR/PY, line 24 . . . . . . . . . . . . . . . . . . . . . . . . . 38')])
-    return value(line_37, evidence=[embedded('If line 37 is greater than or equal to line 9, enter the amount from line 9 here and on Form 1, line 20'), embedded('or Form 1-NR/PY, line 24. If line 37 is less than line 9, enter the amount from line 37 here and on'), embedded('Form 1, line 20 or Form 1-NR/PY, line 24 . . . . . . . . . . . . . . . . . . . . . . . . . 38')])
+        return value(line_9, evidence=evidence)
+    return value(line_37, evidence=evidence)

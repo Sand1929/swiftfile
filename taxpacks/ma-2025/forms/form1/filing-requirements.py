@@ -8,7 +8,7 @@ def form1_filing_requirement(context):
     )
     if not is_resident:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Form 1 is only filed by full-year residents of Massachusetts.",
             evidence=[
                 instruction(

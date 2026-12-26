@@ -20,7 +20,7 @@ def form505_filing_requirement(context):
         is_nonresident = residency == "nonresident"
     if not is_nonresident:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Taxpayer is not a nonresident of Maryland.",
             evidence=[
                 instruction(

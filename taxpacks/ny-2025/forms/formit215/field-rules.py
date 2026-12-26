@@ -1261,7 +1261,7 @@ def line_27_nyc_eic(context):
 
     if rate_table_line_2 is not None and rate_table_line_5 is not None:
         line_3_amount = max(dollars(0), nyagi - rate_table_line_2)
-        line_4_rate = round_rate(((line_3_amount / dollars(1)) * Decimal("0.00002")), 4)
+        line_4_rate = round_rate(((line_3_amount / dollars(1)) * 2 / 100000), 4)
         nyc_eic_rate = rate_table_line_5 - line_4_rate
     elif rate_table_line_6 is not None:
         nyc_eic_rate = rate_table_line_6

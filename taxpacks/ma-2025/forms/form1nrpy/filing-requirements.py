@@ -8,7 +8,7 @@ def form1nrpy_filing_requirement(context):
     )
     if is_full_year:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Taxpayer was a full-year resident of Massachusetts and should file Form 1 instead of Form 1-NR/PY.",
             evidence=[
                 instruction(

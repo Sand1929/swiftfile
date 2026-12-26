@@ -13,7 +13,7 @@ def form502_filing_requirement(context):
 
     if residency == "nonresident":
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Nonresidents of Maryland do not file Form 502; they must file Form 505 or Form 515",
             evidence=[
                 instruction(

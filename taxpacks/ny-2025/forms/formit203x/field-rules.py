@@ -2554,6 +2554,8 @@ def page_5_line_60a_nyc_school_tax_credit_rate_reduction_amount(context):
     if (line_19 - line_9) > dollars(500000):
         return no_value(evidence=[evidence_text])
     city_ti = semantic_value(context, "nyc_taxable_income", type="money")
+    if city_ti is None:
+        city_ti = fact(context, "nyc_taxable_income", type="money", label="NYC taxable income")
     if city_ti is None or city_ti <= dollars(0):
         return no_value(evidence=[evidence_text])
     is_mfj = field(context, "ny.source_documents.it203x_2025_fill_in.page_1.field_29", type="choice") is not None

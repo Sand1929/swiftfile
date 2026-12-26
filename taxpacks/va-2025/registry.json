@@ -11764,6 +11764,32 @@
     },
     {
       "requirement": {
+        "id": "is_part_year_resident",
+        "kind": "fact",
+        "type": "boolean",
+        "options": []
+      },
+      "label": "Were you (or your spouse, if filing jointly or combined) a part-year Virginia resident in 2025?",
+      "locations": [],
+      "form_id": null,
+      "line_id": null,
+      "partial_options": false
+    },
+    {
+      "requirement": {
+        "id": "all_income_from_virginia_sources_or_while_va_resident",
+        "kind": "fact",
+        "type": "boolean",
+        "options": []
+      },
+      "label": "Was all of your 2025 income from Virginia sources or received while you were a Virginia resident?",
+      "locations": [],
+      "form_id": null,
+      "line_id": null,
+      "partial_options": false
+    },
+    {
+      "requirement": {
         "id": "date_income_received",
         "kind": "fact",
         "type": "date",
@@ -12336,38 +12362,12 @@
     },
     {
       "requirement": {
-        "id": "is_part_year_resident",
-        "kind": "fact",
-        "type": "boolean",
-        "options": []
-      },
-      "label": "Were you (or your spouse, if filing jointly or combined) a part-year Virginia resident in 2025?",
-      "locations": [],
-      "form_id": null,
-      "line_id": null,
-      "partial_options": false
-    },
-    {
-      "requirement": {
         "id": "scra_other_state_election_exempt",
         "kind": "fact",
         "type": "boolean",
         "options": []
       },
       "label": "Are you a military servicemember or spouse electing another state under SCRA with no non-SCRA part-year Virginia resident filing requirement in 2025?",
-      "locations": [],
-      "form_id": null,
-      "line_id": null,
-      "partial_options": false
-    },
-    {
-      "requirement": {
-        "id": "all_income_from_virginia_sources_or_while_va_resident",
-        "kind": "fact",
-        "type": "boolean",
-        "options": []
-      },
-      "label": "Was all of your 2025 income from Virginia sources or received while you were a Virginia resident?",
       "locations": [],
       "form_id": null,
       "line_id": null,

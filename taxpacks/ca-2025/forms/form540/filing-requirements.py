@@ -8,7 +8,7 @@ def form_540_filing_requirement(context):
     )
     if not full_year_resident:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Taxpayer or spouse was not a California resident for the entire year; Form 540NR must be used instead.",
             evidence=[
                 instruction(

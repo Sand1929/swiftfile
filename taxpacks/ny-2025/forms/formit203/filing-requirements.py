@@ -7,7 +7,7 @@ def formit203_filing_requirement(context):
         label="Are you a nonresident or part-year resident individual, estate, or trust?",
     ):
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Taxpayer is not a New York State nonresident or part-year resident",
             evidence=[
                 instruction(
@@ -23,7 +23,7 @@ def formit203_filing_requirement(context):
         label="If one spouse was a New York State resident and the other was a nonresident or part-year resident, do you both choose to file a joint New York State return?",
     ):
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Spouses elect to file a joint New York State resident return on Form IT-201",
             evidence=[
                 instruction(

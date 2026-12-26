@@ -57,7 +57,12 @@ def form_760py_income_schedule(context):
             label="Was 100% of your spouse's income earned while a Virginia resident or from Virginia sources?",
         )
 
-    if all_income_va:
+    if all_income_va or fact(
+        context,
+        "all_income_from_virginia_sources_or_while_va_resident",
+        type="boolean",
+        label="Was all of your 2025 income from Virginia sources or received while you were a Virginia resident?",
+    ):
         return outcome(
             "not_applicable",
             reason="All income was earned while a Virginia resident or from Virginia sources, so Form 760 applies instead of Form 760PY and its Schedule of Income.",

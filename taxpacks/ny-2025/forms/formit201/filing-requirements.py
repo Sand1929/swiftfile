@@ -14,7 +14,7 @@ def should_file_form_it_201(context):
         )
         if not elect_joint_resident:
             return outcome(
-                "not_required",
+                "not_applicable",
                 reason="Part-year residents and nonresidents do not file Form IT-201.",
                 evidence=[
                     instruction(

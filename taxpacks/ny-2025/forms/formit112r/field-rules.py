@@ -1150,21 +1150,22 @@ def resident_credit_total_credit_computed(context):
         context,
         "ny.source_documents.it112r_2025_fill_in.page_2.field_11",
         type="money",
-        blank="zero",
     )
     line_29 = field(
         context,
         "ny.source_documents.it112r_2025_fill_in.page_2.field_12",
         type="money",
-        blank="zero",
     )
+    ev = [
+        embedded(
+            "30 Add lines 28 and 29 ..................................................................................................................... 30"
+        )
+    ]
+    if line_28 is None and line_29 is None:
+        return no_value(evidence=ev)
     return value(
-        line_28 + line_29,
-        evidence=[
-            embedded(
-                "30 Add lines 28 and 29 ..................................................................................................................... 30"
-            )
-        ],
+        (line_28 or dollars(0)) + (line_29 or dollars(0)),
+        evidence=ev,
     )
 
 @field_rule(
@@ -1246,8 +1247,14 @@ def resident_credit_allowable(context):
         context,
         "ny.source_documents.it112r_2025_fill_in.page_2.field_13",
         type="money",
-        blank="zero",
     )
+    ev = [
+        embedded(
+            "34 Enter the amount from line 30 or line 33, whichever is less (see instructions) ............................... 34"
+        )
+    ]
+    if line_30 is None:
+        return no_value(evidence=ev)
     line_33 = field(
         context,
         "ny.source_documents.it112r_2025_fill_in.page_2.field_16",
@@ -1256,11 +1263,7 @@ def resident_credit_allowable(context):
     )
     return value(
         max(dollars(0), min(line_30, line_33)),
-        evidence=[
-            embedded(
-                "34 Enter the amount from line 30 or line 33, whichever is less (see instructions) ............................... 34"
-            )
-        ],
+        evidence=ev,
     )
 
 @field_rule(

@@ -497,6 +497,16 @@ def penalty_reduction_for_early_payment(context):
     provides="underpayment_penalty_short_method",
 )
 def underpayment_penalty_short_method(context):
+    line_15 = field(
+        context,
+        "ny.source_documents.it2105_9_2025_fill_in.page_1.field_19",
+        type="money",
+    )
+    cite = embedded(
+        "24 Penalty. Subtract line 23 from line 22 .............................................................................................................. 24"
+    )
+    if line_15 is not None and line_15 < dollars(300):
+        return no_value(evidence=[cite])
     line_22 = field(
         context,
         "ny.source_documents.it2105_9_2025_fill_in.page_1.field_26",
@@ -507,9 +517,6 @@ def underpayment_penalty_short_method(context):
         "ny.source_documents.it2105_9_2025_fill_in.page_1.field_27",
         type="money",
         blank="zero",
-    )
-    cite = embedded(
-        "24 Penalty. Subtract line 23 from line 22 .............................................................................................................. 24"
     )
     if line_22 is None:
         return no_value(evidence=[cite])
@@ -1299,7 +1306,7 @@ def first_installment_early_payment_penalty_rate(context):
     if days is None:
         return no_value(evidence=[form_cite])
     step1 = round_rate(days / 365, 4)
-    rate = round_rate(step1 * Decimal("0.095"), 5)
+    rate = round_rate(step1 * 95 / 1000, 5)
     return value(rate, evidence=[form_cite, instr_cite])
 
 @field_rule(
@@ -1421,7 +1428,7 @@ def second_installment_early_payment_penalty_rate(context):
     if days is None:
         return no_value(evidence=[form_cite])
     step1 = round_rate(days / 365, 4)
-    rate = round_rate(step1 * Decimal("0.095"), 5)
+    rate = round_rate(step1 * 95 / 1000, 5)
     return value(rate, evidence=[form_cite, instr_cite])
 
 @field_rule(
@@ -1543,7 +1550,7 @@ def third_installment_september_december_early_payment_penalty_rate(context):
     if days is None:
         return no_value(evidence=[form_cite])
     step1 = round_rate(days / 365, 4)
-    rate = round_rate(step1 * Decimal("0.095"), 5)
+    rate = round_rate(step1 * 95 / 1000, 5)
     return value(rate, evidence=[form_cite, instr_cite])
 
 @field_rule(
@@ -1600,7 +1607,7 @@ def third_installment_january_early_payment_penalty_rate(context):
     if days is None:
         return no_value(evidence=[form_cite])
     step1 = round_rate(days / 365, 4)
-    rate = round_rate(step1 * Decimal("0.095"), 5)
+    rate = round_rate(step1 * 95 / 1000, 5)
     return value(rate, evidence=[form_cite, instr_cite])
 
 @field_rule(
@@ -1623,8 +1630,8 @@ def third_installment_early_payment_total_penalty_rate(context):
     cite = embedded("Total")
     if rate_1 is None and rate_2 is None:
         return no_value(evidence=[cite])
-    val_1 = rate_1 if rate_1 is not None else Decimal("0")
-    val_2 = rate_2 if rate_2 is not None else Decimal("0")
+    val_1 = rate_1 if rate_1 is not None else 0
+    val_2 = rate_2 if rate_2 is not None else 0
     return value(round_rate(val_1 + val_2, 5), evidence=[cite])
 
 @field_rule(
@@ -1746,7 +1753,7 @@ def fourth_installment_early_payment_penalty_rate(context):
     if days is None:
         return no_value(evidence=[form_cite])
     step1 = round_rate(days / 365, 4)
-    rate = round_rate(step1 * Decimal("0.095"), 5)
+    rate = round_rate(step1 * 95 / 1000, 5)
     return value(rate, evidence=[form_cite, instr_cite])
 
 @field_rule(
@@ -1821,6 +1828,15 @@ def fourth_installment_penalty(context):
     provides="underpayment_penalty_regular_method",
 )
 def underpayment_penalty_regular_method(context):
+    line_15 = field(
+        context,
+        "ny.source_documents.it2105_9_2025_fill_in.page_1.field_19",
+        type="money",
+    )
+    cite_1 = embedded("39  Penalty. Add lines 32, 34, 36, and 38. Enter here and on Form IT-201, line 81;")
+    cite_2 = embedded("Form IT-203, line 71; or Form IT-205, line 42")
+    if line_15 is not None and line_15 < dollars(300):
+        return no_value(evidence=[cite_1, cite_2])
     line_32 = field(
         context,
         "ny.source_documents.it2105_9_2025_fill_in.page_2.field_9",
@@ -1841,8 +1857,6 @@ def underpayment_penalty_regular_method(context):
         "ny.source_documents.it2105_9_2025_fill_in.page_2.field_28",
         type="money",
     )
-    cite_1 = embedded("39  Penalty. Add lines 32, 34, 36, and 38. Enter here and on Form IT-201, line 81;")
-    cite_2 = embedded("Form IT-203, line 71; or Form IT-205, line 42")
     if line_32 is None and line_34 is None and line_36 is None and line_38 is None:
         return no_value(evidence=[cite_1, cite_2])
     val_32 = line_32 if line_32 is not None else dollars(0)

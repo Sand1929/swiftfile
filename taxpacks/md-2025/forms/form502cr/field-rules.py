@@ -3399,6 +3399,10 @@ def form502cr_refundable_child_and_dependent_care_credit(context):
 @field_rule(target='md.source_documents.2025_form_502cr.page_4.field_12', type='money', mode='calculated', provides='refundable_maryland_child_tax_credit')
 def form502cr_refundable_maryland_child_tax_credit(context):
     ev_line = embedded('Refundable Maryland Child Tax Credit (See worksheet 21C Instructions)')
+    # Md. Tax-General § 10-751(b): the credit is limited to residents, even
+    # when a nonresident needs this form for a different credit.
+    if fact(context, "is_nonresident", type="boolean", label="Are you a nonresident of Maryland (or part-year resident with Maryland-source income while a nonresident)?"):
+        return no_value(evidence=[ev_line])
     ev_num = embedded('8.')
     inst_elig = instruction('md.source_documents.2025_form_502cr.section_0023', '• YOUR federal adjusted gross income is 24,000 or\nless; and')
     inst_ws1 = instruction('md.source_documents.2025_form_502cr.section_0023', 'If Line 1 is $15,000 or less, then\ngo to Line 2. If Line 1 is between\n$15,001 and $24,000, then go\nto Line 3. If Line 1 is $24,001 or\ngreater, then STOP. YOU ARE NOT\nELIGIBLE TO CLAIM THIS CREDIT.')

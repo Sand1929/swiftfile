@@ -8,7 +8,7 @@ def form760py_filing_requirement(context):
     )
     if is_part_year is False:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Neither taxpayer nor spouse was a part-year Virginia resident in 2025",
             evidence=[
                 instruction(
@@ -52,7 +52,7 @@ def form760py_filing_requirement(context):
     )
     if all_va_income:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="All income was from Virginia sources or received while a Virginia resident, so Form 760 applies instead of Form 760PY",
             evidence=[
                 instruction(

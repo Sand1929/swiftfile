@@ -652,8 +652,13 @@ def page_1_total_interest(context):
         p4_paid = field(context, 'md.source_documents.2025_form_502up.page_1.field_35', type='money', blank='zero')
         if (tax_l2 - eic_l3 - ref_l4 - p4_paid) <= dollars(500):
             return value(dollars(0), evidence=ev)
-    p1 = field(context, 'md.source_documents.2025_form_502up.page_1.field_40', type='money', blank='zero')
-    p2 = field(context, 'md.source_documents.2025_form_502up.page_1.field_41', type='money', blank='zero')
-    p3 = field(context, 'md.source_documents.2025_form_502up.page_1.field_42', type='money', blank='zero')
-    p4 = field(context, 'md.source_documents.2025_form_502up.page_1.field_43', type='money', blank='zero')
-    return value(p1 + p2 + p3 + p4, evidence=ev)
+    p1 = field(context, 'md.source_documents.2025_form_502up.page_1.field_40', type='money')
+    p2 = field(context, 'md.source_documents.2025_form_502up.page_1.field_41', type='money')
+    p3 = field(context, 'md.source_documents.2025_form_502up.page_1.field_42', type='money')
+    p4 = field(context, 'md.source_documents.2025_form_502up.page_1.field_43', type='money')
+    if tax_l2 is None and p1 is None and p2 is None and p3 is None and p4 is None:
+        return no_value(evidence=ev)
+    return value(
+        (p1 or dollars(0)) + (p2 or dollars(0)) + (p3 or dollars(0)) + (p4 or dollars(0)),
+        evidence=ev,
+    )

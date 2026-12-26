@@ -3,7 +3,7 @@ def form540nr_filing_requirement(context):
     which_form = instruction("ca.source_documents.2025_540nr_booklet_ftb_ca_gov.section_0009", "Use Form 540NR if either you or your spouse/RDP were a nonresident or part-year")
     full_year = fact(context, "full_year_resident", type="boolean", label="Were you and your spouse/RDP residents during the entire year 2025?")
     if full_year:
-        return outcome("not_required", reason="Full-year California residents file Form 540 or 540 2EZ instead of Form 540NR.", evidence=[which_form])
+        return outcome("not_applicable", reason="Full-year California residents file Form 540 or 540 2EZ instead of Form 540NR.", evidence=[which_form])
 
     intro = instruction("ca.source_documents.2025_540nr_booklet_ftb_ca_gov.section_0005", "If you are a nonresident of California and received income in 2025 with sources in")
     nonres_rule = instruction("ca.source_documents.2025_540nr_booklet_ftb_ca_gov.section_0014", "Nonresidents of California who received California sourced income in 2025, or")

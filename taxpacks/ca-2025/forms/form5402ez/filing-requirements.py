@@ -12,7 +12,7 @@ def form_540_2ez_filing_requirement(context):
             "If you are a nonresident or part-year resident, get Form 540NR, California\nNonresident or Part-Year Resident Income Tax Return.",
         )
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Taxpayer was not a full-year California resident; Form 540NR applies instead of Form 540 2EZ.",
             evidence=[nr_cite],
         )

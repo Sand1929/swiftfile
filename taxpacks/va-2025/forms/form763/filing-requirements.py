@@ -37,7 +37,7 @@ def form763_filing_requirement(context):
     )
     if not is_nonresident:
         return outcome(
-            "not_required",
+            "not_applicable",
             reason="Form 763 is for nonresidents of Virginia; residents and part-year residents file Form 760 or Form 760PY.",
             evidence=[source_rule],
         )

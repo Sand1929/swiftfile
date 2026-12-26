@@ -1127,9 +1127,12 @@ def total_additions(context):
         blank="zero",
     )
     total = line_4 + line_8
+    ev = [embedded("9 Total additions (add lines 4 and 8; see instructions)")]
+    if total == dollars(0):
+        return no_value(evidence=ev)
     return value(
         total,
-        evidence=[embedded("9 Total additions (add lines 4 and 8; see instructions)")],
+        evidence=ev,
     )
 
 @field_rule(
@@ -2101,9 +2104,10 @@ def other_subtractions(context):
         blank="zero",
     )
     total = line_13 + line_17
+    ev = [embedded("18 Total subtractions (add lines 13 and 17; see instructions)")]
+    if total == dollars(0):
+        return no_value(evidence=ev)
     return value(
         total,
-        evidence=[
-            embedded("18 Total subtractions (add lines 13 and 17; see instructions)")
-        ],
+        evidence=ev,
     )

@@ -16,6 +16,7 @@ def form_502cr_decision(context):
     indep = fact(context, "independent_living_tax_credit", type="money", label="Independent living tax credit")
     hbcu = fact(context, "hbcu_endowments_tax_credit", type="money", label="HBCU endowments tax credit")
     ctc_kids = fact(context, "child_tax_credit_qualifying_children_count", type="whole_number", label="Number of qualifying children for Maryland Child Tax Credit")
+    nonresident = fact(context, "is_nonresident", type="boolean", label="Are you a nonresident of Maryland (or part-year resident with Maryland-source income while a nonresident)?")
     sl_credit = fact(context, "mhec_certified_student_loan_debt_relief_credit", type="money", label="MHEC certified student loan debt relief tax credit")
     irc1341 = fact(context, "irc_section_1341_repayment_credit", type="money", label="IRC Section 1341 repayment credit")
     pte_credit = fact(context, "pte_tax_paid_credit", type="money", label="Pass-through entity tax paid credit")
@@ -78,7 +79,7 @@ def form_502cr_decision(context):
         or (pa_prec is not None and pa_prec > dollars(0))
         or (indep is not None and indep > dollars(0))
         or (hbcu is not None and hbcu > dollars(0))
-        or (ctc_kids is not None and ctc_kids > 0 and fagi is not None and fagi <= dollars(15000))
+        or (not nonresident and ctc_kids is not None and ctc_kids > 0 and fagi is not None and fagi <= dollars(24000))
         or (sl_credit is not None and sl_credit > dollars(0))
         or (irc1341 is not None and irc1341 > dollars(0))
         or (pte_credit is not None and pte_credit > dollars(0))
@@ -101,6 +102,10 @@ def form_502cr_decision(context):
                 instruction(
                     "md.source_documents.2025_form_502cr.section_0002",
                     "Form 502CR must be attached to the annual return (Form\n502, 504, 505, or 515).",
+                ),
+                instruction(
+                    "md.source_documents.2025_form_502cr.section_0023",
+                    "• YOUR federal adjusted gross income is 24,000 or\nless; and",
                 ),
             ],
         )
