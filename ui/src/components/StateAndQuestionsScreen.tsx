@@ -229,7 +229,7 @@ export function StateAndQuestionsScreen({
   );
   const [rareSearch, setRareSearch] = useState("");
   const [scheduleSearch, setScheduleSearch] = useState("");
-  const [drawerJur, setDrawerJur] = useState<"federal" | "ca">("federal");
+  const [drawerJur, setDrawerJur] = useState("federal");
 
   const hasCa = Boolean(evaluation?.states.ca);
   const enabledSchedules = new Set(model.enabled_schedules ?? []);
@@ -339,11 +339,11 @@ export function StateAndQuestionsScreen({
   }
 
   // Rare prompts for the collapsed drawer
-  const activeDrawerJur =
-    drawerJur === "ca" && evaluation?.states.ca ? evaluation.states.ca : evaluation?.federal;
+  const activeDrawerJur = evaluation?.states[drawerJur] ?? evaluation?.federal;
+  const curated = activeDrawerJur?.jurisdiction === "federal" || activeDrawerJur?.jurisdiction === "ca";
   const rarePrompts = (activeDrawerJur?.unanswered_prompts ?? []).filter(
     (p) =>
-      p.tier === "rare" &&
+      (!curated || p.tier === "rare") &&
       (!rareSearch.trim() ||
         p.question.toLowerCase().includes(rareSearch.toLowerCase()) ||
         p.id.toLowerCase().includes(rareSearch.toLowerCase()))
@@ -625,7 +625,7 @@ export function StateAndQuestionsScreen({
       {/* 4. Collapsed Power-User / Less Common Drawers */}
       <details className="drawer">
         <summary>
-          Less common tax situations &amp; all IRS / California schedules
+          Additional federal and state questions &amp; schedules
         </summary>
 
         <div className="btn-row" style={{ marginTop: "0.85rem", marginBottom: "0.85rem" }}>
@@ -636,15 +636,16 @@ export function StateAndQuestionsScreen({
           >
             Federal
           </button>
-          {hasCa && (
+          {Object.keys(evaluation?.states ?? {}).map((state) => (
             <button
-              className={`btn ${drawerJur === "ca" ? "primary" : ""}`}
+              key={state}
+              className={`btn ${drawerJur === state ? "primary" : ""}`}
               type="button"
-              onClick={() => setDrawerJur("ca")}
+              onClick={() => setDrawerJur(state)}
             >
-              California
+              {state.toUpperCase()}
             </button>
-          )}
+          ))}
         </div>
 
         <h3 style={{ fontSize: "0.92rem", marginBottom: "0.5rem" }}>
@@ -687,7 +688,7 @@ export function StateAndQuestionsScreen({
         </div>
 
         <h3 style={{ fontSize: "0.92rem", marginBottom: "0.5rem" }}>
-          Less Common Form Fields ({rarePrompts.length})
+          {curated ? "Less Common Form Fields" : "State Form Fields"} ({rarePrompts.length})
         </h3>
         <input
           type="text"

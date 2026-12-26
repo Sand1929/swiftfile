@@ -262,6 +262,14 @@ export interface FormLineEntry {
   formatted_value: string | null;
 }
 
+export interface ComparisonLine {
+  field_id: string;
+  line_id: string | null;
+  page: number;
+  label: string;
+  amount: string | null;
+}
+
 export interface FormDetailResult {
   form_id: string;
   title: string;

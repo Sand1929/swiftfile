@@ -4,7 +4,16 @@ Free, local, open-source, deterministic desktop tax software.
 
 - **License:** [GNU Affero General Public License v3.0 only](LICENSE) (`AGPL-3.0-only`).
 - **Architecture:** See [`docs/architecture.md`](docs/architecture.md)
-- **TaxPacks:** Verified, unpacked TY2025 Federal and California TaxPacks are committed directly under `taxpacks/` so contributors can clone, run tests, and audit every tax rule offline with zero external tooling.
+- **TaxPacks:** Verified, unpacked 2025 Federal, California, Massachusetts, Maryland, New York and Virginia TaxPacks are committed under `taxpacks/`.
+
+## Compare a filed 2025 return
+
+1. Select the states you filed in under **Profile & Residency**. Enter your documents and answers so SwiftFile can calculate the same year's returns.
+2. Open **Compare Filed Return** and choose Federal or a state. Check that the displayed form matches your filed copy.
+3. Enter amounts by line, or choose **Read filed PDF** for a digital copy matching the official form layout. Review the imported amounts. Scans, custom layouts and unreadable lines require manual entry.
+4. Select **Differences & errors** to see where SwiftFile’s printed amounts differ. A positive difference means SwiftFile shows more on that line. **Unchecked nonzero** shows SwiftFile amounts still missing a filed value. Blank entries are skipped; enter `0` to compare a zero.
+
+Comparison covers money amounts on the active main return for each jurisdiction. Use **Forms & Line Trace** to investigate calculations and schedules. Filed values stay in memory, separate from your tax inputs, saved file and exports. Opening another return or closing the app clears them.
 
 ## Local Development Quickstart
 
@@ -14,12 +23,13 @@ Free, local, open-source, deterministic desktop tax software.
 - Rust (`rustup`) and Tauri CLI (`cargo install tauri-cli`) for launching the desktop window
 
 ### 1. Run the Python Engine Tests & Static Checks
-Headless engine, compiler, PDF export, storage, and ingestion tests run directly against the committed `taxpacks/` (34 Federal + 45 California TY2025 forms):
+Headless engine, compiler, PDF export, storage, and ingestion tests run directly against the committed `taxpacks/`:
 
 ```bash
 python3 -m pytest
 python3 -m ruff check src tests scripts
 MYPYPATH=src python3 -m mypy --explicit-package-bases src tests scripts
+npm --prefix ui test  # comparison tests, Node.js 22.6+
 ```
 
 ### 2. Run the Tauri Desktop App (Single Command)

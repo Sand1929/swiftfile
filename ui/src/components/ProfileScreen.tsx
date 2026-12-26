@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+import { swiftfileApi } from "../ipc/client";
 import type {
   Dependent,
   FilingStatus,
@@ -24,7 +26,21 @@ const FILING_STATUS_OPTIONS: { value: FilingStatus; label: string }[] = [
 ];
 
 export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
-  const caRes = model.state_residencies.find((r) => r.state === "CA");
+  const [states, setStates] = useState<string[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  useEffect(() => {
+    let active = true;
+    setStates(null);
+    setLoadError(false);
+    swiftfileApi.systemInfo().then(({ available_packs }) => {
+      if (active) {
+        setStates(available_packs
+          .filter((p) => p.tax_year === model.tax_year && p.jurisdiction !== "federal")
+          .map((p) => p.jurisdiction.toUpperCase()).sort());
+      }
+    }).catch(() => { if (active) setLoadError(true); });
+    return () => { active = false; };
+  }, [model.tax_year]);
 
   const updatePrimary = (patch: Partial<TaxReturnInput["primary_filer"]>) =>
     onChange({ ...model, primary_filer: { ...model.primary_filer, ...patch } });
@@ -60,11 +76,12 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
     onChange({ ...model, filing_status: status, spouse });
   };
 
-  const toggleCaResidency = (enabled: boolean, status: ResidencyStatus = "full_year") => {
-    const others = model.state_residencies.filter((r) => r.state !== "CA");
+  const setResidency = (state: string, status: ResidencyStatus | "") => {
+    const current = model.state_residencies.find((r) => r.state === state);
+    const others = model.state_residencies.filter((r) => r.state !== state);
     onChange({
       ...model,
-      state_residencies: enabled ? [...others, { state: "CA", status }] : others,
+      state_residencies: status ? [...others, { ...current, state, status }] : others,
     });
   };
 
@@ -314,27 +331,25 @@ export function ProfileScreen({ model, onChange }: ProfileScreenProps) {
         </div>
 
         <div style={{ marginTop: "1rem", paddingTop: "0.85rem", borderTop: "1px solid var(--border)" }}>
-          <label className="checkbox-row">
-            <input
-              type="checkbox"
-              checked={Boolean(caRes)}
-              onChange={(e) => toggleCaResidency(e.target.checked, caRes?.status ?? "full_year")}
-            />
-            <strong>Include California (CA) State Return</strong>
-          </label>
-          {caRes && (
-            <label className="field" style={{ maxWidth: 280, marginTop: "0.5rem" }}>
-              California Residency Status
-              <select
-                value={caRes.status}
-                onChange={(e) => toggleCaResidency(true, e.target.value as ResidencyStatus)}
-              >
-                <option value="full_year">Full-Year Resident (Form 540)</option>
-                <option value="part_year">Part-Year Resident (Form 540NR)</option>
-                <option value="nonresident">Nonresident (Form 540NR)</option>
-              </select>
-            </label>
-          )}
+          <h3>State returns for {model.tax_year}</h3>
+          {loadError && <div className="alert error">Could not load installed state TaxPacks.</div>}
+          {states?.length === 0 && <p>No state TaxPacks installed for this year.</p>}
+          <div className="grid-3">
+            {states?.map((state) => (
+              <label key={state} className="field">
+                {state} residency
+                <select
+                  value={model.state_residencies.find((r) => r.state === state)?.status ?? ""}
+                  onChange={(e) => setResidency(state, e.target.value as ResidencyStatus | "")}
+                >
+                  <option value="">Do not include</option>
+                  <option value="full_year">Full-year resident</option>
+                  <option value="part_year">Part-year resident</option>
+                  <option value="nonresident">Nonresident</option>
+                </select>
+              </label>
+            ))}
+          </div>
         </div>
       </div>
 

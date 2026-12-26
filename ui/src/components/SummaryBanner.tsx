@@ -1,4 +1,4 @@
-import type { MoneyValue, ReturnEvaluationSummary } from "../types/swiftfile";
+import type { JurisdictionSummary, MoneyValue, ReturnEvaluationSummary } from "../types/swiftfile";
 
 interface SummaryBannerProps {
   taxYear: number;
@@ -25,6 +25,33 @@ function formatMoney(cents: number): string {
   })}`;
 }
 
+function StateMetric({ summary }: { summary: JurisdictionSummary }) {
+  const values = summary.semantic_values;
+  const refund = getCents(values, [
+    "refund_or_no_amount_due", "ca.form540nr.refund_or_no_amount_due",
+    "refund_or_no_amount_due_540_2ez", "return.refund_amount", "refund_amount",
+    "form_505_refund_amount", "form_515_refund_amount", "total_refund_after_nys_529_deposit",
+    "it203_total_refund_after_nys_529_deposit", "your_refund", "nonresident_refund_amount",
+  ]);
+  const owed = getCents(values, [
+    "total_amount_due", "ca.form540nr.total_amount_due", "nonresident_total_amount_due",
+    "form_515_total_amount_due", "amount_you_owe", "amount_you_owe_540_2ez",
+    "ca.form540nr.amount_you_owe", "it203_amount_you_owe", "part_year_resident_amount_you_owe",
+    "nonresident_amount_you_owe", "return.tax_due", "tax_due",
+  ]);
+  const tax = getCents(values, ["total_tax", "ca.form540nr.total_tax", "return.total_tax", "tax"]);
+  const state = summary.jurisdiction.toUpperCase();
+  if (refund !== null && refund > 0) {
+    return <div className="metric-chip refund">{state} Refund <strong>{formatMoney(refund)}</strong></div>;
+  }
+  if (owed !== null && owed > 0) {
+    return <div className="metric-chip owe">{state} Owed <strong>{formatMoney(owed)}</strong></div>;
+  }
+  return tax !== null ? (
+    <div className="metric-chip">{state} Tax <strong>{formatMoney(tax)}</strong></div>
+  ) : null;
+}
+
 export function SummaryBanner({
   taxYear,
   evaluation,
@@ -35,11 +62,6 @@ export function SummaryBanner({
   const fedTax = getCents(fedSem, ["total_tax", "tax_amount"]);
   const fedOverpaid = getCents(fedSem, ["overpaid_amount", "refund_amount"]);
   const fedOwed = getCents(fedSem, ["amount_you_owe"]);
-
-  const caSem = evaluation?.states.ca?.semantic_values ?? null;
-  const caTax = caSem ? getCents(caSem, ["total_tax", "tax"]) : null;
-  const caRefund = caSem ? getCents(caSem, ["refund_or_no_amount_due", "overpaid_tax"]) : null;
-  const caOwed = caSem ? getCents(caSem, ["amount_you_owe", "tax_due"]) : null;
 
   return (
     <header className="summary-banner">
@@ -68,20 +90,9 @@ export function SummaryBanner({
           </div>
         ) : null}
 
-        {caSem &&
-          (caRefund !== null && caRefund > 0 ? (
-            <div className="metric-chip refund">
-              CA Refund <strong>{formatMoney(caRefund)}</strong>
-            </div>
-          ) : caOwed !== null && caOwed > 0 ? (
-            <div className="metric-chip owe">
-              CA Owed <strong>{formatMoney(caOwed)}</strong>
-            </div>
-          ) : caTax !== null ? (
-            <div className="metric-chip">
-              CA Tax <strong>{formatMoney(caTax)}</strong>
-            </div>
-          ) : null)}
+        {Object.values(evaluation?.states ?? {}).map((state) => (
+          <StateMetric key={state.jurisdiction} summary={state} />
+        ))}
 
         <button className="btn" type="button" onClick={() => onOpenModal("open")}>
           Open .swiftfile

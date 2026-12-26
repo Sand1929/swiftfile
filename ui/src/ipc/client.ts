@@ -1,9 +1,11 @@
 import { invoke } from "@tauri-apps/api/core";
 import { open, save } from "@tauri-apps/plugin-dialog";
 import type {
+  ComparisonLine,
   FieldExplanation,
   FormDetailResult,
   IngestionPayload,
+  JurisdictionSummary,
   PortalGuidePayload,
   ReturnEvaluationSummary,
   TaxReturnInput,
@@ -21,6 +23,16 @@ export async function restartSidecar(): Promise<void> {
 }
 
 export const dialogs = {
+  pickFiledReturn: async (): Promise<string | null> => {
+    const selected = await open({
+      title: "Compare Filed Return",
+      multiple: false,
+      directory: false,
+      filters: [{ name: "Filed tax return", extensions: ["pdf"] }],
+    });
+    return typeof selected === "string" ? selected : null;
+  },
+
   pickOpenReturnFile: async (): Promise<string | null> => {
     const selected = await open({
       title: "Open Encrypted SwiftFile Return",
@@ -63,6 +75,16 @@ export const dialogs = {
 };
 
 export const swiftfileApi = {
+  comparisonLines: ({ jurisdiction, tax_year, active_return_form_id }: JurisdictionSummary) =>
+    rpcCall<ComparisonLine[]>("eval.comparison_lines", {
+      jurisdiction, tax_year, form_id: active_return_form_id,
+    }),
+
+  readFiledReturn: ({ jurisdiction, tax_year, active_return_form_id }: JurisdictionSummary, path: string) =>
+    rpcCall<Record<string, string>>("ingest.filed_return", {
+      jurisdiction, tax_year, form_id: active_return_form_id, path,
+    }),
+
   systemInfo: () =>
     rpcCall<{
       taxpack_root: string;

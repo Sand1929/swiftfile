@@ -16,10 +16,13 @@ export function ReviewAndFileScreen({ evaluation }: ReviewAndFileScreenProps) {
 
   useEffect(() => {
     if (!evaluation) return;
+    let active = true;
+    setGuide(null);
     swiftfileApi
       .portalGuide(portalJur)
-      .then(setGuide)
-      .catch(() => setGuide(null));
+      .then((result) => { if (active) setGuide(result); })
+      .catch(() => { if (active) setGuide(null); });
+    return () => { active = false; };
   }, [portalJur, evaluation]);
 
   const handleExport = async () => {
@@ -111,15 +114,16 @@ export function ReviewAndFileScreen({ evaluation }: ReviewAndFileScreenProps) {
             >
               IRS Free File Fillable Forms
             </button>
-            {evaluation.states.ca && (
+            {Object.keys(evaluation.states).map((state) => (
               <button
-                className={`btn ${portalJur === "ca" ? "primary" : ""}`}
+                key={state}
+                className={`btn ${portalJur === state ? "primary" : ""}`}
                 type="button"
-                onClick={() => setPortalJur("ca")}
+                onClick={() => setPortalJur(state)}
               >
-                California FTB CalFile
+                {state === "ca" ? "California FTB CalFile" : `${state.toUpperCase()} Filing Guide`}
               </button>
-            )}
+            ))}
           </div>
         </div>
 

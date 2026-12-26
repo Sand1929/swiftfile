@@ -12,6 +12,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Any, TextIO
 
+from swiftfile.comparison import comparison_lines, read_filed_amounts
 from swiftfile.engine.money import Money
 from swiftfile.engine.runner import JurisdictionEvaluationResult
 from swiftfile.export import (
@@ -252,6 +253,19 @@ class SwiftFileRpcServer:
             if self.current_eval is None:
                 raise RuntimeError("No return has been evaluated yet")
             return self._summary_payload(self.current_eval)
+
+        if method in {"eval.comparison_lines", "ingest.filed_return"}:
+            if self.current_eval is None:
+                raise RuntimeError("No return has been evaluated yet")
+            jur = str(params["jurisdiction"]).lower()
+            res = self._get_jurisdiction(jur)
+            form_id = res.active_return_form_id
+            if params["form_id"] != form_id or params["tax_year"] != res.tax_year:
+                raise ValueError("The active return has changed. Refresh the comparison.")
+            form = self.current_eval.packs[jur].forms[form_id]
+            if method == "ingest.filed_return":
+                return read_filed_amounts(form, Path(params["path"]), res.tax_year)
+            return comparison_lines(form, res.forms[form_id])
 
         if method == "eval.get_form":
             if self.current_eval is None:

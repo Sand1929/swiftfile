@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ComparisonScreen } from "./components/ComparisonScreen";
 import { DocumentsScreen } from "./components/DocumentsScreen";
 import { FormsInspectorScreen } from "./components/FormsInspectorScreen";
 import { ProfileScreen } from "./components/ProfileScreen";
@@ -8,7 +9,7 @@ import { SummaryBanner } from "./components/SummaryBanner";
 import { dialogs, swiftfileApi } from "./ipc/client";
 import type { ReturnEvaluationSummary, TaxReturnInput } from "./types/swiftfile";
 
-type NavSection = "profile" | "documents" | "questions" | "forms" | "review";
+type NavSection = "profile" | "documents" | "questions" | "forms" | "review" | "compare";
 
 const INITIAL_RETURN: TaxReturnInput = {
   tax_year: 2025,
@@ -74,7 +75,12 @@ const INITIAL_RETURN: TaxReturnInput = {
 export function App() {
   const [section, setSection] = useState<NavSection>("profile");
   const [model, setModel] = useState<TaxReturnInput>(INITIAL_RETURN);
-  const [evaluation, setEvaluation] = useState<ReturnEvaluationSummary | null>(null);
+  const [result, setResult] = useState<{
+    input: TaxReturnInput;
+    summary: ReturnEvaluationSummary;
+  } | null>(null);
+  const evaluation = result?.summary ?? null;
+  const [returnSession, setReturnSession] = useState(0);
   const [evaluating, setEvaluating] = useState(false);
   const [engineError, setEngineError] = useState<string | null>(null);
 
@@ -95,7 +101,7 @@ export function App() {
       try {
         const res = await swiftfileApi.evaluateReturn(model);
         if (evalSeqRef.current === seq) {
-          setEvaluation(res);
+          setResult({ input: model, summary: res });
           setEngineError(null);
         }
       } catch (err) {
@@ -138,8 +144,10 @@ export function App() {
         setFileStatus("Saved encrypted .swiftfile return.");
       } else if (fileModal === "open") {
         const opened = await swiftfileApi.openReturn(filePath, passphrase);
+        setReturnSession((session) => session + 1);
         setModel(opened.return_input);
-        setEvaluation(opened.evaluation);
+        setResult({ input: opened.return_input, summary: opened.evaluation });
+        setEngineError(null);
         setFileModal(null);
       }
     } catch (err) {
@@ -195,6 +203,13 @@ export function App() {
           >
             5. Review &amp; File
           </button>
+          <button
+            className={`nav-btn ${section === "compare" ? "active" : ""}`}
+            type="button"
+            onClick={() => setSection("compare")}
+          >
+            Compare Filed Return
+          </button>
           <details className="license-info">
             <summary>License &amp; source</summary>
             <p>SwiftFile © 2026 Sand1929</p>
@@ -224,6 +239,12 @@ export function App() {
           )}
           {section === "forms" && <FormsInspectorScreen evaluation={evaluation} />}
           {section === "review" && <ReviewAndFileScreen evaluation={evaluation} />}
+          <ComparisonScreen
+            key={returnSession}
+            visible={section === "compare"}
+            evaluation={result?.input === model ? evaluation : null}
+            failed={Boolean(engineError)}
+          />
         </main>
       </div>
 

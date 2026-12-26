@@ -349,6 +349,90 @@ table.data-table th {
   font-family: var(--mono);
 }
 
+.comparison p {
+  font-size: 0.87rem;
+  color: var(--muted);
+  margin: 0.5rem 0 0.85rem;
+}
+
+.comparison-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.comparison-tools h3 {
+  margin: 0;
+}
+
+.comparison-filters {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  border-block: 1px solid var(--border);
+  padding: 0.75rem 0;
+  font-size: 0.88rem;
+}
+
+.comparison-filters input[type="text"],
+.comparison-filters select {
+  width: auto;
+}
+
+.comparison .data-table td {
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.comparison td small {
+  display: block;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.comparison .data-table :is(th, td):nth-child(n+3),
+.comparison td input {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.comparison td input[type="text"] {
+  width: 8.5rem;
+}
+
+.comparison td:nth-child(4),
+.comparison td:last-child {
+  min-width: 7rem;
+  white-space: nowrap;
+}
+
+.comparison td:last-child {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.comparison .match td:last-child {
+  color: var(--success);
+}
+
+.comparison :is(.different, .missing) {
+  background: var(--warn-bg);
+}
+
+.comparison :is(.different, .missing) td:last-child {
+  color: var(--warn);
+}
+
+.comparison .invalid td:last-child {
+  color: var(--danger);
+}
+
+.comparison input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
 .split-inspector {
   display: grid;
   grid-template-columns: 1fr 380px;
