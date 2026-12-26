@@ -1246,6 +1246,18 @@
     "dependent_care_plan_maximum_exclusion": {
       "op": "user_question"
     },
+    "dependent_credit.dependent_1": {
+      "op": "input_rule"
+    },
+    "dependent_credit.dependent_2": {
+      "op": "input_rule"
+    },
+    "dependent_credit.dependent_3": {
+      "op": "input_rule"
+    },
+    "dependent_credit.dependent_4": {
+      "op": "input_rule"
+    },
     "dependents_modified_agi": {
       "op": "user_question"
     },
@@ -1425,7 +1437,7 @@
       "op": "user_question"
     },
     "eic_has_qualifying_child": {
-      "op": "user_question"
+      "op": "input_rule"
     },
     "eic_include_medicaid_waiver_in_earned_income": {
       "op": "user_question"
@@ -1440,11 +1452,7 @@
       "op": "user_question"
     },
     "eic_qualifying_children_with_valid_ssn_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "ctc_qualifying_child",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "eic_schedule_e_rental_8814_or_passive_income": {
       "op": "user_question"
@@ -1462,10 +1470,10 @@
       "op": "user_question"
     },
     "eic_taxpayer_or_spouse_age_25_to_64": {
-      "op": "user_question"
+      "op": "input_rule"
     },
     "eic_valid_ssn_taxpayer_and_spouse": {
-      "op": "user_question"
+      "op": "input_rule"
     },
     "elect_defer_capital_gain_in_qof": {
       "op": "user_question"
@@ -4069,11 +4077,7 @@
       "op": "user_question"
     },
     "other_dependents_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "other_dependent",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "other_earned_income_amount": {
       "op": "user_question"
@@ -5333,11 +5337,7 @@
       "op": "user_question"
     },
     "qualifying_children_under_17_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "ctc_qualifying_child",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "qualifying_expenses_2024_paid_in_2025": {
       "op": "user_question"
@@ -6163,22 +6163,10 @@
       "op": "user_question"
     },
     "spouse_born_before_cutoff": {
-      "op": "field",
-      "path": "spouse.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Spouse profile"
+      "op": "input_rule"
     },
     "spouse_born_before_january_2_1961_indicator": {
-      "op": "field",
-      "path": "spouse.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Spouse profile"
+      "op": "input_rule"
     },
     "spouse_can_be_claimed_as_dependent": {
       "op": "field",
@@ -6631,22 +6619,10 @@
       "op": "user_question"
     },
     "taxpayer_born_before_cutoff": {
-      "op": "field",
-      "path": "primary_filer.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Taxpayer profile"
+      "op": "input_rule"
     },
     "taxpayer_born_before_january_2_1961_indicator": {
-      "op": "field",
-      "path": "primary_filer.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Taxpayer profile"
+      "op": "input_rule"
     },
     "taxpayer_can_be_claimed_as_dependent": {
       "op": "field",
@@ -6838,13 +6814,7 @@
       "source_label": "Taxpayer profile"
     },
     "taxpayer_or_spouse_has_valid_ssn_for_ctc": {
-      "op": "field",
-      "path": "primary_filer",
-      "transform": "either_valid_ssn",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Taxpayer profile"
+      "op": "input_rule"
     },
     "taxpayer_phone_number": {
       "op": "user_question"
@@ -7516,18 +7486,6 @@
       ],
       "field": "is_disabled",
       "transform": "identity"
-    },
-    {
-      "op": "indexed",
-      "doc": "dependents",
-      "slot_targets": [
-        "dependent_credit.dependent_1",
-        "dependent_credit.dependent_2",
-        "dependent_credit.dependent_3",
-        "dependent_credit.dependent_4"
-      ],
-      "field": "date_of_birth",
-      "transform": "ctc_or_odc_choice"
     },
     {
       "op": "indexed",

@@ -482,13 +482,6 @@ class TaxPackEvaluator:
                 )
             return preferred_return_form_id
 
-        # Explicit user selection of California 540 2EZ
-        if (
-            choices_map.get("california_filing_form") == "form_540_2ez"
-            and "ca.form5402ez" in self.taxpack.forms
-        ):
-            return "ca.form5402ez"
-
         return_forms = sorted(
             (
                 form

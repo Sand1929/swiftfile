@@ -1,9 +1,12 @@
-"""Tax-law-free declarative intake evaluator for TaxPack `intake-bindings.json` and optional `input-rules.py`.
+"""Tax-law-free declarative intake evaluator for TaxPack `intake-bindings.json` and `input-rules.py`.
 
 Translates raw `TaxReturnInput` source documents into a normalized read-only dict,
-evaluates the TaxPack's SHA-256-verified `intake-bindings.json` (and optional AST-sandboxed
-`@input_rule` `input-rules.py` overrides), attaches automatic provenance (`SourceContribution`),
-and overlays user manual answers/elections. Zero jurisdiction- or tax-year-specific tax law lives here.
+evaluates the TaxPack's SHA-256-verified `intake-bindings.json` (pure document aggregation,
+field extraction, counting, and choice mapping) and optional AST-sandboxed `@input_rule`
+`input-rules.py` (statutory intake rules owned by the TaxPack), attaches automatic provenance
+(`SourceContribution`), and overlays user manual answers/elections.
+
+Zero jurisdiction- or tax-year-specific tax law lives in this module.
 """
 
 from __future__ import annotations
@@ -28,6 +31,7 @@ from swiftfile.taxpack.models import (
     FieldIntakeBinding,
     FilingStatusDiffersIntakeBinding,
     IndexedIntakeBinding,
+    InputRuleIntakeBinding,
     IntakeBindingsArtifact,
     LoadedTaxPack,
     MapChoiceIntakeBinding,
@@ -36,8 +40,6 @@ from swiftfile.taxpack.models import (
     UserQuestionIntakeBinding,
 )
 from swiftfile.trace.models import SourceContribution
-
-_KNOWN_JURISDICTION_PREFIXES = frozenset({"federal", "ca", "ny", "ma", "va", "md"})
 
 _DOC_COLLECTION_KEY: dict[str, tuple[str, str | None, str, str]] = {
     "w2": ("w2s", None, "w2", "employer_name"),
@@ -69,36 +71,10 @@ _DOC_DISPLAY_PREFIX: dict[str, str] = {
     "1098": "1098",
 }
 
-_CTC_QUALIFYING_RELATIONSHIPS: frozenset[str] = frozenset(
-    {
-        "child",
-        "son",
-        "daughter",
-        "stepchild",
-        "stepson",
-        "stepdaughter",
-        "foster_child",
-        "foster_son",
-        "foster_daughter",
-        "adopted_child",
-        "adopted_son",
-        "adopted_daughter",
-        "sibling",
-        "brother",
-        "sister",
-        "stepbrother",
-        "stepsister",
-        "half_brother",
-        "half_sister",
-        "grandchild",
-        "grandson",
-        "granddaughter",
-        "great_grandchild",
-        "niece",
-        "nephew",
-        "descendant",
-    }
-)
+
+def _is_jurisdiction_prefix(prefix: str) -> bool:
+    """True if `prefix` is `'federal'` or a 2-letter US state/territory code."""
+    return prefix == "federal" or (len(prefix) == 2 and prefix.isascii() and prefix.isalpha())
 
 
 @dataclass
@@ -436,77 +412,6 @@ def _state_residency_status(ret: Mapping[str, Any], state_code: str) -> str | No
     return None
 
 
-def _dep_dob(dep: Mapping[str, Any]) -> Date | None:
-    raw = dep.get("date_of_birth")
-    if isinstance(raw, Date):
-        return raw
-    if isinstance(raw, str) and raw:
-        return Date.fromisoformat(raw)
-    return None
-
-
-def _is_ctc_qualifying_relationship(relationship: Any) -> bool:
-    if not relationship:
-        return False
-    norm = str(relationship).strip().lower().replace("-", "_").replace(" ", "_")
-    return norm in _CTC_QUALIFYING_RELATIONSHIPS
-
-
-def _filer_or_spouse_has_valid_ssn(ret: Mapping[str, Any]) -> bool:
-    pf = ret.get("primary_filer")
-    sp = ret.get("spouse")
-    pf_ok = (
-        isinstance(pf, Mapping)
-        and pf.get("tin_type") == "ssn"
-        and len(str(pf.get("tin_normalized") or "")) == 9
-    )
-    if pf_ok:
-        return True
-    if str(ret.get("filing_status") or "") != "married_filing_jointly":
-        return False
-    return (
-        isinstance(sp, Mapping)
-        and sp.get("tin_type") == "ssn"
-        and len(str(sp.get("tin_normalized") or "")) == 9
-    )
-
-
-def _is_ctc_dependent(ret: Mapping[str, Any], dep: Mapping[str, Any], tax_year: int) -> bool:
-    dob = _dep_dob(dep)
-    if dob is None or dob <= Date(tax_year - 17, 12, 31):
-        return False
-    if not _is_ctc_qualifying_relationship(dep.get("relationship")):
-        return False
-    months = dep.get("months_lived_with_taxpayer")
-    if months is None or int(months) <= 6:
-        return False
-    if dep.get("tin_type") != "ssn" or len(str(dep.get("tin_normalized") or "")) != 9:
-        return False
-    return _filer_or_spouse_has_valid_ssn(ret)
-
-
-def _matches_locality(locality_name: str | None, expected: str) -> bool:
-    norm = str(locality_name or "").strip().upper()
-    if not norm:
-        return False
-    exp = expected.upper()
-    if exp == "NYC":
-        return norm in {
-            "NYC",
-            "NEW YORK CITY",
-            "NEW YORK",
-            "NY CITY",
-            "MANHATTAN",
-            "BROOKLYN",
-            "QUEENS",
-            "BRONX",
-            "STATEN ISLAND",
-        }
-    if exp == "YONKERS":
-        return norm.startswith("YONK")
-    return norm == exp
-
-
 def _row_matches_where(
     ret: Mapping[str, Any],
     doc_kind: str,
@@ -524,9 +429,6 @@ def _row_matches_where(
         elif key == "distribution_code_contains":
             raw_code = str(row.get("box7_distribution_code") or "").upper()
             if str(expected).upper() not in raw_code:
-                return False
-        elif key == "locality":
-            if not _matches_locality(row.get("box20_locality_name"), str(expected)):
                 return False
         elif key == "owner":
             owner_id = parent.get("filer_id") or parent.get("recipient_filer_id")
@@ -676,10 +578,24 @@ def _compile_input_rules(pack: LoadedTaxPack) -> dict[str, Callable[..., Any]]:
 
         return decorator
 
+    def _source(
+        doc_type: str,
+        doc_id: str,
+        label: str,
+        amount: Money | int | None = None,
+    ) -> SourceContribution:
+        cents = (
+            amount.to_int_cents()
+            if isinstance(amount, Money)
+            else (int(amount) if amount is not None else None)
+        )
+        return SourceContribution(doc_type=doc_type, doc_id=doc_id, label=label, amount_cents=cents)
+
     env: dict[str, Any] = {
         "input_rule": _input_rule,
-        "value": lambda val, evidence=(): ("value", val),
-        "no_value": lambda evidence=(): ("no_value", None),
+        "source": _source,
+        "value": lambda val, provenance=(), evidence=(): ("value", val, tuple(provenance)),
+        "no_value": lambda evidence=(): ("no_value", None, ()),
         "dollars": dsl_dollars,
         "cents": dsl_cents,
         "round_dollars": dsl_round_dollars,
@@ -740,8 +656,9 @@ class IntakeResolver:
         if target_id in self._input_rules:
             fn = self._input_rules[target_id]
             out = fn(self.ret, self.federal)
-            if isinstance(out, tuple) and len(out) == 2 and out[0] == "value":
-                return ResolvedInput(value=out[1], source_kind="input_rule")
+            if isinstance(out, tuple) and len(out) >= 2 and out[0] == "value":
+                prov = tuple(out[2]) if len(out) >= 3 else ()
+                return ResolvedInput(value=out[1], source_kind="input_rule", provenance=prov)
             return ResolvedInput(value=None, source_kind="input_rule")
 
         if target_id in self._indexed_lookup:
@@ -749,7 +666,9 @@ class IntakeResolver:
             return self._eval_indexed(idx_binding, slot_idx)
 
         binding = self.artifact.bindings.get(target_id)
-        if binding is None or isinstance(binding, UserQuestionIntakeBinding):
+        if binding is None or isinstance(
+            binding, (UserQuestionIntakeBinding, InputRuleIntakeBinding)
+        ):
             return ResolvedInput(value=None, source_kind="unbound")
 
         return self._eval_scalar(binding)
@@ -785,8 +704,6 @@ class IntakeResolver:
         return cur, doc_id
 
     def _eval_scalar(self, binding: ScalarIntakeBinding) -> ResolvedInput:
-        tax_year = int(self.ret.get("tax_year") or self.artifact.tax_year)
-
         if isinstance(binding, ConstIntakeBinding):
             if binding.when_present == "address" and self.ret.get("address") is None:
                 return ResolvedInput(value=None, source_kind="binding")
@@ -832,11 +749,6 @@ class IntakeResolver:
                     return ResolvedInput(value=None, source_kind="binding")
                 tin_norm = str(raw.get("tin_normalized") or "")
                 val = raw.get("tin_type") == "ssn" and len(tin_norm) == 9
-            elif binding.transform == "either_valid_ssn":
-                val = _filer_or_spouse_has_valid_ssn(self.ret)
-            elif binding.transform == "age_65_or_older":
-                dob = Date.fromisoformat(raw) if isinstance(raw, str) else raw
-                val = bool(dob <= Date(tax_year - 64, 1, 1))
             elif binding.transform == "date_month_2digit":
                 dt = Date.fromisoformat(raw) if isinstance(raw, str) else raw
                 val = f"{dt.month:02d}"
@@ -902,38 +814,7 @@ class IntakeResolver:
 
         if isinstance(binding, CountIntakeBinding):
             deps = self.ret.get("dependents") or ()
-            if binding.filter == "all":
-                cnt = len(deps)
-            elif binding.filter == "ctc_qualifying_child":
-                cnt = sum(1 for dep in deps if _is_ctc_dependent(self.ret, dep, tax_year))
-            elif binding.filter == "ctc_under_4":
-                cnt = sum(
-                    1
-                    for dep in deps
-                    if _is_ctc_dependent(self.ret, dep, tax_year)
-                    and _dep_dob(dep) is not None
-                    and _dep_dob(dep) > Date(tax_year - 4, 12, 31)  # type: ignore[operator]
-                )
-            elif binding.filter == "ctc_age_4_to_16":
-                cnt = sum(
-                    1
-                    for dep in deps
-                    if _is_ctc_dependent(self.ret, dep, tax_year)
-                    and _dep_dob(dep) is not None
-                    and Date(tax_year - 17, 12, 31) < _dep_dob(dep) <= Date(tax_year - 4, 12, 31)  # type: ignore[operator]
-                )
-            elif binding.filter == "md_ctc_under_6_or_disabled":
-                cnt = sum(
-                    1
-                    for dep in deps
-                    if _is_ctc_qualifying_relationship(dep.get("relationship"))
-                    and (
-                        bool(dep.get("is_disabled"))
-                        or (_dep_dob(dep) is not None and _dep_dob(dep) > Date(tax_year - 6, 12, 31))  # type: ignore[operator]
-                    )
-                )
-            else:
-                cnt = sum(1 for dep in deps if not _is_ctc_dependent(self.ret, dep, tax_year))
+            cnt = len(deps)
             out: Any = cnt > binding.gt if binding.gt is not None else cnt
             if binding.as_yes_no:
                 out = "yes" if bool(out) else "no"
@@ -1017,8 +898,6 @@ class IntakeResolver:
         return ResolvedInput(value=None, source_kind="unbound")
 
     def _eval_indexed(self, binding: IndexedIntakeBinding, slot_idx: int) -> ResolvedInput:
-        tax_year = int(self.ret.get("tax_year") or self.artifact.tax_year)
-
         if binding.doc == "dependents":
             deps = self.ret.get("dependents") or ()
             if slot_idx >= len(deps):
@@ -1051,12 +930,6 @@ class IntakeResolver:
                 val = months_int > 6
             elif binding.transform == "days_in_state":
                 val = (months_int * 365 + 6) // 12
-            elif binding.transform == "ctc_or_odc_choice":
-                val = (
-                    "child_tax_credit"
-                    if _is_ctc_dependent(self.ret, dep, tax_year)
-                    else "credit_for_other_dependents"
-                )
             else:
                 val = dep.get(binding.field)
             if val is None:
@@ -1113,14 +986,14 @@ class IntakeResolver:
 def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, jurisdiction: str) -> None:
     prefix = f"{jurisdiction}."
     for key, val in model.manual_facts.items():
-        if "." in key and key.split(".", 1)[0] in _KNOWN_JURISDICTION_PREFIXES:
+        if "." in key and _is_jurisdiction_prefix(key.split(".", 1)[0]):
             if key.startswith(prefix):
                 compiled.facts[key[len(prefix) :]] = val
         else:
             compiled.facts[key] = val
 
     for key, val in model.manual_choices.items():
-        if "." in key and key.split(".", 1)[0] in _KNOWN_JURISDICTION_PREFIXES:
+        if "." in key and _is_jurisdiction_prefix(key.split(".", 1)[0]):
             if key.startswith(prefix):
                 compiled.choices[key[len(prefix) :]] = val
         else:
@@ -1164,7 +1037,7 @@ def run_taxpack_intake(
     model: TaxReturnInput,
     federal_result: JurisdictionEvaluationResult | None = None,
 ) -> CompiledInputs:
-    """Evaluate a TaxPack's declarative `intake-bindings.json` (and optional `input-rules.py`)."""
+    """Evaluate a TaxPack's declarative `intake-bindings.json` and optional `input-rules.py`."""
     compiled = CompiledInputs(jurisdiction=pack.jurisdiction)
     if pack.intake_bindings is not None:
         ret_data = serialize_return_for_intake(model)

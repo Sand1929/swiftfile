@@ -404,8 +404,6 @@ IntakeFieldTransform = Literal[
     "full_name",
     "first_4_letters",
     "valid_ssn",
-    "either_valid_ssn",
-    "age_65_or_older",
     "date_month_2digit",
     "date_day_2digit",
     "date_year_4digit",
@@ -428,7 +426,6 @@ IntakeIndexedTransform = Literal[
     "lived_over_half",
     "lived_in_us_over_half",
     "days_in_state",
-    "ctc_or_odc_choice",
 ]
 
 
@@ -487,14 +484,7 @@ class ExistsIntakeBinding(TaxPackModel):
 class CountIntakeBinding(TaxPackModel):
     op: Literal["count"] = "count"
     doc: Literal["dependents"] = "dependents"
-    filter: Literal[
-        "all",
-        "ctc_qualifying_child",
-        "ctc_under_4",
-        "ctc_age_4_to_16",
-        "md_ctc_under_6_or_disabled",
-        "other_dependent",
-    ] = "all"
+    filter: Literal["all"] = "all"
     gt: int | None = None
     as_yes_no: bool = False
 
@@ -508,6 +498,10 @@ class ChoiceIfExistsIntakeBinding(TaxPackModel):
 class FilingStatusDiffersIntakeBinding(TaxPackModel):
     op: Literal["filing_status_differs"] = "filing_status_differs"
     mapping: dict[str, str]
+
+
+class InputRuleIntakeBinding(TaxPackModel):
+    op: Literal["input_rule"] = "input_rule"
 
 
 class UserQuestionIntakeBinding(TaxPackModel):
@@ -531,6 +525,7 @@ ScalarIntakeBinding = Annotated[
     | CountIntakeBinding
     | ChoiceIfExistsIntakeBinding
     | FilingStatusDiffersIntakeBinding
+    | InputRuleIntakeBinding
     | UserQuestionIntakeBinding,
     Field(discriminator="op"),
 ]

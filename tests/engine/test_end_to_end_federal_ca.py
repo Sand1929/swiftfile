@@ -203,10 +203,6 @@ def test_real_ty2025_federal_and_ca_end_to_end_with_pdf_export(tmp_path: Path) -
         for s in ev.federal.available_schedules
     )
 
-    # Smart warning fires for 1099-INT Box 3 US Treasury interest (CA subtraction)
-    diag_codes = {d.code for d in ev.diagnostics}
-    assert "ca_us_treasury_interest_subtraction" in diag_codes
-
     # Export real IRS Form 1040 + Form 8889 + CA Form 540 PDFs and verify populated widgets
     fed_packet = export_filing_packet(ev.packs["federal"], ev.federal, tmp_path / "fed_out")
     ca_packet = export_filing_packet(ev.packs["ca"], ca, tmp_path / "ca_out")

@@ -862,18 +862,10 @@
       "op": "user_question"
     },
     "child_credit_qualifying_children_age_4_to_16_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "ctc_age_4_to_16",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "child_credit_qualifying_children_under_age_4_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "ctc_under_4",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "child_date_of_birth.child_1": {
       "op": "user_question"
@@ -2256,26 +2248,7 @@
       "op": "user_question"
     },
     "gross_wages_and_other_employee_compensation": {
-      "op": "sum",
-      "sources": [
-        {
-          "doc": "w2.state_rows",
-          "fields": [
-            "box18_local_wages"
-          ],
-          "expr": "fields",
-          "fallback_field": null,
-          "fallback_when_full_year_field": null,
-          "where": {
-            "locality": "YONKERS"
-          },
-          "label": "W-2 Box 18 Yonkers local wages"
-        }
-      ],
-      "default_zero": false,
-      "emit_zero_if_matched": false,
-      "abs_value": false,
-      "split_part": null
+      "op": "input_rule"
     },
     "had_canadian_source_income_and_tax": {
       "op": "user_question"
@@ -8293,27 +8266,7 @@
       "op": "user_question"
     },
     "total_new_york_city_tax_withheld": {
-      "op": "sum",
-      "sources": [
-        {
-          "doc": "w2.state_rows",
-          "fields": [
-            "box19_local_income_tax"
-          ],
-          "expr": "fields",
-          "fallback_field": null,
-          "fallback_when_full_year_field": null,
-          "where": {
-            "state": "NY",
-            "locality": "NYC"
-          },
-          "label": "Box 19 NYC Tax Withheld"
-        }
-      ],
-      "default_zero": false,
-      "emit_zero_if_matched": false,
-      "abs_value": false,
-      "split_part": null
+      "op": "input_rule"
     },
     "total_new_york_state_tax_withheld": {
       "op": "sum",
@@ -8406,27 +8359,7 @@
       "op": "user_question"
     },
     "total_nyc_tax_withheld": {
-      "op": "sum",
-      "sources": [
-        {
-          "doc": "w2.state_rows",
-          "fields": [
-            "box19_local_income_tax"
-          ],
-          "expr": "fields",
-          "fallback_field": null,
-          "fallback_when_full_year_field": null,
-          "where": {
-            "state": "NY",
-            "locality": "NYC"
-          },
-          "label": "Box 19 NYC Tax Withheld"
-        }
-      ],
-      "default_zero": false,
-      "emit_zero_if_matched": false,
-      "abs_value": false,
-      "split_part": null
+      "op": "input_rule"
     },
     "total_nys_tax_withheld": {
       "op": "sum",
@@ -8537,27 +8470,7 @@
       "op": "user_question"
     },
     "total_yonkers_tax_withheld": {
-      "op": "sum",
-      "sources": [
-        {
-          "doc": "w2.state_rows",
-          "fields": [
-            "box19_local_income_tax"
-          ],
-          "expr": "fields",
-          "fallback_field": null,
-          "fallback_when_full_year_field": null,
-          "where": {
-            "state": "NY",
-            "locality": "YONKERS"
-          },
-          "label": "Box 19 Yonkers Tax Withheld"
-        }
-      ],
-      "default_zero": false,
-      "emit_zero_if_matched": false,
-      "abs_value": false,
-      "split_part": null
+      "op": "input_rule"
     },
     "trade_name": {
       "op": "user_question"

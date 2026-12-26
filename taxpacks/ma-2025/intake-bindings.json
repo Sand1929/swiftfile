@@ -3866,11 +3866,7 @@
       "op": "user_question"
     },
     "return.child_and_family_tax_credit.dependents_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "all",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "return.direct_deposit.account_number": {
       "op": "user_question"
@@ -3894,11 +3890,7 @@
       "op": "user_question"
     },
     "return.earned_income_credit.qualifying_children_count": {
-      "op": "count",
-      "doc": "dependents",
-      "filter": "ctc_qualifying_child",
-      "gt": null,
-      "as_yes_no": false
+      "op": "input_rule"
     },
     "return.exemptions.adoption": {
       "op": "user_question"
@@ -4571,13 +4563,7 @@
       "op": "user_question"
     },
     "spouse.is_age_65_or_over": {
-      "op": "field",
-      "path": "spouse.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Spouse profile"
+      "op": "input_rule"
     },
     "spouse.is_deceased": {
       "op": "user_question"
@@ -5103,13 +5089,7 @@
       "op": "user_question"
     },
     "taxpayer.is_age_65_or_over": {
-      "op": "field",
-      "path": "primary_filer.date_of_birth",
-      "transform": "age_65_or_older",
-      "when_filing_status": null,
-      "when_present": null,
-      "source_doc_type": "profile",
-      "source_label": "Taxpayer profile"
+      "op": "input_rule"
     },
     "taxpayer.is_custodial_parent_released_claim_to_exemption": {
       "op": "user_question"
