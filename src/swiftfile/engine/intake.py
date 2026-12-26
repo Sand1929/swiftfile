@@ -189,6 +189,9 @@ def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
                 "is_disabled": dep.is_disabled,
             }
             for dep in model.dependents
+            # Keep invalid entries editable, but exclude them from all counts and
+            # indexed PDF slots. validate_return blocks filing until corrected.
+            if dep.date_of_birth.year <= model.tax_year
         ],
         "state_residencies": [
             {
@@ -397,7 +400,7 @@ def _as_money(val: Any) -> Money:
 def _state_residency_entry(ret: Mapping[str, Any], state_code: str) -> Mapping[str, Any] | None:
     target = state_code.upper()
     for entry in ret.get("state_residencies") or ():
-        if str(entry.get("state") or "").upper() == target:
+        if isinstance(entry, Mapping) and str(entry.get("state") or "").upper() == target:
             return entry
     return None
 

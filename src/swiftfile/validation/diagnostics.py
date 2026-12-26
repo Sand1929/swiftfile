@@ -40,7 +40,7 @@ def _total_federal_withholding_cents(model: TaxReturnInput) -> int:
 
 def _total_state_withholding_cents(model: TaxReturnInput, state_code: str) -> int:
     target = state_code.upper()
-    total = sum(
+    total: int = sum(
         row.box17_state_income_tax
         for w2 in model.w2s
         for row in w2.state_rows
@@ -92,8 +92,32 @@ def validate_return(
             )
         )
 
+    for index, dep in enumerate(model.dependents, start=1):
+        if dep.date_of_birth.year > model.tax_year:
+            diags.append(
+                Diagnostic(
+                    code="dependent_born_after_tax_year",
+                    severity=DiagnosticSeverity.ERROR,
+                    jurisdiction="federal",
+                    message=(
+                        f"Dependent {index} was born after {model.tax_year} and is excluded "
+                        "from calculations. Correct the birth date or remove this dependent."
+                    ),
+                )
+            )
+
     all_results: list[JurisdictionEvaluationResult] = [federal, *states.values()]
     for res in all_results:
+        if res.filing_decision and res.filing_decision.outcome == "not_applicable":
+            diags.append(
+                Diagnostic(
+                    code="inapplicable_return",
+                    severity=DiagnosticSeverity.ERROR,
+                    jurisdiction=res.jurisdiction,
+                    message=res.filing_decision.reason,
+                    form_id=res.active_return_form_id,
+                )
+            )
         for cycle in res.cycles_detected:
             diags.append(
                 Diagnostic(

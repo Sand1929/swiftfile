@@ -429,16 +429,18 @@ class TaxPackEvaluator:
         norm_facts: Mapping[str, Any],
         norm_choices: Mapping[str, Any],
         norm_elections: Mapping[str, bool],
-    ) -> list[str]:
-        """Evaluate each candidate return form's `filing-requirements.py` and return active IDs."""
+    ) -> str:
+        """Prefer required returns, then forms that permit voluntary filing."""
         active_outcomes = frozenset(
             {"must_file", "required", "should_file", "should_file_for_refund"}
         )
         aliases = self.taxpack.registry.aliases
-        matched: list[str] = []
+        voluntary: list[str] = []
+        undecided: list[str] = []
         for form in candidates:
             dec = self.decisions_by_form.get(form.form_id)
             if dec is None:
+                undecided.append(form.form_id)
                 continue
             compat_ids = frozenset(
                 fid
@@ -447,7 +449,7 @@ class TaxPackEvaluator:
             )
             probe_ctx = _EvaluationContext(
                 evaluator=self,
-                compatible_form_ids=compat_ids,
+                active_form_ids=compat_ids,
                 aliases=aliases,
                 facts=norm_facts,
                 choices=norm_choices,
@@ -459,8 +461,12 @@ class TaxPackEvaluator:
             )
             res = probe_ctx.eval_decision(dec, record_prompts=False)
             if res.outcome in active_outcomes:
-                matched.append(form.form_id)
-        return matched
+                return form.form_id
+            if res.outcome == "not_required":
+                voluntary.append(form.form_id)
+        if voluntary or undecided:
+            return (voluntary or undecided)[0]
+        raise ValueError(f"No applicable return form for {self.taxpack.pack_key}")
 
     def select_return_form(
         self,
@@ -512,29 +518,12 @@ class TaxPackEvaluator:
             norm_choices = {aliases.get(k, k): v for k, v in choices_map.items()}
             norm_elections = {aliases.get(k, k): bool(v) for k, v in elections_map.items()}
 
-            matched = self._probe_return_decisions(
+            return self._probe_return_decisions(
                 primary_candidates,
                 norm_facts=norm_facts,
                 norm_choices=norm_choices,
                 norm_elections=norm_elections,
             )
-            if matched:
-                return min(matched)
-
-            # Below filing threshold (e.g. low-income part-year/nonresident filing for refund):
-            # probe with high income so each form's residency/eligibility rules select the right form.
-            probe_money = Money(500_000_00)
-            boosted_facts = {
-                k: (probe_money if isinstance(v, Money) else v) for k, v in norm_facts.items()
-            }
-            matched_probe = self._probe_return_decisions(
-                primary_candidates,
-                norm_facts=boosted_facts,
-                norm_choices=norm_choices,
-                norm_elections=norm_elections,
-            )
-            if matched_probe:
-                return min(matched_probe)
 
         if primary_candidates:
             return primary_candidates[0].form_id
@@ -584,22 +573,23 @@ class TaxPackEvaluator:
         norm_choices = {aliases.get(k, k): v for k, v in choices_in.items()}
         norm_elections = {aliases.get(k, k): bool(v) for k, v in elections_in.items()}
 
-        ctx = _EvaluationContext(
-            evaluator=self,
-            compatible_form_ids=compatible_form_ids,
-            aliases=aliases,
-            facts=norm_facts,
-            choices=norm_choices,
-            elections=norm_elections,
-            row_inputs={k: [dict(r) for r in v] for k, v in rows_in.items()},
-            semantics_override=dict(semantics_in),
-            contributions={aliases.get(k, k): tuple(v) for k, v in contribs_in.items()},
-            check_cycles=check_cycles,
-        )
+        def context_for(form_ids: frozenset[str]) -> _EvaluationContext:
+            return _EvaluationContext(
+                evaluator=self,
+                active_form_ids=form_ids,
+                aliases=aliases,
+                facts=norm_facts,
+                choices=norm_choices,
+                elections=norm_elections,
+                row_inputs={k: [dict(r) for r in v] for k, v in rows_in.items()},
+                semantics_override=dict(semantics_in),
+                contributions={aliases.get(k, k): tuple(v) for k, v in contribs_in.items()},
+                check_cycles=check_cycles,
+            )
 
-        # 1. Evaluate schedule applicability decisions for all compatible schedules
-        #    Run up to 2 passes so chained schedules (e.g., Form 8889 -> Schedule 2)
-        #    activate automatically when an upstream schedule becomes active.
+        # 1. Probe all compatible schedules. Decision rules can follow dependencies
+        # through other candidate schedules, including ones ultimately excluded.
+        probe = context_for(compatible_form_ids)
         schedule_decisions: dict[str, DecisionResult] = {}
         active_set: set[str] = {active_return_id}
         for extra in extra_active_schedules:
@@ -611,18 +601,14 @@ class TaxPackEvaluator:
             for fid in compatible_form_ids
             if self.taxpack.forms[fid].manifest.kind == FormKind.SCHEDULE
         )
-        for _pass in range(2):
-            before = len(active_set)
-            for sched_id in compatible_schedules:
-                dec = self.decisions_by_form.get(sched_id)
-                if dec is None:
-                    continue
-                res = ctx.eval_decision(dec, record_prompts=False)
-                schedule_decisions[sched_id] = res
-                if res.outcome == "required":
-                    active_set.add(sched_id)
-            if len(active_set) == before:
-                break
+        for sched_id in compatible_schedules:
+            dec = self.decisions_by_form.get(sched_id)
+            if dec is None:
+                continue
+            res = probe.eval_decision(dec, record_prompts=False)
+            schedule_decisions[sched_id] = res
+            if res.outcome == "required":
+                active_set.add(sched_id)
 
         # 2. Order active forms per package dependency_order & isolate inactive schedules
         #    BEFORE evaluating filing_decision so filing-requirements.py cannot walk into
@@ -633,17 +619,18 @@ class TaxPackEvaluator:
         ordered_active = tuple(
             sorted(active_set, key=lambda fid: (order_index.get(fid, 10**6), fid))
         )
-        ctx.active_form_ids = frozenset(ordered_active)
-        ctx.skip_inactive_schedules = True
+        active_ids = frozenset(ordered_active)
 
         # 3. Evaluate filing decision for the active return form (without recording prompts;
         #    Phase 4 records all prompts read by active form fields).
         filing_decision: DecisionResult | None = None
         return_dec = self.decisions_by_form.get(active_return_id)
         if return_dec is not None:
-            filing_decision = ctx.eval_decision(return_dec, record_prompts=False)
+            filing_decision = context_for(active_ids).eval_decision(return_dec, record_prompts=False)
 
         # 4. Evaluate all fields on every active form (recording prompts & full provenance)
+        # Never reuse values, rows or traces cached during either decision phase.
+        ctx = context_for(active_ids)
         ctx.record_unprovided = True
         forms_out: dict[str, FormEvaluationResult] = {}
         package_semantics: dict[str, Any] = {}
@@ -742,20 +729,19 @@ class _EvaluationContext:
         self,
         *,
         evaluator: TaxPackEvaluator,
-        compatible_form_ids: frozenset[str],
+        active_form_ids: frozenset[str],
         aliases: Mapping[str, str],
-        facts: dict[str, Any],
-        choices: dict[str, Any],
-        elections: dict[str, bool],
+        facts: Mapping[str, Any],
+        choices: Mapping[str, Any],
+        elections: Mapping[str, bool],
         row_inputs: dict[str, list[dict[str, Any]]],
         semantics_override: dict[str, Any],
         contributions: dict[str, tuple[SourceContribution, ...]],
         check_cycles: bool,
     ) -> None:
         self.evaluator = evaluator
-        self.compatible_form_ids = compatible_form_ids
         self.aliases = dict(aliases)
-        self.active_form_ids: frozenset[str] = compatible_form_ids
+        self.active_form_ids = active_form_ids
         self.facts = facts
         self.choices = choices
         self.elections = elections
@@ -774,7 +760,6 @@ class _EvaluationContext:
         self.requirements_triggered: list[str] = []
         self.unprovided_prompts: dict[str, _PromptSpec] = {}
         self.record_unprovided: bool = False
-        self.skip_inactive_schedules: bool = False
         self._emit_sink: list[dict[str, Any]] | None = None
         self._evaluated_collections: dict[str, list[dict[str, Any]]] = {}
 
@@ -907,11 +892,13 @@ class _EvaluationContext:
         return val
 
     def read_field(self, field_id: str, value_type: str, *, blank: str | None = None) -> Any:
+        rule = self.evaluator.rules_by_target.get(field_id)
+        if rule is None or rule.form_id not in self.active_form_ids:
+            return _blank_default(value_type, blank)
         rec = self._current_recorder()
         if rec is not None:
             rec.upstream_fields.append(field_id)
-        rule = self.evaluator.rules_by_target.get(field_id)
-        val = self.eval_rule(rule) if rule is not None else None
+        val = self.eval_rule(rule)
         if val is None:
             return _blank_default(value_type, blank)
         return val
@@ -931,25 +918,10 @@ class _EvaluationContext:
                 return dsl_dollars(val)
             return val
 
-        providers = [
-            rule
-            for rule in self.evaluator.providers_by_semantic.get(semantic_id, ())
-            if rule.form_id in self.compatible_form_ids
-        ]
-        if self.skip_inactive_schedules:
-            providers = [rule for rule in providers if rule.form_id in self.active_form_ids]
-        else:
-            # Prefer providers on currently active forms
-            providers.sort(key=lambda r: (0 if r.form_id in self.active_form_ids else 1, r.form_id))
-
-        for provider in providers:
-            prev_record = self.record_unprovided
+        for provider in self.evaluator.providers_by_semantic.get(semantic_id, ()):
             if provider.form_id not in self.active_form_ids:
-                self.record_unprovided = False
-            try:
-                val = self.eval_rule(provider)
-            finally:
-                self.record_unprovided = prev_record
+                continue
+            val = self.eval_rule(provider)
             if val is not None:
                 if rec is not None:
                     rec.upstream_fields.append(provider.target)
@@ -1083,7 +1055,7 @@ class _EvaluationContext:
             return self._evaluated_collections[collection_id]
         rows = list(self.row_inputs.get(collection_id, ()))
         for row_rule in self.evaluator.row_rules_by_collection.get(collection_id, ()):
-            if row_rule.form_id not in self.compatible_form_ids:
+            if row_rule.form_id not in self.active_form_ids:
                 continue
             sink: list[dict[str, Any]] = []
             prev_sink = self._emit_sink

@@ -3,7 +3,7 @@ from datetime import date
 import pytest
 from pydantic import ValidationError
 
-from swiftfile.model import Filer, FilingStatus, TaxReturnInput, Tin, TinType, W2, dollars
+from swiftfile.model import W2, Filer, FilingStatus, TaxReturnInput, Tin, TinType, dollars
 
 
 def test_tax_return_input_accepts_basic_w2() -> None:

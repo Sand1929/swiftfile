@@ -413,6 +413,8 @@ class SwiftFileRpcServer:
         if method == "export.filing_packet":
             if self.current_eval is None:
                 raise RuntimeError("No return has been evaluated yet")
+            if self.current_eval.has_blocking_errors:
+                raise ValueError("Resolve the pre-filing errors before exporting the filing packet.")
             output_dir = Path(str(params["output_dir"]))
             flatten = bool(params.get("flatten", False))
             exports: dict[str, Any] = {}

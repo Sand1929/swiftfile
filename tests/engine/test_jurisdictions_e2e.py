@@ -124,8 +124,8 @@ def test_generic_filing_requirements_return_routing(
     assert st_res.filing_decision.outcome == "must_file"
 
 
-def test_low_income_nonresident_routes_via_threshold_probe() -> None:
-    """Low-income ($3k) nonresident refund filers still route to nonresident forms via decision probe."""
+def test_low_income_nonresident_routes_to_eligible_return() -> None:
+    """Low-income ($3k) refund filers can use their nonresident forms."""
     repo = _repo()
     for state, expected_form in (
         ("CA", "ca.form540nr"),

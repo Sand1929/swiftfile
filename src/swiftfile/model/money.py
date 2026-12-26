@@ -12,7 +12,7 @@ Cents = NewType("Cents", int)
 NonNegativeCents = Annotated[Cents, Field(ge=0)]
 
 
-def dollars(amount: int | float | str) -> Cents:
+def dollars(amount: float | str) -> Cents:
     """Convert a dollar amount to integer cents.
 
     Intended for constants, tests, and fixtures. User-entered data should generally

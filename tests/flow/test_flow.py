@@ -1,9 +1,9 @@
 import pytest
 
 from swiftfile.flow import FlowValidationError, next_screen, validate_flow
+from swiftfile.flow.builder import screen
 from swiftfile.flow.graph import FlowGraph, ScreenId, ScreenType
 from swiftfile.flow.screens.intake import INTAKE_FLOW
-from swiftfile.flow.builder import screen
 from swiftfile.model.facts import Fact, FactId, FactStore
 
 
