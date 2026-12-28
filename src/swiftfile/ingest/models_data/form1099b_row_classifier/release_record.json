@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-28T06:28:24.920688+00:00",
+  "code_revision": "e72c7b0",
+  "artifact": {
+    "name": "compact_bigru_onnx",
+    "version": "0.1.0",
+    "architecture": "RowBlockBiGRU(2-layer bidirectional GRU, hidden=96)",
+    "files": {
+      "row_classifier.onnx": {
+        "sha256": "2acfcc51893ab623e7739ba8e2f0d75c1469eef5f3052d00a5f761ca80368088",
+        "size_bytes": 1713663
+      },
+      "vocab.json": {
+        "sha256": "8056c3b6138ddca3ec4d09ba5a4fadb5bf84fbf1cc80b846a07cde85d1bacc34",
+        "size_bytes": 17086
+      }
+    },
+    "license": "Proprietary / Internal SwiftFile Model Artifact (ONNX Runtime MIT license)",
+    "rollback_version": "deterministic_grouped_rule@0.1.0",
+    "offline_fallback": "DeterministicGroupedRuleReader (invoked automatically if artifact absent or checksum mismatch)"
+  },
+  "io_contract": {
+    "input": {
+      "tensor_name": "row_features",
+      "dtype": "float32",
+      "shape": [
+        "batch=1",
+        "seq_len (<=54 rows including <=6 carryover context rows)",
+        469
+      ],
+      "description": "Per-row concatenation of 85 domain-invariant structural/geometric features and masked structural vocabulary TF-IDF vector (no raw PII or financial amounts)."
+    },
+    "output": {
+      "type": "class probability distribution over 10 row-structure labels",
+      "labels": [
+        "ordinary_sale",
+        "option_close",
+        "expiration",
+        "batch_heading",
+        "batch_total",
+        "security_subtotal",
+        "category_total",
+        "continuation",
+        "other",
+        "uncertain"
+      ],
+      "uncertain_threshold": 0.35,
+      "constraints": [
+        "Model outputs ONLY one row-structure class per row ID.",
+        "Model has NO output field for financial amounts or tax categories.",
+        "Local SwiftFile reader resolves row IDs to original unmasked PDF tokens and bounding boxes.",
+        "Recovered option rows (option_close, expiration) are NEVER eligible for automatic filing.",
+        "Missing or unknown cost basis is preserved as null (basis_is_unknown=true), never coerced to 0.0."
+      ]
+    }
+  },
+  "training_provenance": {
+    "seed": 42,
+    "train_dataset_sha256": "e245be1272067cbc2ef524acdd01ca822d93c8c14eb361bba5460be0a33f70a7",
+    "val_macro_f1": 0.99296,
+    "train_time_seconds": 160.5
+  },
+  "evaluation_summary_ref": "artifacts/evaluation/bigru_robust_comparison.json",
+  "decision": "APPROVED_FOR_SWIFTFILE_HANDOFF_WITH_SECTION_SCOPING_GUARD"
+}

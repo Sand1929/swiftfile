@@ -34,6 +34,10 @@ def main() -> None:
     out_name = f"swiftfile-engine-{args.target}{ext}"
 
     entrypoint = repo_root / "src" / "swiftfile" / "rpc" / "server.py"
+    model_data_dir = (
+        repo_root / "src" / "swiftfile" / "ingest" / "models_data" / "form1099b_row_classifier"
+    )
+    data_sep = ";" if "windows" in args.target else ":"
     cmd = [
         sys.executable,
         "-m",
@@ -45,6 +49,8 @@ def main() -> None:
         f"swiftfile-engine-{args.target}",
         "--paths",
         str(repo_root / "src"),
+        "--add-data",
+        f"{model_data_dir}{data_sep}swiftfile/ingest/models_data/form1099b_row_classifier",
         "--distpath",
         str(binaries_dir),
         str(entrypoint),

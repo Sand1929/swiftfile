@@ -10,6 +10,7 @@ from typing import Any
 
 import pymupdf
 
+from swiftfile.ingest.form1099b_parser import has_1099b_or_da_tables, parse_1099b_pdf_detailed
 from swiftfile.ingest.models import IngestionResult, ParsedDocumentCandidate, SupportedDocType
 from swiftfile.ingest.w2_parser import parse_w2
 
@@ -40,6 +41,13 @@ def _classify_pdf_text(text: str) -> SupportedDocType:
     upper = text.upper()
     if re.search(r"\bFORM\s+W-2\b|\bWAGE\s+AND\s+TAX\s+STATEMENT\b", upper):
         return "w2"
+    if (
+        "1099-B" in upper
+        or "1099-DA" in upper
+        or "PROCEEDS FROM BROKER" in upper
+        or "DIGITAL ASSET PROCEEDS" in upper
+    ):
+        return "1099_b"
     if "1099-INT" in upper or "INTEREST INCOME" in upper:
         return "1099_int"
     if "1099-DIV" in upper or "DIVIDENDS AND DISTRIBUTIONS" in upper:
@@ -215,6 +223,17 @@ def parse_digital_pdf(
                     False,
                     candidates,
                     tuple(dict.fromkeys(w for c in candidates for w in c.warnings)),
+                )
+        if doc_type == "1099_b" or (doc_hint is None and has_1099b_or_da_tables(doc)):
+            b_res = parse_1099b_pdf_detailed(doc)
+            if b_res.editable_lots or b_res.review_only_lots or b_res.rejected_groups:
+                cand_b = b_res.to_candidate(filer_id=filer_id)
+                return IngestionResult(
+                    source_path=str(pdf_path),
+                    file_kind="pdf",
+                    is_scanned_pdf=False,
+                    candidates=(cand_b,),
+                    warnings=cand_b.warnings,
                 )
 
     non_ws_len = len("".join(full_text.split()))

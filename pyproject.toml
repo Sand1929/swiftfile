@@ -9,9 +9,14 @@ license-files = ["LICENSE"]
 dependencies = [
   "argon2-cffi>=23.1",
   "cryptography>=42.0",
+  "numpy>=1.26",
+  "onnxruntime>=1.18",
   "pydantic>=2.7,<3",
   "pymupdf>=1.24,<2",
 ]
+
+[tool.setuptools.package-data]
+"swiftfile.ingest" = ["models_data/form1099b_row_classifier/*"]
 
 [project.optional-dependencies]
 dev = [
