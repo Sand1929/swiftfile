@@ -35,6 +35,9 @@ def _total_federal_withholding_cents(model: TaxReturnInput) -> int:
         + sum(f.box4_federal_income_tax_withheld for f in model.form1099_necs)
         + sum(f.box4_federal_income_tax_withheld for f in model.form1099_rs)
         + sum(f.federal_income_tax_withheld for f in model.form1099_bs)
+        + sum(f.box4_federal_income_tax_withheld for f in model.form1099_miscs)
+        + sum(f.box4_federal_income_tax_withheld for f in model.form1099_oids)
+        + sum(f.box6_voluntary_federal_tax_withheld for f in model.ssa1099s)
     )
 
 
@@ -52,6 +55,8 @@ def _total_state_withholding_cents(model: TaxReturnInput, state_code: str) -> in
         model.form1099_gs,
         model.form1099_necs,
         model.form1099_rs,
+        model.form1099_miscs,
+        model.form1099_oids,
     ):
         total += sum(
             row.state_tax_withheld

@@ -4,19 +4,27 @@ import type {
   FieldExplanation,
   FormDetailResult,
   ReturnEvaluationSummary,
+  TaxReturnInput,
 } from "../types/swiftfile";
 
 interface FormsInspectorScreenProps {
+  model: TaxReturnInput;
   evaluation: ReturnEvaluationSummary | null;
+  onChange: (next: TaxReturnInput) => void;
 }
 
-export function FormsInspectorScreen({ evaluation }: FormsInspectorScreenProps) {
+export function FormsInspectorScreen({
+  model,
+  evaluation,
+  onChange,
+}: FormsInspectorScreenProps) {
   const [selectedJur, setSelectedJur] = useState<string>("federal");
   const [selectedFormId, setSelectedFormId] = useState<string>("");
   const [formDetail, setFormDetail] = useState<FormDetailResult | null>(null);
   const [explanation, setExplanation] = useState<FieldExplanation | null>(null);
   const [pdfDataUrl, setPdfDataUrl] = useState<string | null>(null);
   const [showPdf, setShowPdf] = useState(false);
+  const [scheduleSearch, setScheduleSearch] = useState("");
 
   const jurSummary =
     selectedJur === "federal" ? evaluation?.federal : evaluation?.states[selectedJur];
@@ -228,6 +236,65 @@ export function FormsInspectorScreen({ evaluation }: FormsInspectorScreenProps) 
           </aside>
         </div>
       )}
+
+      <details className="drawer" style={{ marginTop: "1rem" }}>
+        <summary>
+          Advanced: Manually add or override {selectedJur.toUpperCase()} schedules (
+          {(jurSummary?.schedules_meta ?? []).length})
+        </summary>
+        <p style={{ fontSize: "0.82rem", color: "var(--muted)", margin: "0.5rem 0" }}>
+          SwiftFile automatically activates required schedules from your interview answers. Use this
+          only if you explicitly need to force-include an optional or uncommon schedule.
+        </p>
+        <input
+          type="text"
+          style={{ width: "100%", marginBottom: "0.6rem" }}
+          placeholder="Filter schedules (e.g., Schedule E, Form 8606, Form 3853)…"
+          value={scheduleSearch}
+          onChange={(e) => setScheduleSearch(e.target.value)}
+        />
+        <div className="grid-2" style={{ maxHeight: 200, overflowY: "auto" }}>
+          {(jurSummary?.schedules_meta ?? [])
+            .filter(
+              (s) =>
+                !scheduleSearch.trim() ||
+                s.title.toLowerCase().includes(scheduleSearch.toLowerCase()) ||
+                s.form_id.toLowerCase().includes(scheduleSearch.toLowerCase())
+            )
+            .map((sched) => {
+              const enabledSet = new Set(model.enabled_schedules ?? []);
+              const isRequired = sched.outcome === "required";
+              const isChecked = isRequired || enabledSet.has(sched.form_id);
+              return (
+                <label
+                  key={sched.form_id}
+                  className="checkbox-row"
+                  style={{
+                    marginTop: 0,
+                    padding: "0.38rem 0.55rem",
+                    border: "1px solid var(--border)",
+                    borderRadius: 6,
+                  }}
+                >
+                  <input
+                    type="checkbox"
+                    checked={isChecked}
+                    disabled={isRequired}
+                    onChange={(e) => {
+                      const next = new Set(model.enabled_schedules ?? []);
+                      if (e.target.checked) next.add(sched.form_id);
+                      else next.delete(sched.form_id);
+                      onChange({ ...model, enabled_schedules: Array.from(next).sort() });
+                    }}
+                  />
+                  <span style={{ fontSize: "0.82rem" }}>
+                    {sched.title} {isRequired ? "(Required)" : ""}
+                  </span>
+                </label>
+              );
+            })}
+        </div>
+      </details>
     </div>
   );
 }

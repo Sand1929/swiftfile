@@ -4,20 +4,27 @@ from __future__ import annotations
 
 from datetime import date
 from enum import StrEnum
-from typing import Annotated, Any
+from typing import Annotated, Any, Literal
 
 from pydantic import Field, field_validator, model_validator
 
 from swiftfile.model.base import SwiftFileModel
 from swiftfile.model.source_documents import (
     W2,
+    Form1095A,
     Form1098,
+    Form1098E,
+    Form1098T,
     Form1099B,
     Form1099DIV,
     Form1099G,
     Form1099INT,
+    Form1099MISC,
     Form1099NEC,
+    Form1099OID,
     Form1099R,
+    Form1099SA,
+    FormSSA1099,
 )
 
 
@@ -119,6 +126,9 @@ class Dependent(SwiftFileModel):
     is_disabled: bool = False
 
 
+TopicStatus = Literal["in_progress", "completed", "skipped"]
+
+
 class TaxReturnInput(SwiftFileModel):
     tax_year: Annotated[int, Field(ge=2024, le=2100)]
     primary_filer: Filer
@@ -135,11 +145,20 @@ class TaxReturnInput(SwiftFileModel):
     form1099_rs: tuple[Form1099R, ...] = ()
     form1099_gs: tuple[Form1099G, ...] = ()
     form1098s: tuple[Form1098, ...] = ()
+    form1098_es: tuple[Form1098E, ...] = ()
+    form1098_ts: tuple[Form1098T, ...] = ()
+    form1099_miscs: tuple[Form1099MISC, ...] = ()
+    form1099_oids: tuple[Form1099OID, ...] = ()
+    form1099_sas: tuple[Form1099SA, ...] = ()
+    ssa1099s: tuple[FormSSA1099, ...] = ()
+    form1095_as: tuple[Form1095A, ...] = ()
     elections: dict[str, str | bool | int] = Field(default_factory=dict)
     enabled_schedules: tuple[str, ...] = ()
     manual_facts: dict[str, Any] = Field(default_factory=dict)
     manual_choices: dict[str, str] = Field(default_factory=dict)
     manual_rows: dict[str, tuple[dict[str, Any], ...]] = Field(default_factory=dict)
+    interview_answers: dict[str, Any] = Field(default_factory=dict)
+    topic_states: dict[str, TopicStatus] = Field(default_factory=dict)
 
     @model_validator(mode="after")
     def spouse_required_for_mfj(self) -> TaxReturnInput:

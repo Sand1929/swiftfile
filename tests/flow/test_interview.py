@@ -1,15 +1,23 @@
-"""Tests for TurboTax-style interview prompt enrichment and smart suppression."""
+"""Tests for TaxPack v2 guided interview condition evaluation, planning, and auto-activation."""
 
 from __future__ import annotations
 
+from dataclasses import replace
 from datetime import date
+from pathlib import Path
 
-from swiftfile.flow.interview import enrich_prompts
+import pytest
+
+from swiftfile.flow.audit import audit_taxpack_interview
+from swiftfile.flow.interview import build_interview_plan
 from swiftfile.model import (
     W2,
     Address,
+    Box12Entry,
+    Dependent,
     Filer,
     FilingStatus,
+    Form1098T,
     ResidencyStatus,
     StateResidency,
     TaxReturnInput,
@@ -19,10 +27,24 @@ from swiftfile.model import (
     dollars,
 )
 from swiftfile.pipeline import evaluate_return
-from swiftfile.taxpack import TaxPackRepository
+from swiftfile.rpc.server import SwiftFileRpcServer
+from swiftfile.storage import open_encrypted_return, save_encrypted_return
+from swiftfile.taxpack import InterviewArtifact, TaxPackRepository
 
 
-def _single_w2_model(*, withheld_dollars: str = "12000") -> TaxReturnInput:
+def _single_w2_model(
+    *,
+    state: str = "CA",
+    withheld_dollars: str = "12000",
+    dob: date = date(1990, 5, 10),
+    box12_items: tuple[Box12Entry, ...] = (),
+    box13_retirement_plan: bool = False,
+    dependents: tuple[Dependent, ...] = (),
+    form1098_ts: tuple[Form1098T, ...] = (),
+    interview_answers: dict | None = None,
+    manual_facts: dict | None = None,
+    topic_states: dict | None = None,
+) -> TaxReturnInput:
     return TaxReturnInput(
         tax_year=2025,
         filing_status=FilingStatus.SINGLE,
@@ -30,86 +52,508 @@ def _single_w2_model(*, withheld_dollars: str = "12000") -> TaxReturnInput:
             id="f1",
             first_name="Jane",
             last_name="Doe",
-            date_of_birth=date(1990, 5, 10),
+            date_of_birth=dob,
             tin=Tin(value="123-45-6789", type=TinType.SSN),
         ),
         address=Address(
-            line1="123 Market St", city="San Francisco", state="CA", postal_code="94105"
+            line1="123 Market St", city="San Francisco", state=state, postal_code="94105"
         ),
-        state_residencies=(StateResidency(state="CA", status=ResidencyStatus.FULL_YEAR),),
+        dependents=dependents,
+        state_residencies=(StateResidency(state=state, status=ResidencyStatus.FULL_YEAR),),
         w2s=(
             W2(
                 id="w2_1",
                 filer_id="f1",
-                employer_name="Acme",
+                employer_name="Acme Corp",
                 employer_ein="12-3456789",
-                box1_wages=dollars("85000"),
+                box1_wages=dollars("65000"),
                 box2_federal_income_tax_withheld=dollars(withheld_dollars),
+                box12_items=box12_items,
+                box13_retirement_plan=box13_retirement_plan,
                 state_rows=(
                     W2StateRow(
-                        state="CA",
-                        box16_state_wages=dollars("85000"),
-                        box17_state_income_tax=dollars("4500"),
+                        state=state,
+                        box16_state_wages=dollars("65000"),
+                        box17_state_income_tax=dollars("3000"),
                     ),
                 ),
             ),
         ),
+        form1098_ts=form1098_ts,
+        interview_answers=interview_answers or {},
+        manual_facts=manual_facts or {},
+        topic_states=topic_states or {},
     )
 
 
-def test_interview_enrichment_tiers_and_plain_english() -> None:
+def test_all_bundled_taxpacks_ship_valid_v2_interviews() -> None:
     repo = TaxPackRepository()
-    model = _single_w2_model(withheld_dollars="12000")  # refund > 0
-    ev = evaluate_return(model, repo)
-
-    # Committed TaxPacks ship SHA-256-verified interview.json metadata!
-    fed_pack = ev.packs["federal"]
-    ca_pack = ev.packs["ca"]
-    assert fed_pack.interview is not None
-    assert ca_pack.interview is not None
-    assert len(fed_pack.interview.fields) > 1500
-    assert len(ca_pack.interview.fields) > 3500
-
-    fed = enrich_prompts(model, ev.federal, taxpack=fed_pack)
-    ca = enrich_prompts(model, ev.states["ca"], taxpack=ca_pack)
-
-    fed_by_id = {p.id: p for p in fed}
-    ca_by_id = {p.id: p for p in ca}
-
-    # Core questions get plain-English wording, where_to_find, & pill controls from TaxPack interview.json
-    assert fed_by_id["digital_assets_indicator"].tier == "core"
-    assert "cryptocurrency" in fed_by_id["digital_assets_indicator"].question.lower()
-    assert fed_by_id["digital_assets_indicator"].control == "yes_no_pills"
-    assert fed_by_id["digital_assets_indicator"].where_to_find is not None
-
-    # With a refund, direct deposit is surfaced as core
-    assert "direct_deposit_routing_number" in fed_by_id
-
-    # Dependent-only & combat-zone follow-ups are suppressed for a single filer with 0 dependents
-    assert "child_dividends_included_in_line_3a_indicator" not in fed_by_id
-    assert "combat_zone_name" not in fed_by_id
-    assert "third_party_designee_name" not in fed_by_id
-
-    # Verify inactive Schedule 2 prompts do NOT leak via filing-requirements.py
-    assert "golden_parachute_payments_tax" not in fed_by_id
-    assert "additional_tax_archer_msa_distributions" not in fed_by_id
-    assert not any(p.topic_id.startswith("schedule:") for p in fed if p.tier == "common")
-    assert not any(p.topic_id.startswith("schedule:") for p in ca if p.tier == "common")
-
-    # CA voluntary contributions are grouped under ca_contributions (not cluttering core)
-    assert ca_by_id["had_full_year_health_care_coverage"].tier == "core"
-    assert ca_by_id["had_full_year_health_care_coverage"].where_to_find is not None
-    contrib_prompts = [p for p in ca if p.topic_id == "ca_contributions"]
-    assert len(contrib_prompts) >= 10
-    assert all(p.tier == "common" for p in contrib_prompts)
+    expected_topics = {
+        "federal": 18,
+        "ca": 7,
+        "ny": 8,
+        "ma": 7,
+        "md": 5,
+        "va": 5,
+    }
+    for jur, min_topics in expected_topics.items():
+        pack = repo.load(jur, 2025)
+        assert pack.interview is not None
+        assert pack.interview.schema_version == 2
+        assert len(pack.interview.essentials) >= 2
+        assert len(pack.interview.categories) >= 2
+        assert len(pack.interview.topics) == min_topics
 
 
-def test_direct_deposit_suppressed_when_owing_tax() -> None:
+def test_ira_topic_auto_activates_schedule1_and_keeps_answered_fields_mounted() -> None:
     repo = TaxPackRepository()
-    model = _single_w2_model(withheld_dollars="1000")  # owes federal tax (no refund)
-    ev = evaluate_return(model, repo)
 
-    fed_ids = {p.id for p in enrich_prompts(model, ev.federal, taxpack=ev.packs["federal"])}
-    assert "direct_deposit_routing_number" not in fed_ids
-    assert "direct_deposit_account_number" not in fed_ids
-    assert "amount_applied_to_estimated_tax" not in fed_ids
+    # Step 0: Initially only the screener step is visible inside ira_contributions
+    base = _single_w2_model()
+    ev0 = evaluate_return(base, repo)
+    plan0 = build_interview_plan(
+        base, ev0.federal, taxpack=ev0.packs["federal"], compiled_inputs=ev0.compiled_inputs["federal"]
+    )
+    ira0 = next(t for t in plan0.topics if t.id == "ira_contributions")
+    assert [s.id for s in ira0.steps] == ["ira_screener"]
+    assert ira0.status == "not_started"
+
+    # Step 1: User selects "traditional" and enters $7,000 — WITHOUT touching enabled_schedules!
+    m_ira = _single_w2_model(
+        interview_answers={"federal._ira_type": "traditional"},
+        manual_facts={"federal.traditional_ira_contributions.taxpayer": 7000},
+    )
+    assert m_ira.enabled_schedules == ()
+    ev1 = evaluate_return(m_ira, repo)
+    assert "federal.schedule1" in ev1.federal.active_form_ids
+
+    plan1 = build_interview_plan(
+        m_ira, ev1.federal, taxpack=ev1.packs["federal"], compiled_inputs=ev1.compiled_inputs["federal"]
+    )
+    ira1 = next(t for t in plan1.topics if t.id == "ira_contributions")
+    assert ira1.status == "in_progress"
+
+    step_ids = [s.id for s in ira1.steps]
+    assert "traditional_amounts" in step_ids
+    assert "workplace_plan" in step_ids
+
+    # Answered field stays mounted with its current value!
+    trad_step = next(s for s in ira1.steps if s.id == "traditional_amounts")
+    contrib_item = next(it for it in trad_step.items if it.id == "traditional_ira_contributions.taxpayer")
+    assert contrib_item.status == "answered"
+    assert contrib_item.value == 7000
+    assert "Traditional IRA" in (contrib_item.question or "")
+
+    # MFS-only field is suppressed for a Single filer!
+    work_step = next(s for s in ira1.steps if s.id == "workplace_plan")
+    work_ids = [it.id for it in work_step.items]
+    assert "ira_deduction_mfs_lived_apart_entire_year_checked" not in work_ids
+
+    # Live summary metric reflects the $7,000 IRA deduction!
+    assert any(m.label == "IRA Deduction" and m.formatted_value == "$7,000" for m in ira1.summary_metrics)
+
+    # Curated fields do not duplicate into remaining_unanswered
+    remaining_ids = {it.id for g in plan1.remaining_unanswered for it in g.items}
+    assert "traditional_ira_contributions.taxpayer" not in remaining_ids
+    assert "digital_assets_indicator" not in remaining_ids
+
+
+def test_auto_suggestions_and_auto_filled_provenance() -> None:
+    repo = TaxPackRepository()
+    model = _single_w2_model(
+        state="NY",
+        box12_items=(Box12Entry(code="W", amount=dollars("2500")),),
+        box13_retirement_plan=True,
+        form1098_ts=(
+            Form1098T(
+                id="t1",
+                recipient_filer_id="f1",
+                institution_name="State University",
+                box1_payments_received=dollars("8000"),
+                box5_scholarships_or_grants=dollars("1000"),
+            ),
+        ),
+        dependents=(
+            Dependent(
+                id="d1",
+                first_name="Kid",
+                last_name="Doe",
+                date_of_birth=date(2020, 3, 15),
+                relationship="Child",
+                months_lived_with_taxpayer=12,
+                tin=Tin(value="987-65-4321", type=TinType.SSN),
+            ),
+        ),
+    )
+    ev = evaluate_return(model, repo)
+    fed_plan = build_interview_plan(
+        model, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+    )
+    fed_topics = {t.id: t for t in fed_plan.topics}
+
+    assert fed_topics["hsa"].status == "recommended"
+    assert "Box 12 Code W" in (fed_topics["hsa"].recommended_reason or "")
+    assert fed_topics["college_education"].status == "recommended"
+    assert fed_topics["child_dependent_care"].status == "recommended"
+
+    # Employer HSA contribution is auto_filled from W-2 Box 12 Code W with provenance
+    hsa_cov = next(s for s in fed_topics["hsa"].steps if s.id == "hsa_coverage")
+    emp_item = next(it for it in hsa_cov.items if it.id == "hsa_employer_contributions")
+    assert emp_item.status == "auto_filled"
+    assert emp_item.value == 2500
+    assert emp_item.auto_filled_source is not None
+
+    # NY state plan also auto-suggests NY College Tuition and NY Family Credits!
+    ny_plan = build_interview_plan(
+        model,
+        ev.states["ny"],
+        taxpack=ev.packs["ny"],
+        compiled_inputs=ev.compiled_inputs["ny"],
+        federal_result=ev.federal,
+    )
+    ny_topics = {t.id: t for t in ny_plan.topics}
+    assert ny_topics["ny_college_tuition"].status == "recommended"
+    assert ny_topics["ny_family_credits"].status == "recommended"
+    assert [s.id for s in ny_plan.essentials] == ["ny_county_school", "ny_nyc_yonkers", "ny_use_tax"]
+
+
+def test_refund_delivery_essential_suppressed_when_owing() -> None:
+    repo = TaxPackRepository()
+    refund_model = _single_w2_model(withheld_dollars="12000")
+    owing_model = _single_w2_model(withheld_dollars="1000")
+
+    ev_ref = evaluate_return(refund_model, repo)
+    plan_ref = build_interview_plan(
+        refund_model,
+        ev_ref.federal,
+        taxpack=ev_ref.packs["federal"],
+        compiled_inputs=ev_ref.compiled_inputs["federal"],
+    )
+    assert "refund_delivery" in [s.id for s in plan_ref.essentials]
+
+    ev_owe = evaluate_return(owing_model, repo)
+    plan_owe = build_interview_plan(
+        owing_model,
+        ev_owe.federal,
+        taxpack=ev_owe.packs["federal"],
+        compiled_inputs=ev_owe.compiled_inputs["federal"],
+    )
+    assert "refund_delivery" not in [s.id for s in plan_owe.essentials]
+
+
+def test_age_65_plus_auto_suggests_federal_senior_and_ma_circuit_breaker() -> None:
+    repo = TaxPackRepository()
+    senior = _single_w2_model(state="MA", dob=date(1958, 6, 1))
+    ev = evaluate_return(senior, repo)
+
+    fed_plan = build_interview_plan(
+        senior, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+    )
+    ma_plan = build_interview_plan(
+        senior,
+        ev.states["ma"],
+        taxpack=ev.packs["ma"],
+        compiled_inputs=ev.compiled_inputs["ma"],
+        federal_result=ev.federal,
+    )
+    assert next(t for t in fed_plan.topics if t.id == "additional_deductions_2025").status == "recommended"
+    assert next(t for t in ma_plan.topics if t.id == "ma_circuit_breaker").status == "recommended"
+
+
+def test_rpc_evaluate_includes_serialized_interview_plan() -> None:
+    server = SwiftFileRpcServer()
+    model = _single_w2_model()
+    resp = server.handle_request(
+        {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "return.evaluate",
+            "params": {"return_input": model.model_dump(mode="json")},
+        }
+    )
+    assert "result" in resp
+    fed_plan = resp["result"]["federal"]["interview_plan"]
+    ca_plan = resp["result"]["states"]["ca"]["interview_plan"]
+    assert fed_plan["jurisdiction"] == "federal"
+    assert len(fed_plan["topics"]) == 18
+    assert ca_plan["jurisdiction"] == "ca"
+    assert len(ca_plan["essentials"]) == 3
+    assert len(ca_plan["topics"]) == 7
+
+
+def test_interview_artifact_rejects_broken_references() -> None:
+    with pytest.raises(ValueError, match="unknown category_id"):
+        InterviewArtifact.model_validate(
+            {
+                "schema_version": 2,
+                "jurisdiction": "federal",
+                "tax_year": 2025,
+                "categories": [{"id": "cat1", "title": "Cat 1"}],
+                "topics": [
+                    {
+                        "id": "t1",
+                        "category_id": "missing_cat",
+                        "title": "T1",
+                        "steps": [
+                            {
+                                "id": "s1",
+                                "title": "S1",
+                                "items": [{"kind": "callout", "title": "Hi", "body": "Body"}],
+                            }
+                        ],
+                    }
+                ],
+                "fields": {},
+            }
+        )
+
+
+def test_cleared_manual_override_does_not_clobber_auto_filled_w2_value() -> None:
+    repo = TaxPackRepository()
+    model = _single_w2_model(
+        box12_items=(Box12Entry(code="W", amount=dollars("2500")),),
+        manual_facts={"federal.hsa_employer_contributions": None},
+    )
+    ev = evaluate_return(model, repo)
+    plan = build_interview_plan(
+        model, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+    )
+    hsa = next(t for t in plan.topics if t.id == "hsa")
+    emp = next(it for s in hsa.steps for it in s.items if it.id == "hsa_employer_contributions")
+    assert emp.status == "auto_filled"
+    assert emp.value == 2500
+
+
+def test_pre_v2_saved_direct_deposit_stays_visible_without_screener() -> None:
+    repo = TaxPackRepository()
+    model = _single_w2_model(
+        withheld_dollars="12000",
+        manual_facts={"federal.direct_deposit_routing_number": "121000358"},
+    )
+    ev = evaluate_return(model, repo)
+    plan = build_interview_plan(
+        model, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+    )
+    dd = next(s for s in plan.essentials if s.id == "refund_delivery")
+    item_ids = [it.id for it in dd.items]
+    assert "direct_deposit_routing_number" in item_ids
+    routing = next(it for it in dd.items if it.id == "direct_deposit_routing_number")
+    assert routing.status == "answered"
+    assert routing.value == "121000358"
+
+
+def test_rare_uncurated_field_stays_mounted_after_user_answers() -> None:
+    repo = TaxPackRepository()
+    # combat_zone_indicator is an uncurated Form 1040 field; answering it must keep it mounted
+    model = _single_w2_model(manual_facts={"federal.combat_zone_indicator": True})
+    ev = evaluate_return(model, repo)
+    plan = build_interview_plan(
+        model, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+    )
+    all_rem = {it.id: it for g in plan.remaining_unanswered for it in g.items}
+    assert "combat_zone_indicator" in all_rem
+    assert all_rem["combat_zone_indicator"].status == "answered"
+    assert all_rem["combat_zone_indicator"].value is True
+
+
+def test_standard_vs_itemized_callout_switches_dynamically() -> None:
+    repo = TaxPackRepository()
+    std_model = _single_w2_model()
+    ev_std = evaluate_return(std_model, repo)
+    plan_std = build_interview_plan(
+        std_model,
+        ev_std.federal,
+        taxpack=ev_std.packs["federal"],
+        compiled_inputs=ev_std.compiled_inputs["federal"],
+    )
+    charity_std = next(t for t in plan_std.topics if t.id == "charitable_donations")
+    callouts_std = [it.title for s in charity_std.steps for it in s.items if it.kind == "callout"]
+    assert callouts_std == ["Standard Deduction Is Currently Higher"]
+
+    item_model = _single_w2_model(manual_facts={"federal.charitable_cash_contributions": 20000})
+    ev_item = evaluate_return(item_model, repo)
+    plan_item = build_interview_plan(
+        item_model,
+        ev_item.federal,
+        taxpack=ev_item.packs["federal"],
+        compiled_inputs=ev_item.compiled_inputs["federal"],
+    )
+    charity_item = next(t for t in plan_item.topics if t.id == "charitable_donations")
+    callouts_item = [it.title for s in charity_item.steps for it in s.items if it.kind == "callout"]
+    assert callouts_item == ["Itemized Deductions Are Currently Higher"]
+
+
+def test_encrypted_save_open_preserves_interview_answers_and_topic_states(tmp_path: Path) -> None:
+    model = _single_w2_model(
+        interview_answers={"federal._ira_type": "traditional", "federal._s1a_areas": ["tips", "overtime"]},
+        topic_states={"federal.ira_contributions": "completed", "ca.ca_renters_credit": "skipped"},
+    )
+    target = tmp_path / "test.swiftfile"
+    save_encrypted_return(target, model, "test-passphrase-123")
+    opened = open_encrypted_return(target, "test-passphrase-123")
+    assert opened.return_input.interview_answers == {
+        "federal._ira_type": "traditional",
+        "federal._s1a_areas": ["tips", "overtime"],
+    }
+    assert opened.return_input.topic_states == {
+        "federal.ira_contributions": "completed",
+        "ca.ca_renters_credit": "skipped",
+    }
+
+
+def test_ca_use_tax_defaults_zero_reason_in_one_click_and_allows_override() -> None:
+    repo = TaxPackRepository()
+    model = _single_w2_model(
+        state="CA",
+        manual_facts={"ca.use_tax.has_reportable_unpaid_purchases": False},
+    )
+    ev = evaluate_return(model, repo)
+    assert ev.compiled_inputs["ca"].choices["zero_use_tax_reason"] == "no_use_tax_owed"
+
+    ca_plan = build_interview_plan(
+        model,
+        ev.states["ca"],
+        taxpack=ev.packs["ca"],
+        compiled_inputs=ev.compiled_inputs["ca"],
+        federal_result=ev.federal,
+    )
+    use_tax_step = next(s for s in ca_plan.essentials if s.id == "ca_use_tax")
+    assert use_tax_step.complete is True
+    reason_item = next(it for it in use_tax_step.items if it.id == "zero_use_tax_reason")
+    assert reason_item.status == "auto_filled"
+    assert reason_item.value == "no_use_tax_owed"
+
+    # Explicit user override still wins over the derived default
+    override_model = model.model_copy(
+        update={"manual_choices": {"ca.zero_use_tax_reason": "paid_use_tax_directly_to_cdtfa"}}
+    )
+    ev_ov = evaluate_return(override_model, repo)
+    assert ev_ov.compiled_inputs["ca"].choices["zero_use_tax_reason"] == "paid_use_tax_directly_to_cdtfa"
+
+
+def test_federal_direct_deposit_bridges_into_all_5_states_and_allows_override() -> None:
+    repo = TaxPackRepository()
+    expected = {
+        "CA": (
+            "direct_deposit.routing_number.account_1",
+            "direct_deposit.account_number.account_1",
+            "direct_deposit.account_type.account_1",
+            "checking",
+        ),
+        "NY": ("bank_routing_number", "bank_account_number", "bank_account_type", "personal_checking"),
+        "MA": (
+            "return.direct_deposit.routing_number",
+            "return.direct_deposit.account_number",
+            "return.direct_deposit.account_type",
+            "checking",
+        ),
+        "MD": (
+            "direct_deposit_routing_number",
+            "direct_deposit_account_number",
+            "direct_deposit_account_type",
+            "checking",
+        ),
+        "VA": (
+            "direct_deposit_routing_number",
+            "direct_deposit_account_number",
+            "direct_deposit_account_type",
+            "checking",
+        ),
+    }
+    for st, (r_key, a_key, t_key, exp_type) in expected.items():
+        m = _single_w2_model(
+            state=st,
+            manual_facts={
+                "federal.direct_deposit_routing_number": "121000358",
+                "federal.direct_deposit_account_number": "987654321",
+            },
+        ).model_copy(update={"manual_choices": {"federal.direct_deposit_account_type": "checking"}})
+        ev = evaluate_return(m, repo)
+        st_in = ev.compiled_inputs[st.lower()]
+        assert st_in.facts[r_key] == "121000358", f"{st} routing mismatch"
+        assert st_in.facts[a_key] == "987654321", f"{st} account mismatch"
+        assert st_in.choices[t_key] == exp_type, f"{st} account_type mismatch"
+
+    # State-specific override replaces CA bank without changing Federal
+    ca_override = _single_w2_model(
+        state="CA",
+        manual_facts={
+            "federal.direct_deposit_routing_number": "121000358",
+            "ca.direct_deposit.routing_number.account_1": "021000021",
+        },
+    )
+    ev_ca = evaluate_return(ca_override, repo)
+    assert ev_ca.compiled_inputs["federal"].facts["direct_deposit_routing_number"] == "121000358"
+    assert ev_ca.compiled_inputs["ca"].facts["direct_deposit.routing_number.account_1"] == "021000021"
+
+
+def test_audit_catches_unreachable_screener_invalid_option_duplicate_and_raw_copy() -> None:
+    repo = TaxPackRepository()
+    fed = repo.load("federal", 2025)
+    bad_iv = InterviewArtifact.model_validate(
+        {
+            "schema_version": 2,
+            "jurisdiction": "federal",
+            "tax_year": 2025,
+            "categories": [{"id": "c1", "title": "Cat"}],
+            "topics": [
+                {
+                    "id": "bad_topic",
+                    "category_id": "c1",
+                    "title": "Bad Topic",
+                    "keywords": ["only_one"],
+                    "steps": [
+                        {
+                            "id": "step_1",
+                            "title": "Step 1",
+                            "show_when": {"op": "input", "id": "_later_screener", "equals": "yes"},
+                            "items": [
+                                {
+                                    "kind": "screener",
+                                    "id": "_later_screener",
+                                    "question": "1 (a) Raw form prefix (see instructions)",
+                                    "control": "radio_pills",
+                                    "options": ["yes", "no"],
+                                },
+                                {
+                                    "kind": "input",
+                                    "input_id": "hdhp_coverage_type",
+                                    "show_when": {
+                                        "op": "input",
+                                        "id": "hdhp_coverage_type",
+                                        "equals": "self-only-typo",
+                                    },
+                                },
+                                {
+                                    "kind": "input",
+                                    "input_id": "hsa_contributions_made",
+                                    "question_override": "1 (a) Raw form prefix (see instructions)",
+                                },
+                            ],
+                        }
+                    ],
+                }
+            ],
+            "fields": {
+                "hdhp_coverage_type": {
+                    "question": "Coverage type",
+                    "control": "text",  # wrong control for choice
+                },
+                "hsa_contributions_made": {
+                    "question": "HSA contributions",
+                    "control": "money",
+                },
+            },
+        }
+    )
+    bad_pack = replace(fed, interview=bad_iv)
+    report = audit_taxpack_interview(bad_pack)
+    err_codes = {f.code for f in report.errors}
+    warn_codes = {f.code for f in report.warnings}
+    assert "unreachable_screener_ref" in err_codes
+    assert "invalid_option_value" in err_codes
+    assert "control_type_mismatch" in err_codes
+    assert "duplicate_step_question" in err_codes
+    assert "too_few_keywords" in warn_codes
+    assert "copy_raw_line_prefix" in warn_codes
+    assert "copy_see_instructions" in warn_codes

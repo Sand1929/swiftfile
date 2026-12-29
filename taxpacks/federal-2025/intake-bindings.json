@@ -451,13 +451,64 @@
       "op": "user_question"
     },
     "annual_advance_payment_of_ptc": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [
+            "annual_advance_ptc"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Line 33C Annual advance PTC"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "annual_applicable_slcsp_premium": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [
+            "annual_slcsp_premium"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Line 33B Annual SLCSP premium"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "annual_enrollment_premiums": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [
+            "annual_enrollment_premiums"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Line 33A Annual enrollment premiums"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "annuities_amount": {
       "op": "user_question"
@@ -500,7 +551,23 @@
       "op": "user_question"
     },
     "aptc_paid_for_marketplace_coverage": {
-      "op": "user_question"
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [
+            "annual_advance_ptc"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Line 33C Advance PTC"
+        }
+      ],
+      "lt_sum": null,
+      "gt_amount": 0,
+      "default": false
     },
     "archer_msa_contributions": {
       "op": "user_question"
@@ -1593,7 +1660,21 @@
       "op": "user_question"
     },
     "enrolled_in_marketplace_qhp_form_1095a": {
-      "op": "user_question"
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Marketplace coverage"
+        }
+      ],
+      "lt_sum": null,
+      "gt_amount": null,
+      "default": false
     },
     "entity_ein.entity_a": {
       "op": "user_question"
@@ -2002,6 +2083,39 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Federal tax withheld"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box4_federal_income_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 4 Federal tax withheld"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box4_federal_income_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 4 Federal tax withheld"
+        },
+        {
+          "doc": "ssa_1099",
+          "fields": [
+            "box6_voluntary_federal_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 6 Federal tax withheld"
         }
       ],
       "default_zero": false,
@@ -2036,7 +2150,15 @@
       "split_part": null
     },
     "federal_poverty_table": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "address.state",
+      "mapping": {
+        "AK": "alaska",
+        "HI": "hawaii"
+      },
+      "dependent_single_override": null,
+      "default": "other_48_states_and_dc",
+      "when_present": null
     },
     "feed_expense": {
       "op": "user_question"
@@ -2118,11 +2240,20 @@
     "first_educational_institution_ein.digit_9": {
       "op": "user_question"
     },
-    "first_educational_institution_name": {
-      "op": "user_question"
-    },
     "first_educational_institution_received_form_1098t_current_year": {
-      "op": "user_question"
+      "op": "choice_if_exists",
+      "sources": [
+        {
+          "doc": "1098_t",
+          "fields": [],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Form 1098-T"
+        }
+      ],
+      "choice_value": "yes"
     },
     "first_educational_institution_received_form_1098t_prior_year_box_7": {
       "op": "user_question"
@@ -2954,13 +3085,45 @@
       "op": "user_question"
     },
     "has_rental_real_estate": {
-      "op": "user_question"
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box1_rents"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Rents"
+        }
+      ],
+      "gt_amount": 0,
+      "lt_sum": null,
+      "default": false
     },
     "has_reportable_rental_real_estate_not_excluded": {
       "op": "user_question"
     },
     "has_royalty_income": {
-      "op": "user_question"
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box2_royalties"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 2 Royalties"
+        }
+      ],
+      "gt_amount": 0,
+      "lt_sum": null,
+      "default": false
     },
     "has_schedule_c_home_office_expenses": {
       "op": "user_question"
@@ -3120,7 +3283,24 @@
       "op": "user_question"
     },
     "hsa_total_distributions_received": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_sa",
+          "fields": [
+            "box1_gross_distribution"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Gross HSA distribution"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "hsa_treated_family_coverage_each_month": {
       "op": "user_question"
@@ -4230,7 +4410,25 @@
       "op": "user_question"
     },
     "other_income_amount": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "other_income_type": {
       "op": "user_question"
@@ -5403,7 +5601,23 @@
       "op": "user_question"
     },
     "received_social_security_retirement_or_disability_benefits": {
-      "op": "user_question"
+      "op": "exists",
+      "sources": [
+        {
+          "doc": "ssa_1099",
+          "fields": [
+            "box5_net_benefits"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 5 Net benefits"
+        }
+      ],
+      "lt_sum": null,
+      "gt_amount": 0,
+      "default": false
     },
     "recent_distributions_received.spouse": {
       "op": "user_question"
@@ -5876,9 +6090,6 @@
     "second_educational_institution_ein.occurrence_9": {
       "op": "user_question"
     },
-    "second_educational_institution_name": {
-      "op": "user_question"
-    },
     "second_educational_institution_received_form_1098t_current_year": {
       "op": "user_question"
     },
@@ -6075,7 +6286,24 @@
       "op": "user_question"
     },
     "social_security_benefits": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "ssa_1099",
+          "fields": [
+            "box5_net_benefits"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 5 Net benefits"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "social_security_lump_sum_election_indicator": {
       "op": "user_question"
@@ -6396,7 +6624,24 @@
       "op": "user_question"
     },
     "student_loan_interest_paid": {
-      "op": "user_question"
+      "op": "sum",
+      "sources": [
+        {
+          "doc": "1098_e",
+          "fields": [
+            "box1_student_loan_interest_received"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 1 Student loan interest"
+        }
+      ],
+      "default_zero": false,
+      "emit_zero_if_matched": false,
+      "abs_value": false,
+      "split_part": null
     },
     "student_loan_interest_requires_pub_970": {
       "op": "user_question"
@@ -6455,6 +6700,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 12 Exempt-interest dividends"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box11_tax_exempt_oid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 11 Tax-exempt OID"
         }
       ],
       "default_zero": false,
@@ -6518,6 +6774,19 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Taxable interest"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
         }
       ],
       "default_zero": false,
@@ -7186,7 +7455,21 @@
       "op": "user_question"
     },
     "use_annual_ptc_calculation": {
-      "op": "user_question"
+      "op": "choice_if_exists",
+      "sources": [
+        {
+          "doc": "1095_a",
+          "fields": [
+            "annual_enrollment_premiums"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Line 33A Annual enrollment premiums"
+        }
+      ],
+      "choice_value": "yes"
     },
     "uses_unit_livestock_or_farm_price_inventory_method": {
       "op": "user_question"
@@ -7665,6 +7948,16 @@
         "qualifying_child_ssn.child_3"
       ],
       "field": "tin_formatted",
+      "transform": "identity"
+    },
+    {
+      "op": "indexed",
+      "doc": "1098_t",
+      "slot_targets": [
+        "first_educational_institution_name",
+        "second_educational_institution_name"
+      ],
+      "field": "institution_name",
       "transform": "identity"
     }
   ]

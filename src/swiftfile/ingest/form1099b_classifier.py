@@ -22,6 +22,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from swiftfile.ingest.form1099b_sections import HEADS, Section, SectionState, section_words
+
 ROW_LABELS: tuple[str, ...] = (
     "ordinary_sale",
     "option_close",
@@ -205,6 +207,7 @@ class TableRowInput:
     has_unknown_basis_marker: bool = False
     is_option_context: bool = False
     open_group_from_prev_page: bool = False
+    display_bbox: tuple[float, float, float, float] | None = None
 
 
 def mask_row_tokens(raw_tokens: list[str]) -> tuple[list[str], str]:
@@ -552,6 +555,8 @@ class Form1099BRowClassifier:
         self._np: Any = None
         self._vocab: dict[str, int] = {}
         self._idf: list[float] = []
+        self._tokens: dict[str, int] = {}
+        self._section_threshold = 0.65
         self.uncertain_threshold: float = 0.35
         self.used_fallback: bool = True
         self.model_version: str = "deterministic_grouped_rule@0.1.0"
@@ -566,7 +571,7 @@ class Form1099BRowClassifier:
 
         try:
             import numpy as np
-            import onnxruntime as ort
+            import onnxruntime as ort  # type: ignore[import-untyped]
         except ImportError:
             return
 
@@ -576,10 +581,8 @@ class Form1099BRowClassifier:
             if verify_checksum:
                 for fname, fpath in (("row_classifier.onnx", onnx_path), ("vocab.json", vocab_path)):
                     expected_sha = files_meta.get(fname, {}).get("sha256")
-                    if expected_sha:
-                        actual_sha = hashlib.sha256(fpath.read_bytes()).hexdigest()
-                        if actual_sha != expected_sha:
-                            return
+                    if hashlib.sha256(fpath.read_bytes()).hexdigest() != expected_sha:
+                        return
 
             vocab_data = json.loads(vocab_path.read_text(encoding="utf-8"))
             opts = ort.SessionOptions()
@@ -593,6 +596,27 @@ class Form1099BRowClassifier:
             self._np = np
             self._vocab = {str(k): int(v) for k, v in vocab_data["vocab"].items()}
             self._idf = [float(x) for x in vocab_data["idf"]]
+            inputs = {x.name: x.shape[-1] for x in self._session.get_inputs()}
+            outputs = {x.name: x.shape[-1] for x in self._session.get_outputs()}
+            expected_inputs = {"row_features": 85 + len(self._vocab)}
+            expected_outputs = {"logits": len(ROW_LABELS)}
+            if rec["schema_version"] == "2.0":
+                if vocab_data["section_heads"] != HEADS:
+                    raise ValueError("Incompatible section classes")
+                self._tokens = vocab_data["section_tokens"]
+                self._section_threshold = float(vocab_data["section_threshold"])
+                if not 0.5 < self._section_threshold <= 1 or not self._tokens:
+                    raise ValueError("Invalid section configuration")
+                if sorted(self._tokens.values()) != list(range(len(self._tokens))):
+                    raise ValueError("Invalid section vocabulary")
+                expected_inputs["tokens"] = len(self._tokens)
+                expected_outputs.update({key: len(values) for key, values in HEADS.items()})
+            if (
+                inputs != expected_inputs
+                or outputs != expected_outputs
+                or rec["io_contract"]["output"]["labels"] != list(ROW_LABELS)
+            ):
+                raise ValueError("Incompatible model contract")
             self.uncertain_threshold = float(
                 rec.get("io_contract", {}).get("output", {}).get("uncertain_threshold", 0.35)
             )
@@ -601,11 +625,18 @@ class Form1099BRowClassifier:
             self.used_fallback = False
         except Exception:
             self._session = None
+            self._tokens = {}
             self.used_fallback = True
+
+    @property
+    def has_sections(self) -> bool:
+        return bool(self._tokens) and not self.used_fallback
 
     def _build_matrix(self, rows: list[TableRowInput]) -> Any:
         np = self._np
         dense = np.asarray(_extract_dense_features(rows), dtype=np.float32)
+        if self.has_sections:
+            dense[:, 16] = 0  # Suppress the legacy form-type feature, as in training.
         n = len(rows)
         v = len(self._vocab)
         bow = np.zeros((n, v), dtype=np.float32)
@@ -621,13 +652,21 @@ class Form1099BRowClassifier:
         return np.concatenate([dense, bow], axis=1).astype(np.float32)
 
     def predict_document(self, rows: list[TableRowInput]) -> list[str]:
+        return self.predict_with_sections(rows)[0]
+
+    def predict_with_sections(
+        self, rows: list[TableRowInput]
+    ) -> tuple[list[str], list[Section]]:
+        """Return aligned labels and optional heading evidence, with no cross-document state."""
         if not rows:
-            return []
+            return [], []
         if self.used_fallback or self._session is None or self._np is None:
-            return self.fallback.predict(rows)
+            return self.fallback.predict(rows), []
 
         np = self._np
-        preds_by_id: dict[str, str] = {}
+        labels: list[str] = []
+        sections: list[Section] = []
+        state = SectionState()
         n = len(rows)
         start = 0
         max_block = 48
@@ -652,21 +691,45 @@ class Form1099BRowClassifier:
                     prefix_rows = prev_tail
 
             combined = prefix_rows + rows[start:end]
-            prefix_ids = {r.row_id for r in prefix_rows}
-            x_mat = self._build_matrix(combined)
-            logits = self._session.run(["logits"], {"row_features": x_mat[None, :, :]})[0][0]
-            shifted = logits - logits.max(axis=-1, keepdims=True)
-            probs = np.exp(shifted)
-            probs /= probs.sum(axis=-1, keepdims=True)
+            inputs = {"row_features": self._build_matrix(combined)[None, :, :]}
+            names = ["logits"]
+            if self.has_sections:
+                tokens = np.zeros((1, len(combined), len(self._tokens)), dtype=np.float32)
+                for i, r in enumerate(combined):
+                    for word in section_words(r.masked_text):
+                        if word in self._tokens:
+                            tokens[0, i, self._tokens[word]] = 1
+                inputs["tokens"] = tokens
+                names.extend(HEADS)
 
-            for r, pvec in zip(combined, probs):
-                if r.row_id in prefix_ids:
-                    continue
-                best_idx = int(np.argmax(pvec))
-                if float(pvec[best_idx]) < self.uncertain_threshold:
-                    preds_by_id[r.row_id] = "uncertain"
-                else:
-                    preds_by_id[r.row_id] = ROW_LABELS[best_idx]
+            probabilities = {}
+            for name, out in zip(names, self._session.run(names, inputs), strict=True):
+                scores = np.exp(out[0] - out[0].max(axis=-1, keepdims=True))
+                probabilities[name] = scores / scores.sum(axis=-1, keepdims=True)
+            for i in range(len(prefix_rows), len(combined)):
+                r = combined[i]
+                p = probabilities["logits"][i]
+                label = ROW_LABELS[p.argmax()] if p.max() >= self.uncertain_threshold else "uncertain"
+                if self.has_sections:
+                    event = {}
+                    for key, choices in HEADS.items():
+                        p = probabilities[key][i]
+                        value = choices[p.argmax()]
+                        if not p.max() >= self._section_threshold:
+                            value = {
+                                "boundary": "uncertain",
+                                "form": "other",
+                                "security": "keep",
+                            }.get(key, "unknown")
+                        event[key] = value
+                    if label == "category_total" and event["boundary"] == "recap":
+                        label = "other"
+                    if label == "security_subtotal" and event["boundary"] == "end":
+                        label = "category_total"
+                    sections.append(state.advance(
+                        r.page_num, r.row_id, r.masked_text, label, label in TRANSACTION_LABELS, event
+                    ))
+                labels.append(label)
             start = end
 
-        return [preds_by_id[r.row_id] for r in rows]
+        return labels, sections

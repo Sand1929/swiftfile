@@ -150,3 +150,69 @@ class Form1098(SwiftFileModel):
     box5_mortgage_insurance_premiums: Cents = ZERO_CENTS
     box6_points_paid: Cents = ZERO_CENTS
     box10_property_taxes: Cents = ZERO_CENTS
+
+
+class Form1098E(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    lender_name: str
+    box1_student_loan_interest_received: Cents = ZERO_CENTS
+
+
+class Form1098T(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    institution_name: str
+    box1_payments_received: Cents = ZERO_CENTS
+    box5_scholarships_or_grants: Cents = ZERO_CENTS
+
+
+class Form1099MISC(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    payer_name: str
+    box1_rents: Cents = ZERO_CENTS
+    box2_royalties: Cents = ZERO_CENTS
+    box3_other_income: Cents = ZERO_CENTS
+    box4_federal_income_tax_withheld: Cents = ZERO_CENTS
+    box8_substitute_payments: Cents = ZERO_CENTS
+    state_rows: tuple[StateWithholdingRow, ...] = ()
+
+
+class Form1099OID(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    payer_name: str
+    box1_original_issue_discount: Cents = ZERO_CENTS
+    box2_other_periodic_interest: Cents = ZERO_CENTS
+    box4_federal_income_tax_withheld: Cents = ZERO_CENTS
+    box8_oid_on_us_treasury: Cents = ZERO_CENTS
+    box11_tax_exempt_oid: Cents = ZERO_CENTS
+    state_rows: tuple[StateWithholdingRow, ...] = ()
+
+
+class Form1099SA(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    trustee_name: str
+    box1_gross_distribution: Cents = ZERO_CENTS
+    box2_earnings_on_excess_contributions: Cents = ZERO_CENTS
+    box3_distribution_code: str | None = None
+
+
+class FormSSA1099(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    box3_benefits_paid: Cents = ZERO_CENTS
+    box4_benefits_repaid: Cents = ZERO_CENTS
+    box5_net_benefits: Cents = ZERO_CENTS
+    box6_voluntary_federal_tax_withheld: Cents = ZERO_CENTS
+
+
+class Form1095A(SwiftFileModel):
+    id: str
+    recipient_filer_id: str
+    marketplace_id: str = ""
+    annual_enrollment_premiums: Cents = ZERO_CENTS
+    annual_slcsp_premium: Cents = ZERO_CENTS
+    annual_advance_ptc: Cents = ZERO_CENTS

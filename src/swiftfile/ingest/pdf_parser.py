@@ -10,12 +10,38 @@ from typing import Any
 
 import pymupdf
 
+from swiftfile.ingest.form1099_summary_parser import (
+    detect_unsupported_nonzero_forms,
+    extract_1099_summary_candidates,
+)
 from swiftfile.ingest.form1099b_parser import has_1099b_or_da_tables, parse_1099b_pdf_detailed
 from swiftfile.ingest.models import IngestionResult, ParsedDocumentCandidate, SupportedDocType
 from swiftfile.ingest.w2_parser import parse_w2
 
 _MIN_TEXT_CHARS_FOR_DIGITAL_PDF = 25
+_IMAGE_PAGE_COVERAGE_THRESHOLD = 0.5
 _MONEY_RE = re.compile(r"\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{2})?|[0-9]+(?:\.[0-9]{2})?)")
+
+
+def _find_image_only_pages(doc: Any, pages_text: list[str]) -> list[int]:
+    """Return 1-based page numbers that contain raster images without a usable text layer."""
+    scanned_pages: list[int] = []
+    for idx, text in enumerate(pages_text):
+        if len("".join(text.split())) >= _MIN_TEXT_CHARS_FOR_DIGITAL_PDF:
+            continue
+        page = doc[idx]
+        page_area = float(page.rect.get_area())
+        if page_area <= 0:
+            continue
+        img_area = 0.0
+        for info in page.get_image_info():
+            bbox = info.get("bbox")
+            if bbox is not None:
+                rect = pymupdf.Rect(bbox)  # type: ignore[no-untyped-call]
+                img_area += float(rect.get_area())
+        if img_area / page_area >= _IMAGE_PAGE_COVERAGE_THRESHOLD:
+            scanned_pages.append(idx + 1)
+    return scanned_pages
 
 
 def _money_str_to_cents(raw: str) -> int:
@@ -39,7 +65,9 @@ def _extract_after(text: str, patterns: tuple[str, ...]) -> int | None:
 
 def _classify_pdf_text(text: str) -> SupportedDocType:
     upper = text.upper()
-    if re.search(r"\bFORM\s+W-2\b|\bWAGE\s+AND\s+TAX\s+STATEMENT\b", upper):
+    if "WAGE AND TAX STATEMENT" in upper or (
+        re.search(r"\bFORM\s+W-2\b", upper) and "1099-" not in upper
+    ):
         return "w2"
     if (
         "1099-B" in upper
@@ -58,6 +86,25 @@ def _classify_pdf_text(text: str) -> SupportedDocType:
         return "1099_g"
     if "1099-R" in upper or "DISTRIBUTIONS FROM PENSIONS" in upper:
         return "1099_r"
+    if "1099-MISC" in upper or "MISCELLANEOUS INFORMATION" in upper or "MISCELLANEOUS INCOME" in upper:
+        return "1099_misc"
+    if "1099-OID" in upper or "ORIGINAL ISSUE DISCOUNT" in upper:
+        return "1099_oid"
+    if "1099-SA" in upper or "DISTRIBUTIONS FROM AN HSA" in upper:
+        return "1099_sa"
+    if "SSA-1099" in upper or "SOCIAL SECURITY BENEFIT STATEMENT" in upper:
+        return "ssa_1099"
+    if "1098-E" in upper or "STUDENT LOAN INTEREST STATEMENT" in upper:
+        return "1098_e"
+    if "1098-T" in upper or "TUITION STATEMENT" in upper:
+        return "1098_t"
+    if "1095-A" in upper or "HEALTH INSURANCE MARKETPLACE STATEMENT" in upper:
+        return "1095_a"
+    if (
+        re.search(r"\bFORM\s+1098\b(?!\s*[\-\s]*(?:T|E|C|F|Q)\b)", upper)
+        or "MORTGAGE INTEREST STATEMENT" in upper
+    ):
+        return "1098"
     if re.search(r"\bW-2\b", upper) and "WAGES" in upper:
         return "w2"
     return "unknown"
@@ -208,36 +255,87 @@ def parse_digital_pdf(
 ) -> IngestionResult:
     """Extract candidate tax forms from a text-selectable digital PDF (detecting scanned PDFs)."""
     pages_text: list[str] = []
+    candidates: list[ParsedDocumentCandidate] = []
+    warnings: list[str] = []
+
     with pymupdf.open(pdf_path) as doc:  # type: ignore[no-untyped-call]
         for idx in range(len(doc)):
             page = doc[idx]
             pages_text.append(page.get_text("text"))
         full_text = "\n".join(pages_text)
+        image_only_pages = _find_image_only_pages(doc, pages_text)
+        non_ws_len = len("".join(full_text.split()))
+
+        if non_ws_len < _MIN_TEXT_CHARS_FOR_DIGITAL_PDF and not doc.is_form_pdf:
+            return IngestionResult(
+                source_path=str(pdf_path),
+                file_kind="pdf",
+                is_scanned_pdf=True,
+                candidates=(),
+                warnings=(
+                    (
+                        "This PDF appears to be a scanned image with no selectable text layer. "
+                        "OCR is not enabled in v1 — view it side-by-side and enter the boxes manually."
+                    ),
+                ),
+            )
+
         doc_type = doc_hint or _classify_pdf_text(full_text)
         if doc_type == "w2" or (doc_type == "unknown" and doc.is_form_pdf):
-            candidates = parse_w2(doc, pages_text, filer_id)
-            if candidates:
+            w2_candidates = parse_w2(doc, pages_text, filer_id)
+            if w2_candidates:
                 return IngestionResult(
                     str(pdf_path),
                     "pdf",
                     False,
-                    candidates,
-                    tuple(dict.fromkeys(w for c in candidates for w in c.warnings)),
+                    w2_candidates,
+                    tuple(dict.fromkeys(w for c in w2_candidates for w in c.warnings)),
                 )
-        if doc_type == "1099_b" or (doc_hint is None and has_1099b_or_da_tables(doc)):
+
+        has_1099b = doc_type == "1099_b" or (doc_hint is None and has_1099b_or_da_tables(doc))
+        if has_1099b:
             b_res = parse_1099b_pdf_detailed(doc)
             if b_res.editable_lots or b_res.review_only_lots or b_res.rejected_groups:
                 cand_b = b_res.to_candidate(filer_id=filer_id)
-                return IngestionResult(
-                    source_path=str(pdf_path),
-                    file_kind="pdf",
-                    is_scanned_pdf=False,
-                    candidates=(cand_b,),
-                    warnings=cand_b.warnings,
-                )
+                candidates.append(cand_b)
+                warnings.extend(cand_b.warnings)
 
-    non_ws_len = len("".join(full_text.split()))
-    if non_ws_len < _MIN_TEXT_CHARS_FOR_DIGITAL_PDF:
+        if doc_hint != "1099_b":
+            summary_candidates = extract_1099_summary_candidates(
+                doc,
+                filer_id=filer_id,
+                doc_hint=doc_hint,
+                consolidated=bool(candidates) or len(doc) > 2,
+            )
+            candidates.extend(summary_candidates)
+            for cand in summary_candidates:
+                warnings.extend(cand.warnings)
+
+        unsupported_forms = detect_unsupported_nonzero_forms(doc)
+        if unsupported_forms:
+            warnings.append(
+                "Additional unsupported tax sections with non-zero amounts were detected ("
+                + ", ".join(unsupported_forms)
+                + "). Review the PDF and enter them manually."
+            )
+
+    if candidates:
+        if image_only_pages:
+            pages_str = ", ".join(str(p) for p in image_only_pages)
+            warnings.append(
+                f"Page(s) {pages_str} appear to be scanned images with no selectable text layer "
+                "and were not parsed automatically."
+            )
+        return IngestionResult(
+            source_path=str(pdf_path),
+            file_kind="pdf",
+            is_scanned_pdf=False,
+            candidates=tuple(candidates),
+            warnings=tuple(dict.fromkeys(warnings)),
+        )
+
+    if image_only_pages:
+        pages_str = ", ".join(str(p) for p in image_only_pages)
         return IngestionResult(
             source_path=str(pdf_path),
             file_kind="pdf",
@@ -245,8 +343,9 @@ def parse_digital_pdf(
             candidates=(),
             warnings=(
                 (
-                    "This PDF appears to be a scanned image with no selectable text layer. "
-                    "OCR is not enabled in v1 — view it side-by-side and enter the boxes manually."
+                    f"Page(s) {pages_str} of this PDF are scanned images with no selectable text layer, "
+                    "and no tax form boxes could be extracted automatically. "
+                    "View the PDF side-by-side and enter the boxes manually."
                 ),
             ),
         )
@@ -255,23 +354,37 @@ def parse_digital_pdf(
         return IngestionResult(
             str(pdf_path),
             "pdf",
-            False,
+            bool(image_only_pages),
             warnings=("No reliable W-2 fields found. Enter the document manually.",),
         )
-    if doc_type == "1099_int":
-        cand = _extract_1099_int(full_text, filer_id)
+
+    if doc_type in (
+        "1099_int",
+        "1099_div",
+        "1099_g",
+        "1099_nec",
+        "1099_r",
+        "1099_misc",
+        "1099_oid",
+        "1099_sa",
+        "ssa_1099",
+        "1098",
+        "1098_e",
+        "1098_t",
+        "1095_a",
+    ):
+        label = "Form 1098" if doc_type == "1098" else doc_type.upper().replace("_", "-")
         return IngestionResult(
-            source_path=str(pdf_path), file_kind="pdf", is_scanned_pdf=False, candidates=(cand,)
-        )
-    if doc_type == "1099_div":
-        cand = _extract_1099_div(full_text, filer_id)
-        return IngestionResult(
-            source_path=str(pdf_path), file_kind="pdf", is_scanned_pdf=False, candidates=(cand,)
-        )
-    if doc_type == "1099_g":
-        cand = _extract_1099_g(full_text, filer_id)
-        return IngestionResult(
-            source_path=str(pdf_path), file_kind="pdf", is_scanned_pdf=False, candidates=(cand,)
+            source_path=str(pdf_path),
+            file_kind="pdf",
+            is_scanned_pdf=False,
+            candidates=(),
+            warnings=(
+                (
+                    f"Detected {label} text, but no reliable box amounts could be extracted. "
+                    "Please enter the boxes manually."
+                ),
+            ),
         )
 
     return IngestionResult(

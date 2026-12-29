@@ -6,13 +6,16 @@ import json
 from pathlib import Path
 
 import pymupdf
+import pytest
 
 from swiftfile.ingest import (
     Form1099BRowClassifier,
     parse_1099b_pdf_detailed,
     parse_digital_pdf,
 )
-from swiftfile.ingest.form1099b_classifier import default_artifact_dir
+from swiftfile.ingest.form1099b_classifier import TableRowInput, default_artifact_dir
+from swiftfile.ingest.form1099b_parser import _column_wash_cents
+from swiftfile.ingest.form1099b_sections import HEADS, SectionState
 from swiftfile.model import Form1099B
 
 
@@ -66,7 +69,8 @@ def _build_grouped_option_and_stock_pdf(path: Path, *, corrupt_batch_total: bool
 def test_bundled_onnx_artifact_loads_and_verifies_checksum() -> None:
     clf = Form1099BRowClassifier()
     assert not clf.used_fallback
-    assert "compact_bigru_onnx" in clf.model_version
+    assert clf.model_version == "compact_bigru_onnx@0.3.0"
+    assert clf.has_sections
 
 
 def test_parse_1099b_pdf_cross_page_options_and_stock(tmp_path: Path) -> None:
@@ -83,6 +87,8 @@ def test_parse_1099b_pdf_cross_page_options_and_stock(tmp_path: Path) -> None:
     assert sum(r.proceeds_cents or 0 for r in detailed.review_only_lots) == 4139_85
     assert detailed.editable_lots[0].proceeds_cents == 2100_00
     assert detailed.editable_lots[0].cost_basis_cents == 1500_00
+    assert detailed.editable_lots[0].form8949_box == "A"
+    assert detailed.editable_lots[0].section_row_ids
 
     # End-to-end parse_digital_pdf() returns strict valid Form1099B payload (options stay out of auto-filing)
     ingest_res = parse_digital_pdf(pdf)
@@ -192,3 +198,133 @@ def test_deterministic_fallback_when_artifact_absent_or_tampered(tmp_path: Path)
     assert len(res.editable_lots) == 1
     assert len(res.review_only_lots) == 5
     assert len(res.rejected_groups) == 0
+
+
+def test_section_evidence_must_be_consistent_and_local() -> None:
+    state = SectionState()
+    keep = dict.fromkeys(HEADS, "keep")
+    start = dict(keep, boundary="start", form="1099-B", term="long", proceeds="net")
+    covered = dict(keep, boundary="continue", basis="reported", box="D")
+    state.advance(1, "term", "", "other", False, start)
+    state.advance(1, "basis", "Form 8949 Part II D", "other", False, covered)
+    trade = state.advance(2, "sale", "", "ordinary_sale", True, keep)
+    assert (trade.term, trade.basis, trade.box, trade.proceeds) == ("long", "reported", "D", "net")
+    assert trade.evidence == ("term", "basis")
+    assert not state.advance(4, "gap", "", "ordinary_sale", True, keep).box
+    for text in ("Box A", "Box D or Box E", "D"):
+        state.advance(4, "term", "", "other", False, start)
+        assert state.advance(4, "basis", text, "other", False, covered).conflict
+    state.advance(4, "term", "", "other", False, dict(start, term="short"))
+    assert state.advance(4, "basis", "Box D", "other", False, covered).conflict
+
+
+def test_section_model_bypasses_legacy_reader_and_checks_totals(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def forbid_legacy(*args: object) -> None:
+        pytest.fail("Model inference must not use the legacy heading detector")
+
+    monkeypatch.setattr("swiftfile.ingest.form1099b_parser._update_section", forbid_legacy)
+    pdf = _build_grouped_option_and_stock_pdf(tmp_path / "totals.pdf")
+    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+        page = doc[1]
+        (amount,) = page.search_for("6,239.85")
+        page.add_redact_annot(amount)
+        page.apply_redactions()
+        page.insert_text((amount.x0, 206), "7,239.85", fontsize=8)
+        result = parse_1099b_pdf_detailed(doc)
+    assert not result.editable_lots
+    assert any("total_mismatch" in r.review_reasons for r in result.review_only_lots)
+    assert any(not c.passed for c in result.reconciliation_checks)
+
+
+def test_unflagged_wash_requires_column_alignment_and_printed_gain() -> None:
+    row = TableRowInput(
+        row_id="sale", page_num=1, row_index_on_page=5,
+        raw_text="120.00 140.00 0.00 15.00 (5.00)", masked_text="",
+        x0=0.1, x1=0.9, y0=0.1, y1=0.11,
+        is_page_start=False, is_page_end=False, section_caption="",
+        form_type="1099-B", holding_period="short_term", basis_reported="covered",
+        form8949_box="A", token_x_centers=[0.40, 0.48, 0.56, 0.64, 0.72],
+    )
+    assert _column_wash_cents(row, 0.63, 12000, 14000) == 1500
+    assert _column_wash_cents(row, None, 12000, 14000) == 0
+    row.raw_text = "120.00 140.00 0.00 15.00 (6.00)"
+    assert _column_wash_cents(row, 0.63, 12000, 14000) is None
+    # Brokers that print raw gain/loss (proceeds - basis) before wash adjustment
+    row.raw_text = "120.00 140.00 0.00 15.00 (20.00)"
+    assert _column_wash_cents(row, 0.63, 12000, 14000) == 1500
+
+
+def test_rotated_page_source_bbox_matches_displayed_page(tmp_path: Path) -> None:
+    pdf = _build_grouped_option_and_stock_pdf(tmp_path / "rotated.pdf")
+    rotated = tmp_path / "rotated90.pdf"
+    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+        for page in doc:
+            page.set_rotation(90)
+        doc.save(str(rotated))
+
+    with pymupdf.open(rotated) as doc:  # type: ignore[no-untyped-call]
+        detailed = parse_1099b_pdf_detailed(doc)
+        assert len(detailed.editable_lots) == 1
+        assert len(detailed.review_only_lots) == 5
+        cand = detailed.to_candidate()
+        assert len(cand.review_items) == 5
+        assert all(item["row_label"] == "option_close" for item in cand.review_items)
+        lot = detailed.editable_lots[0]
+        assert lot.source.bbox is not None
+        page = doc[lot.source.page - 1]
+        x0, y0, x1, y1 = lot.source.bbox
+        clip = pymupdf.Rect(  # type: ignore[no-untyped-call]
+            x0 * page.rect.width,
+            y0 * page.rect.height,
+            x1 * page.rect.width,
+            y1 * page.rect.height,
+        )
+        words_in_clip = [
+            w[4]
+            for w in page.get_text("words")
+            if (pymupdf.Rect(w[:4]) * page.rotation_matrix).intersects(clip)  # type: ignore[no-untyped-call]
+        ]
+        assert "06/15/25" in words_in_clip
+        assert "2,100.00" in words_in_clip
+
+
+def test_blank_basis_with_distant_withholding_not_coerced_to_zero(tmp_path: Path) -> None:
+    pdf = tmp_path / "blank_basis_wh.pdf"
+    doc = pymupdf.open()  # type: ignore[no-untyped-call]
+    p = doc.new_page(width=792, height=612)
+    lines = [
+        (36, 40, "2025 Form 1099-B Proceeds from Broker and Barter Exchange Transactions"),
+        (36, 56, "NONCOVERED SECURITIES WITH UNDETERMINED TERM (Box 5 Noncovered security)"),
+        (36, 72, "Description (Box 1a)"),
+        (180, 72, "Date acquired"),
+        (250, 72, "Date sold"),
+        (320, 72, "Proceeds"),
+        (400, 72, "Cost or other basis"),
+        (680, 72, "Federal tax withheld"),
+        (36, 92, "ACME 01/17/25 CALL $50.00 / CUSIP: 000000100"),
+        (200, 108, "1.000   01/17/25"),
+        (320, 108, "500.00"),
+        (690, 108, "0.00"),
+        (36, 128, "Total Noncovered Securities"),
+        (320, 128, "500.00"),
+        (690, 128, "0.00"),
+    ]
+    for x, y, txt in lines:
+        p.insert_text((x, y), txt, fontsize=8)
+    doc.save(str(pdf))  # type: ignore[no-untyped-call]
+    doc.close()  # type: ignore[no-untyped-call]
+
+    with pymupdf.open(pdf) as opened:  # type: ignore[no-untyped-call]
+        res = parse_1099b_pdf_detailed(opened)
+    assert not res.editable_lots
+    assert len(res.review_only_lots) == 1
+    lot = res.review_only_lots[0]
+    assert lot.proceeds_cents == 500_00
+    assert lot.basis_is_unknown is True
+    assert lot.cost_basis_cents is None
+    cand = res.to_candidate()
+    assert len(cand.review_items) == 1
+    assert cand.review_items[0]["basis_is_unknown"] is True
+    assert cand.review_items[0]["cost_basis"] is None

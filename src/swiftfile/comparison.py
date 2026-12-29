@@ -113,10 +113,11 @@ def _read_box(box: WidgetBinding, words: list[tuple[Any, ...]]) -> str | None:
             return None
     text = "".join(w[4] for w in matches).strip().replace("−", "-")
     if text.startswith("(") and text.endswith(")"):
-        text = "-" + text[1:-1]
-    if not re.fullmatch(r"-?\$?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]{1,2})?", text):
+        text = "-" + text[1:-1].strip()
+    # Some tax software (e.g. TurboTax/Intuit) prints whole dollars with a trailing period ("1,234.").
+    if not re.fullmatch(r"-?\$?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)(?:\.[0-9]{0,2})?", text):
         return None
-    return text.replace("$", "")
+    return text.replace("$", "").rstrip(".")
 
 
 def read_filed_amounts(form: LoadedForm, path: Path, year: int) -> dict[str, str]:

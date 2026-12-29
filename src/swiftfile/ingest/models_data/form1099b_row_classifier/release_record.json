@@ -1,38 +1,27 @@
 {
-  "schema_version": "1.0",
-  "generated_at_utc": "2026-12-28T06:28:24.920688+00:00",
-  "code_revision": "e72c7b0",
+  "schema_version": "2.0",
   "artifact": {
     "name": "compact_bigru_onnx",
-    "version": "0.1.0",
-    "architecture": "RowBlockBiGRU(2-layer bidirectional GRU, hidden=96)",
+    "version": "0.3.0",
+    "architecture": "RowBlockBiGRU with refitted row head and seven section/security heads",
+    "license": "Proprietary / Internal SwiftFile Model Artifact (ONNX Runtime MIT license)",
     "files": {
       "row_classifier.onnx": {
-        "sha256": "2acfcc51893ab623e7739ba8e2f0d75c1469eef5f3052d00a5f761ca80368088",
-        "size_bytes": 1713663
+        "sha256": "86d5c8b83935614e11505f1e12fd94db5ac3e3b8b6336c75f1e6e2b0a09d3369",
+        "size_bytes": 2342109
       },
       "vocab.json": {
-        "sha256": "8056c3b6138ddca3ec4d09ba5a4fadb5bf84fbf1cc80b846a07cde85d1bacc34",
-        "size_bytes": 17086
+        "sha256": "c0e4f1ec101992c7f93090d825365ec702d85da1ac071ad600ac09b98a50d06c",
+        "size_bytes": 24266
       }
-    },
-    "license": "Proprietary / Internal SwiftFile Model Artifact (ONNX Runtime MIT license)",
-    "rollback_version": "deterministic_grouped_rule@0.1.0",
-    "offline_fallback": "DeterministicGroupedRuleReader (invoked automatically if artifact absent or checksum mismatch)"
+    }
   },
   "io_contract": {
-    "input": {
-      "tensor_name": "row_features",
-      "dtype": "float32",
-      "shape": [
-        "batch=1",
-        "seq_len (<=54 rows including <=6 carryover context rows)",
-        469
-      ],
-      "description": "Per-row concatenation of 85 domain-invariant structural/geometric features and masked structural vocabulary TF-IDF vector (no raw PII or financial amounts)."
+    "inputs": {
+      "row_features": 469,
+      "tokens": 352
     },
     "output": {
-      "type": "class probability distribution over 10 row-structure labels",
       "labels": [
         "ordinary_sale",
         "option_close",
@@ -46,21 +35,37 @@
         "uncertain"
       ],
       "uncertain_threshold": 0.35,
-      "constraints": [
-        "Model outputs ONLY one row-structure class per row ID.",
-        "Model has NO output field for financial amounts or tax categories.",
-        "Local SwiftFile reader resolves row IDs to original unmasked PDF tokens and bounding boxes.",
-        "Recovered option rows (option_close, expiration) are NEVER eligible for automatic filing.",
-        "Missing or unknown cost basis is preserved as null (basis_is_unknown=true), never coerced to 0.0."
+      "section_heads": [
+        "boundary",
+        "form",
+        "term",
+        "basis",
+        "box",
+        "proceeds",
+        "security"
       ]
     }
   },
   "training_provenance": {
+    "documents": 89,
+    "perturbations": 900,
+    "profile": "all_data",
+    "row_head_examples": 48485,
+    "files": {
+      "data/masked_blocks/train_real_syn_perturbed.jsonl": "09ce02bc5a6f7b2f49c4dc9e90eb6f94dd79dc62527ad764ff63f6a59782b84c",
+      "data/masked_blocks/val.jsonl": "75b3b48521cd81c47b435cf74d5d54aae650e30d9cfcd3cdd37c77d9bc087dbd",
+      "data/masked_blocks/locked_test.jsonl": "ae11226c394c22514b5b706b3320c44a604b76a1f7a2fcf759da8da342b91a96",
+      "data/masked_blocks/fictional_stress.jsonl": "7e8d72b190e9a858284d687fbe07575b2c5ce642f7bc2eb26b2b8dbfeaf4e191"
+    },
     "seed": 42,
-    "train_dataset_sha256": "e245be1272067cbc2ef524acdd01ca822d93c8c14eb361bba5460be0a33f70a7",
-    "val_macro_f1": 0.99296,
-    "train_time_seconds": 160.5
+    "epochs": 24,
+    "masked_blocks": 1245,
+    "extra_fragments": 1680,
+    "torch": "2.10.0",
+    "device": "cpu",
+    "elapsed_s": 33.37,
+    "backbone_sha256": "2acfcc51893ab623e7739ba8e2f0d75c1469eef5f3052d00a5f761ca80368088"
   },
-  "evaluation_summary_ref": "artifacts/evaluation/bigru_robust_comparison.json",
-  "decision": "APPROVED_FOR_SWIFTFILE_HANDOFF_WITH_SECTION_SCOPING_GUARD"
+  "evaluation": "In-sample regression only; no independent holdout score.",
+  "rollback_version": "compact_bigru_onnx@0.2.0"
 }

@@ -737,10 +737,24 @@
       "op": "user_question"
     },
     "direct_deposit_account_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.account_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "direct_deposit_account_type": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "direct_deposit.account_type",
+      "mapping": {
+        "checking": "checking",
+        "savings": "savings"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
     },
     "direct_deposit_authorize": {
       "op": "user_question"
@@ -749,7 +763,13 @@
       "op": "user_question"
     },
     "direct_deposit_routing_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.routing_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "discharge_of_business_indebtedness_fed_as_filed": {
       "op": "user_question"
@@ -1075,6 +1095,31 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Capital gains"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
         }
       ],
       "default_zero": true,
@@ -1643,6 +1688,30 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Capital gains"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
         }
       ],
       "default_zero": true,
@@ -2540,6 +2609,19 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Taxable interest"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
         }
       ],
       "default_zero": false,
@@ -2911,6 +2993,32 @@
             "state": "MD"
           },
           "label": "MD Tax Withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "MD Tax Withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "MD Tax Withheld"
         }
       ],
       "default_zero": false,
@@ -2988,6 +3096,32 @@
         },
         {
           "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "MD Tax Withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "MD Tax Withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
           "fields": [
             "state_tax_withheld"
           ],
@@ -3085,6 +3219,32 @@
             "state": "MD"
           },
           "label": "1099-INT MD state tax withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "1099-INT MD state tax withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "1099-INT MD state tax withheld"
         }
       ],
       "default_zero": false,
@@ -3172,6 +3332,32 @@
             "state": "MD"
           },
           "label": "1099-INT MD state tax withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "1099-INT MD state tax withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MD"
+          },
+          "label": "1099-INT MD state tax withheld"
         }
       ],
       "default_zero": false,
@@ -3248,6 +3434,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 3 U.S. Treasury interest (MD subtraction)"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 8 U.S. Treasury OID (MD subtraction)"
         }
       ],
       "default_zero": false,

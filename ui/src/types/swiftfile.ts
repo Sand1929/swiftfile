@@ -138,6 +138,104 @@ export interface Form1099G {
   state_rows: StateWithholdingRow[];
 }
 
+export interface Form1099NEC {
+  id: string;
+  recipient_filer_id: string;
+  payer_name: string;
+  payer_tin?: string | null;
+  box1_nonemployee_compensation: number;
+  box4_federal_income_tax_withheld: number;
+  state_rows: StateWithholdingRow[];
+}
+
+export interface Form1099R {
+  id: string;
+  recipient_filer_id: string;
+  payer_name: string;
+  box1_gross_distribution: number;
+  box2a_taxable_amount: number | null;
+  box4_federal_income_tax_withheld: number;
+  box7_distribution_code: string | null;
+  ira_sep_simple: boolean;
+  state_rows: StateWithholdingRow[];
+}
+
+export interface Form1098 {
+  id: string;
+  recipient_filer_id: string;
+  lender_name: string;
+  box1_mortgage_interest_received: number;
+  box5_mortgage_insurance_premiums: number;
+  box6_points_paid: number;
+  box10_property_taxes: number;
+}
+
+export interface Form1098E {
+  id: string;
+  recipient_filer_id: string;
+  lender_name: string;
+  box1_student_loan_interest_received: number;
+}
+
+export interface Form1098T {
+  id: string;
+  recipient_filer_id: string;
+  institution_name: string;
+  box1_payments_received: number;
+  box5_scholarships_or_grants: number;
+}
+
+export interface Form1099MISC {
+  id: string;
+  recipient_filer_id: string;
+  payer_name: string;
+  box1_rents: number;
+  box2_royalties: number;
+  box3_other_income: number;
+  box4_federal_income_tax_withheld: number;
+  box8_substitute_payments: number;
+  state_rows: StateWithholdingRow[];
+}
+
+export interface Form1099OID {
+  id: string;
+  recipient_filer_id: string;
+  payer_name: string;
+  box1_original_issue_discount: number;
+  box2_other_periodic_interest: number;
+  box4_federal_income_tax_withheld: number;
+  box8_oid_on_us_treasury: number;
+  box11_tax_exempt_oid: number;
+  state_rows: StateWithholdingRow[];
+}
+
+export interface Form1099SA {
+  id: string;
+  recipient_filer_id: string;
+  trustee_name: string;
+  box1_gross_distribution: number;
+  box2_earnings_on_excess_contributions: number;
+  box3_distribution_code: string | null;
+}
+
+export interface FormSSA1099 {
+  id: string;
+  recipient_filer_id: string;
+  box3_benefits_paid: number;
+  box4_benefits_repaid: number;
+  box5_net_benefits: number;
+  box6_voluntary_federal_tax_withheld: number;
+}
+
+export interface Form1095A {
+  id: string;
+  recipient_filer_id: string;
+  marketplace_id: string;
+  annual_enrollment_premiums: number;
+  annual_slcsp_premium: number;
+  annual_advance_ptc: number;
+}
+
 export interface CapitalAssetLot {
   description: string;
   date_acquired?: string | null;
@@ -158,6 +256,8 @@ export interface Form1099B {
   federal_income_tax_withheld: number;
 }
 
+export type TopicStatus = "in_progress" | "completed" | "skipped";
+
 export interface TaxReturnInput {
   tax_year: number;
   primary_filer: Filer;
@@ -170,15 +270,24 @@ export interface TaxReturnInput {
   form1099_ints: Form1099INT[];
   form1099_divs: Form1099DIV[];
   form1099_bs: Form1099B[];
-  form1099_necs: unknown[];
-  form1099_rs: unknown[];
+  form1099_necs: Form1099NEC[];
+  form1099_rs: Form1099R[];
   form1099_gs: Form1099G[];
-  form1098s: unknown[];
+  form1098s: Form1098[];
+  form1098_es?: Form1098E[];
+  form1098_ts?: Form1098T[];
+  form1099_miscs?: Form1099MISC[];
+  form1099_oids?: Form1099OID[];
+  form1099_sas?: Form1099SA[];
+  ssa1099s?: FormSSA1099[];
+  form1095_as?: Form1095A[];
   elections: Record<string, string | boolean | number>;
   enabled_schedules: string[];
   manual_facts: Record<string, unknown>;
   manual_choices: Record<string, string>;
   manual_rows: Record<string, Record<string, unknown>[]>;
+  interview_answers: Record<string, unknown>;
+  topic_states: Record<string, TopicStatus>;
 }
 
 export interface MoneyValue {
@@ -186,23 +295,97 @@ export interface MoneyValue {
   dollars: string;
 }
 
-export interface UnansweredPrompt {
+export type InterviewControl =
+  | "yes_no_pills"
+  | "radio_pills"
+  | "multi_select"
+  | "money"
+  | "whole_number"
+  | "text"
+  | "date"
+  | "select"
+  | "checkbox";
+
+export type InlineDocEditorKind = "1098" | "1098_e" | "1098_t" | "1099_sa" | "1095_a";
+
+export interface ResolvedStepItem {
+  kind: "input" | "screener" | "doc_editor" | "callout";
+  id?: string;
+  storage?: "manual_facts" | "manual_choices" | "elections" | "interview_answers";
+  value_type?: string;
+  question?: string;
+  help_text?: string | null;
+  where_to_find?: string | null;
+  placeholder?: string | null;
+  control?: InterviewControl;
+  options?: string[];
+  option_labels?: Record<string, string>;
+  required?: boolean;
+  value?: unknown;
+  status?: "unanswered" | "answered" | "auto_filled";
+  auto_filled_source?: string | null;
+  confirm_auto_filled?: boolean;
+  doc?: InlineDocEditorKind;
+  doc_count?: number;
+  allow_pdf_import?: boolean;
+  tone?: "info" | "tip" | "warning";
+  title?: string;
+  body?: string;
+}
+
+export interface ResolvedStep {
   id: string;
-  kind: "fact" | "choice" | "election";
-  value_type: string;
+  title: string;
+  subtitle: string | null;
+  items: ResolvedStepItem[];
+  complete: boolean;
+}
+
+export interface ResolvedSummaryMetric {
   label: string;
-  question: string;
-  description: string | null;
-  help_text: string | null;
-  where_to_find: string | null;
-  tier: "core" | "common" | "rare";
-  topic_id: string;
-  topic_title: string;
-  control: "yes_no_pills" | "radio_pills" | "money" | "text" | "select" | "checkbox";
-  options: string[];
-  option_labels: Record<string, string>;
-  form_ids: string[];
-  line_id: string | null;
+  formatted_value: string;
+}
+
+export type TopicPlanStatus =
+  | "not_started"
+  | "recommended"
+  | "in_progress"
+  | "completed"
+  | "skipped";
+
+export interface ResolvedTopic {
+  id: string;
+  jurisdiction: string;
+  category_id: string;
+  title: string;
+  description: string;
+  keywords: string[];
+  status: TopicPlanStatus;
+  recommended_reason: string | null;
+  steps: ResolvedStep[];
+  summary_metrics: ResolvedSummaryMetric[];
+  related_form_ids: string[];
+}
+
+export interface ResolvedCategory {
+  id: string;
+  title: string;
+  description: string;
+  order: number;
+}
+
+export interface RemainingFormGroup {
+  form_id: string;
+  form_title: string;
+  items: ResolvedStepItem[];
+}
+
+export interface JurisdictionInterviewPlan {
+  jurisdiction: string;
+  essentials: ResolvedStep[];
+  categories: ResolvedCategory[];
+  topics: ResolvedTopic[];
+  remaining_unanswered: RemainingFormGroup[];
 }
 
 export interface FormMetaSummary {
@@ -231,7 +414,7 @@ export interface JurisdictionSummary {
   forms_meta: FormMetaSummary[];
   schedules_meta: ScheduleMetaSummary[];
   semantic_values: Record<string, unknown>;
-  unanswered_prompts: UnansweredPrompt[];
+  interview_plan: JurisdictionInterviewPlan | null;
   required_statements: string[];
 }
 
@@ -332,6 +515,24 @@ export interface FieldReview {
   sources: { page: number; bbox: [number, number, number, number] | null }[];
 }
 
+export interface ReviewDispositionItem {
+  row_id: string;
+  row_label: string;
+  form_type: string;
+  description: string;
+  date_acquired: string | null;
+  date_sold: string | null;
+  proceeds: number | null;
+  cost_basis: number | null;
+  basis_is_unknown: boolean;
+  wash_sale: number;
+  term: "short" | "long" | "undetermined";
+  basis_reported_to_irs: boolean;
+  form8949_box: string;
+  review_reasons: string[];
+  source: { page: number; bbox: [number, number, number, number] | null };
+}
+
 export interface IngestionPayload {
   source_path: string;
   file_kind: string;
@@ -344,5 +545,6 @@ export interface IngestionPayload {
     warnings: string[];
     review: Record<string, FieldReview>;
     tax_year: number | null;
+    review_items?: ReviewDispositionItem[];
   }[];
 }

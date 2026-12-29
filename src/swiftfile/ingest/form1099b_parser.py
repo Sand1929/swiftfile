@@ -1,8 +1,8 @@
 """Offline Form 1099-B and Form 1099-DA PDF parser backed by the BiGRU-ONNX row classifier.
 
 Maintains SwiftFile's division of work:
-- The bundled ONNX model (`Form1099BRowClassifier`) predicts ONLY row structure labels
-  over PII-masked visual row blocks (never financial amounts or tax categories).
+- The bundled ONNX model predicts row structure and section evidence over masked
+  visual rows. Financial amounts never come from the model.
 - This local reader resolves predicted row IDs back to original unmasked PDF tokens
   and page bounding boxes (`FieldSource`), parses exact integer `Cents` via `Decimal`,
   reconciles batch counts/totals and subtotals, preserves missing cost basis as `None`,
@@ -15,11 +15,13 @@ from __future__ import annotations
 
 import re
 import uuid
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import UTC, date, datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any, Literal
+
+import pymupdf
 
 from swiftfile.ingest.form1099b_classifier import (
     TRANSACTION_LABELS,
@@ -42,6 +44,7 @@ _RE_TABLE_HEADER_SIGNALS: tuple[re.Pattern[str], ...] = (
     re.compile(r"8\s+description,\s*1d\s+stock", re.I),
     re.compile(r"quantity\s*&\s*security\s*\(1a\)", re.I),
     re.compile(r"description\s*\(box\s*1a\)\s*/\s*cusip", re.I),
+    re.compile(r"\(box\s*1b\).*\(box\s*1c\).*\(box\s*1d\)", re.I | re.S),
     re.compile(r"form\s+1099-b\s+transaction\s+detail", re.I),
 )
 
@@ -92,6 +95,9 @@ class ParsedDispositionRow:
     source: FieldSource
     eligible_for_auto_filing: bool
     review_reasons: tuple[str, ...] = ()
+    form8949_box: str = ""
+    proceeds_treatment: str = "unknown"
+    section_row_ids: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -154,10 +160,33 @@ class Form1099BPdfParseResult:
                 sources=(lot.source,),
             )
 
+        review_items: list[dict[str, Any]] = []
         for j, rlot in enumerate(self.review_only_lots):
             review[f"review_lots.{j}"] = FieldReview(
                 status="extracted",
                 sources=(rlot.source,),
+            )
+            review_items.append(
+                {
+                    "row_id": rlot.row_id,
+                    "row_label": rlot.row_label,
+                    "form_type": rlot.form_type,
+                    "description": rlot.description,
+                    "date_acquired": rlot.date_acquired.isoformat() if rlot.date_acquired else None,
+                    "date_sold": rlot.date_sold.isoformat() if rlot.date_sold else None,
+                    "proceeds": rlot.proceeds_cents,
+                    "cost_basis": rlot.cost_basis_cents,
+                    "basis_is_unknown": rlot.basis_is_unknown,
+                    "wash_sale": rlot.wash_sale_cents,
+                    "term": rlot.term,
+                    "basis_reported_to_irs": rlot.basis_reported_to_irs,
+                    "form8949_box": rlot.form8949_box,
+                    "review_reasons": list(rlot.review_reasons),
+                    "source": {
+                        "page": rlot.source.page,
+                        "bbox": list(rlot.source.bbox) if rlot.source.bbox else None,
+                    },
+                }
             )
 
         payload: dict[str, Any] = {
@@ -178,6 +207,7 @@ class Form1099BPdfParseResult:
             warnings=self.warnings,
             review=review,
             tax_year=self.tax_year,
+            review_items=tuple(review_items),
         )
 
 
@@ -248,11 +278,12 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
     if not raw_words:
         return []
 
-    transformed: list[tuple[float, float, float, float, str]] = []
+    transformed: list[tuple[float, float, float, float, str, tuple[float, float, float, float]]] = []
     rw, rh = w_pg, h_pg
     for x0, y0, x1, y1, text, *_ in raw_words:
+        orig_box = (float(x0), float(y0), float(x1), float(y1))
         if dom_dir == (1, 0):
-            rx0, ry0, rx1, ry1 = float(x0), float(y0), float(x1), float(y1)
+            rx0, ry0, rx1, ry1 = orig_box
             rw, rh = w_pg, h_pg
         elif dom_dir == (0, -1):
             rx0, ry0, rx1, ry1 = h_pg - float(y1), float(x0), h_pg - float(y0), float(x1)
@@ -263,7 +294,7 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
         else:
             rx0, ry0, rx1, ry1 = w_pg - float(x1), h_pg - float(y1), w_pg - float(x0), h_pg - float(y0)
             rw, rh = w_pg, h_pg
-        transformed.append((rx0, ry0, rx1, ry1, str(text)))
+        transformed.append((rx0, ry0, rx1, ry1, str(text), orig_box))
 
     min_x = min(w[0] for w in transformed)
     max_x = max(w[2] for w in transformed)
@@ -274,10 +305,15 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
     eff_w = max(rw, max_x + x_shift, 1.0)
     eff_h = max(rh, max_y + y_shift, 1.0)
 
-    shifted = [(a + x_shift, b + y_shift, c + x_shift, d + y_shift, t) for a, b, c, d, t in transformed]
+    shifted = [
+        (a + x_shift, b + y_shift, c + x_shift, d + y_shift, t, ob)
+        for a, b, c, d, t, ob in transformed
+    ]
     shifted.sort(key=lambda w: ((w[1] + w[3]) / 2.0, w[0]))
 
-    grouped: list[tuple[float, list[tuple[float, float, float, float, str]]]] = []
+    grouped: list[
+        tuple[float, list[tuple[float, float, float, float, str, tuple[float, float, float, float]]]]
+    ] = []
     for w in shifted:
         yc = (w[1] + w[3]) / 2.0
         if not grouped or abs(yc - grouped[-1][0]) > y_tolerance:
@@ -285,23 +321,42 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
         else:
             grouped[-1][1].append(w)
 
+    rot_matrix = getattr(page, "rotation_matrix", None)
+    page_rect = getattr(page, "rect", None)
+
     rows: list[dict[str, Any]] = []
-    for _, ws in grouped:
-        ws.sort(key=lambda z: z[0])
+    for _, ws_full in grouped:
+        ws_full.sort(key=lambda z: z[0])
+        ws = [(a, b, c, d, t) for a, b, c, d, t, _ in ws_full]
         x0 = min(z[0] for z in ws)
         y0 = min(z[1] for z in ws)
         x1 = max(z[2] for z in ws)
         y1 = max(z[3] for z in ws)
+        bbox_norm = (
+            max(0.0, min(1.0, x0 / eff_w)),
+            max(0.0, min(1.0, y0 / eff_h)),
+            max(0.0, min(1.0, x1 / eff_w)),
+            max(0.0, min(1.0, y1 / eff_h)),
+        )
+        display_bbox_norm = bbox_norm
+        if rot_matrix is not None and page_rect is not None and w_pg > 0 and h_pg > 0:
+            disp_rect = pymupdf.Rect()  # type: ignore[no-untyped-call]
+            for *_, ob in ws_full:
+                disp_rect |= pymupdf.Rect(ob) * rot_matrix  # type: ignore[no-untyped-call]
+            disp_rect &= page_rect
+            if not disp_rect.is_empty:
+                display_bbox_norm = (
+                    max(0.0, min(1.0, float(disp_rect.x0) / w_pg)),
+                    max(0.0, min(1.0, float(disp_rect.y0) / h_pg)),
+                    max(0.0, min(1.0, float(disp_rect.x1) / w_pg)),
+                    max(0.0, min(1.0, float(disp_rect.y1) / h_pg)),
+                )
         rows.append(
             {
                 "raw_text": " ".join(z[4] for z in ws),
                 "words": ws,
-                "bbox_norm": (
-                    max(0.0, min(1.0, x0 / eff_w)),
-                    max(0.0, min(1.0, y0 / eff_h)),
-                    max(0.0, min(1.0, x1 / eff_w)),
-                    max(0.0, min(1.0, y1 / eff_h)),
-                ),
+                "bbox_norm": bbox_norm,
+                "display_bbox_norm": display_bbox_norm,
                 "eff_w": eff_w,
             }
         )
@@ -392,13 +447,101 @@ def _join_dollar_tokens(raw_text: str) -> list[str]:
     return out
 
 
+def _join_dollar_tokens_with_x(
+    raw_text: str, token_x_centers: list[float]
+) -> list[tuple[str, float | None]]:
+    parts = raw_text.split()
+    xs: list[float | None] = (
+        [float(x) for x in token_x_centers] if len(parts) == len(token_x_centers) else [None] * len(parts)
+    )
+    out: list[tuple[str, float | None]] = []
+    i = 0
+    while i < len(parts):
+        if parts[i] in ("$", "-$", "($") and i + 1 < len(parts) and re.match(r"^[0-9\-\(]", parts[i + 1]):
+            out.append((parts[i] + parts[i + 1], xs[i + 1]))
+            i += 2
+        else:
+            out.append((parts[i], xs[i]))
+            i += 1
+    return out
+
+
+_HEADER_KEYWORDS: frozenset[str] = frozenset(
+    {
+        "proceeds",
+        "basis",
+        "cost",
+        "wash",
+        "disallowed",
+        "withheld",
+        "gain",
+        "gain/loss",
+        "gain/(loss)",
+        "loss",
+        "acquired",
+        "sold",
+        "disposed",
+        "discount",
+        "quantity",
+    }
+)
+_HEADER_PROSE_EXCLUDES: tuple[str, ...] = (
+    "report on form 8949",
+    "transactions for which",
+    "less commissions",
+    "broker and barter",
+    "this form",
+    "basis is reported",
+    "basis is not reported",
+)
+
+
+def _update_column_map(row: TableRowInput, col_map: dict[str, float]) -> None:
+    """Record table column x-positions from compact header rows on the current page."""
+    raw_tokens = row.raw_text.split()
+    if not raw_tokens or len(raw_tokens) != len(row.token_x_centers) or len(raw_tokens) > 24:
+        return
+    low = row.raw_text.lower()
+    if any(phrase in low for phrase in _HEADER_PROSE_EXCLUDES):
+        return
+    if any(_parse_money_cents(tok) is not None for tok in raw_tokens):
+        return
+    cleaned = [tok.strip("()[].,;:").lower() for tok in raw_tokens]
+    hits = sum(1 for tok in cleaned if tok in _HEADER_KEYWORDS)
+    if hits < 2 and not ("wash" in cleaned and ("sale" in cleaned or "disallowed" in cleaned)):
+        return
+    for i, (tok, x) in enumerate(zip(cleaned, row.token_x_centers, strict=True)):
+        if tok == "proceeds":
+            col_map["proceeds"] = x
+        elif tok == "basis":
+            col_map["basis"] = x
+        elif tok == "discount":
+            col_map["discount"] = x
+        elif tok == "wash":
+            end_x = x
+            if i + 1 < len(cleaned) and cleaned[i + 1] == "sale":
+                end_x = row.token_x_centers[i + 1]
+                if i + 2 < len(cleaned) and cleaned[i + 2] == "loss":
+                    end_x = row.token_x_centers[i + 2]
+            col_map["wash"] = (x + end_x) / 2.0
+        elif tok == "disallowed":
+            col_map["wash"] = x
+        elif tok.startswith("gain"):
+            col_map["gain"] = x
+        elif tok == "withheld":
+            col_map["withheld"] = x
+
+
 def _parse_row_values(
     row: TableRowInput,
     next_row: TableRowInput | None,
     batch_sale_date: str | None,
+    col_map: dict[str, float] | None = None,
 ) -> tuple[date | None, date | None, int | None, int | None, bool, int]:
     """Resolve `(date_acquired, date_sold, proceeds_cents, cost_basis_cents, basis_is_unknown, wash_cents)`."""
-    tokens = _join_dollar_tokens(row.raw_text)
+    tokens_with_x = _join_dollar_tokens_with_x(row.raw_text, row.token_x_centers)
+    tokens = [tok for tok, _ in tokens_with_x]
+    token_xs = [x for _, x in tokens_with_x]
     dates: list[tuple[int, str]] = []
     amounts: list[tuple[int, int, str]] = []
     unknown_indices: list[int] = []
@@ -487,9 +630,71 @@ def _parse_row_values(
             basis_unk = True
     elif len(core) >= 2:
         proceeds_c = core[0][1]
-        basis_c = core[1][1]
+        second_x = token_xs[core[1][0]]
+        # When cost basis is left blank on a noncovered row, the second printed
+        # amount may belong to a distant column such as Federal Tax Withheld.
+        basis_missing_by_col = False
+        if len(core) == 2 and col_map is not None and second_x is not None and "basis" in col_map:
+            basis_x = col_map["basis"]
+            for other_col in ("withheld", "gain"):
+                other_x = col_map.get(other_col)
+                if (
+                    other_x is not None
+                    and abs(other_x - basis_x) > 0.12
+                    and abs(second_x - other_x) <= 0.06
+                    and abs(second_x - basis_x) > 0.12
+                ):
+                    basis_missing_by_col = True
+                    break
+        if basis_missing_by_col:
+            basis_unk = True
+            basis_c = None
+        else:
+            basis_c = core[1][1]
 
     return _parse_date(d_acq_s), _parse_date(d_sold_s), proceeds_c, basis_c, basis_unk, wash_cents
+
+
+def _column_wash_cents(
+    row: TableRowInput,
+    wash_x: float | None,
+    proceeds: int,
+    basis: int,
+    *,
+    discount_x: float | None = None,
+) -> int | None:
+    """Confirm an unflagged wash column against the adjacent printed gain, in cents."""
+    if wash_x is None:
+        return 0
+    tokens_with_x = _join_dollar_tokens_with_x(row.raw_text, row.token_x_centers)
+    if not tokens_with_x or any(x is None for _, x in tokens_with_x):
+        return None
+    amounts = [
+        (float(x), cents)
+        for token, x in tokens_with_x
+        if x is not None and (cents := _parse_money_cents(token)) is not None
+    ]
+    # Require proceeds and basis to be the first two amounts. A two-decimal
+    # share quantity, for example, makes these column positions ambiguous.
+    if len(amounts) < 4 or amounts[0][1] != proceeds or amounts[1][1] != basis:
+        return 0
+    candidates = [
+        (i, amount)
+        for i, (x, amount) in enumerate(amounts[2:-1], start=2)
+        if abs(x - wash_x) <= 0.045
+        and (discount_x is None or abs(x - wash_x) < abs(x - discount_x))
+    ]
+    if not candidates:
+        return 0
+    if len(candidates) != 1:
+        return None
+    i, wash = candidates[0]
+    if wash == 0:
+        return 0
+    printed_gain = amounts[i + 1][1]
+    if wash < 0 or printed_gain not in (proceeds - basis + wash, proceeds - basis):
+        return None
+    return wash
 
 
 def _parse_summary_cents(raw_text: str) -> tuple[int | None, int | None]:
@@ -600,7 +805,10 @@ def parse_1099b_pdf_detailed(
                 else:
                     continue
 
-            cur_form, cur_term, cur_basis, cur_box = _update_section(raw, cur_form, cur_term, cur_basis, cur_box)
+            if not clf.has_sections:
+                cur_form, cur_term, cur_basis, cur_box = _update_section(
+                    raw, cur_form, cur_term, cur_basis, cur_box
+                )
             low = raw.lower()
             if _RE_OPT_SEC.search(raw) and not re.search(r"\boption\s+(?:sale|expiration)\b", raw, re.I):
                 is_opt_ctx = True
@@ -656,6 +864,7 @@ def parse_1099b_pdf_detailed(
                     has_unknown_basis_marker=bool(_RE_UNKNOWN.search(raw)),
                     is_option_context=is_opt_ctx,
                     open_group_from_prev_page=(prev_open and r_idx < 16),
+                    display_bbox=vr.get("display_bbox_norm"),
                 )
             )
 
@@ -673,7 +882,25 @@ def parse_1099b_pdf_detailed(
         )
 
     # Step 2: Classify row structure via offline ONNX BiGRU (or deterministic fallback)
-    labels = clf.predict_document(rows)
+    labels, sections = clf.predict_with_sections(rows)
+    if sections:
+        caption = ""
+        for row, label, section in zip(rows, labels, sections, strict=True):
+            # Never promote a page identified as digital assets to a stock sale.
+            if row.form_type != "1099-DA":
+                row.form_type = section.form
+            row.holding_period = {"short": "short_term", "long": "long_term"}.get(
+                section.term, "unknown"
+            )
+            row.basis_reported = {"reported": "covered", "unreported": "noncovered"}.get(
+                section.basis, "unknown"
+            )
+            row.form8949_box = section.box
+            # A repeated, wrapped heading may be incomplete until the next trade.
+            # Totals reconcile the preceding ledger, even at a section boundary.
+            if label in TRANSACTION_LABELS or label == "batch_heading":
+                caption = f"{row.form_type}:{section.term}:{section.basis}:{section.box}"
+            row.section_caption = caption
 
     # Step 3: Local unmasked token resolution, reconciliation, and safety enforcement
     editable: list[ParsedDispositionRow] = []
@@ -687,6 +914,8 @@ def parse_1099b_pdf_detailed(
     cat_rows: list[ParsedDispositionRow] = []
     last_section = ""
     batch_seq = 0
+    failed_rows: set[str] = set()
+    col_map: dict[str, float] = {}
 
     def _reject_batch(code: str, msg: str) -> None:
         nonlocal open_batch
@@ -697,7 +926,8 @@ def parse_1099b_pdf_detailed(
         editable[:] = [x for x in editable if x.row_id not in b_ids]
         review_only[:] = [x for x in review_only if x.row_id not in b_ids]
         sec_rows[:] = [x for x in sec_rows if x.row_id not in b_ids]
-        cat_rows[:] = [x for x in cat_rows if x.row_id not in b_ids]
+        # Retain the printed row values only in the category arithmetic. A
+        # rejected batch cannot become editable if the wider ledger balances.
         rejected.append(
             RejectedBatchOrGroup(
                 group_id=str(open_batch["id"]),
@@ -710,6 +940,8 @@ def parse_1099b_pdf_detailed(
 
     for idx, (row, label) in enumerate(zip(rows, labels)):
         next_row = rows[idx + 1] if idx + 1 < len(rows) else None
+        if idx == 0 or rows[idx - 1].page_num != row.page_num:
+            col_map = {}
 
         if row.section_caption != last_section and last_section != "":
             if open_batch is not None:
@@ -735,19 +967,32 @@ def parse_1099b_pdf_detailed(
 
         if label in ("other", "continuation"):
             low = row.raw_text.lower()
-            is_sec = (
-                "/ cusip:" in low or "| cusip:" in low or "cusip number" in low or "cusip:" in low
-                or bool(re.search(r"\b(?:call|put)\s+[A-Z]{1,6}\s+\d{2}/\d{2}/\d{2}", row.raw_text))
-            )
-            if is_sec:
-                norm_sec = _RE_CONTD.sub("", row.raw_text).strip()
-                if label == "other" and not row.has_contd_marker and norm_sec != current_security:
+            _update_column_map(row, col_map)
+            if sections:
+                sec_ev = sections[idx].security
+                if sec_ev == "start":
+                    norm_sec = _RE_CONTD.sub("", row.raw_text).strip()
                     if open_batch is not None:
                         _reject_batch("incomplete_batch_new_security", f"New security appeared before batch {open_batch['id']} closed.")
                     current_security = norm_sec
                     sec_rows.clear()
-                elif open_batch is not None:
-                    open_batch["pages"].append(row.page_num)
+                elif sec_ev == "continue":
+                    if open_batch is not None:
+                        open_batch["pages"].append(row.page_num)
+            else:
+                is_sec = (
+                    "/ cusip:" in low or "| cusip:" in low or "cusip number" in low or "cusip:" in low
+                    or bool(re.search(r"\b(?:call|put)\s+[A-Z]{1,6}\s+\d{2}/\d{2}/\d{2}", row.raw_text))
+                )
+                if is_sec:
+                    norm_sec = _RE_CONTD.sub("", row.raw_text).strip()
+                    if label == "other" and not row.has_contd_marker and norm_sec != current_security:
+                        if open_batch is not None:
+                            _reject_batch("incomplete_batch_new_security", f"New security appeared before batch {open_batch['id']} closed.")
+                        current_security = norm_sec
+                        sec_rows.clear()
+                    elif open_batch is not None:
+                        open_batch["pages"].append(row.page_num)
             continue
 
         if label == "batch_heading":
@@ -815,11 +1060,24 @@ def parse_1099b_pdf_detailed(
             if open_batch is not None:
                 _reject_batch("unclosed_batch_before_subtotal", f"Subtotal reached before batch {open_batch['id']} closed.")
             p_sub, b_sub = _parse_summary_cents(row.raw_text)
+            if p_sub is None and b_sub is None:
+                continue
             sum_p = sum(it.proceeds_cents or 0 for it in sec_rows)
             sum_b = None if any(it.basis_is_unknown for it in sec_rows) else sum(it.cost_basis_cents or 0 for it in sec_rows)
             tol_c = max(5, 2 * max(len(sec_rows), 1))
             ok = bool(sec_rows) and (p_sub is None or abs(sum_p - p_sub) <= tol_c) and (b_sub is None or sum_b is None or abs(sum_b - b_sub) <= tol_c)
+            if not ok and len(cat_rows) > len(sec_rows) and p_sub is not None and b_sub is not None:
+                cat_p = sum(it.proceeds_cents or 0 for it in cat_rows)
+                cat_b = None if any(it.basis_is_unknown for it in cat_rows) else sum(it.cost_basis_cents or 0 for it in cat_rows)
+                cat_tol = max(5, 2 * len(cat_rows))
+                if cat_b is not None and abs(cat_p - p_sub) <= cat_tol and abs(cat_b - b_sub) <= cat_tol:
+                    checks.append(ReconciliationSummary("category_total", row.page_num, True, "ok"))
+                    cat_rows.clear()
+                    sec_rows.clear()
+                    continue
             checks.append(ReconciliationSummary("security_subtotal", row.page_num, ok, "ok" if ok else "subtotal mismatch"))
+            if not ok:
+                failed_rows.update(it.row_id for it in sec_rows)
             sec_rows.clear()
             continue
 
@@ -834,6 +1092,8 @@ def parse_1099b_pdf_detailed(
             ok_cnt = m_it is None or len(cat_rows) == int(m_it.group(1))
             ok = bool(cat_rows) and ok_cnt and (p_cat is None or abs(sum_p - p_cat) <= tol_c) and (b_cat is None or sum_b is None or abs(sum_b - b_cat) <= tol_c)
             checks.append(ReconciliationSummary("category_total", row.page_num, ok, "ok" if ok else "category total mismatch"))
+            if not ok:
+                failed_rows.update(it.row_id for it in cat_rows)
             cat_rows.clear()
             sec_rows.clear()
             continue
@@ -843,7 +1103,7 @@ def parse_1099b_pdf_detailed(
             next_is_cont = next_row is not None and idx + 1 < len(labels) and labels[idx + 1] == "continuation"
             sale_dt_hint: str | None = open_batch["sale_date"] if open_batch is not None else None
             d_acq, d_sold, p_c, b_c, b_unk, w_c = _parse_row_values(
-                row, next_row if next_is_cont else None, sale_dt_hint
+                row, next_row if next_is_cont else None, sale_dt_hint, col_map
             )
             if p_c is None and b_c is None:
                 rejected.append(
@@ -872,6 +1132,18 @@ def parse_1099b_pdf_detailed(
                 "short" if row.holding_period == "short_term" else ("long" if row.holding_period == "long_term" else "undetermined")
             )
             reasons: list[str] = []
+            if not w_c and p_c is not None and b_c is not None and not b_unk:
+                column_wash = _column_wash_cents(
+                    row,
+                    col_map.get("wash"),
+                    p_c,
+                    b_c,
+                    discount_x=col_map.get("discount"),
+                )
+                if column_wash is None:
+                    reasons.append("ambiguous_wash_adjustment")
+                else:
+                    w_c = column_wash
             if is_opt:
                 reasons.append("option_row_never_auto_filing")
             if b_unk or b_c is None:
@@ -882,17 +1154,16 @@ def parse_1099b_pdf_detailed(
                 reasons.append("holding_period_undetermined")
             if row.form_type == "1099-DA":
                 reasons.append("digital_asset_review_required")
+            elif row.form_type != "1099-B":
+                reasons.append("form_unconfirmed")
+            if sections and row.form8949_box not in ("A", "D"):
+                reasons.append("covered_box_unconfirmed")
+            if d_sold is None or p_c is None:
+                reasons.append("incomplete_sale")
+            if d_acq is None and not any(_RE_VARIOUS_TOKEN.fullmatch(t) for t in row.raw_text.split()):
+                reasons.append("acquisition_date_unknown")
 
-            can_auto = (
-                not is_opt
-                and row.form_type == "1099-B"
-                and row.basis_reported == "covered"
-                and term_lit in ("short", "long")
-                and not b_unk
-                and p_c is not None
-                and b_c is not None
-                and d_sold is not None
-            )
+            can_auto = not reasons
 
             disp = ParsedDispositionRow(
                 row_id=row.row_id,
@@ -907,9 +1178,15 @@ def parse_1099b_pdf_detailed(
                 wash_sale_cents=w_c,
                 term=term_lit,
                 basis_reported_to_irs=(row.basis_reported == "covered"),
-                source=FieldSource(page=row.page_num, bbox=(row.x0, row.y0, row.x1, row.y1)),
+                source=FieldSource(
+                    page=row.page_num,
+                    bbox=row.display_bbox or (row.x0, row.y0, row.x1, row.y1),
+                ),
                 eligible_for_auto_filing=can_auto,
                 review_reasons=tuple(reasons),
+                form8949_box=row.form8949_box,
+                proceeds_treatment=sections[idx].proceeds if sections else "unknown",
+                section_row_ids=sections[idx].evidence if sections else (),
             )
             if can_auto:
                 editable.append(disp)
@@ -927,6 +1204,17 @@ def parse_1099b_pdf_detailed(
         _reject_batch("unclosed_batch_eof", f"Batch {open_batch['id']} reached end of document without a batch total.")
 
     warnings: list[str] = []
+    if failed_rows:
+        review_only.extend(
+            replace(lot, eligible_for_auto_filing=False, review_reasons=("total_mismatch",))
+            for lot in editable if lot.row_id in failed_rows
+        )
+        editable = [lot for lot in editable if lot.row_id not in failed_rows]
+    if any(not check.passed for check in checks):
+        warnings.append("Some printed totals could not be reconciled. Review the statement.")
+    pending = sum(lot.row_label == "ordinary_sale" for lot in review_only)
+    if pending:
+        warnings.append(f"{pending} sale(s) require manual review and were excluded from editable lots.")
     if clf.used_fallback:
         warnings.append("1099-B row classifier ONNX artifact unavailable; used offline deterministic fallback.")
     opt_count = sum(1 for r in review_only if r.row_label in ("option_close", "expiration"))
@@ -948,7 +1236,7 @@ def parse_1099b_pdf_detailed(
     return Form1099BPdfParseResult(
         broker_name=broker_name,
         tax_year=tax_year,
-        form_types=tuple(sorted({r.form_type for r in rows})),
+        form_types=tuple(sorted({r.form_type for r in rows if r.form_type in ("1099-B", "1099-DA")})),
         editable_lots=tuple(editable),
         review_only_lots=tuple(review_only),
         rejected_groups=tuple(rejected),

@@ -3,22 +3,31 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import shutil
 import tarfile
 from pathlib import Path
 
 from swiftfile.taxpack.models import (
+    AllCondition,
+    AnyCondition,
+    DocExistsCondition,
     FieldBinding,
     FieldMapArtifact,
     FormPackManifest,
+    InputCondition,
     IntakeBindingsArtifact,
     InterviewArtifact,
+    InterviewCondition,
     LoadedForm,
     LoadedTaxPack,
     LookupTable,
+    NotCondition,
     PackageArtifact,
     RegistryArtifact,
+    ScreenerStepItem,
+    TaxInputStepItem,
     TaxPackManifest,
     WidgetMapArtifact,
 )
@@ -95,6 +104,129 @@ def verify_taxpack_directory(pack_dir: Path) -> TaxPackManifest:
             )
 
     return manifest
+
+
+def _walk_conditions(cond: InterviewCondition | None) -> list[InterviewCondition]:
+    if cond is None:
+        return []
+    if isinstance(cond, (AllCondition, AnyCondition)):
+        out: list[InterviewCondition] = [cond]
+        for child in cond.conditions:
+            out.extend(_walk_conditions(child))
+        return out
+    if isinstance(cond, NotCondition):
+        return [cond, *_walk_conditions(cond.condition)]
+    return [cond]
+
+
+def _validate_interview_against_pack(
+    interview: InterviewArtifact,
+    *,
+    manifest: TaxPackManifest,
+    registry: RegistryArtifact,
+    loaded_forms: dict[str, LoadedForm],
+) -> None:
+    if interview.jurisdiction != manifest.jurisdiction or interview.tax_year != manifest.tax_year:
+        raise TaxPackVerificationError(
+            f"interview.json ({interview.jurisdiction}/{interview.tax_year}) disagrees with "
+            f"taxpack.json ({manifest.jurisdiction}/{manifest.tax_year})"
+        )
+
+    registry_ids = {entry.requirement.id for entry in registry.inputs} | set(registry.aliases)
+
+    known_semantics: set[str] = set()
+    for form in loaded_forms.values():
+        for field_entry in form.field_map.fields:
+            if field_entry.semantic_id:
+                known_semantics.add(field_entry.semantic_id)
+        sem_path = form.directory / "semantic-values.json"
+        if sem_path.is_file():
+            try:
+                sem_doc = json.loads(sem_path.read_text(encoding="utf-8"))
+            except ValueError as exc:
+                raise TaxPackVerificationError(
+                    f"Invalid semantic-values.json in {form.directory}: {exc}"
+                ) from exc
+            for item in sem_doc.get("values", sem_doc.get("semantic_values", ())):
+                sid = item.get("id")
+                if isinstance(sid, str) and sid:
+                    known_semantics.add(sid)
+
+    all_steps = (*interview.essentials, *(s for t in interview.topics for s in t.steps))
+    screener_ids: set[str] = set()
+    for step in all_steps:
+        for item in step.items:
+            if isinstance(item, ScreenerStepItem):
+                if item.id in registry_ids:
+                    raise TaxPackVerificationError(
+                        f"interview.json screener {item.id!r} collides with registry.json input ID"
+                    )
+                screener_ids.add(item.id)
+
+    def _check_cond(cond: InterviewCondition | None, where: str) -> None:
+        for node in _walk_conditions(cond):
+            if isinstance(node, InputCondition):
+                if (
+                    node.id != "filing_status"
+                    and node.id not in registry_ids
+                    and node.id not in screener_ids
+                ):
+                    raise TaxPackVerificationError(
+                        f"interview.json {where} references unknown input_id {node.id!r}"
+                    )
+            elif isinstance(node, DocExistsCondition) and node.field_gt_zero is not None:
+                from swiftfile.model import source_documents as sd
+
+                doc_cls_map = {
+                    "w2": sd.W2,
+                    "1099_int": sd.Form1099INT,
+                    "1099_div": sd.Form1099DIV,
+                    "1099_b": sd.Form1099B,
+                    "1099_nec": sd.Form1099NEC,
+                    "1099_r": sd.Form1099R,
+                    "1099_g": sd.Form1099G,
+                    "1099_misc": sd.Form1099MISC,
+                    "1099_oid": sd.Form1099OID,
+                    "1099_sa": sd.Form1099SA,
+                    "ssa_1099": sd.FormSSA1099,
+                    "1098": sd.Form1098,
+                    "1098_e": sd.Form1098E,
+                    "1098_t": sd.Form1098T,
+                    "1095_a": sd.Form1095A,
+                }
+                cls = doc_cls_map.get(node.doc)
+                if cls is not None and node.field_gt_zero not in cls.model_fields:
+                    raise TaxPackVerificationError(
+                        f"interview.json {where} references unknown field_gt_zero "
+                        f"{node.field_gt_zero!r} on doc {node.doc!r}"
+                    )
+
+    for topic in interview.topics:
+        _check_cond(topic.show_when, f"topic {topic.id!r}")
+        for rule in topic.auto_suggested_when:
+            _check_cond(rule.when, f"topic {topic.id!r} auto_suggested_when")
+        for fid in (*topic.related_form_ids, *topic.activate_if_optional):
+            if fid not in loaded_forms:
+                raise TaxPackVerificationError(
+                    f"interview.json topic {topic.id!r} references unknown form_id {fid!r}"
+                )
+        if known_semantics:
+            for metric in topic.summary_metrics:
+                if metric.semantic_id not in known_semantics:
+                    raise TaxPackVerificationError(
+                        f"interview.json topic {topic.id!r} references unknown semantic_id "
+                        f"{metric.semantic_id!r}"
+                    )
+
+    for step in all_steps:
+        _check_cond(step.show_when, f"step {step.id!r}")
+        for item in step.items:
+            _check_cond(item.show_when, f"step {step.id!r} item")
+            if isinstance(item, TaxInputStepItem) and item.input_id not in registry_ids:
+                raise TaxPackVerificationError(
+                    f"interview.json step {step.id!r} references input_id {item.input_id!r} "
+                    f"not found in registry.json"
+                )
 
 
 def load_taxpack(pack_dir: Path, *, verify_hashes: bool = True) -> LoadedTaxPack:
@@ -179,8 +311,19 @@ def load_taxpack(pack_dir: Path, *, verify_hashes: bool = True) -> LoadedTaxPack
     interview: InterviewArtifact | None = None
     interview_path = root / "interview.json"
     if interview_path.is_file():
-        interview = InterviewArtifact.model_validate_json(
-            interview_path.read_text(encoding="utf-8")
+        try:
+            interview = InterviewArtifact.model_validate_json(
+                interview_path.read_text(encoding="utf-8")
+            )
+        except Exception as exc:
+            raise TaxPackVerificationError(
+                f"Invalid interview.json in {root}: {exc}"
+            ) from exc
+        _validate_interview_against_pack(
+            interview,
+            manifest=manifest,
+            registry=registry,
+            loaded_forms=loaded_forms,
         )
 
     intake_bindings: IntakeBindingsArtifact | None = None

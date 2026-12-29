@@ -349,8 +349,17 @@ class TaxPackEvaluator:
         def _supporting(*_args: Any, **_kwargs: Any) -> None:
             return None
 
-        def _emit_row(ctx: _EvaluationContext, row: Mapping[str, Any], **_: Any) -> None:
-            ctx.emit_row(dict(row))
+        def _emit_row(
+            ctx: _EvaluationContext,
+            row_or_collection: Any,
+            *,
+            values: Mapping[str, Any] | None = None,
+            **_: Any,
+        ) -> None:
+            if values is not None:
+                ctx.emit_row(dict(values))
+            elif isinstance(row_or_collection, Mapping):
+                ctx.emit_row(dict(row_or_collection))
 
         def _semantic_rows(ctx: _EvaluationContext, semantic_id: str, **_: Any) -> list[dict[str, Any]]:
             return ctx.read_semantic_rows(semantic_id)
@@ -359,9 +368,22 @@ class TaxPackEvaluator:
             return len(ctx.read_semantic_rows(semantic_id))
 
         def _semantic_row_value(
-            ctx: _EvaluationContext, semantic_id: str, column: str = "", type: str = "money", **_: Any
-        ) -> list[Any]:
-            return [row.get(column) for row in ctx.read_semantic_rows(semantic_id)]
+            ctx: _EvaluationContext,
+            semantic_id: str,
+            index_or_column: Any = "",
+            column: str | None = None,
+            *,
+            type: str = "money",
+            **_: Any,
+        ) -> Any:
+            rows = ctx.read_semantic_rows(semantic_id)
+            if isinstance(index_or_column, int):
+                col = column or ""
+                if 0 <= index_or_column < len(rows):
+                    return rows[index_or_column].get(col)
+                return None
+            col = str(index_or_column)
+            return [row.get(col) for row in rows]
 
         def _semantic_row_sum(
             ctx: _EvaluationContext, semantic_id: str, column: str = "", type: str = "money", **_: Any
@@ -543,6 +565,7 @@ class TaxPackEvaluator:
         handled_input_ids: Sequence[str] | set[str] | frozenset[str] = (),
         preferred_return_form_id: str | None = None,
         extra_active_schedules: Sequence[str] = (),
+        activate_if_optional_schedules: Sequence[str] = (),
         check_cycles: bool = True,
     ) -> JurisdictionEvaluationResult:
         """Evaluate filing decision, active schedules, and all active form fields with provenance."""
@@ -601,13 +624,16 @@ class TaxPackEvaluator:
             for fid in compatible_form_ids
             if self.taxpack.forms[fid].manifest.kind == FormKind.SCHEDULE
         )
+        activate_if_optional_set = frozenset(activate_if_optional_schedules)
         for sched_id in compatible_schedules:
             dec = self.decisions_by_form.get(sched_id)
             if dec is None:
                 continue
             res = probe.eval_decision(dec, record_prompts=False)
             schedule_decisions[sched_id] = res
-            if res.outcome == "required":
+            if res.outcome == "required" or (
+                res.outcome == "optional" and sched_id in activate_if_optional_set
+            ):
                 active_set.add(sched_id)
 
         # 2. Order active forms per package dependency_order & isolate inactive schedules

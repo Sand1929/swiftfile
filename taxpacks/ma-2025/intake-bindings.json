@@ -1799,6 +1799,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 3 U.S. Treasury interest (MA subtraction)"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 8 U.S. Treasury OID (MA subtraction)"
         }
       ],
       "default_zero": false,
@@ -2546,6 +2557,32 @@
         },
         {
           "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
           "fields": [
             "state_tax_withheld"
           ],
@@ -3681,13 +3718,33 @@
       "op": "user_question"
     },
     "refund_direct_deposit_account_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.account_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "refund_direct_deposit_account_type": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "direct_deposit.account_type",
+      "mapping": {
+        "checking": "checking",
+        "savings": "savings"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
     },
     "refund_direct_deposit_routing_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.routing_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "refund_requested_in_nondebtor_spouse_name_only": {
       "op": "user_question"
@@ -3869,13 +3926,33 @@
       "op": "input_rule"
     },
     "return.direct_deposit.account_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.account_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "return.direct_deposit.account_type": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "direct_deposit.account_type",
+      "mapping": {
+        "checking": "checking",
+        "savings": "savings"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
     },
     "return.direct_deposit.routing_number": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.routing_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "return.earned_income_credit.federal_amount": {
       "op": "field",
@@ -4209,6 +4286,32 @@
         },
         {
           "doc": "1099_r.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "MA Tax Withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
           "fields": [
             "state_tax_withheld"
           ],
@@ -5210,6 +5313,30 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Capital gains"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
         }
       ],
       "default_zero": true,
@@ -5297,6 +5424,32 @@
             "state": "MA"
           },
           "label": "1099-R MA income"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-INT MA income"
+        },
+        {
+          "doc": "1099_oid.state_rows",
+          "fields": [
+            "state_income"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "MA"
+          },
+          "label": "1099-INT MA income"
         }
       ],
       "default_zero": true,
@@ -5466,6 +5619,31 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Capital gains"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
         }
       ],
       "default_zero": true,
@@ -5869,6 +6047,20 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Total interest income"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury",
+            "box11_tax_exempt_oid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
         }
       ],
       "default_zero": false,

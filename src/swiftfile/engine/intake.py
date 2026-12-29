@@ -57,7 +57,16 @@ _DOC_COLLECTION_KEY: dict[str, tuple[str, str | None, str, str]] = {
     "1099_r.state_rows": ("form1099_rs", "state_rows", "1099_r", "payer_name"),
     "1099_b": ("form1099_bs", None, "1099_b", "broker_name"),
     "1099_b.lots": ("form1099_bs", "lots", "1099_b", "broker_name"),
+    "1099_misc": ("form1099_miscs", None, "1099_misc", "payer_name"),
+    "1099_misc.state_rows": ("form1099_miscs", "state_rows", "1099_misc", "payer_name"),
+    "1099_oid": ("form1099_oids", None, "1099_oid", "payer_name"),
+    "1099_oid.state_rows": ("form1099_oids", "state_rows", "1099_oid", "payer_name"),
+    "1099_sa": ("form1099_sas", None, "1099_sa", "trustee_name"),
+    "ssa_1099": ("ssa1099s", None, "ssa_1099", "id"),
     "1098": ("form1098s", None, "1098", "lender_name"),
+    "1098_e": ("form1098_es", None, "1098_e", "lender_name"),
+    "1098_t": ("form1098_ts", None, "1098_t", "institution_name"),
+    "1095_a": ("form1095_as", None, "1095_a", "marketplace_id"),
 }
 
 _DOC_DISPLAY_PREFIX: dict[str, str] = {
@@ -68,7 +77,14 @@ _DOC_DISPLAY_PREFIX: dict[str, str] = {
     "1099_nec": "1099-NEC",
     "1099_r": "1099-R",
     "1099_b": "1099-B",
+    "1099_misc": "1099-MISC",
+    "1099_oid": "1099-OID",
+    "1099_sa": "1099-SA",
+    "ssa_1099": "SSA-1099",
     "1098": "1098",
+    "1098_e": "1098-E",
+    "1098_t": "1098-T",
+    "1095_a": "1095-A",
 }
 
 
@@ -158,11 +174,37 @@ def _serialize_filer(filer: Filer) -> dict[str, Any]:
 
 def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
     """Build a pure-data, Money-typed dictionary view of `TaxReturnInput` for intake evaluation."""
+    fed_routing = (
+        model.manual_facts.get("federal.direct_deposit_routing_number")
+        or model.manual_facts.get("direct_deposit_routing_number")
+        or None
+    )
+    fed_account = (
+        model.manual_facts.get("federal.direct_deposit_account_number")
+        or model.manual_facts.get("direct_deposit_account_number")
+        or None
+    )
+    fed_acct_type = (
+        model.manual_choices.get("federal.direct_deposit_account_type")
+        or model.manual_choices.get("direct_deposit_account_type")
+        or None
+    )
     return {
         "tax_year": model.tax_year,
         "filing_status": model.filing_status.value if model.filing_status is not None else None,
         "primary_filer": _serialize_filer(model.primary_filer),
         "spouse": _serialize_filer(model.spouse) if model.spouse is not None else None,
+        "direct_deposit": (
+            {
+                "routing_number": str(fed_routing) if fed_routing else None,
+                "account_number": str(fed_account) if fed_account else None,
+                "account_type": str(fed_acct_type) if fed_acct_type else None,
+            }
+            if (fed_routing or fed_account or fed_acct_type)
+            else None
+        ),
+        "manual_facts": dict(model.manual_facts),
+        "manual_choices": dict(model.manual_choices),
         "address": (
             {
                 "line1": model.address.line1,
@@ -383,6 +425,104 @@ def serialize_return_for_intake(model: TaxReturnInput) -> dict[str, Any]:
                 "box10_property_taxes": Money(f.box10_property_taxes),
             }
             for f in model.form1098s
+        ],
+        "form1098_es": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "lender_name": f.lender_name,
+                "box1_student_loan_interest_received": Money(f.box1_student_loan_interest_received),
+            }
+            for f in model.form1098_es
+        ],
+        "form1098_ts": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "institution_name": f.institution_name,
+                "box1_payments_received": Money(f.box1_payments_received),
+                "box5_scholarships_or_grants": Money(f.box5_scholarships_or_grants),
+            }
+            for f in model.form1098_ts
+        ],
+        "form1099_miscs": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "payer_name": f.payer_name,
+                "box1_rents": Money(f.box1_rents),
+                "box2_royalties": Money(f.box2_royalties),
+                "box3_other_income": Money(f.box3_other_income),
+                "box4_federal_income_tax_withheld": Money(f.box4_federal_income_tax_withheld),
+                "box8_substitute_payments": Money(f.box8_substitute_payments),
+                "state_rows": [
+                    {
+                        "state": r.state,
+                        "state_income": Money(r.state_income),
+                        "state_tax_withheld": Money(r.state_tax_withheld),
+                    }
+                    for r in f.state_rows
+                ],
+            }
+            for f in model.form1099_miscs
+        ],
+        "form1099_oids": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "payer_name": f.payer_name,
+                "box1_original_issue_discount": Money(f.box1_original_issue_discount),
+                "box2_other_periodic_interest": Money(f.box2_other_periodic_interest),
+                "box4_federal_income_tax_withheld": Money(f.box4_federal_income_tax_withheld),
+                "box8_oid_on_us_treasury": Money(f.box8_oid_on_us_treasury),
+                "box11_tax_exempt_oid": Money(f.box11_tax_exempt_oid),
+                "state_rows": [
+                    {
+                        "state": r.state,
+                        "state_income": Money(r.state_income),
+                        "state_tax_withheld": Money(r.state_tax_withheld),
+                    }
+                    for r in f.state_rows
+                ],
+            }
+            for f in model.form1099_oids
+        ],
+        "form1099_sas": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "trustee_name": f.trustee_name,
+                "box1_gross_distribution": Money(f.box1_gross_distribution),
+                "box2_earnings_on_excess_contributions": Money(
+                    f.box2_earnings_on_excess_contributions
+                ),
+                "box3_distribution_code": f.box3_distribution_code,
+            }
+            for f in model.form1099_sas
+        ],
+        "ssa1099s": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "box3_benefits_paid": Money(f.box3_benefits_paid),
+                "box4_benefits_repaid": Money(f.box4_benefits_repaid),
+                "box5_net_benefits": Money(f.box5_net_benefits),
+                "box6_voluntary_federal_tax_withheld": Money(
+                    f.box6_voluntary_federal_tax_withheld
+                ),
+            }
+            for f in model.ssa1099s
+        ],
+        "form1095_as": [
+            {
+                "id": f.id,
+                "recipient_filer_id": f.recipient_filer_id,
+                "marketplace_id": f.marketplace_id,
+                "annual_enrollment_premiums": Money(f.annual_enrollment_premiums),
+                "annual_slcsp_premium": Money(f.annual_slcsp_premium),
+                "annual_advance_ptc": Money(f.annual_advance_ptc),
+            }
+            for f in model.form1095_as
         ],
     }
 
@@ -983,12 +1123,29 @@ class IntakeResolver:
             val = amt if binding.field == "box1a_ordinary_dividends" else item.get(binding.field)
             return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
 
+        if binding.doc == "1098_t":
+            items = list(self.ret.get("form1098_ts") or ())
+            if slot_idx >= len(items):
+                return ResolvedInput(value=None, source_kind="binding")
+            item = items[slot_idx]
+            val = item.get(binding.field)
+            if not val:
+                return ResolvedInput(value=None, source_kind="binding")
+            tag = SourceContribution(
+                doc_type="1098_t",
+                doc_id=str(item.get("id") or ""),
+                label=f"1098-T ({item.get('institution_name') or ''})",
+            )
+            return ResolvedInput(value=val, source_kind="binding", provenance=(tag,))
+
         return ResolvedInput(value=None, source_kind="unbound")
 
 
 def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, jurisdiction: str) -> None:
     prefix = f"{jurisdiction}."
     for key, val in model.manual_facts.items():
+        if val is None:
+            continue
         if "." in key and _is_jurisdiction_prefix(key.split(".", 1)[0]):
             if key.startswith(prefix):
                 compiled.facts[key[len(prefix) :]] = val
@@ -996,6 +1153,8 @@ def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, juris
             compiled.facts[key] = val
 
     for key, val in model.manual_choices.items():
+        if not val:
+            continue
         if "." in key and _is_jurisdiction_prefix(key.split(".", 1)[0]):
             if key.startswith(prefix):
                 compiled.choices[key[len(prefix) :]] = val
@@ -1003,7 +1162,12 @@ def _apply_scoped_manuals(compiled: CompiledInputs, model: TaxReturnInput, juris
             compiled.choices[key] = val
 
     for key, raw_val in model.elections.items():
-        if isinstance(raw_val, bool):
+        if not isinstance(raw_val, bool):
+            continue
+        if "." in key and _is_jurisdiction_prefix(key.split(".", 1)[0]):
+            if key.startswith(prefix):
+                compiled.elections[key[len(prefix) :]] = raw_val
+        else:
             compiled.elections[key] = raw_val
 
     for coll, rows in model.manual_rows.items():

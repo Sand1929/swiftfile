@@ -13,6 +13,14 @@ SupportedDocType = Literal[
     "1099_nec",
     "1099_g",
     "1099_r",
+    "1099_misc",
+    "1099_oid",
+    "1099_sa",
+    "ssa_1099",
+    "1098",
+    "1098_e",
+    "1098_t",
+    "1095_a",
     "unknown",
 ]
 
@@ -42,6 +50,7 @@ class ParsedDocumentCandidate:
     warnings: tuple[str, ...] = ()
     review: dict[str, FieldReview] = field(default_factory=dict)
     tax_year: int | None = None
+    review_items: tuple[dict[str, Any], ...] = ()
 
 
 @dataclass(frozen=True)

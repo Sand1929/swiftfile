@@ -95,3 +95,18 @@ def qualifying_child_2_permanently_disabled(ret, federal):
 @input_rule(target="qualifying_child_3_permanently_disabled", type="choice")
 def qualifying_child_3_permanently_disabled(ret, federal):
     return _permanently_disabled_slot(ret, 2)
+
+
+@input_rule(target="zero_use_tax_reason", type="choice")
+def derive_ca_zero_use_tax_reason(ret, federal):
+    """Default CA Form 540 Line 91 zero-use-tax confirmation when user reports no unpaid purchases."""
+    mf = ret.get("manual_facts") or {}
+    has_unpaid = mf.get("ca.use_tax.has_reportable_unpaid_purchases")
+    if has_unpaid is None:
+        has_unpaid = mf.get("use_tax.has_reportable_unpaid_purchases")
+    if has_unpaid is False:
+        return value(
+            "no_use_tax_owed",
+            provenance=[source("profile", "ca_use_tax", "CA Use Tax confirmation")],
+        )
+    return no_value()

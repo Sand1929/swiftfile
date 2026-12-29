@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ComparisonScreen } from "./components/ComparisonScreen";
 import { DocumentsScreen } from "./components/DocumentsScreen";
 import { FormsInspectorScreen } from "./components/FormsInspectorScreen";
+import { InterviewScreen, type TopicDeepLink } from "./components/interview/InterviewScreen";
 import { ProfileScreen } from "./components/ProfileScreen";
 import { ReviewAndFileScreen } from "./components/ReviewAndFileScreen";
-import { StateAndQuestionsScreen } from "./components/StateAndQuestionsScreen";
 import { SummaryBanner } from "./components/SummaryBanner";
 import { dialogs, swiftfileApi } from "./ipc/client";
 import type { ReturnEvaluationSummary, TaxReturnInput } from "./types/swiftfile";
@@ -65,15 +65,30 @@ const INITIAL_RETURN: TaxReturnInput = {
   form1099_rs: [],
   form1099_gs: [],
   form1098s: [],
+  form1098_es: [],
+  form1098_ts: [],
+  form1099_miscs: [],
+  form1099_oids: [],
+  form1099_sas: [],
+  ssa1099s: [],
+  form1095_as: [],
   elections: {},
   enabled_schedules: [],
   manual_facts: { "ca.had_full_year_health_care_coverage": true },
   manual_choices: {},
   manual_rows: {},
+  interview_answers: {},
+  topic_states: {},
 };
 
 export function App() {
   const [section, setSection] = useState<NavSection>("profile");
+  const [deepLink, setDeepLink] = useState<TopicDeepLink | null>(null);
+  const clearDeepLink = useCallback(() => setDeepLink(null), []);
+  const handleOpenTopic = useCallback((jur: string, topicId?: string) => {
+    setDeepLink({ jur, topicId });
+    setSection("questions");
+  }, []);
   const [model, setModel] = useState<TaxReturnInput>(INITIAL_RETURN);
   const [result, setResult] = useState<{
     input: TaxReturnInput;
@@ -187,7 +202,7 @@ export function App() {
             type="button"
             onClick={() => setSection("questions")}
           >
-            3. State &amp; Questions
+            3. Deductions &amp; Questions
           </button>
           <button
             className={`nav-btn ${section === "forms" ? "active" : ""}`}
@@ -235,10 +250,26 @@ export function App() {
           {section === "profile" && <ProfileScreen model={model} onChange={setModel} />}
           {section === "documents" && <DocumentsScreen model={model} onChange={setModel} />}
           {section === "questions" && (
-            <StateAndQuestionsScreen model={model} evaluation={evaluation} onChange={setModel} />
+            <InterviewScreen
+              model={model}
+              evaluation={evaluation}
+              isStale={result?.input !== model || evaluating}
+              deepLink={deepLink}
+              onClearDeepLink={clearDeepLink}
+              onChange={setModel}
+              onContinueToReview={() => setSection("review")}
+            />
           )}
-          {section === "forms" && <FormsInspectorScreen evaluation={evaluation} />}
-          {section === "review" && <ReviewAndFileScreen evaluation={evaluation} />}
+          {section === "forms" && (
+            <FormsInspectorScreen model={model} evaluation={evaluation} onChange={setModel} />
+          )}
+          {section === "review" && (
+            <ReviewAndFileScreen
+              evaluation={evaluation}
+              onOpenProfile={() => setSection("profile")}
+              onOpenTopic={handleOpenTopic}
+            />
+          )}
           <ComparisonScreen
             key={returnSession}
             visible={section === "compare"}

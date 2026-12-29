@@ -7,7 +7,7 @@ from enum import StrEnum
 from pathlib import Path
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 WidgetValueFormat = Literal[
     "default",
@@ -320,59 +320,307 @@ class TaxPackLockfile(TaxPackModel):
     packs: dict[str, TaxPackLockEntry]
 
 
-InterviewTier = Literal["core", "common", "rare"]
+# ---------------------------------------------------------------------------
+# TaxPack Interview Schema v2 (`interview.json`)
+# ---------------------------------------------------------------------------
+
 InterviewControl = Literal[
-    "yes_no_pills", "radio_pills", "money", "text", "select", "checkbox"
+    "yes_no_pills",
+    "radio_pills",
+    "multi_select",
+    "money",
+    "whole_number",
+    "text",
+    "date",
+    "select",
+    "checkbox",
 ]
-InterviewVisibility = Literal["normal", "preparer_only", "ui_owned"]
+InterviewFieldVisibility = Literal["normal", "preparer_only", "ui_owned"]
+InterviewContextFlag = Literal[
+    "has_refund",
+    "has_spouse",
+    "has_dependents",
+    "has_us_address",
+    "primary_age_65_plus",
+    "spouse_age_65_plus",
+]
+InterviewDocKind = Literal[
+    "w2",
+    "1099_int",
+    "1099_div",
+    "1099_b",
+    "1099_nec",
+    "1099_r",
+    "1099_g",
+    "1099_misc",
+    "1099_oid",
+    "1099_sa",
+    "ssa_1099",
+    "1098",
+    "1098_e",
+    "1098_t",
+    "1095_a",
+]
+InlineDocEditorKind = Literal["1098", "1098_e", "1098_t", "1099_sa", "1095_a"]
 
 
-class InterviewDependsOn(TaxPackModel):
-    input_id: str = Field(min_length=1)
-    equals: bool | str
+class AllCondition(TaxPackModel):
+    op: Literal["all"] = "all"
+    conditions: tuple[InterviewCondition, ...] = Field(min_length=1)
 
 
-class InterviewCondition(TaxPackModel):
-    """Deterministic visibility condition evaluated by the runtime UI."""
+class AnyCondition(TaxPackModel):
+    op: Literal["any"] = "any"
+    conditions: tuple[InterviewCondition, ...] = Field(min_length=1)
 
-    input_id: str | None = None
-    context_flag: Literal["has_us_address", "has_spouse"] | None = None
-    equals: bool | str | None = None
+
+class NotCondition(TaxPackModel):
+    op: Literal["not"] = "not"
+    condition: InterviewCondition
+
+
+class InputCondition(TaxPackModel):
+    """Checks an interview screener answer, filing_status, manual input, or compiled intake input."""
+
+    op: Literal["input"] = "input"
+    id: str = Field(min_length=1)
+    equals: bool | int | str | None = None
     in_values: tuple[str, ...] = ()
+    contains: str | None = None
+    gt: int | float | None = None
+    is_set: bool | None = None
+
+    @model_validator(mode="after")
+    def require_predicate(self) -> InputCondition:
+        if (
+            self.equals is None
+            and not self.in_values
+            and self.contains is None
+            and self.gt is None
+            and self.is_set is None
+        ):
+            raise ValueError(f"InputCondition({self.id!r}) must specify at least one predicate")
+        return self
+
+
+class ContextFlagCondition(TaxPackModel):
+    op: Literal["context_flag"] = "context_flag"
+    flag: InterviewContextFlag
+    equals: bool = True
+
+
+class DocExistsCondition(TaxPackModel):
+    op: Literal["doc_exists"] = "doc_exists"
+    doc: InterviewDocKind
+    box12_code: str | None = None
+    box13_flag: Literal["retirement_plan", "statutory_employee", "third_party_sick_pay"] | None = (
+        None
+    )
+    field_gt_zero: str | None = None
+
+    @model_validator(mode="after")
+    def validate_w2_only_filters(self) -> DocExistsCondition:
+        if (self.box12_code is not None or self.box13_flag is not None) and self.doc != "w2":
+            raise ValueError(
+                f"DocExistsCondition box12_code/box13_flag require doc='w2', got {self.doc!r}"
+            )
+        return self
+
+
+class SemanticCondition(TaxPackModel):
+    """Checks an evaluated semantic value (enables cross-form follow-ups like Form 8606 / Sched A)."""
+
+    op: Literal["semantic"] = "semantic"
+    id: str = Field(min_length=1)
+    jurisdiction: Literal["self", "federal"] = "self"
+    equals: bool | int | str | None = None
+    gt: int | float | None = None
+    lt: int | float | None = None
+
+    @model_validator(mode="after")
+    def require_predicate(self) -> SemanticCondition:
+        if self.equals is None and self.gt is None and self.lt is None:
+            raise ValueError(f"SemanticCondition({self.id!r}) must specify equals, gt, or lt")
+        return self
+
+
+class FormActiveCondition(TaxPackModel):
+    op: Literal["form_active"] = "form_active"
+    form_id: str = Field(min_length=1)
+    jurisdiction: Literal["self", "federal"] = "self"
+    equals: bool = True
+
+
+InterviewCondition = Annotated[
+    AllCondition
+    | AnyCondition
+    | NotCondition
+    | InputCondition
+    | ContextFlagCondition
+    | DocExistsCondition
+    | SemanticCondition
+    | FormActiveCondition,
+    Field(discriminator="op"),
+]
+
+
+class InterviewFieldMeta(TaxPackModel):
+    """Reusable plain-English display metadata for any TaxPack registry input ID."""
+
+    question: str = Field(min_length=1)
+    help_text: str | None = None
+    where_to_find: str | None = None
+    placeholder: str | None = None
+    control: InterviewControl = "text"
+    option_labels: dict[str, str] = Field(default_factory=dict)
+    visibility: InterviewFieldVisibility = "normal"
+    show_when: InterviewCondition | None = None
+
+
+class TaxInputStepItem(TaxPackModel):
+    """Binds a step widget to a canonical TaxPack input ID."""
+
+    kind: Literal["input"] = "input"
+    input_id: str = Field(min_length=1)
+    required: bool = False
+    show_when: InterviewCondition | None = None
+    question_override: str | None = None
+    help_text_override: str | None = None
+    confirm_auto_filled: bool = False
+
+
+class ScreenerStepItem(TaxPackModel):
+    """Pure interview routing question stored in `TaxReturnInput.interview_answers`."""
+
+    kind: Literal["screener"] = "screener"
+    id: str = Field(pattern=r"^_[a-z0-9_]+(\.[a-z0-9_]+)*$")
+    question: str = Field(min_length=1)
+    help_text: str | None = None
+    where_to_find: str | None = None
+    control: Literal["yes_no_pills", "radio_pills", "multi_select", "select"] = "yes_no_pills"
+    options: tuple[str, ...] = ()
+    option_labels: dict[str, str] = Field(default_factory=dict)
+    required: bool = True
+    show_when: InterviewCondition | None = None
+
+
+class DocEditorStepItem(TaxPackModel):
+    """Embeds a reusable source-document editor synced 1:1 with Screen 2."""
+
+    kind: Literal["doc_editor"] = "doc_editor"
+    doc: InlineDocEditorKind
+    title: str | None = None
+    help_text: str | None = None
+    allow_pdf_import: bool = True
+    show_when: InterviewCondition | None = None
+
+
+class CalloutStepItem(TaxPackModel):
+    """Contextual guidance banner rendered inline inside a step."""
+
+    kind: Literal["callout"] = "callout"
+    tone: Literal["info", "tip", "warning"] = "info"
+    title: str = Field(min_length=1)
+    body: str = Field(min_length=1)
+    show_when: InterviewCondition | None = None
+
+
+StepItem = Annotated[
+    TaxInputStepItem | ScreenerStepItem | DocEditorStepItem | CalloutStepItem,
+    Field(discriminator="kind"),
+]
+
+
+class InterviewStep(TaxPackModel):
+    id: str = Field(min_length=1)
+    title: str = Field(min_length=1)
+    subtitle: str | None = None
+    show_when: InterviewCondition | None = None
+    items: tuple[StepItem, ...] = Field(min_length=1)
+
+
+class InterviewCategory(TaxPackModel):
+    id: str = Field(min_length=1)
+    title: str = Field(min_length=1)
+    description: str = ""
+    order: int = 0
+
+
+class TopicSuggestionRule(TaxPackModel):
+    when: InterviewCondition
+    reason: str = Field(min_length=1)
+
+
+class TopicSummaryMetric(TaxPackModel):
+    label: str = Field(min_length=1)
+    semantic_id: str = Field(min_length=1)
+    format: Literal["money", "boolean", "text"] = "money"
+    hide_if_zero: bool = True
 
 
 class InterviewTopic(TaxPackModel):
     id: str = Field(min_length=1)
+    category_id: str = Field(min_length=1)
     title: str = Field(min_length=1)
     description: str = ""
-    tier: InterviewTier = "common"
-    form_ids: tuple[str, ...] = ()
-
-
-class InterviewFieldEntry(TaxPackModel):
-    question: str = Field(min_length=1)
-    help_text: str | None = None
-    where_to_find: str | None = None
-    tier: InterviewTier = "rare"
-    topic_id: str = "rare"
-    control: InterviewControl = "text"
-    option_labels: dict[str, str] = Field(default_factory=dict)
-    depends_on: InterviewDependsOn | None = None
-    visibility: InterviewVisibility = "normal"
-    hidden_when: tuple[InterviewCondition, ...] = ()
-    requires_refund: bool = False
-    requires_dependents: bool = False
+    order: int = 0
+    keywords: tuple[str, ...] = ()
+    show_when: InterviewCondition | None = None
+    auto_suggested_when: tuple[TopicSuggestionRule, ...] = ()
+    steps: tuple[InterviewStep, ...] = Field(min_length=1)
+    summary_metrics: tuple[TopicSummaryMetric, ...] = ()
+    related_form_ids: tuple[str, ...] = ()
+    activate_if_optional: tuple[str, ...] = ()
 
 
 class InterviewArtifact(TaxPackModel):
-    schema_version: Literal[1] = 1
-    jurisdiction: str
+    schema_version: Literal[2] = 2
+    jurisdiction: str = Field(min_length=1)
     tax_year: int
+    categories: tuple[InterviewCategory, ...] = ()
+    essentials: tuple[InterviewStep, ...] = ()
     topics: tuple[InterviewTopic, ...] = ()
-    fields: dict[str, InterviewFieldEntry] = Field(default_factory=dict)
+    fields: dict[str, InterviewFieldMeta] = Field(default_factory=dict)
 
     def topics_by_id(self) -> dict[str, InterviewTopic]:
         return {topic.id: topic for topic in self.topics}
+
+    @model_validator(mode="after")
+    def validate_references(self) -> InterviewArtifact:
+        cat_ids = {c.id for c in self.categories}
+        if len(cat_ids) != len(self.categories):
+            raise ValueError("Duplicate category IDs in interview.json")
+
+        ess_ids = [s.id for s in self.essentials]
+        if len(ess_ids) != len(set(ess_ids)):
+            raise ValueError("Duplicate essential step IDs in interview.json")
+
+        topic_ids: set[str] = set()
+        for topic in self.topics:
+            if topic.id in topic_ids:
+                raise ValueError(f"Duplicate topic ID: {topic.id!r}")
+            topic_ids.add(topic.id)
+            if topic.category_id not in cat_ids:
+                raise ValueError(
+                    f"Topic {topic.id!r} references unknown category_id {topic.category_id!r}"
+                )
+            step_ids = [s.id for s in topic.steps]
+            if len(step_ids) != len(set(step_ids)):
+                raise ValueError(f"Duplicate step IDs in topic {topic.id!r}")
+
+        for step in (*self.essentials, *(s for t in self.topics for s in t.steps)):
+            for item in step.items:
+                if isinstance(item, TaxInputStepItem) and item.input_id not in self.fields:
+                    raise ValueError(
+                        f"Step {step.id!r} references input_id {item.input_id!r} missing from fields"
+                    )
+        return self
+
+
+AllCondition.model_rebuild()
+AnyCondition.model_rebuild()
+NotCondition.model_rebuild()
+InterviewArtifact.model_rebuild()
 
 
 # ---------------------------------------------------------------------------
@@ -395,7 +643,16 @@ IntakeDocKind = Literal[
     "1099_r.state_rows",
     "1099_b",
     "1099_b.lots",
+    "1099_misc",
+    "1099_misc.state_rows",
+    "1099_oid",
+    "1099_oid.state_rows",
+    "1099_sa",
+    "ssa_1099",
     "1098",
+    "1098_e",
+    "1098_t",
+    "1095_a",
 ]
 
 IntakeFieldTransform = Literal[
@@ -510,7 +767,7 @@ class UserQuestionIntakeBinding(TaxPackModel):
 
 class IndexedIntakeBinding(TaxPackModel):
     op: Literal["indexed"] = "indexed"
-    doc: Literal["dependents", "1099_int", "1099_div"]
+    doc: Literal["dependents", "1099_int", "1099_div", "1098_t"]
     slot_targets: tuple[str, ...] = Field(min_length=1)
     field: str = Field(min_length=1)
     transform: IntakeIndexedTransform = "identity"

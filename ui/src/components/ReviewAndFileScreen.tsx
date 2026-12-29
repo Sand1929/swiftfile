@@ -1,12 +1,30 @@
 import { useEffect, useState } from "react";
 import { dialogs, swiftfileApi } from "../ipc/client";
-import type { PortalGuidePayload, ReturnEvaluationSummary } from "../types/swiftfile";
+import type {
+  DiagnosticItem,
+  JurisdictionInterviewPlan,
+  PortalGuidePayload,
+  ResolvedTopic,
+  ReturnEvaluationSummary,
+} from "../types/swiftfile";
 
 interface ReviewAndFileScreenProps {
   evaluation: ReturnEvaluationSummary | null;
+  onOpenProfile?: () => void;
+  onOpenTopic?: (jur: string, topicId?: string) => void;
 }
 
-export function ReviewAndFileScreen({ evaluation }: ReviewAndFileScreenProps) {
+const PROFILE_DIAG_CODES = new Set([
+  "missing_filing_status",
+  "missing_address",
+  "dependent_born_after_tax_year",
+]);
+
+export function ReviewAndFileScreen({
+  evaluation,
+  onOpenProfile,
+  onOpenTopic,
+}: ReviewAndFileScreenProps) {
   const [portalJur, setPortalJur] = useState<string>("federal");
   const [guide, setGuide] = useState<PortalGuidePayload | null>(null);
   const [checkedLines, setCheckedLines] = useState<Record<string, boolean>>({});
@@ -45,21 +63,132 @@ export function ReviewAndFileScreen({ evaluation }: ReviewAndFileScreenProps) {
     return <div className="card">Complete your return details to review and export.</div>;
   }
 
+  const allPlans: JurisdictionInterviewPlan[] = [
+    ...(evaluation.federal.interview_plan ? [evaluation.federal.interview_plan] : []),
+    ...Object.keys(evaluation.states)
+      .sort()
+      .map((st) => evaluation.states[st]?.interview_plan)
+      .filter((p): p is JurisdictionInterviewPlan => Boolean(p)),
+  ];
+
+  const incompleteEssentials = allPlans.flatMap((p) =>
+    p.essentials
+      .filter((step) => !step.complete)
+      .map((step) => ({ jur: p.jurisdiction, step }))
+  );
+
+  const recommendedUnstarted: ResolvedTopic[] = allPlans.flatMap((p) =>
+    p.topics.filter((t) => t.status === "recommended")
+  );
+
+  const findTopicForDiagnostic = (d: DiagnosticItem): ResolvedTopic | null => {
+    if (!d.form_id) return null;
+    const plan = allPlans.find((p) => p.jurisdiction === d.jurisdiction);
+    if (!plan) return null;
+    return plan.topics.find((t) => t.related_form_ids.includes(d.form_id!)) ?? null;
+  };
+
   return (
     <div>
+      {(incompleteEssentials.length > 0 || recommendedUnstarted.length > 0) && (
+        <div className="card">
+          <h2>Interview Checklist Reminders</h2>
+          {incompleteEssentials.length > 0 && (
+            <div style={{ marginBottom: recommendedUnstarted.length > 0 ? "0.75rem" : 0 }}>
+              <div style={{ fontSize: "0.86rem", fontWeight: 600, marginBottom: "0.4rem" }}>
+                Unfinished Required Essentials ({incompleteEssentials.length})
+              </div>
+              {incompleteEssentials.map(({ jur, step }) => (
+                <div key={`${jur}.${step.id}`} className="review-checklist-row">
+                  <span>
+                    <span className="jur-badge" style={{ marginRight: "0.4rem" }}>
+                      {jur === "federal" ? "Federal" : jur.toUpperCase()}
+                    </span>
+                    {step.title}
+                  </span>
+                  {onOpenTopic && (
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() => onOpenTopic(jur)}
+                    >
+                      Answer now →
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+
+          {recommendedUnstarted.length > 0 && (
+            <div>
+              <div style={{ fontSize: "0.86rem", fontWeight: 600, marginBottom: "0.4rem" }}>
+                Recommended Topics Not Reviewed Yet ({recommendedUnstarted.length})
+              </div>
+              {recommendedUnstarted.map((topic) => (
+                <div key={`${topic.jurisdiction}.${topic.id}`} className="review-checklist-row">
+                  <div>
+                    <span className="jur-badge" style={{ marginRight: "0.4rem" }}>
+                      {topic.jurisdiction === "federal"
+                        ? "Federal"
+                        : topic.jurisdiction.toUpperCase()}
+                    </span>
+                    <strong>{topic.title}</strong>
+                    {topic.recommended_reason && (
+                      <div style={{ fontSize: "0.78rem", color: "var(--muted)" }}>
+                        {topic.recommended_reason}
+                      </div>
+                    )}
+                  </div>
+                  {onOpenTopic && (
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() => onOpenTopic(topic.jurisdiction, topic.id)}
+                    >
+                      Review topic →
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+
       <div className="card">
         <h2>Pre-Filing Diagnostics</h2>
         {evaluation.diagnostics.length === 0 ? (
           <div className="alert success">No errors or warnings detected. Ready to file!</div>
         ) : (
-          evaluation.diagnostics.map((d, i) => (
-            <div key={i} className={`alert ${d.severity}`}>
-              <strong>
-                [{d.jurisdiction.toUpperCase()} — {d.severity.toUpperCase()}]
-              </strong>{" "}
-              {d.message}
-            </div>
-          ))
+          evaluation.diagnostics.map((d, i) => {
+            const matchedTopic = findTopicForDiagnostic(d);
+            const isProfileDiag = PROFILE_DIAG_CODES.has(d.code);
+            return (
+              <div key={i} className={`alert ${d.severity} diag-row`}>
+                <div>
+                  <strong>
+                    [{d.jurisdiction.toUpperCase()} — {d.severity.toUpperCase()}]
+                  </strong>{" "}
+                  {d.message}
+                </div>
+                {isProfileDiag && onOpenProfile && (
+                  <button type="button" className="btn" onClick={onOpenProfile}>
+                    Fix in Profile →
+                  </button>
+                )}
+                {!isProfileDiag && matchedTopic && onOpenTopic && (
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => onOpenTopic(matchedTopic.jurisdiction, matchedTopic.id)}
+                  >
+                    Open {matchedTopic.title} →
+                  </button>
+                )}
+              </div>
+            );
+          })
         )}
       </div>
 

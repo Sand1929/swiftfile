@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any, TextIO
 
 from swiftfile.comparison import comparison_lines, read_filed_amounts
+from swiftfile.engine.intake import CompiledInputs
 from swiftfile.engine.money import Money
 from swiftfile.engine.runner import JurisdictionEvaluationResult
 from swiftfile.export import (
@@ -23,7 +24,11 @@ from swiftfile.export import (
     is_checkbox_selected,
     write_portal_guide_html,
 )
-from swiftfile.flow.interview import enrich_prompts, jurisdiction_has_refund
+from swiftfile.flow.interview import (
+    build_interview_plan,
+    jurisdiction_has_refund,
+    serialize_interview_plan,
+)
 from swiftfile.ingest import parse_document_file
 from swiftfile.ingest.pdf_layout import preview_page
 from swiftfile.model.taxpayer import TaxReturnInput
@@ -46,52 +51,20 @@ def _serialize_jurisdiction_summary(
     res: JurisdictionEvaluationResult,
     model: TaxReturnInput | None = None,
     taxpack: LoadedTaxPack | None = None,
+    *,
+    compiled_inputs: CompiledInputs | None = None,
+    federal_result: JurisdictionEvaluationResult | None = None,
 ) -> dict[str, Any]:
-    if model is not None:
-        enriched = enrich_prompts(model, res, taxpack=taxpack)
-        serialized_prompts = [
-            {
-                "id": p.id,
-                "kind": p.kind,
-                "value_type": p.value_type,
-                "label": p.label,
-                "question": p.question,
-                "description": p.description,
-                "help_text": p.help_text,
-                "where_to_find": p.where_to_find,
-                "tier": p.tier,
-                "topic_id": p.topic_id,
-                "topic_title": p.topic_title,
-                "control": p.control,
-                "options": list(p.options),
-                "option_labels": p.option_labels,
-                "form_ids": list(p.form_ids),
-                "line_id": p.line_id,
-            }
-            for p in enriched
-        ]
-    else:
-        serialized_prompts = [
-            {
-                "id": p.id,
-                "kind": p.kind,
-                "value_type": p.value_type,
-                "label": p.label,
-                "question": p.label,
-                "description": p.description,
-                "help_text": p.description,
-                "where_to_find": None,
-                "tier": "rare",
-                "topic_id": "rare",
-                "topic_title": "Less Common Situations",
-                "control": "text",
-                "options": list(p.options),
-                "option_labels": {},
-                "form_ids": list(p.form_ids),
-                "line_id": p.line_id,
-            }
-            for p in res.unanswered_prompts
-        ]
+    interview_plan: dict[str, Any] | None = None
+    if model is not None and taxpack is not None:
+        plan = build_interview_plan(
+            model,
+            res,
+            taxpack=taxpack,
+            compiled_inputs=compiled_inputs,
+            federal_result=federal_result,
+        )
+        interview_plan = serialize_interview_plan(plan)
 
     return {
         "jurisdiction": res.jurisdiction,
@@ -126,7 +99,7 @@ def _serialize_jurisdiction_summary(
             for s in res.available_schedules
         ],
         "semantic_values": {k: _serialize_value(v) for k, v in res.semantic_values.items()},
-        "unanswered_prompts": serialized_prompts,
+        "interview_plan": interview_plan,
         "required_statements": list(res.required_statements),
     }
 
@@ -244,6 +217,7 @@ class SwiftFileRpcServer:
                         "warnings": list(c.warnings),
                         "review": {key: asdict(value) for key, value in c.review.items()},
                         "tax_year": c.tax_year,
+                        "review_items": list(c.review_items),
                     }
                     for c in ingest_res.candidates
                 ],
@@ -465,10 +439,20 @@ class SwiftFileRpcServer:
             "tax_year": ev.tax_year,
             "has_blocking_errors": ev.has_blocking_errors,
             "federal": _serialize_jurisdiction_summary(
-                ev.federal, self.current_input, ev.packs.get("federal")
+                ev.federal,
+                self.current_input,
+                ev.packs.get("federal"),
+                compiled_inputs=ev.compiled_inputs.get("federal"),
+                federal_result=ev.federal,
             ),
             "states": {
-                k: _serialize_jurisdiction_summary(v, self.current_input, ev.packs.get(k))
+                k: _serialize_jurisdiction_summary(
+                    v,
+                    self.current_input,
+                    ev.packs.get(k),
+                    compiled_inputs=ev.compiled_inputs.get(k),
+                    federal_result=ev.federal,
+                )
                 for k, v in ev.states.items()
             },
             "diagnostics": [

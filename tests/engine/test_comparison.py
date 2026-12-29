@@ -100,3 +100,28 @@ def test_filed_rpc_is_read_only_and_checks_active_form(tmp_path: Path) -> None:
         read_filed_amounts(ev.packs["ca"].forms["ca.form540"], packet, 2025)
     with pytest.raises(ValueError, match="No readable amounts"):
         read_filed_amounts(form, form.template_pdf_path, 2025)
+
+
+def test_read_filed_amounts_trailing_decimal_point(tmp_path: Path) -> None:
+    """Whole-dollar amounts printed with a trailing period (e.g. TurboTax) should be read."""
+    repo = TaxPackRepository()
+    form = repo.load("federal", 2025).forms["federal.form1040"]
+    widgets = form.widget_map.widgets
+    line_to_field = {f.line_id: f.field_id for f in form.field_map.fields if f.line_id}
+    samples = {
+        line_to_field["1a"]: ("85,500.", "85,500"),
+        line_to_field["1h"]: ("0.", "0"),
+        line_to_field["7a"]: ("(3,000.)", "-3,000"),
+        line_to_field["11a"]: ("82,500.", "82,500"),
+        line_to_field["11b"]: ("82,500.", "82,500"),
+    }
+    filed = tmp_path / "trailing_dot.pdf"
+    with pymupdf.open(form.template_pdf_path) as doc:  # type: ignore[no-untyped-call]
+        for field_id, (printed, _) in samples.items():
+            box = widgets[field_id]
+            page = doc[box.page - 1]
+            page.insert_text((box.rect[0] + 4, box.rect[3] - 2), printed, fontsize=9)
+        doc.save(filed)
+    assert read_filed_amounts(form, filed, 2025) == {
+        field_id: expected for field_id, (_, expected) in samples.items()
+    }

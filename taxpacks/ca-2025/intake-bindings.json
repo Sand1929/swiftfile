@@ -4,13 +4,27 @@
   "tax_year": 2025,
   "bindings": {
     "account_number.direct_deposit_account_1": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.account_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "account_number.direct_deposit_account_2": {
       "op": "user_question"
     },
     "account_type.direct_deposit_account_1": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "direct_deposit.account_type",
+      "mapping": {
+        "checking": "checking",
+        "savings": "savings"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
     },
     "account_type.direct_deposit_account_2": {
       "op": "user_question"
@@ -1713,6 +1727,32 @@
             "state": "CA"
           },
           "label": "CA Tax Withheld"
+        },
+        {
+          "doc": "1099_misc.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "CA"
+          },
+          "label": "CA Tax Withheld"
+        },
+        {
+          "doc": "1099_oid.state_rows",
+          "fields": [
+            "state_tax_withheld"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {
+            "state": "CA"
+          },
+          "label": "CA Tax Withheld"
         }
       ],
       "default_zero": false,
@@ -1844,6 +1884,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Tax-exempt interest"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box11_tax_exempt_oid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 11 Tax-exempt OID"
         }
       ],
       "default_zero": false,
@@ -1956,6 +2007,30 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Capital gains"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
+        },
+        {
+          "doc": "1099_misc",
+          "fields": [
+            "box3_other_income",
+            "box8_substitute_payments"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 3/8 Other income"
         }
       ],
       "default_zero": true,
@@ -3146,13 +3221,27 @@
       "op": "user_question"
     },
     "direct_deposit.account_number.account_1": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.account_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "direct_deposit.account_number.account_2": {
       "op": "user_question"
     },
     "direct_deposit.account_type.account_1": {
-      "op": "user_question"
+      "op": "map_choice",
+      "path": "direct_deposit.account_type",
+      "mapping": {
+        "checking": "checking",
+        "savings": "savings"
+      },
+      "dependent_single_override": null,
+      "default": null,
+      "when_present": null
     },
     "direct_deposit.account_type.account_2": {
       "op": "user_question"
@@ -3161,7 +3250,13 @@
       "op": "user_question"
     },
     "direct_deposit.routing_number.account_1": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.routing_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "direct_deposit.routing_number.account_2": {
       "op": "user_question"
@@ -9989,7 +10084,13 @@
       "op": "user_question"
     },
     "routing_number.direct_deposit_account_1": {
-      "op": "user_question"
+      "op": "field",
+      "path": "direct_deposit.routing_number",
+      "transform": "nonempty_str",
+      "when_filing_status": null,
+      "when_present": null,
+      "source_doc_type": "federal_return",
+      "source_label": "Federal direct deposit"
     },
     "routing_number.direct_deposit_account_2": {
       "op": "user_question"
@@ -11882,6 +11983,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 12 Exempt-interest dividends"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box11_tax_exempt_oid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 11 Tax-exempt OID"
         }
       ],
       "default_zero": false,
@@ -11913,6 +12025,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 12 Exempt-interest dividends"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box11_tax_exempt_oid"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 11 Tax-exempt OID"
         }
       ],
       "default_zero": false,
@@ -11979,6 +12102,19 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Taxable interest"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
         }
       ],
       "default_zero": false,
@@ -12005,6 +12141,17 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Box 3 U.S. Treasury interest (CA subtraction)"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Box 8 U.S. Treasury OID (CA subtraction)"
         }
       ],
       "default_zero": false,
@@ -12494,6 +12641,19 @@
           "fallback_when_full_year_field": null,
           "where": {},
           "label": "Taxable interest"
+        },
+        {
+          "doc": "1099_oid",
+          "fields": [
+            "box1_original_issue_discount",
+            "box2_other_periodic_interest",
+            "box8_oid_on_us_treasury"
+          ],
+          "expr": "fields",
+          "fallback_field": null,
+          "fallback_when_full_year_field": null,
+          "where": {},
+          "label": "Taxable OID & interest"
         }
       ],
       "default_zero": false,
@@ -13147,7 +13307,7 @@
       "op": "user_question"
     },
     "zero_use_tax_reason": {
-      "op": "user_question"
+      "op": "input_rule"
     },
     "zip_code": {
       "op": "user_question"
