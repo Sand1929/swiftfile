@@ -2,12 +2,16 @@
 
 from __future__ import annotations
 
+from collections.abc import Mapping
 from dataclasses import dataclass
 from enum import StrEnum
 
+from swiftfile.engine.intake import CompiledInputs
 from swiftfile.engine.money import Money
 from swiftfile.engine.runner import JurisdictionEvaluationResult
+from swiftfile.flow.interview import build_interview_plan
 from swiftfile.model.taxpayer import TaxReturnInput
+from swiftfile.taxpack.models import LoadedTaxPack
 
 
 class DiagnosticSeverity(StrEnum):
@@ -71,6 +75,9 @@ def validate_return(
     model: TaxReturnInput,
     federal: JurisdictionEvaluationResult,
     states: dict[str, JurisdictionEvaluationResult],
+    *,
+    packs: Mapping[str, LoadedTaxPack] | None = None,
+    compiled_inputs: Mapping[str, CompiledInputs] | None = None,
 ) -> tuple[Diagnostic, ...]:
     """Run generic, jurisdiction-agnostic pre-filing checks across inputs and evaluated returns."""
     diags: list[Diagnostic] = []
@@ -196,5 +203,72 @@ def validate_return(
                 form_id=federal.active_return_form_id,
             )
         )
+
+    # Check unanswered required questions across essentials, in-progress topics, and active forms
+    if packs is not None:
+        comp_map = compiled_inputs or {}
+        for res in all_results:
+            pack = packs.get(res.jurisdiction)
+            if pack is None:
+                continue
+            plan = build_interview_plan(
+                model,
+                res,
+                taxpack=pack,
+                compiled_inputs=comp_map.get(res.jurisdiction),
+                federal_result=federal,
+            )
+            for step in plan.essentials:
+                for item in step.items:
+                    if item.required and item.status == "unanswered":
+                        diags.append(
+                            Diagnostic(
+                                code="missing_required_essential",
+                                severity=DiagnosticSeverity.WARNING,
+                                jurisdiction=res.jurisdiction,
+                                message=(
+                                    f"Required question not answered ({step.title}): "
+                                    f"{item.question or item.id}"
+                                ),
+                                form_id=res.active_return_form_id,
+                                field_id=item.id,
+                            )
+                        )
+            for topic in plan.topics:
+                if topic.status != "in_progress":
+                    continue
+                topic_form_id = topic.related_form_ids[0] if topic.related_form_ids else None
+                for step in topic.steps:
+                    for item in step.items:
+                        if item.required and item.status == "unanswered":
+                            diags.append(
+                                Diagnostic(
+                                    code="missing_required_topic_input",
+                                    severity=DiagnosticSeverity.WARNING,
+                                    jurisdiction=res.jurisdiction,
+                                    message=(
+                                        f"Required question not answered in {topic.title}: "
+                                        f"{item.question or item.id}"
+                                    ),
+                                    form_id=topic_form_id,
+                                    field_id=item.id,
+                                )
+                            )
+            for group in plan.required_unanswered:
+                for item in group.items:
+                    if item.status == "unanswered":
+                        diags.append(
+                            Diagnostic(
+                                code="missing_required_form_input",
+                                severity=DiagnosticSeverity.WARNING,
+                                jurisdiction=res.jurisdiction,
+                                message=(
+                                    f"{group.form_title}: required question not answered — "
+                                    f"{item.question or item.id}"
+                                ),
+                                form_id=group.form_id,
+                                field_id=item.id,
+                            )
+                        )
 
     return tuple(diags)

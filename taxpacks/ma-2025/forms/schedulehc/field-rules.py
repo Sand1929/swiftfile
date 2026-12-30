@@ -25,6 +25,19 @@ def taxpayer_date_of_birth_schedule_hc(context):
 
 @field_rule(target="ma.source_documents.2025_schedule_hc.page_1.field_6", type="date", mode="user_entry")
 def spouse_date_of_birth_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     dob = fact(context, "spouse_date_of_birth", type="date", label="Spouse's date of birth")
     return value(dob, evidence=[embedded("b. Spouse’s date of birth")])
 
@@ -124,6 +137,19 @@ def taxpayer_mcc_enrolled_none(context):
     mode="choice",
 )
 def spouse_mcc_enrolled_full_year(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_mcc_enrolled_period",
@@ -144,6 +170,19 @@ def spouse_mcc_enrolled_full_year(context):
     mode="choice",
 )
 def spouse_mcc_enrolled_part_year(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_mcc_enrolled_period",
@@ -164,6 +203,19 @@ def spouse_mcc_enrolled_part_year(context):
     mode="choice",
 )
 def spouse_mcc_enrolled_none(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_mcc_enrolled_period",
@@ -203,6 +255,19 @@ def taxpayer_enrolled_mcc_private_insurance_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_enrolled_mcc_private_insurance_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_enrolled_mcc_private_insurance",
@@ -241,6 +306,19 @@ def taxpayer_enrolled_mcc_masshealth_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_enrolled_mcc_masshealth_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_enrolled_mcc_masshealth",
@@ -279,6 +357,19 @@ def taxpayer_enrolled_mcc_medicare_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_enrolled_mcc_medicare_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_enrolled_mcc_medicare",
@@ -317,6 +408,19 @@ def taxpayer_enrolled_mcc_military_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_enrolled_mcc_military_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_enrolled_mcc_military",
@@ -355,6 +459,19 @@ def taxpayer_enrolled_mcc_other_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_enrolled_mcc_other_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_enrolled_mcc_other",
@@ -450,6 +567,19 @@ def taxpayer_health_insurance_subscriber_number_2_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_health_insurance_company_name_1_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_health_insurance_company_name_1",
@@ -472,6 +602,19 @@ def spouse_health_insurance_company_name_1_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_health_insurance_subscriber_number_1_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_health_insurance_subscriber_number_1",
@@ -494,6 +637,19 @@ def spouse_health_insurance_subscriber_number_1_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_health_insurance_company_name_2_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_health_insurance_company_name_2",
@@ -516,6 +672,19 @@ def spouse_health_insurance_company_name_2_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_health_insurance_subscriber_number_2_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     val = fact(
         context,
         "spouse_health_insurance_subscriber_number_2",
@@ -632,6 +801,19 @@ def taxpayer_authorize_dor_share_health_connector_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_authorize_dor_share_health_connector_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     authorized = fact(
         context,
         "spouse_authorize_dor_share_health_connector",
@@ -1169,6 +1351,19 @@ def taxpayer_mcc_covered_december_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_january_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_january",
@@ -1189,6 +1384,19 @@ def spouse_mcc_covered_january_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_february_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_february",
@@ -1209,6 +1417,19 @@ def spouse_mcc_covered_february_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_march_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_march",
@@ -1229,6 +1450,19 @@ def spouse_mcc_covered_march_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_april_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_april",
@@ -1249,6 +1483,19 @@ def spouse_mcc_covered_april_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_may_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_may",
@@ -1269,6 +1516,19 @@ def spouse_mcc_covered_may_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_june_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_june",
@@ -1289,6 +1549,19 @@ def spouse_mcc_covered_june_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_july_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_july",
@@ -1309,6 +1582,19 @@ def spouse_mcc_covered_july_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_august_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_august",
@@ -1329,6 +1615,19 @@ def spouse_mcc_covered_august_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_september_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_september",
@@ -1349,6 +1648,19 @@ def spouse_mcc_covered_september_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_october_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_october",
@@ -1369,6 +1681,19 @@ def spouse_mcc_covered_october_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_november_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_november",
@@ -1389,6 +1714,19 @@ def spouse_mcc_covered_november_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_mcc_covered_december_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     covered = fact(
         context,
         "spouse_mcc_covered_december",
@@ -1409,6 +1747,18 @@ def spouse_mcc_covered_december_schedule_hc(context):
     mode="choice",
 )
 def taxpayer_claiming_religious_exemption_yes(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_claiming_religious_exemption",
@@ -1428,6 +1778,18 @@ def taxpayer_claiming_religious_exemption_yes(context):
     mode="choice",
 )
 def taxpayer_claiming_religious_exemption_no(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_claiming_religious_exemption",
@@ -1447,6 +1809,19 @@ def taxpayer_claiming_religious_exemption_no(context):
     mode="choice",
 )
 def spouse_claiming_religious_exemption_yes(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_claiming_religious_exemption",
@@ -1466,6 +1841,19 @@ def spouse_claiming_religious_exemption_yes(context):
     mode="choice",
 )
 def spouse_claiming_religious_exemption_no(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_claiming_religious_exemption",
@@ -1485,6 +1873,18 @@ def spouse_claiming_religious_exemption_no(context):
     mode="choice",
 )
 def taxpayer_received_medical_health_care_yes(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_received_medical_health_care",
@@ -1504,6 +1904,18 @@ def taxpayer_received_medical_health_care_yes(context):
     mode="choice",
 )
 def taxpayer_received_medical_health_care_no(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_received_medical_health_care",
@@ -1523,6 +1935,19 @@ def taxpayer_received_medical_health_care_no(context):
     mode="choice",
 )
 def spouse_received_medical_health_care_yes(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_received_medical_health_care",
@@ -1542,6 +1967,19 @@ def spouse_received_medical_health_care_yes(context):
     mode="choice",
 )
 def spouse_received_medical_health_care_no(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_received_medical_health_care",
@@ -1561,6 +1999,18 @@ def spouse_received_medical_health_care_no(context):
     mode="choice",
 )
 def taxpayer_obtained_certificate_of_exemption_yes(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_obtained_certificate_of_exemption",
@@ -1580,6 +2030,18 @@ def taxpayer_obtained_certificate_of_exemption_yes(context):
     mode="choice",
 )
 def taxpayer_obtained_certificate_of_exemption_no(context):
+    period = choice(
+        context,
+        "taxpayer_mcc_enrolled_period",
+        label="Time period you were enrolled in Minimum Creditable Coverage",
+        options={
+            "full_year": "Full-year MCC",
+            "part_year": "Part-year MCC",
+            "none": "No MCC/None",
+        },
+    )
+    if period == "full_year":
+        return no_value()
     selected = choice(
         context,
         "taxpayer_obtained_certificate_of_exemption",
@@ -1599,6 +2061,19 @@ def taxpayer_obtained_certificate_of_exemption_no(context):
     mode="choice",
 )
 def spouse_obtained_certificate_of_exemption_yes(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_obtained_certificate_of_exemption",
@@ -1618,6 +2093,19 @@ def spouse_obtained_certificate_of_exemption_yes(context):
     mode="choice",
 )
 def spouse_obtained_certificate_of_exemption_no(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     selected = choice(
         context,
         "spouse_obtained_certificate_of_exemption",
@@ -1656,6 +2144,19 @@ def taxpayer_certificate_of_exemption_number_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_certificate_of_exemption_number_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     cert_num = fact(
         context,
         "spouse_certificate_of_exemption_number",
@@ -6466,6 +6967,19 @@ def taxpayer_appeal_penalty_schedule_hc(context):
     mode="user_entry",
 )
 def spouse_appeal_penalty_schedule_hc(context):
+    status = choice(
+        context,
+        "filing_status",
+        label="Filing status",
+        options={
+            "single": "Single",
+            "married_filing_jointly": "Married filing jointly",
+            "married_filing_separately": "Married filing separately",
+            "head_of_household": "Head of household",
+        },
+    )
+    if status != "married_filing_jointly":
+        return no_value()
     appeal = fact(
         context,
         "spouse_appeal_penalty",

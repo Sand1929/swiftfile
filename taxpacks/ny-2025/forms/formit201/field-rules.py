@@ -6426,6 +6426,9 @@ def total_refund_after_nys_529_deposit(context):
     mode="choice",
 )
 def refund_choice_direct_deposit(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("savings account (fill in line 83)")])
     selected = choice(
         context,
         "refund_choice",
@@ -6453,6 +6456,9 @@ def refund_choice_direct_deposit(context):
     mode="choice",
 )
 def refund_choice_paper_check(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("check")])
     selected = choice(
         context,
         "refund_choice",
@@ -6655,6 +6661,9 @@ def funds_from_or_to_outside_us_account(context):
     mode="choice",
 )
 def bank_account_type_personal_checking(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("Personal checking")])
     selected = choice(
         context,
         "bank_account_type",
@@ -6682,6 +6691,9 @@ def bank_account_type_personal_checking(context):
     mode="choice",
 )
 def bank_account_type_personal_savings(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("Personal savings - or -")])
     selected = choice(
         context,
         "bank_account_type",
@@ -6709,6 +6721,9 @@ def bank_account_type_personal_savings(context):
     mode="choice",
 )
 def bank_account_type_business_checking(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("Business checking")])
     selected = choice(
         context,
         "bank_account_type",
@@ -6736,6 +6751,9 @@ def bank_account_type_business_checking(context):
     mode="choice",
 )
 def bank_account_type_business_savings(context):
+    line_78b = field(context, "ny.source_documents.it201_2025_fill_in.page_4.field_24", type="money")
+    if line_78b is None or line_78b <= dollars(0):
+        return no_value(evidence=[embedded("Business savings")])
     selected = choice(
         context,
         "bank_account_type",

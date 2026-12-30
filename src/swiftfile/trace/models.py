@@ -72,6 +72,7 @@ class UnansweredPrompt:
     options: tuple[str, ...] = ()
     form_ids: tuple[str, ...] = ()
     line_id: str | None = None
+    required: bool = False
 
 
 @dataclass

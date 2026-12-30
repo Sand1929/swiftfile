@@ -385,6 +385,7 @@ export interface JurisdictionInterviewPlan {
   essentials: ResolvedStep[];
   categories: ResolvedCategory[];
   topics: ResolvedTopic[];
+  required_unanswered: RemainingFormGroup[];
   remaining_unanswered: RemainingFormGroup[];
 }
 

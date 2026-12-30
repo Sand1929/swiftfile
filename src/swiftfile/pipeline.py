@@ -116,7 +116,13 @@ def evaluate_return(
         packs[state_code] = state_pack
         compiled_inputs[state_code] = state_inputs
 
-    diagnostics = validate_return(model, fed_result, states)
+    diagnostics = validate_return(
+        model,
+        fed_result,
+        states,
+        packs=packs,
+        compiled_inputs=compiled_inputs,
+    )
     return ReturnEvaluationResult(
         tax_year=model.tax_year,
         federal=fed_result,

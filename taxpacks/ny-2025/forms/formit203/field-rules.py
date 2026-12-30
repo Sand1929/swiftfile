@@ -5520,6 +5520,9 @@ def total_refund_after_nys_529_deposit_line_68b(context):
 
 @field_rule(target='ny.source_documents.it203_2025_fill_in.page_4.field_16', type='choice', mode='choice')
 def refund_choice_direct_deposit(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(context, 'refund_choice', label='Mark one refund choice', options={'direct_deposit': 'Direct deposit to checking or savings account (fill in line 73)', 'paper_check': 'Paper check'})
     evidence_list = [embedded('Mark one refund choice:'), embedded('direct deposit to checking or'), embedded('savings account (fill in line 73)')]
     if selected == 'direct_deposit':
@@ -5528,6 +5531,9 @@ def refund_choice_direct_deposit(context):
 
 @field_rule(target='ny.source_documents.it203_2025_fill_in.page_4.field_17', type='choice', mode='choice')
 def refund_choice_paper_check(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(context, 'refund_choice', label='Mark one refund choice', options={'direct_deposit': 'Direct deposit to checking or savings account (fill in line 73)', 'paper_check': 'Paper check'})
     evidence_list = [embedded('Mark one refund choice:'), embedded('paper'), embedded('check')]
     if selected == 'paper_check':
@@ -5648,6 +5654,9 @@ def electronic_funds_foreign_account(context):
     mode="choice"
 )
 def bank_account_type_personal_checking(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "bank_account_type",
@@ -5670,6 +5679,9 @@ def bank_account_type_personal_checking(context):
     mode="choice"
 )
 def bank_account_type_personal_savings(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "bank_account_type",
@@ -5692,6 +5704,9 @@ def bank_account_type_personal_savings(context):
     mode="choice"
 )
 def bank_account_type_business_checking(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "bank_account_type",
@@ -5714,6 +5729,9 @@ def bank_account_type_business_checking(context):
     mode="choice"
 )
 def bank_account_type_business_savings(context):
+    refund_amt = field(context, "ny.source_documents.it203_2025_fill_in.page_4.field_15", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "bank_account_type",

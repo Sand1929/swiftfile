@@ -119,6 +119,9 @@ export function InterviewScreen({
   const allEssentials = plans.flatMap((p) =>
     p.essentials.map((step) => ({ jur: p.jurisdiction, step }))
   );
+  const allRequiredFormGroups = plans.flatMap((p) =>
+    (p.required_unanswered ?? []).map((group) => ({ jur: p.jurisdiction, group }))
+  );
   const allRemaining = plans.flatMap((p) =>
     p.remaining_unanswered.map((group) => ({ jur: p.jurisdiction, group }))
   );
@@ -352,6 +355,25 @@ export function InterviewScreen({
                   item={item}
                   model={model}
                   onChange={onChange}
+                />
+              ))}
+            </div>
+          ))}
+
+          {allRequiredFormGroups.map(({ jur, group }) => (
+            <div key={`${jur}.${group.form_id}`} className="essential-group">
+              <div className="essential-group-title">
+                <span className="jur-badge">{jurLabel(jur)}</span>
+                <strong>{group.form_title}</strong>
+              </div>
+              {group.items.map((item, idx) => (
+                <StepItemRenderer
+                  key={item.id ?? `${item.kind}_${idx}`}
+                  jurisdiction={jur}
+                  item={item}
+                  model={model}
+                  onChange={onChange}
+                  defaultShowHelp
                 />
               ))}
             </div>
@@ -656,6 +678,33 @@ export function InterviewScreen({
                     <strong>{step.title}</strong>
                   </div>
                   {step.items.map((item, idx) => (
+                    <StepItemRenderer
+                      key={item.id ?? `${item.kind}_${idx}`}
+                      jurisdiction={jur}
+                      item={item}
+                      model={model}
+                      onChange={onChange}
+                    />
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* 1b. Required Questions for Active Forms */}
+          {allRequiredFormGroups.length > 0 && (
+            <div className="card">
+              <h2>Required Questions for Your Active Forms</h2>
+              <p style={{ marginTop: 0, color: "var(--muted)", fontSize: "0.86rem" }}>
+                These required questions apply based on the schedules currently active on your return.
+              </p>
+              {allRequiredFormGroups.map(({ jur, group }) => (
+                <div key={`${jur}.${group.form_id}`} className="essential-group">
+                  <div className="essential-group-title">
+                    <span className="jur-badge">{jurLabel(jur)}</span>
+                    <strong>{group.form_title}</strong>
+                  </div>
+                  {group.items.map((item, idx) => (
                     <StepItemRenderer
                       key={item.id ?? `${item.kind}_${idx}`}
                       jurisdiction={jur}

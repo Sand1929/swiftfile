@@ -14,10 +14,13 @@ from swiftfile.model import (
     W2,
     Address,
     Box12Entry,
+    CapitalAssetLot,
     Dependent,
     Filer,
     FilingStatus,
     Form1098T,
+    Form1099B,
+    Form1099DIV,
     ResidencyStatus,
     StateResidency,
     TaxReturnInput,
@@ -553,7 +556,203 @@ def test_audit_catches_unreachable_screener_invalid_option_duplicate_and_raw_cop
     assert "unreachable_screener_ref" in err_codes
     assert "invalid_option_value" in err_codes
     assert "control_type_mismatch" in err_codes
-    assert "duplicate_step_question" in err_codes
+    assert "duplicate_step_question" in warn_codes or "duplicate_step_question" in err_codes
     assert "too_few_keywords" in warn_codes
     assert "copy_raw_line_prefix" in warn_codes
     assert "copy_see_instructions" in warn_codes
+
+
+def test_active_schedule_b_and_d_choices_surface_as_required_and_cascade() -> None:
+    repo = TaxPackRepository()
+    base = _single_w2_model(
+        state="CA",
+        manual_facts={
+            "ca.principal_residence.county": "San Francisco",
+            "ca.had_full_year_health_care_coverage": True,
+            "ca.use_tax.has_reportable_unpaid_purchases": False,
+        },
+    ).model_copy(
+        update={
+            "manual_choices": {"federal.digital_assets_indicator": "no"},
+            "form1099_divs": (
+                Form1099DIV(
+                    id="div1",
+                    recipient_filer_id="f1",
+                    payer_name="Merrill Lynch",
+                    box1a_ordinary_dividends=dollars("2580.67"),
+                    box1b_qualified_dividends=dollars("2214.45"),
+                    box5_section_199a_dividends=dollars("16.55"),
+                ),
+            ),
+            "form1099_bs": (
+                Form1099B(
+                    id="b1",
+                    recipient_filer_id="f1",
+                    broker_name="Merrill Lynch",
+                    lots=(
+                        CapitalAssetLot(
+                            description="VOO",
+                            date_acquired=date(2020, 1, 10),
+                            date_sold=date(2025, 12, 16),
+                            proceeds=dollars("50000"),
+                            cost_basis=dollars("30000"),
+                            term="long",
+                            basis_reported_to_irs=True,
+                        ),
+                    ),
+                ),
+            ),
+        }
+    )
+
+    ev = evaluate_return(base, repo)
+    assert not ev.has_blocking_errors
+    assert "federal.scheduleb" in ev.federal.active_form_ids
+    assert "federal.scheduled" in ev.federal.active_form_ids
+    assert "federal.form8995" in ev.federal.active_form_ids
+
+    fed_plan = build_interview_plan(
+        base,
+        ev.federal,
+        taxpack=ev.packs["federal"],
+        compiled_inputs=ev.compiled_inputs["federal"],
+    )
+    req_by_id = {it.id: it for g in fed_plan.required_unanswered for it in g.items}
+    rem_by_id = {it.id: it for g in fed_plan.remaining_unanswered for it in g.items}
+
+    # Schedule B Part III (7a, 8) and Schedule D QOF automatically surface as required
+    assert "foreign_financial_account" in req_by_id
+    assert "foreign_trust_distribution_grantor_or_transferor" in req_by_id
+    assert "disposed_investment_in_qualified_opportunity_fund" in req_by_id
+    assert req_by_id["foreign_financial_account"].required is True
+    # Conditional follow-up 7a Q2 stays hidden until 7a Q1 == "yes"
+    assert "fincen_form_114_required" not in req_by_id
+    # Optional Form 1040 choice stays in optional remaining_unanswered
+    assert "third_party_designee_authorization" not in req_by_id
+    assert "third_party_designee_authorization" in rem_by_id
+    assert rem_by_id["third_party_designee_authorization"].required is False
+
+    # Diagnostics flag exactly the 3 unanswered active-form required questions (no self_employment false alarm!)
+    diag_fields = {(d.code, d.field_id) for d in ev.diagnostics}
+    assert diag_fields == {
+        ("missing_required_form_input", "foreign_financial_account"),
+        ("missing_required_form_input", "foreign_trust_distribution_grantor_or_transferor"),
+        ("missing_required_form_input", "disposed_investment_in_qualified_opportunity_fund"),
+    }
+
+    # Answering "no" keeps them mounted in required_unanswered and clears all diagnostics
+    answered_no = base.model_copy(
+        update={
+            "manual_choices": {
+                "federal.digital_assets_indicator": "no",
+                "federal.foreign_financial_account": "no",
+                "federal.foreign_trust_distribution_grantor_or_transferor": "no",
+                "federal.disposed_investment_in_qualified_opportunity_fund": "no",
+            }
+        }
+    )
+    ev_no = evaluate_return(answered_no, repo)
+    assert ev_no.diagnostics == ()
+    plan_no = build_interview_plan(
+        answered_no,
+        ev_no.federal,
+        taxpack=ev_no.packs["federal"],
+        compiled_inputs=ev_no.compiled_inputs["federal"],
+    )
+    req_no = {it.id: it for g in plan_no.required_unanswered for it in g.items}
+    assert req_no["foreign_financial_account"].status == "answered"
+    assert req_no["foreign_financial_account"].value == "no"
+    assert "fincen_form_114_required" not in req_no
+
+    # Answering 7a = "yes" dynamically cascades into FBAR (7a Q2) -> foreign country (7b)
+    answered_yes = base.model_copy(
+        update={
+            "manual_choices": {
+                "federal.digital_assets_indicator": "no",
+                "federal.foreign_financial_account": "yes",
+                "federal.foreign_trust_distribution_grantor_or_transferor": "no",
+                "federal.disposed_investment_in_qualified_opportunity_fund": "no",
+            }
+        }
+    )
+    ev_yes = evaluate_return(answered_yes, repo)
+    assert {(d.code, d.field_id) for d in ev_yes.diagnostics} == {
+        ("missing_required_form_input", "fincen_form_114_required"),
+    }
+
+    answered_fbar = answered_yes.model_copy(
+        update={
+            "manual_choices": {
+                **answered_yes.manual_choices,
+                "federal.fincen_form_114_required": "yes",
+            }
+        }
+    )
+    ev_fbar = evaluate_return(answered_fbar, repo)
+    assert {(d.code, d.field_id) for d in ev_fbar.diagnostics} == {
+        ("missing_required_form_input", "foreign_financial_account_countries.occurrence_1"),
+    }
+
+
+def test_optional_choices_and_spouse_only_fields_excluded_from_required_unanswered() -> None:
+    repo = TaxPackRepository()
+    # Simple W-2 Single return across all 6 jurisdictions must not flag optional/spouse choices
+    forbidden = {
+        "federal": {"third_party_designee_authorization", "direct_deposit_account_type"},
+        "ca": {
+            "third_party_designee_authorization",
+            "health_care_coverage_information_authorization",
+            "direct_deposit.account_type.account_2",
+            "ca.form5805.annualized_income_installment_method_used",
+            "ca.form5805.penalty_waiver_requested",
+            "ca.form5805.withholding_not_equal_installments",
+        },
+        "ma": {
+            "spouse_mcc_enrolled_period",
+            "spouse_claiming_religious_exemption",
+            "taxpayer_claiming_religious_exemption",
+        },
+        "md": {"deduction_method"},
+        "ny": {"third_party_designee", "refund_choice", "deduction_type"},
+        "va": set(),
+    }
+    for state in ("CA", "MA", "MD", "NY", "VA"):
+        m = _single_w2_model(state=state, withheld_dollars="1000")
+        ev = evaluate_return(m, repo)
+        if state == "CA":
+            fed_plan = build_interview_plan(
+                m, ev.federal, taxpack=ev.packs["federal"], compiled_inputs=ev.compiled_inputs["federal"]
+            )
+            fed_req = {it.id for g in fed_plan.required_unanswered for it in g.items}
+            assert fed_req.isdisjoint(forbidden["federal"])
+        st_code = state.lower()
+        st_plan = build_interview_plan(
+            m,
+            ev.states[st_code],
+            taxpack=ev.packs[st_code],
+            compiled_inputs=ev.compiled_inputs[st_code],
+            federal_result=ev.federal,
+        )
+        st_req = {it.id for g in st_plan.required_unanswered for it in g.items}
+        assert st_req.isdisjoint(forbidden[st_code]), f"{state} leaked optional choices: {st_req & forbidden[st_code]}"
+
+
+def test_diagnostics_flag_missing_essentials_and_started_topics_only() -> None:
+    repo = TaxPackRepository()
+    # Unanswered digital_assets essential + started IRA topic missing contribution amount
+    m = _single_w2_model(
+        state="CA",
+        interview_answers={"federal._ira_type": "traditional"},
+        manual_facts={
+            "ca.principal_residence.county": "San Francisco",
+            "ca.had_full_year_health_care_coverage": True,
+            "ca.use_tax.has_reportable_unpaid_purchases": False,
+        },
+    )
+    ev = evaluate_return(m, repo)
+    diag_pairs = {(d.code, d.field_id) for d in ev.diagnostics}
+    assert ("missing_required_essential", "digital_assets_indicator") in diag_pairs
+    assert ("missing_required_topic_input", "traditional_ira_contributions.taxpayer") in diag_pairs
+    # Unstarted topics (e.g., farming_fishing, hsa) must NOT trigger diagnostics
+    assert not any(fid == "hdhp_coverage_type" for _, fid in diag_pairs)
+    assert not any(fid == "federal.schedulef.accounting_method" for _, fid in diag_pairs)

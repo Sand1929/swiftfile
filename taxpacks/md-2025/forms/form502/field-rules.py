@@ -4047,6 +4047,9 @@ def direct_deposit_foreign_account(context):
     mode="choice",
 )
 def direct_deposit_account_type_checking(context):
+    refund = field(context, "md.source_documents.2025_form_502.page_3.field_45", type="money")
+    if refund is None or refund <= dollars(0):
+        return no_value(evidence=[embedded("53a. Type of account:"), embedded("Checking")])
     account_type = choice(
         context,
         "direct_deposit_account_type",
@@ -4078,6 +4081,9 @@ def direct_deposit_account_type_checking(context):
     mode="choice",
 )
 def direct_deposit_account_type_savings(context):
+    refund = field(context, "md.source_documents.2025_form_502.page_3.field_45", type="money")
+    if refund is None or refund <= dollars(0):
+        return no_value(evidence=[embedded("53a. Type of account:"), embedded("Savings")])
     account_type = choice(
         context,
         "direct_deposit_account_type",

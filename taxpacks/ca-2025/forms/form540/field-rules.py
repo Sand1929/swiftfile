@@ -7651,6 +7651,11 @@ def line_116_account_type_checking(context):
         "ca.source_documents.2025_personal_income_tax_booklet_california_forms_instructions_540_ftb_ca_gov.section_0051",
         "Check the appropriate box for the type of account. Do not check more than one box\nfor each line.",
     )
+    refund = field(
+        context, "ca.source_documents.2025_540.page_5.field_9", type="money"
+    )
+    if refund is None or refund < dollars(1):
+        return no_value(evidence=[form_quote, instr_quote])
     account_type = choice(
         context,
         "direct_deposit.account_type.account_1",
@@ -7676,6 +7681,11 @@ def line_116_account_type_savings(context):
         "ca.source_documents.2025_personal_income_tax_booklet_california_forms_instructions_540_ftb_ca_gov.section_0051",
         "Check the appropriate box for the type of account. Do not check more than one box\nfor each line.",
     )
+    refund = field(
+        context, "ca.source_documents.2025_540.page_5.field_9", type="money"
+    )
+    if refund is None or refund < dollars(1):
+        return no_value(evidence=[form_quote, instr_quote])
     account_type = choice(
         context,
         "direct_deposit.account_type.account_1",
@@ -7807,6 +7817,11 @@ def line_117_account_type_checking(context):
         "ca.source_documents.2025_personal_income_tax_booklet_california_forms_instructions_540_ftb_ca_gov.section_0051",
         "Check the appropriate box for the type of account. Do not check more than one box\nfor each line.",
     )
+    refund = field(
+        context, "ca.source_documents.2025_540.page_5.field_9", type="money"
+    )
+    if refund is None or refund < dollars(1):
+        return no_value(evidence=[form_quote, instr_quote])
     account_type = choice(
         context,
         "direct_deposit.account_type.account_2",
@@ -7832,6 +7847,11 @@ def line_117_account_type_savings(context):
         "ca.source_documents.2025_personal_income_tax_booklet_california_forms_instructions_540_ftb_ca_gov.section_0051",
         "Check the appropriate box for the type of account. Do not check more than one box\nfor each line.",
     )
+    refund = field(
+        context, "ca.source_documents.2025_540.page_5.field_9", type="money"
+    )
+    if refund is None or refund < dollars(1):
+        return no_value(evidence=[form_quote, instr_quote])
     account_type = choice(
         context,
         "direct_deposit.account_type.account_2",

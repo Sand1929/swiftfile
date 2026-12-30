@@ -139,6 +139,7 @@ class JurisdictionInterviewPlan:
     categories: tuple[ResolvedCategory, ...]
     topics: tuple[ResolvedTopic, ...]
     remaining_unanswered: tuple[RemainingFormGroup, ...]
+    required_unanswered: tuple[RemainingFormGroup, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -390,6 +391,19 @@ def _storage_for_kind(kind: str) -> ItemStorage:
     if kind == "election":
         return "elections"
     return "manual_facts"
+
+
+def _is_input_required(
+    kind: str,
+    meta: InterviewFieldMeta | None,
+    reg_entry: RegistryInputEntry | None,
+) -> bool:
+    """Resolve active-form requiredness: InterviewFieldMeta -> RegistryInputEntry -> kind default."""
+    if meta is not None and meta.required is not None:
+        return meta.required
+    if reg_entry is not None and reg_entry.required is not None:
+        return reg_entry.required
+    return kind == "choice"
 
 
 def _resolve_tax_input_item(
@@ -749,8 +763,10 @@ def build_interview_plan(
             )
 
     # Catch-all: unanswered prompts (plus manually answered non-curated active-form inputs
-    # so rare fields stay mounted & editable after typing) grouped by form
-    grouped: dict[str, list[ResolvedStepItem]] = {}
+    # so fields stay mounted & editable after answering) grouped by form, split into
+    # required active-form questions vs. optional form fields.
+    required_grouped: dict[str, list[ResolvedStepItem]] = {}
+    optional_grouped: dict[str, list[ResolvedStepItem]] = {}
     seen_remaining: set[str] = set()
     for prompt in result.unanswered_prompts:
         canonical_id = aliases.get(prompt.id, prompt.id)
@@ -764,15 +780,18 @@ def build_interview_plan(
                 continue
 
         reg_entry = registry_by_id.get(prompt.id) or registry_by_id.get(canonical_id)
-        item = _resolve_tax_input_item(
+        is_req = _is_input_required(prompt.kind, meta, reg_entry)
+        resolved_item = _resolve_tax_input_item(
             input_id=prompt.id,
             meta=meta,
             reg_entry=reg_entry,
             ctx=ctx,
+            required=is_req,
             prompt_fallback=prompt,
         )
         form_id = prompt.form_ids[0] if prompt.form_ids else result.active_return_form_id
-        grouped.setdefault(form_id, []).append(item)
+        target_group = required_grouped if is_req else optional_grouped
+        target_group.setdefault(form_id, []).append(resolved_item)
         seen_remaining.add(canonical_id)
 
     # Keep manually answered non-curated active-form inputs mounted in their form group
@@ -780,12 +799,15 @@ def build_interview_plan(
         form_res = result.forms.get(form_id)
         if form_res is None:
             continue
-        read_ids: list[str] = []
+        read_kinds: dict[str, str] = {}
         for trace in form_res.traces.values():
-            read_ids.extend(trace.facts_read)
-            read_ids.extend(trace.choices_read)
-            read_ids.extend(trace.elections_read)
-        for raw_id in dict.fromkeys(read_ids):
+            for fid in trace.facts_read:
+                read_kinds.setdefault(fid, "fact")
+            for cid in trace.choices_read:
+                read_kinds.setdefault(cid, "choice")
+            for eid in trace.elections_read:
+                read_kinds.setdefault(eid, "election")
+        for raw_id, read_kind in read_kinds.items():
             canonical_id = aliases.get(raw_id, raw_id)
             if canonical_id in curated_canonical_ids or canonical_id in seen_remaining:
                 continue
@@ -799,34 +821,41 @@ def build_interview_plan(
                 if not evaluate_condition(meta.show_when, ctx):
                     continue
             reg_entry = registry_by_id.get(raw_id) or registry_by_id.get(canonical_id)
-            item = _resolve_tax_input_item(
+            effective_kind = reg_entry.requirement.kind if reg_entry is not None else read_kind
+            is_req = _is_input_required(effective_kind, meta, reg_entry)
+            resolved_item = _resolve_tax_input_item(
                 input_id=raw_id,
                 meta=meta,
                 reg_entry=reg_entry,
                 ctx=ctx,
+                required=is_req,
             )
-            grouped.setdefault(form_id, []).append(item)
+            target_group = required_grouped if is_req else optional_grouped
+            target_group.setdefault(form_id, []).append(resolved_item)
             seen_remaining.add(canonical_id)
 
-    remaining_groups: list[RemainingFormGroup] = []
-    for form_id in sorted(grouped):
-        loaded_form = taxpack.forms.get(form_id)
-        form_title = loaded_form.manifest.title if loaded_form is not None else form_id
-        items_sorted = sorted(grouped[form_id], key=lambda i: (i.question or i.id or ""))
-        remaining_groups.append(
-            RemainingFormGroup(
-                form_id=form_id,
-                form_title=form_title,
-                items=tuple(items_sorted),
+    def _finalize_groups(bucket: dict[str, list[ResolvedStepItem]]) -> tuple[RemainingFormGroup, ...]:
+        groups: list[RemainingFormGroup] = []
+        for form_id in sorted(bucket):
+            loaded_form = taxpack.forms.get(form_id)
+            form_title = loaded_form.manifest.title if loaded_form is not None else form_id
+            items_sorted = sorted(bucket[form_id], key=lambda i: (i.question or i.id or ""))
+            groups.append(
+                RemainingFormGroup(
+                    form_id=form_id,
+                    form_title=form_title,
+                    items=tuple(items_sorted),
+                )
             )
-        )
+        return tuple(groups)
 
     return JurisdictionInterviewPlan(
         jurisdiction=jur,
         essentials=tuple(essentials),
         categories=tuple(categories),
         topics=tuple(topics),
-        remaining_unanswered=tuple(remaining_groups),
+        remaining_unanswered=_finalize_groups(optional_grouped),
+        required_unanswered=_finalize_groups(required_grouped),
     )
 
 
@@ -914,6 +943,14 @@ def serialize_interview_plan(plan: JurisdictionInterviewPlan) -> dict[str, Any]:
                 "related_form_ids": list(t.related_form_ids),
             }
             for t in plan.topics
+        ],
+        "required_unanswered": [
+            {
+                "form_id": g.form_id,
+                "form_title": g.form_title,
+                "items": [_serialize_item(it) for it in g.items],
+            }
+            for g in plan.required_unanswered
         ],
         "remaining_unanswered": [
             {

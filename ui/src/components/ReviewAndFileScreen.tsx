@@ -77,9 +77,32 @@ export function ReviewAndFileScreen({
       .map((step) => ({ jur: p.jurisdiction, step }))
   );
 
+  const unansweredRequiredForms = allPlans.flatMap((p) =>
+    (p.required_unanswered ?? [])
+      .map((group) => ({
+        jur: p.jurisdiction,
+        group,
+        unansweredCount: group.items.filter((it) => it.status === "unanswered").length,
+      }))
+      .filter((entry) => entry.unansweredCount > 0)
+  );
+
+  const incompleteStartedTopics: ResolvedTopic[] = allPlans.flatMap((p) =>
+    p.topics.filter(
+      (t) =>
+        t.status === "in_progress" &&
+        t.steps.some((st) => st.items.some((it) => it.required && it.status === "unanswered"))
+    )
+  );
+
   const recommendedUnstarted: ResolvedTopic[] = allPlans.flatMap((p) =>
     p.topics.filter((t) => t.status === "recommended")
   );
+
+  const INTERVIEW_DIAG_CODES = new Set([
+    "missing_required_essential",
+    "missing_required_form_input",
+  ]);
 
   const findTopicForDiagnostic = (d: DiagnosticItem): ResolvedTopic | null => {
     if (!d.form_id) return null;
@@ -88,13 +111,19 @@ export function ReviewAndFileScreen({
     return plan.topics.find((t) => t.related_form_ids.includes(d.form_id!)) ?? null;
   };
 
+  const hasChecklistReminders =
+    incompleteEssentials.length > 0 ||
+    unansweredRequiredForms.length > 0 ||
+    incompleteStartedTopics.length > 0 ||
+    recommendedUnstarted.length > 0;
+
   return (
     <div>
-      {(incompleteEssentials.length > 0 || recommendedUnstarted.length > 0) && (
+      {hasChecklistReminders && (
         <div className="card">
           <h2>Interview Checklist Reminders</h2>
           {incompleteEssentials.length > 0 && (
-            <div style={{ marginBottom: recommendedUnstarted.length > 0 ? "0.75rem" : 0 }}>
+            <div style={{ marginBottom: "0.75rem" }}>
               <div style={{ fontSize: "0.86rem", fontWeight: 600, marginBottom: "0.4rem" }}>
                 Unfinished Required Essentials ({incompleteEssentials.length})
               </div>
@@ -113,6 +142,62 @@ export function ReviewAndFileScreen({
                       onClick={() => onOpenTopic(jur)}
                     >
                       Answer now →
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+
+          {unansweredRequiredForms.length > 0 && (
+            <div style={{ marginBottom: "0.75rem" }}>
+              <div style={{ fontSize: "0.86rem", fontWeight: 600, marginBottom: "0.4rem" }}>
+                Unanswered Required Form Questions ({unansweredRequiredForms.length})
+              </div>
+              {unansweredRequiredForms.map(({ jur, group, unansweredCount }) => (
+                <div key={`${jur}.${group.form_id}`} className="review-checklist-row">
+                  <span>
+                    <span className="jur-badge" style={{ marginRight: "0.4rem" }}>
+                      {jur === "federal" ? "Federal" : jur.toUpperCase()}
+                    </span>
+                    {group.form_title} ({unansweredCount} remaining)
+                  </span>
+                  {onOpenTopic && (
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() => onOpenTopic(jur)}
+                    >
+                      Answer now →
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+
+          {incompleteStartedTopics.length > 0 && (
+            <div style={{ marginBottom: recommendedUnstarted.length > 0 ? "0.75rem" : 0 }}>
+              <div style={{ fontSize: "0.86rem", fontWeight: 600, marginBottom: "0.4rem" }}>
+                Started Topics Missing Required Answers ({incompleteStartedTopics.length})
+              </div>
+              {incompleteStartedTopics.map((topic) => (
+                <div key={`${topic.jurisdiction}.${topic.id}`} className="review-checklist-row">
+                  <span>
+                    <span className="jur-badge" style={{ marginRight: "0.4rem" }}>
+                      {topic.jurisdiction === "federal"
+                        ? "Federal"
+                        : topic.jurisdiction.toUpperCase()}
+                    </span>
+                    <strong>{topic.title}</strong>
+                  </span>
+                  {onOpenTopic && (
+                    <button
+                      type="button"
+                      className="btn"
+                      onClick={() => onOpenTopic(topic.jurisdiction, topic.id)}
+                    >
+                      Finish topic →
                     </button>
                   )}
                 </div>
@@ -164,6 +249,7 @@ export function ReviewAndFileScreen({
           evaluation.diagnostics.map((d, i) => {
             const matchedTopic = findTopicForDiagnostic(d);
             const isProfileDiag = PROFILE_DIAG_CODES.has(d.code);
+            const isInterviewDiag = INTERVIEW_DIAG_CODES.has(d.code);
             return (
               <div key={i} className={`alert ${d.severity} diag-row`}>
                 <div>
@@ -177,7 +263,16 @@ export function ReviewAndFileScreen({
                     Fix in Profile →
                   </button>
                 )}
-                {!isProfileDiag && matchedTopic && onOpenTopic && (
+                {!isProfileDiag && isInterviewDiag && onOpenTopic && (
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => onOpenTopic(d.jurisdiction)}
+                  >
+                    Answer now →
+                  </button>
+                )}
+                {!isProfileDiag && !isInterviewDiag && matchedTopic && onOpenTopic && (
                   <button
                     type="button"
                     className="btn"

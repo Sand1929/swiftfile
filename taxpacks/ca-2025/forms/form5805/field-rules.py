@@ -5544,6 +5544,10 @@ def annualized_tax_less_exemption_credits_period_1(context):
         "A. Tax on annualized total taxable income from Part III, line 10\n\nB. Annualized total taxable income from Part III, line 9\n\nC. Annualized California tax rate: Divide line A by line B\n\nD. California AGI. Enter the amount from Schedule CA (540NR),\nPart IV, line 1 that is applicable for the period\n\nE. Annualization amounts\n4\n2.4\n1.5\n1\n\nF. Annualized California AGI. Multiply line D by line E\n\nG. Annualized Total AGI. Enter the amount from Part III, line 3.\n\nH. Annualized itemized or standard deduction rate. Divide line F\nby line G. Do not enter more than 1.0000\n\nI. Enter the amount from Part III, line 8\n\nJ. Prorated standard deduction or annualized itemized\ndeductions. Multiply line I by line H\n\nK. Annualized California taxable income. Subtract line J from\nline F\n\nL. Annualized California prorated tax before exemption credit.\nMultiply line K by line C\n\nM. Exemption credits. Enter the amount from Part III, line 11\n\nN. Annualized credit rate. Divide line K by line B\nO. Annualized prorated exemption credits. Multiply line M by\nline N\nP. Annualized California tax after exemption credits. Subtract\nline O from line L. Enter this amount here and on Part III, line 12",
     )
 
+    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_37", type="money")
+    if line_10 is None:
+        return no_value(evidence=[line_12_1, line_12_2, col, period])
+
     return_form = choice(
         context,
         "ca.form5805.return_form_type",
@@ -5554,10 +5558,6 @@ def annualized_tax_less_exemption_credits_period_1(context):
             "form_541": "Form 541",
         },
     )
-
-    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_37", type="money")
-    if line_10 is None:
-        return no_value(evidence=[line_12_1, line_12_2, col, period])
     line_11 = field(
         context, "ca.source_documents.2025_5805.page_3.field_41", type="money", blank="zero"
     )
@@ -5639,6 +5639,10 @@ def annualized_tax_less_exemption_credits_period_2(context):
         "A. Tax on annualized total taxable income from Part III, line 10\n\nB. Annualized total taxable income from Part III, line 9\n\nC. Annualized California tax rate: Divide line A by line B\n\nD. California AGI. Enter the amount from Schedule CA (540NR),\nPart IV, line 1 that is applicable for the period\n\nE. Annualization amounts\n4\n2.4\n1.5\n1\n\nF. Annualized California AGI. Multiply line D by line E\n\nG. Annualized Total AGI. Enter the amount from Part III, line 3.\n\nH. Annualized itemized or standard deduction rate. Divide line F\nby line G. Do not enter more than 1.0000\n\nI. Enter the amount from Part III, line 8\n\nJ. Prorated standard deduction or annualized itemized\ndeductions. Multiply line I by line H\n\nK. Annualized California taxable income. Subtract line J from\nline F\n\nL. Annualized California prorated tax before exemption credit.\nMultiply line K by line C\n\nM. Exemption credits. Enter the amount from Part III, line 11\n\nN. Annualized credit rate. Divide line K by line B\nO. Annualized prorated exemption credits. Multiply line M by\nline N\nP. Annualized California tax after exemption credits. Subtract\nline O from line L. Enter this amount here and on Part III, line 12",
     )
 
+    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_38", type="money")
+    if line_10 is None:
+        return no_value(evidence=[line_12_1, line_12_2, col, period])
+
     return_form = choice(
         context,
         "ca.form5805.return_form_type",
@@ -5649,10 +5653,6 @@ def annualized_tax_less_exemption_credits_period_2(context):
             "form_541": "Form 541",
         },
     )
-
-    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_38", type="money")
-    if line_10 is None:
-        return no_value(evidence=[line_12_1, line_12_2, col, period])
     line_11 = field(
         context, "ca.source_documents.2025_5805.page_3.field_42", type="money", blank="zero"
     )
@@ -5734,6 +5734,10 @@ def annualized_tax_less_exemption_credits_period_3(context):
         "A. Tax on annualized total taxable income from Part III, line 10\n\nB. Annualized total taxable income from Part III, line 9\n\nC. Annualized California tax rate: Divide line A by line B\n\nD. California AGI. Enter the amount from Schedule CA (540NR),\nPart IV, line 1 that is applicable for the period\n\nE. Annualization amounts\n4\n2.4\n1.5\n1\n\nF. Annualized California AGI. Multiply line D by line E\n\nG. Annualized Total AGI. Enter the amount from Part III, line 3.\n\nH. Annualized itemized or standard deduction rate. Divide line F\nby line G. Do not enter more than 1.0000\n\nI. Enter the amount from Part III, line 8\n\nJ. Prorated standard deduction or annualized itemized\ndeductions. Multiply line I by line H\n\nK. Annualized California taxable income. Subtract line J from\nline F\n\nL. Annualized California prorated tax before exemption credit.\nMultiply line K by line C\n\nM. Exemption credits. Enter the amount from Part III, line 11\n\nN. Annualized credit rate. Divide line K by line B\nO. Annualized prorated exemption credits. Multiply line M by\nline N\nP. Annualized California tax after exemption credits. Subtract\nline O from line L. Enter this amount here and on Part III, line 12",
     )
 
+    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_39", type="money")
+    if line_10 is None:
+        return no_value(evidence=[line_12_1, line_12_2, col, period])
+
     return_form = choice(
         context,
         "ca.form5805.return_form_type",
@@ -5744,10 +5748,6 @@ def annualized_tax_less_exemption_credits_period_3(context):
             "form_541": "Form 541",
         },
     )
-
-    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_39", type="money")
-    if line_10 is None:
-        return no_value(evidence=[line_12_1, line_12_2, col, period])
     line_11 = field(
         context, "ca.source_documents.2025_5805.page_3.field_43", type="money", blank="zero"
     )
@@ -5829,6 +5829,10 @@ def annualized_tax_less_exemption_credits_period_4(context):
         "A. Tax on annualized total taxable income from Part III, line 10\n\nB. Annualized total taxable income from Part III, line 9\n\nC. Annualized California tax rate: Divide line A by line B\n\nD. California AGI. Enter the amount from Schedule CA (540NR),\nPart IV, line 1 that is applicable for the period\n\nE. Annualization amounts\n4\n2.4\n1.5\n1\n\nF. Annualized California AGI. Multiply line D by line E\n\nG. Annualized Total AGI. Enter the amount from Part III, line 3.\n\nH. Annualized itemized or standard deduction rate. Divide line F\nby line G. Do not enter more than 1.0000\n\nI. Enter the amount from Part III, line 8\n\nJ. Prorated standard deduction or annualized itemized\ndeductions. Multiply line I by line H\n\nK. Annualized California taxable income. Subtract line J from\nline F\n\nL. Annualized California prorated tax before exemption credit.\nMultiply line K by line C\n\nM. Exemption credits. Enter the amount from Part III, line 11\n\nN. Annualized credit rate. Divide line K by line B\nO. Annualized prorated exemption credits. Multiply line M by\nline N\nP. Annualized California tax after exemption credits. Subtract\nline O from line L. Enter this amount here and on Part III, line 12",
     )
 
+    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_40", type="money")
+    if line_10 is None:
+        return no_value(evidence=[line_12_1, line_12_2, col, period])
+
     return_form = choice(
         context,
         "ca.form5805.return_form_type",
@@ -5839,10 +5843,6 @@ def annualized_tax_less_exemption_credits_period_4(context):
             "form_541": "Form 541",
         },
     )
-
-    line_10 = field(context, "ca.source_documents.2025_5805.page_3.field_40", type="money")
-    if line_10 is None:
-        return no_value(evidence=[line_12_1, line_12_2, col, period])
     line_11 = field(
         context, "ca.source_documents.2025_5805.page_3.field_44", type="money", blank="zero"
     )

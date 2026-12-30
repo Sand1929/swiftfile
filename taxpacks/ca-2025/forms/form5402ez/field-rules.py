@@ -2792,6 +2792,9 @@ def routing_number_account_1(context):
 
 @field_rule(target="ca.source_documents.2025_540_2ez.page_4.field_12", type="choice", mode="choice")
 def account_type_account_1_checking_box(context):
+    refund_amt = field(context, "ca.source_documents.2025_540_2ez.page_4.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(
         context,
         "account_type.direct_deposit_account_1",
@@ -2811,6 +2814,9 @@ def account_type_account_1_checking_box(context):
 
 @field_rule(target="ca.source_documents.2025_540_2ez.page_4.field_13", type="choice", mode="choice")
 def account_type_account_1_savings_box(context):
+    refund_amt = field(context, "ca.source_documents.2025_540_2ez.page_4.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(
         context,
         "account_type.direct_deposit_account_1",
@@ -2892,6 +2898,9 @@ def routing_number_account_2(context):
 
 @field_rule(target="ca.source_documents.2025_540_2ez.page_4.field_17", type="choice", mode="choice")
 def account_type_account_2_checking_box(context):
+    refund_amt = field(context, "ca.source_documents.2025_540_2ez.page_4.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(
         context,
         "account_type.direct_deposit_account_2",
@@ -2911,6 +2920,9 @@ def account_type_account_2_checking_box(context):
 
 @field_rule(target="ca.source_documents.2025_540_2ez.page_4.field_18", type="choice", mode="choice")
 def account_type_account_2_savings_box(context):
+    refund_amt = field(context, "ca.source_documents.2025_540_2ez.page_4.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(
         context,
         "account_type.direct_deposit_account_2",

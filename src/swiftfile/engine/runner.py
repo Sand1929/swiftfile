@@ -699,6 +699,11 @@ class TaxPackEvaluator:
                 continue
             spec = ctx.unprovided_prompts[prompt_id]
             reg_entry = registry_by_id.get(prompt_id)
+            is_required = (
+                reg_entry.required
+                if reg_entry is not None and reg_entry.required is not None
+                else spec.kind == "choice"
+            )
             prompts.append(
                 UnansweredPrompt(
                     id=prompt_id,
@@ -709,6 +714,7 @@ class TaxPackEvaluator:
                     options=spec.options or (reg_entry.requirement.options if reg_entry else ()),
                     form_ids=tuple(sorted(spec.form_ids)),
                     line_id=reg_entry.line_id if reg_entry else None,
+                    required=is_required,
                 )
             )
 

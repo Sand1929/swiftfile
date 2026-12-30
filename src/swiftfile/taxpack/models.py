@@ -244,6 +244,7 @@ class RegistryInputEntry(TaxPackModel):
     form_id: str | None = None
     line_id: str | None = None
     partial_options: bool = False
+    required: bool | None = None
 
 
 class RegistryArtifact(TaxPackModel):
@@ -475,6 +476,7 @@ class InterviewFieldMeta(TaxPackModel):
     option_labels: dict[str, str] = Field(default_factory=dict)
     visibility: InterviewFieldVisibility = "normal"
     show_when: InterviewCondition | None = None
+    required: bool | None = None
 
 
 class TaxInputStepItem(TaxPackModel):

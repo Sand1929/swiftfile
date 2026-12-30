@@ -6294,6 +6294,9 @@ def direct_deposit_routing_number_account_1_line_126(context):
 
 @field_rule(target="ca.source_documents.2025_540nr.page_5.field_12", type="choice", mode="choice")
 def direct_deposit_account_type_checking_account_1_line_126(context):
+    refund_amt = field(context, "ca.source_documents.2025_540nr.page_5.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     acct = choice(
         context,
         "direct_deposit.account_type.account_1",
@@ -6312,6 +6315,9 @@ def direct_deposit_account_type_checking_account_1_line_126(context):
 
 @field_rule(target="ca.source_documents.2025_540nr.page_5.field_13", type="choice", mode="choice")
 def direct_deposit_account_type_savings_account_1_line_126(context):
+    refund_amt = field(context, "ca.source_documents.2025_540nr.page_5.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     acct = choice(
         context,
         "direct_deposit.account_type.account_1",
@@ -6434,6 +6440,9 @@ def direct_deposit_routing_number_account_2_line_127(context):
 
 @field_rule(target="ca.source_documents.2025_540nr.page_5.field_17", type="choice", mode="choice")
 def direct_deposit_account_type_checking_account_2_line_127(context):
+    refund_amt = field(context, "ca.source_documents.2025_540nr.page_5.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     acct = choice(
         context,
         "direct_deposit.account_type.account_2",
@@ -6452,6 +6461,9 @@ def direct_deposit_account_type_checking_account_2_line_127(context):
 
 @field_rule(target="ca.source_documents.2025_540nr.page_5.field_18", type="choice", mode="choice")
 def direct_deposit_account_type_savings_account_2_line_127(context):
+    refund_amt = field(context, "ca.source_documents.2025_540nr.page_5.field_9", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     acct = choice(
         context,
         "direct_deposit.account_type.account_2",

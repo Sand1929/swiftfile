@@ -5324,6 +5324,9 @@ def refund_amount_line_58(context):
     mode="choice",
 )
 def refund_direct_deposit_account_type_checking(context):
+    refund_amt = field(context, "ma.source_documents.2025_form_1_nrpy.page_5.field_27", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "refund_direct_deposit_account_type",
@@ -5344,6 +5347,9 @@ def refund_direct_deposit_account_type_checking(context):
     mode="choice",
 )
 def refund_direct_deposit_account_type_savings(context):
+    refund_amt = field(context, "ma.source_documents.2025_form_1_nrpy.page_5.field_27", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     selected = choice(
         context,
         "refund_direct_deposit_account_type",

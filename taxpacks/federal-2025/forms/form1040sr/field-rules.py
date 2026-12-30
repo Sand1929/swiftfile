@@ -4905,6 +4905,9 @@ def direct_deposit_routing_number(context):
     mode="choice"
 )
 def direct_deposit_account_type_checking(context):
+    line_35a = field(context, "federal.source_documents.f1040s.page_3.field_19", type="money")
+    if line_35a is None or line_35a <= dollars(0):
+        return no_value(evidence=[embedded("Checking")])
     selected = choice(
         context,
         "direct_deposit_account_type",
@@ -4939,6 +4942,9 @@ def direct_deposit_account_type_checking(context):
     mode="choice"
 )
 def direct_deposit_account_type_savings(context):
+    line_35a = field(context, "federal.source_documents.f1040s.page_3.field_19", type="money")
+    if line_35a is None or line_35a <= dollars(0):
+        return no_value(evidence=[embedded("Savings")])
     selected = choice(
         context,
         "direct_deposit_account_type",

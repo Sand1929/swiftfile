@@ -168,6 +168,9 @@ def care_provider_2_id_number(context):
 
 @field_rule(target="federal.source_documents.f2441.page_1.field_15", type="boolean", mode="choice")
 def care_provider_2_household_employee_yes(context):
+    p2_name = field(context, "federal.source_documents.f2441.page_1.field_12", type="text")
+    if p2_name is None or p2_name == "":
+        return no_value(evidence=[embedded("household employee in 2025?")])
     ans = choice(context, "care_provider_is_household_employee.provider_2", label="Was care provider 2 your household employee in 2025?",
                  options={"no": "No", "yes": "Yes"})
     return value(boolean(ans == "yes"), evidence=[embedded("household employee in 2025?")])
@@ -175,6 +178,9 @@ def care_provider_2_household_employee_yes(context):
 
 @field_rule(target="federal.source_documents.f2441.page_1.field_16", type="boolean", mode="choice")
 def care_provider_2_household_employee_no(context):
+    p2_name = field(context, "federal.source_documents.f2441.page_1.field_12", type="text")
+    if p2_name is None or p2_name == "":
+        return no_value(evidence=[embedded("household employee in 2025?")])
     ans = choice(context, "care_provider_is_household_employee.provider_2", label="Was care provider 2 your household employee in 2025?",
                  options={"no": "No", "yes": "Yes"})
     return value(boolean(ans == "no"), evidence=[embedded("household employee in 2025?")])
@@ -208,6 +214,9 @@ def care_provider_3_id_number(context):
 
 @field_rule(target="federal.source_documents.f2441.page_1.field_21", type="boolean", mode="choice")
 def care_provider_3_household_employee_yes(context):
+    p3_name = field(context, "federal.source_documents.f2441.page_1.field_18", type="text")
+    if p3_name is None or p3_name == "":
+        return no_value(evidence=[embedded("(d) Was the care provider your household employee in 2025?")])
     ans = choice(context, "care_provider_is_household_employee.provider_3", label="Was care provider 3 your household employee in 2025?",
                  options={"no": "No", "yes": "Yes"})
     return value(boolean(ans == "yes"), evidence=[embedded("(d) Was the care provider your household employee in 2025?"), instruction("federal.source_documents.i2441.section_0012", "You must check either the \"Yes\" or \"No\" box in column (d) to\nindicate whether or not the care provider listed in column (a) was\nyour household employee during the year.")])
@@ -215,6 +224,9 @@ def care_provider_3_household_employee_yes(context):
 
 @field_rule(target="federal.source_documents.f2441.page_1.field_22", type="boolean", mode="choice")
 def care_provider_3_household_employee_no(context):
+    p3_name = field(context, "federal.source_documents.f2441.page_1.field_18", type="text")
+    if p3_name is None or p3_name == "":
+        return no_value(evidence=[embedded("(d) Was the care provider your household employee in 2025?")])
     ans = choice(context, "care_provider_is_household_employee.provider_3", label="Was care provider 3 your household employee in 2025?",
                  options={"no": "No", "yes": "Yes"})
     return value(boolean(ans == "no"), evidence=[embedded("(d) Was the care provider your household employee in 2025?"), instruction("federal.source_documents.i2441.section_0012", "You must check either the \"Yes\" or \"No\" box in column (d) to\nindicate whether or not the care provider listed in column (a) was\nyour household employee during the year.")])

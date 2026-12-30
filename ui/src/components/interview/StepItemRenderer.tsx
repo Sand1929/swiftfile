@@ -7,6 +7,7 @@ interface StepItemRendererProps {
   item: ResolvedStepItem;
   model: TaxReturnInput;
   onChange: (next: TaxReturnInput) => void;
+  defaultShowHelp?: boolean;
 }
 
 function DraftNumberInput({
@@ -66,8 +67,9 @@ export function StepItemRenderer({
   item,
   model,
   onChange,
+  defaultShowHelp = false,
 }: StepItemRendererProps) {
-  const [showHelp, setShowHelp] = useState(false);
+  const [showHelp, setShowHelp] = useState(defaultShowHelp);
 
   if (item.kind === "callout") {
     const cls = item.tone === "warning" ? "warning" : item.tone === "tip" ? "success" : "info";

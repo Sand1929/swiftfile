@@ -611,16 +611,20 @@ def filed_maryland_return_prior_year_no(context):
 
 @field_rule(target='md.source_documents.2025_form_505.page_1.field_37', type='choice', mode='choice')
 def prior_year_maryland_return_type_resident(context):
+    filed = choice(context, 'filed_maryland_return_prior_year', label='Did you file a Maryland income tax return for 2024?', options={'yes': 'Yes', 'no': 'No'})
+    if filed != 'yes':
+        return no_value(evidence=[embedded('Resident or a')])
     return_type = choice(context, 'prior_year_maryland_return_type', label='If “Yes,” was it a Resident return?', options={'resident': 'Resident', 'nonresident': 'Nonresident'})
-    evidence_text = [embedded('Resident or a')]
     if return_type == 'resident':
         return value('resident', evidence=[embedded('Resident or a')])
     return no_value(evidence=[embedded('Resident or a')])
 
 @field_rule(target='md.source_documents.2025_form_505.page_1.field_38', type='choice', mode='choice')
 def prior_year_maryland_return_type_nonresident(context):
+    filed = choice(context, 'filed_maryland_return_prior_year', label='Did you file a Maryland income tax return for 2024?', options={'yes': 'Yes', 'no': 'No'})
+    if filed != 'yes':
+        return no_value(evidence=[embedded('Nonresident return?')])
     return_type = choice(context, 'prior_year_maryland_return_type', label='If “Yes,” was it a Nonresident return?', options={'resident': 'Resident', 'nonresident': 'Nonresident'})
-    evidence_text = [embedded('Nonresident return?')]
     if return_type == 'nonresident':
         return value('nonresident', evidence=[embedded('Nonresident return?')])
     return no_value(evidence=[embedded('Nonresident return?')])
@@ -4025,6 +4029,9 @@ def direct_deposit_foreign_account(context):
 
 @field_rule(target='md.source_documents.2025_form_505.page_3.field_49', type='choice', mode='choice')
 def direct_deposit_account_type_checking(context):
+    refund_amt = field(context, "md.source_documents.2025_form_505.page_3.field_34", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(context, 'direct_deposit_account_type', label='Type of account', options={'checking': 'Checking', 'savings': 'Savings'})
     evidence_text = [embedded('56a. Type of account:'), embedded('Checking')]
     if account_type == 'checking':
@@ -4033,6 +4040,9 @@ def direct_deposit_account_type_checking(context):
 
 @field_rule(target='md.source_documents.2025_form_505.page_3.field_50', type='choice', mode='choice')
 def direct_deposit_account_type_savings(context):
+    refund_amt = field(context, "md.source_documents.2025_form_505.page_3.field_34", type="money")
+    if refund_amt is None or refund_amt <= dollars(0):
+        return no_value()
     account_type = choice(context, 'direct_deposit_account_type', label='Type of account', options={'checking': 'Checking', 'savings': 'Savings'})
     evidence_text = [embedded('56a. Type of account:'), embedded('Savings')]
     if account_type == 'savings':
