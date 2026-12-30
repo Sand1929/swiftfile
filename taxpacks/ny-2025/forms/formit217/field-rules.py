@@ -407,7 +407,7 @@ def excess_agricultural_acres_fifty_percent_line_7(context):
     if line_6 is None or line_6 <= 0:
         return no_value(evidence=[skip_source])
     source = embedded("Multiply line 6 by 50% (0.5)")
-    return value(whole_number(line_6 * 0.5), evidence=[source])
+    return value(line_6 * 0.5, evidence=[source])
 
 
 @field_rule(
@@ -1438,7 +1438,7 @@ def recapture_acres_conversion_ratio_col_c(context):
     source = embedded("C: Column A\n÷\ncolumn B")
     if col_a is None or col_b is None or col_b <= 0:
         return no_value(evidence=[source])
-    return value(min(1.0, max(0.0, round_rate(col_a / col_b, 4))), evidence=[source])
+    return value(round_rate(min(1.0, max(0.0, col_a / col_b)), 4), evidence=[source])
 
 @field_rule(
     target="ny.source_documents.it217_2025_fill_in.page_2.field_37",

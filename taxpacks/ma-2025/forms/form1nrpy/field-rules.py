@@ -1891,7 +1891,7 @@ def line_14g_nonresident_deduction_and_exemption_ratio(context):
     )
     if line_14d is None or line_14f is None or line_14f <= dollars(0):
         return no_value(evidence=[form_text, instr_14g])
-    return value(min(1.0, max(0.0, round_rate(line_14d / line_14f, 4))), evidence=[form_text, instr_14g])
+    return value(round_rate(min(1.0, max(0.0, line_14d / line_14f)), 4), evidence=[form_text, instr_14g])
 
 @field_rule(target="ma.source_documents.2025_form_1_nrpy.page_3.field_11", type="money", mode="calculated",
             provides="social_security_medicare_taxpayer")

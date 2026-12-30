@@ -3365,7 +3365,7 @@ def local_earned_income_credit_amount(context):
         elif line_1_fagi <= dollars(0):
             factor = 1.0
         else:
-            factor = min(1.0, max(0.0, round_rate(line_16 / line_1_fagi, 6)))
+            factor = round_rate(min(1.0, max(0.0, line_16 / line_1_fagi)), 6)
         credit = round_cents(credit * factor)
     if credit <= dollars(0):
         return no_value(evidence=ev)

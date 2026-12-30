@@ -501,7 +501,7 @@ def property_percentage_column_c(context):
     )
     if col_a is None or col_b is None or col_a <= 0:
         return no_value(evidence=[cite])
-    return value(min(1.0, max(0.0, round_rate(col_b / col_a, 4))), evidence=[cite])
+    return value(round_rate(min(1.0, max(0.0, col_b / col_a)), 4), evidence=[cite])
 
 @field_rule(
     target="ny.source_documents.it203a_2025_fill_in.page_1.field_31",
@@ -560,7 +560,7 @@ def payroll_percentage_column_c(context):
     )
     if col_a is None or col_b is None or col_a <= 0:
         return no_value(evidence=[cite])
-    return value(min(1.0, max(0.0, round_rate(col_b / col_a, 4))), evidence=[cite])
+    return value(round_rate(min(1.0, max(0.0, col_b / col_a)), 4), evidence=[cite])
 
 @field_rule(
     target="ny.source_documents.it203a_2025_fill_in.page_1.field_34",
@@ -619,7 +619,7 @@ def gross_income_percentage_column_c(context):
     )
     if col_a is None or col_b is None or col_a <= 0:
         return no_value(evidence=[cite])
-    return value(min(1.0, max(0.0, round_rate(col_b / col_a, 4))), evidence=[cite])
+    return value(round_rate(min(1.0, max(0.0, col_b / col_a)), 4), evidence=[cite])
 
 @field_rule(
     target="ny.source_documents.it203a_2025_fill_in.page_1.field_37",

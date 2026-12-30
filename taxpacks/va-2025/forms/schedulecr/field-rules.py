@@ -1902,7 +1902,7 @@ def foreign_source_retirement_income_credit_income_percentage(context):
     if line_9a is None or line_9b is None or line_9b <= dollars(0):
         return no_value(evidence=[source])
     ratio = max(0.0, line_9a / line_9b)
-    percentage = min(1.0, round_rate(ratio, 3))
+    percentage = round_rate(min(1.0, ratio), 3)
     return value(percentage, evidence=[source])
 
 

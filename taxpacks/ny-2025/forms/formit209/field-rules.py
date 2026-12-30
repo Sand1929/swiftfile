@@ -1611,7 +1611,7 @@ def nyc_eic_line_45(context):
 
     if py_nyc_agi is not None and py_all_agi is not None:
         if py_all_agi > dollars(0):
-            ratio = min(round_rate(py_nyc_agi / py_all_agi, 4), 1.0)
+            ratio = round_rate(min(py_nyc_agi / py_all_agi, 1.0), 4)
         else:
             ratio = 1.0
         part_year_credit = round_dollars(allowable_credit * ratio)
