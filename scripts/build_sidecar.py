@@ -1,9 +1,10 @@
-"""Bundle the Python SwiftFile RPC sidecar binary for Tauri externalBin distribution."""
+"""Bundle the Python SwiftFile RPC sidecar (--onedir) for desktop & store distribution."""
 
 from __future__ import annotations
 
 import argparse
 import platform
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -28,11 +29,13 @@ def main() -> None:
     parser.add_argument("--target", default=detect_target_triple())
     args = parser.parse_args()
 
-    binaries_dir = repo_root / "src-tauri" / "binaries"
-    binaries_dir.mkdir(parents=True, exist_ok=True)
-    ext = ".exe" if "windows" in args.target else ""
-    out_name = f"swiftfile-engine-{args.target}{ext}"
+    sidecar_root = repo_root / "src-tauri" / "sidecar"
+    out_dir = sidecar_root / "swiftfile-engine"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    sidecar_root.mkdir(parents=True, exist_ok=True)
 
+    ext = ".exe" if "windows" in args.target else ""
     entrypoint = repo_root / "src" / "swiftfile" / "rpc" / "server.py"
     model_data_dir = (
         repo_root / "src" / "swiftfile" / "ingest" / "models_data" / "form1099b_row_classifier"
@@ -42,25 +45,27 @@ def main() -> None:
         sys.executable,
         "-m",
         "PyInstaller",
-        "--onefile",
+        "--onedir",
         "--clean",
         "--noconfirm",
         "--name",
-        f"swiftfile-engine-{args.target}",
+        "swiftfile-engine",
         "--paths",
         str(repo_root / "src"),
         "--add-data",
         f"{model_data_dir}{data_sep}swiftfile/ingest/models_data/form1099b_row_classifier",
         "--distpath",
-        str(binaries_dir),
+        str(sidecar_root),
         str(entrypoint),
     ]
     print("Running:", " ".join(cmd), file=sys.stderr)
     subprocess.run(cmd, check=True, cwd=repo_root)
-    built = binaries_dir / out_name
+    built = out_dir / f"swiftfile-engine{ext}"
     if not built.is_file():
         raise FileNotFoundError(f"Expected sidecar binary not found: {built}")
-    print(f"Built Tauri sidecar: {built}", file=sys.stderr)
+    if not (out_dir / "_internal").is_dir():
+        raise FileNotFoundError(f"Expected sidecar _internal directory not found: {out_dir}")
+    print(f"Built Tauri sidecar (--onedir): {built}", file=sys.stderr)
 
 
 if __name__ == "__main__":

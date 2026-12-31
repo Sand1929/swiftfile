@@ -4,6 +4,9 @@ interface SummaryBannerProps {
   taxYear: number;
   evaluation: ReturnEvaluationSummary | null;
   evaluating: boolean;
+  isSample: boolean;
+  onNewReturn: () => void;
+  onLoadSample: () => void;
   onOpenModal: (mode: "open" | "save") => void;
 }
 
@@ -56,6 +59,9 @@ export function SummaryBanner({
   taxYear,
   evaluation,
   evaluating,
+  isSample,
+  onNewReturn,
+  onLoadSample,
   onOpenModal,
 }: SummaryBannerProps) {
   const fedSem = evaluation?.federal.semantic_values ?? {};
@@ -72,6 +78,7 @@ export function SummaryBanner({
         <h1>SwiftFile</h1>
         <span className="badge">TY {taxYear}</span>
         <span className="badge">100% Local &amp; Offline</span>
+        {isSample && <span className="badge sample">Sample Return</span>}
         {evaluating && <span className="badge">Calculating…</span>}
       </div>
 
@@ -94,6 +101,14 @@ export function SummaryBanner({
           <StateMetric key={state.jurisdiction} summary={state} />
         ))}
 
+        <button className="btn" type="button" onClick={onNewReturn}>
+          New Return
+        </button>
+        {!isSample && (
+          <button className="btn" type="button" onClick={onLoadSample}>
+            Try Sample
+          </button>
+        )}
         <button className="btn" type="button" onClick={() => onOpenModal("open")}>
           Open .swiftfile
         </button>

@@ -11,7 +11,50 @@ import type { ReturnEvaluationSummary, TaxReturnInput } from "./types/swiftfile"
 
 type NavSection = "profile" | "documents" | "questions" | "forms" | "review" | "compare";
 
-const INITIAL_RETURN: TaxReturnInput = {
+const BLANK_RETURN: TaxReturnInput = {
+  tax_year: 2025,
+  filing_status: "single",
+  primary_filer: {
+    id: "filer_1",
+    first_name: "",
+    middle_initial: null,
+    last_name: "",
+    suffix: null,
+    date_of_birth: "1990-01-01",
+    tin: { value: "000-00-0000", type: "ssn" },
+    is_blind: false,
+    can_be_claimed_as_dependent: false,
+    occupation: null,
+  },
+  spouse: null,
+  address: null,
+  dependents: [],
+  state_residencies: [],
+  w2s: [],
+  form1099_ints: [],
+  form1099_divs: [],
+  form1099_bs: [],
+  form1099_necs: [],
+  form1099_rs: [],
+  form1099_gs: [],
+  form1098s: [],
+  form1098_es: [],
+  form1098_ts: [],
+  form1099_miscs: [],
+  form1099_oids: [],
+  form1099_sas: [],
+  ssa1099s: [],
+  form1095_as: [],
+  elections: {},
+  enabled_schedules: [],
+  manual_facts: {},
+  manual_choices: {},
+  manual_rows: {},
+  interview_answers: {},
+  topic_states: {},
+};
+
+const SAMPLE_RETURN: TaxReturnInput = {
   tax_year: 2025,
   filing_status: "single",
   primary_filer: {
@@ -81,6 +124,21 @@ const INITIAL_RETURN: TaxReturnInput = {
   topic_states: {},
 };
 
+function isBlankReturn(input: TaxReturnInput): boolean {
+  return (
+    !input.primary_filer.first_name &&
+    !input.primary_filer.last_name &&
+    input.address === null &&
+    input.w2s.length === 0 &&
+    input.form1099_ints.length === 0 &&
+    input.form1099_divs.length === 0 &&
+    input.form1099_bs.length === 0 &&
+    input.form1099_necs.length === 0 &&
+    input.form1099_rs.length === 0 &&
+    input.form1099_gs.length === 0
+  );
+}
+
 export function App() {
   const [section, setSection] = useState<NavSection>("profile");
   const [deepLink, setDeepLink] = useState<TopicDeepLink | null>(null);
@@ -89,7 +147,9 @@ export function App() {
     setDeepLink({ jur, topicId });
     setSection("questions");
   }, []);
-  const [model, setModel] = useState<TaxReturnInput>(INITIAL_RETURN);
+  const [model, setModel] = useState<TaxReturnInput>(BLANK_RETURN);
+  const [isSample, setIsSample] = useState(false);
+  const [confirmNewReturn, setConfirmNewReturn] = useState(false);
   const [result, setResult] = useState<{
     input: TaxReturnInput;
     summary: ReturnEvaluationSummary;
@@ -105,6 +165,29 @@ export function App() {
   const [fileStatus, setFileStatus] = useState<string | null>(null);
   const evalSeqRef = useRef(0);
   const hasMountedEvalRef = useRef(false);
+
+  const resetToBlankReturn = useCallback(() => {
+    setReturnSession((s) => s + 1);
+    setModel(BLANK_RETURN);
+    setIsSample(false);
+    setConfirmNewReturn(false);
+    setSection("profile");
+  }, []);
+
+  const handleLoadSample = useCallback(() => {
+    setReturnSession((s) => s + 1);
+    setModel(SAMPLE_RETURN);
+    setIsSample(true);
+    setConfirmNewReturn(false);
+  }, []);
+
+  const handleNewReturnClick = useCallback(() => {
+    if (isSample || isBlankReturn(model)) {
+      resetToBlankReturn();
+    } else {
+      setConfirmNewReturn(true);
+    }
+  }, [isSample, model, resetToBlankReturn]);
 
   useEffect(() => {
     const seq = ++evalSeqRef.current;
@@ -161,6 +244,7 @@ export function App() {
         const opened = await swiftfileApi.openReturn(filePath, passphrase);
         setReturnSession((session) => session + 1);
         setModel(opened.return_input);
+        setIsSample(false);
         setResult({ input: opened.return_input, summary: opened.evaluation });
         setEngineError(null);
         setFileModal(null);
@@ -176,6 +260,9 @@ export function App() {
         taxYear={model.tax_year}
         evaluation={evaluation}
         evaluating={evaluating}
+        isSample={isSample}
+        onNewReturn={handleNewReturnClick}
+        onLoadSample={handleLoadSample}
         onOpenModal={(mode) => {
           void handleOpenFileModal(mode);
         }}
@@ -226,7 +313,17 @@ export function App() {
             Compare Filed Return
           </button>
           <details className="license-info">
-            <summary>License &amp; source</summary>
+            <summary>About, Privacy &amp; License</summary>
+            <p>
+              <strong>Independent software:</strong> SwiftFile is not affiliated with, endorsed by,
+              or an official product of the IRS, any state tax agency, or any government entity. It
+              does not provide tax or legal advice.
+            </p>
+            <p>
+              <strong>Privacy:</strong> Runs 100% locally with zero network requests and zero data
+              collection. Privacy policy:
+            </p>
+            <code>https://swiftfiletax.org/privacy</code>
             <p>SwiftFile © 2026 Sand1929</p>
             <p>
               You may redistribute and modify SwiftFile under the GNU Affero General Public
@@ -244,6 +341,44 @@ export function App() {
           {engineError && (
             <div className="alert error">
               <strong>Engine Notice:</strong> {engineError}
+            </div>
+          )}
+
+          {isSample && (
+            <div className="alert warning sample-banner">
+              <div>
+                <strong>Sample Return Loaded:</strong> You are viewing example data (Jane Doe,
+                $85,000 W-2). Do not file with sample information.
+              </div>
+              <button className="btn" type="button" onClick={resetToBlankReturn}>
+                Start Blank Return
+              </button>
+            </div>
+          )}
+
+          {!isSample && section === "profile" && isBlankReturn(model) && (
+            <div className="card quickstart-card">
+              <div className="quickstart-row">
+                <div>
+                  <h2 style={{ marginBottom: "0.25rem" }}>Start Your {model.tax_year} Return</h2>
+                  <p style={{ margin: 0, color: "var(--muted)", fontSize: "0.9rem" }}>
+                    Enter your profile below, open an existing encrypted <code>.swiftfile</code>{" "}
+                    return, or load a sample return to explore how SwiftFile calculates forms.
+                  </p>
+                </div>
+                <div className="btn-row">
+                  <button
+                    className="btn"
+                    type="button"
+                    onClick={() => void handleOpenFileModal("open")}
+                  >
+                    Open .swiftfile
+                  </button>
+                  <button className="btn" type="button" onClick={handleLoadSample}>
+                    Load Sample Return
+                  </button>
+                </div>
+              </div>
             </div>
           )}
 
@@ -276,8 +411,35 @@ export function App() {
             evaluation={result?.input === model ? evaluation : null}
             failed={Boolean(engineError)}
           />
+
+          <footer className="disclaimer-footer">
+            SwiftFile is independent open-source tax preparation software and is not affiliated
+            with, endorsed by, or an official product of the IRS, any state revenue agency, or any
+            government entity. It does not provide tax, legal, or accounting advice; verify all
+            generated forms before filing. All calculations run offline with zero data collection.
+          </footer>
         </main>
       </div>
+
+      {confirmNewReturn && (
+        <div className="modal-backdrop">
+          <div className="modal-box">
+            <h3 style={{ marginTop: 0 }}>Start a New Blank Return?</h3>
+            <p style={{ color: "var(--muted)", fontSize: "0.9rem" }}>
+              Unsaved entries in your current return will be cleared. Save your encrypted{" "}
+              <code>.swiftfile</code> first if you want to keep your work.
+            </p>
+            <div className="btn-row" style={{ justifyContent: "flex-end" }}>
+              <button className="btn" type="button" onClick={() => setConfirmNewReturn(false)}>
+                Cancel
+              </button>
+              <button className="btn primary" type="button" onClick={resetToBlankReturn}>
+                Start Blank Return
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {fileModal && (
         <div className="modal-backdrop">

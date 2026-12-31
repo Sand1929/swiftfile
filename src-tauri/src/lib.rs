@@ -6,12 +6,35 @@ use std::path::PathBuf;
 use std::sync::Arc;
 use tauri::Manager;
 
-fn resolve_repo_root() -> PathBuf {
+#[cfg(debug_assertions)]
+fn resolve_dev_repo_root() -> Option<PathBuf> {
     let manifest_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
-    manifest_dir
-        .parent()
-        .map(PathBuf::from)
-        .unwrap_or(manifest_dir)
+    Some(
+        manifest_dir
+            .parent()
+            .map(PathBuf::from)
+            .unwrap_or(manifest_dir),
+    )
+}
+
+#[cfg(not(debug_assertions))]
+fn resolve_dev_repo_root() -> Option<PathBuf> {
+    None
+}
+
+fn resolve_sidecar_bin(resource_dir: Option<&PathBuf>) -> Option<PathBuf> {
+    let engine_name = format!("swiftfile-engine{}", std::env::consts::EXE_SUFFIX);
+    let mut candidates = Vec::new();
+    if let Some(res_dir) = resource_dir {
+        candidates.push(res_dir.join("engine").join(&engine_name));
+    }
+    if let Ok(exe) = std::env::current_exe() {
+        if let Some(exe_dir) = exe.parent() {
+            candidates.push(exe_dir.join("engine").join(&engine_name));
+            candidates.push(exe_dir.join(&engine_name));
+        }
+    }
+    candidates.into_iter().find(|p| p.is_file())
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -19,32 +42,32 @@ pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .setup(|app| {
-            let repo_root = resolve_repo_root();
-            let taxpack_dir = std::env::var("SWIFTFILE_TAXPACK_DIR")
-                .map(PathBuf::from)
-                .unwrap_or_else(|_| {
-                    // Incremental Tauri builds can leave removed files in the resource copy.
-                    let source = repo_root.join("taxpacks");
-                    if tauri::is_dev() && source.is_dir() {
-                        return source;
-                    }
+            let repo_root = resolve_dev_repo_root();
+            let resource_dir = app.path().resource_dir().ok();
 
-                    let bundled = app
-                        .path()
-                        .resource_dir()
-                        .unwrap_or_else(|_| PathBuf::from("."))
-                        .join("taxpacks");
-                    if bundled.is_dir() {
-                        bundled
-                    } else {
-                        source
-                    }
-                });
+            let taxpack_dir = if cfg!(debug_assertions) {
+                std::env::var("SWIFTFILE_TAXPACK_DIR")
+                    .map(PathBuf::from)
+                    .unwrap_or_else(|_| {
+                        if let Some(root) = &repo_root {
+                            let source = root.join("taxpacks");
+                            if source.is_dir() {
+                                return source;
+                            }
+                        }
+                        resource_dir
+                            .as_ref()
+                            .map(|d| d.join("taxpacks"))
+                            .unwrap_or_else(|| PathBuf::from("taxpacks"))
+                    })
+            } else {
+                resource_dir
+                    .as_ref()
+                    .map(|d| d.join("taxpacks"))
+                    .unwrap_or_else(|| PathBuf::from("taxpacks"))
+            };
 
-            let engine = format!("swiftfile-engine{}", std::env::consts::EXE_SUFFIX);
-            let sidecar_bin = std::env::current_exe()
-                .ok()
-                .map(|exe| exe.with_file_name(engine));
+            let sidecar_bin = resolve_sidecar_bin(resource_dir.as_ref());
 
             app.manage(Arc::new(SidecarManager::new(
                 taxpack_dir,

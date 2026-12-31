@@ -8,6 +8,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,8 +58,10 @@ def _write_text_pdf(path: Path, lines: list[str], *, pages: int = 2) -> None:
 def check_install(root: Path) -> None:
     suffix = ".exe" if sys.platform == "win32" else ""
     (engine,) = root.rglob(f"swiftfile-engine{suffix}")
+    (desktop,) = root.rglob(f"swiftfile-desktop{suffix}")
     (packs,) = (p for p in root.rglob("taxpacks") if p.is_dir())
-    assert (engine.parent / f"swiftfile-desktop{suffix}").is_file()
+    assert desktop.is_file()
+    assert (engine.parent / "_internal").is_dir()
     for path in [ROOT / "LICENSE", ROOT / "dist/THIRD-PARTY-NOTICES.txt"]:
         assert path.read_bytes() == (packs.parent / path.name).read_bytes()
     source = ROOT / "taxpacks"
@@ -169,6 +172,10 @@ def main() -> None:
         elif package.suffix == ".rpm":
             root.mkdir()
             subprocess.run(["bsdtar", "-xf", package, "-C", root], check=True)
+            check_install(root)
+        elif package.suffix == ".msix":
+            with zipfile.ZipFile(package) as archive:
+                archive.extractall(root)
             check_install(root)
         elif package.suffix == ".exe":
             # Only run the NSIS installer on a disposable Windows runner.

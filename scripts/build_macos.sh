@@ -17,17 +17,17 @@ version=$(node -p "require('./src-tauri/tauri.conf.json').version")
 bash scripts/build_desktop.sh app
 
 app=src-tauri/target/release/bundle/macos/SwiftFile.app
-# Keep PyInstaller's signature on the engine so its own Python library can load.
-cmp "src-tauri/binaries/swiftfile-engine-$arch-apple-darwin" "$app/Contents/MacOS/swiftfile-engine"
-for binary in swiftfile-desktop swiftfile-engine; do
-  lipo "$app/Contents/MacOS/$binary" -verify_arch "${arch/aarch64/arm64}"
-done
+engine="$app/Contents/Resources/engine/swiftfile-engine"
+chmod +x "$engine"
+cmp "src-tauri/sidecar/swiftfile-engine/swiftfile-engine" "$engine"
+lipo "$app/Contents/MacOS/swiftfile-desktop" -verify_arch "${arch/aarch64/arm64}"
+lipo "$engine" -verify_arch "${arch/aarch64/arm64}"
 cmp LICENSE "$app/Contents/Resources/LICENSE"
 cmp dist/THIRD-PARTY-NOTICES.txt "$app/Contents/Resources/THIRD-PARTY-NOTICES.txt"
 codesign --force --sign - --options runtime "$app"
 codesign --verify --deep --strict "$app"
 SWIFTFILE_TAXPACK_DIR="$PWD/$app/Contents/Resources/taxpacks" \
-  "$app/Contents/MacOS/swiftfile-engine" <<< '{"jsonrpc":"2.0","method":"system.info","id":1}'
+  "$engine" <<< '{"jsonrpc":"2.0","method":"system.info","id":1}'
 
 stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT

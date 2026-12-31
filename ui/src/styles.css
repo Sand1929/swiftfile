@@ -85,6 +85,37 @@ body {
   border: 1px solid #334155;
 }
 
+.badge.sample {
+  background: #78350f;
+  color: #fde68a;
+  border-color: #b45309;
+}
+
+.sample-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.quickstart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.disclaimer-footer {
+  margin-top: 1.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
 .metrics-row {
   display: flex;
   gap: 1rem;

@@ -288,7 +288,12 @@ export function ReviewAndFileScreen({
       </div>
 
       <div className="card">
-        <h2>Export Official Filing Packet (Filled PDFs + Offline Guide)</h2>
+        <h2>Export Filing Packet (Filled PDFs + Offline Guide)</h2>
+        <p style={{ marginTop: 0, color: "var(--muted)", fontSize: "0.86rem" }}>
+          Review every generated form and calculation before printing, mailing, or transcribing to a
+          government filing portal. SwiftFile is independent software and is not affiliated with the
+          IRS or any state tax agency.
+        </p>
         <div className="btn-row">
           <button
             className="btn primary"

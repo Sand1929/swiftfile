@@ -16,11 +16,16 @@ pub struct SidecarManager {
     next_id: AtomicU64,
     taxpack_dir: PathBuf,
     sidecar_bin: Option<PathBuf>,
-    repo_root: PathBuf,
+    #[cfg_attr(not(debug_assertions), allow(dead_code))]
+    repo_root: Option<PathBuf>,
 }
 
 impl SidecarManager {
-    pub fn new(taxpack_dir: PathBuf, sidecar_bin: Option<PathBuf>, repo_root: PathBuf) -> Self {
+    pub fn new(
+        taxpack_dir: PathBuf,
+        sidecar_bin: Option<PathBuf>,
+        repo_root: Option<PathBuf>,
+    ) -> Self {
         Self {
             process: Mutex::new(None),
             next_id: AtomicU64::new(1),
@@ -30,6 +35,7 @@ impl SidecarManager {
         }
     }
 
+    #[cfg(debug_assertions)]
     fn resolve_dev_python(&self) -> PathBuf {
         if let Ok(explicit) = std::env::var("SWIFTFILE_PYTHON") {
             if !explicit.trim().is_empty() {
@@ -45,17 +51,38 @@ impl SidecarManager {
                 }
             }
         }
-        for rel in [
-            ".venv/bin/python3",
-            ".venv/bin/python",
-            ".venv/Scripts/python.exe",
-        ] {
-            let cand = self.repo_root.join(rel);
-            if cand.is_file() {
-                return cand;
+        if let Some(repo_root) = &self.repo_root {
+            for rel in [
+                ".venv/bin/python3",
+                ".venv/bin/python",
+                ".venv/Scripts/python.exe",
+            ] {
+                let cand = repo_root.join(rel);
+                if cand.is_file() {
+                    return cand;
+                }
             }
         }
         PathBuf::from("python3")
+    }
+
+    #[cfg(debug_assertions)]
+    fn python_dev_command(&self) -> Result<Command, String> {
+        let repo_root = self
+            .repo_root
+            .as_ref()
+            .ok_or_else(|| "Development repository root not available".to_string())?;
+        let python = self.resolve_dev_python();
+        let src_dir = repo_root.join("src");
+        let mut cmd = Command::new(python);
+        cmd.args(["-m", "swiftfile.rpc"]);
+        cmd.env("PYTHONPATH", src_dir);
+        Ok(cmd)
+    }
+
+    #[cfg(not(debug_assertions))]
+    fn python_dev_command(&self) -> Result<Command, String> {
+        Err("Bundled SwiftFile calculation engine was not found.".to_string())
     }
 
     fn spawn(&self) -> Result<SidecarProcess, String> {
@@ -63,10 +90,10 @@ impl SidecarManager {
             if bin.is_file() {
                 Command::new(bin)
             } else {
-                self.python_dev_command()
+                self.python_dev_command()?
             }
         } else {
-            self.python_dev_command()
+            self.python_dev_command()?
         };
 
         if self.taxpack_dir.is_dir() {
@@ -85,7 +112,7 @@ impl SidecarManager {
             .stdout(Stdio::piped())
             .stderr(Stdio::inherit())
             .spawn()
-            .map_err(|e| format!("Failed to launch SwiftFile Python sidecar: {e}"))?;
+            .map_err(|e| format!("Failed to launch SwiftFile calculation engine: {e}"))?;
 
         let stdin = child
             .stdin
@@ -101,15 +128,6 @@ impl SidecarManager {
             stdin,
             stdout: BufReader::new(stdout),
         })
-    }
-
-    fn python_dev_command(&self) -> Command {
-        let python = self.resolve_dev_python();
-        let src_dir = self.repo_root.join("src");
-        let mut cmd = Command::new(python);
-        cmd.args(["-m", "swiftfile.rpc"]);
-        cmd.env("PYTHONPATH", src_dir);
-        cmd
     }
 
     pub fn restart(&self) -> Result<(), String> {
