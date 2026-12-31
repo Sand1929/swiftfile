@@ -32,12 +32,13 @@ function Find-WindowsKitTool {
     }
     $kitsRoot = Join-Path ${env:ProgramFiles(x86)} "Windows Kits\10\bin"
     if (Test-Path $kitsRoot) {
-        $candidates = Get-ChildItem -Path $kitsRoot -Directory |
+        $match = Get-ChildItem -Path $kitsRoot -Directory |
             Sort-Object Name -Descending |
             ForEach-Object { Join-Path $_.FullName "x64\$ToolName" } |
-            Where-Object { Test-Path $_ }
-        if ($candidates) {
-            return $candidates[0]
+            Where-Object { Test-Path $_ } |
+            Select-Object -First 1
+        if ($match) {
+            return [string]$match
         }
     }
     throw "Could not find Windows SDK tool '$ToolName'. Install the Windows 10/11 SDK."
@@ -123,12 +124,12 @@ try {
     Copy-Item -Path $licenseFile -Destination (Join-Path $stageDir "LICENSE")
     Copy-Item -Path $noticesFile -Destination (Join-Path $stageDir "THIRD-PARTY-NOTICES.txt")
 
-    $manifestXml = (Get-Content -Raw -Encoding UTF8 $manifestTemplate) `
-        -replace '\{\{IDENTITY_NAME\}\}', (Escape-XmlAttr $IdentityName) `
-        -replace '\{\{PUBLISHER\}\}', (Escape-XmlAttr $Publisher) `
-        -replace '\{\{PUBLISHER_DISPLAY_NAME\}\}', (Escape-XmlAttr $PublisherDisplayName) `
-        -replace '\{\{VERSION\}\}', (Escape-XmlAttr $msixVersion) `
-        -replace '\{\{ARCH\}\}', (Escape-XmlAttr $Arch)
+    $manifestXml = Get-Content -Raw -Encoding UTF8 $manifestTemplate
+    $manifestXml = $manifestXml.Replace("{{IDENTITY_NAME}}", (Escape-XmlAttr $IdentityName))
+    $manifestXml = $manifestXml.Replace("{{PUBLISHER}}", (Escape-XmlAttr $Publisher))
+    $manifestXml = $manifestXml.Replace("{{PUBLISHER_DISPLAY_NAME}}", (Escape-XmlAttr $PublisherDisplayName))
+    $manifestXml = $manifestXml.Replace("{{VERSION}}", (Escape-XmlAttr $msixVersion))
+    $manifestXml = $manifestXml.Replace("{{ARCH}}", (Escape-XmlAttr $Arch))
 
     $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
     [System.IO.File]::WriteAllText((Join-Path $stageDir "AppxManifest.xml"), $manifestXml, $utf8NoBom)
