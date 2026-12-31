@@ -8,6 +8,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
@@ -145,6 +146,32 @@ def check_install(root: Path) -> None:
     print(f"Verified {len(expected)} TaxPack files, licenses, W-2 import, preview and evaluation.")
 
 
+def _check_msix_manifest(root: Path) -> None:
+    manifest_path = root / "AppxManifest.xml"
+    assert manifest_path.is_file(), f"Missing AppxManifest.xml in {root}"
+    tree = ET.parse(manifest_path)
+    ns = {
+        "p": "http://schemas.microsoft.com/appx/manifest/foundation/windows10",
+        "uap": "http://schemas.microsoft.com/appx/manifest/uap/windows10",
+    }
+    identity = tree.find("p:Identity", ns)
+    assert identity is not None
+    version = identity.attrib["Version"]
+    assert version.endswith(".0") and len(version.split(".")) == 4, version
+    app = tree.find("p:Applications/p:Application", ns)
+    assert app is not None and (root / app.attrib["Executable"]).is_file()
+    logo = tree.findtext("p:Properties/p:Logo", namespaces=ns)
+    assert logo and (root / logo.replace("\\", "/")).is_file()
+    visual = app.find("uap:VisualElements", ns)
+    assert visual is not None
+    for attr in ("Square150x150Logo", "Square44x44Logo"):
+        assert (root / visual.attrib[attr].replace("\\", "/")).is_file()
+    tile = visual.find("uap:DefaultTile", ns)
+    assert tile is not None
+    for attr in ("Wide310x150Logo", "Square71x71Logo", "Square310x310Logo"):
+        assert (root / tile.attrib[attr].replace("\\", "/")).is_file()
+
+
 def main() -> None:
     package = Path(sys.argv[1]).resolve()
     with tempfile.TemporaryDirectory() as tmp:
@@ -176,6 +203,7 @@ def main() -> None:
         elif package.suffix == ".msix":
             with zipfile.ZipFile(package) as archive:
                 archive.extractall(root)
+            _check_msix_manifest(root)
             check_install(root)
         elif package.suffix == ".exe":
             # Only run the NSIS installer on a disposable Windows runner.

@@ -49,7 +49,7 @@ The **Desktop packages** workflow builds on native GitHub runners. Choose `all` 
 | --- | --- | --- |
 | macOS, Apple Silicon | ARM64 DMG | Apple Silicon Mac |
 | macOS, Intel | x86-64 DMG | Intel Mac with Homebrew `openssl@3` |
-| Windows x64 | NSIS installer | Windows with MSVC and WebView2 |
+| Windows x64 | NSIS installer & MSIX | Windows with MSVC, WebView2, and Windows SDK |
 | Linux x86-64 | DEB and RPM | Ubuntu 24.04 with WebKitGTK 4.1 |
 
 To build locally, use a fresh Python 3.12 virtual environment and a native Rust toolchain. The workflow lists the required Linux system packages. On Intel macOS, set `OPENSSL_DIR="$(brew --prefix openssl@3)"` and `OPENSSL_STATIC=1` in the environment before installing Python dependencies. On Windows run the script from Git Bash.

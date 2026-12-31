@@ -59,10 +59,18 @@ jobs:
           python -m pip install -r scripts/requirements-release.txt
       - name: Build native installers
         run: bash scripts/build_desktop.sh
+      - name: Build Windows MSIX package
+        if: matrix.platform == 'windows'
+        shell: pwsh
+        env:
+          MSIX_IDENTITY_NAME: ${{ vars.MSIX_IDENTITY_NAME }}
+          MSIX_PUBLISHER: ${{ vars.MSIX_PUBLISHER }}
+          MSIX_PUBLISHER_DISPLAY_NAME: ${{ vars.MSIX_PUBLISHER_DISPLAY_NAME }}
+        run: ./scripts/build_msix.ps1 -SkipBuild
       - name: Verify installed contents and run packaged engine
         run: |
           shopt -s nullglob
-          packages=(dist/*.dmg dist/*.exe dist/*.deb dist/*.rpm)
+          packages=(dist/*.dmg dist/*.exe dist/*.msix dist/*.deb dist/*.rpm)
           test "${#packages[@]}" -gt 0
           for package in "${packages[@]}"; do
             python scripts/check_package.py "$package"
