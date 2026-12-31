@@ -25,14 +25,18 @@ fn resolve_dev_repo_root() -> Option<PathBuf> {
 fn resolve_sidecar_bin(resource_dir: Option<&PathBuf>) -> Option<PathBuf> {
     let engine_name = format!("swiftfile-engine{}", std::env::consts::EXE_SUFFIX);
     let mut candidates = Vec::new();
-    if let Some(res_dir) = resource_dir {
-        candidates.push(res_dir.join("engine").join(&engine_name));
-    }
     if let Ok(exe) = std::env::current_exe() {
         if let Some(exe_dir) = exe.parent() {
+            // Mac App Store places nested helper executables in Contents/Helpers/engine/.
+            if let Some(contents_dir) = exe_dir.parent() {
+                candidates.push(contents_dir.join("Helpers").join("engine").join(&engine_name));
+            }
             candidates.push(exe_dir.join("engine").join(&engine_name));
             candidates.push(exe_dir.join(&engine_name));
         }
+    }
+    if let Some(res_dir) = resource_dir {
+        candidates.push(res_dir.join("engine").join(&engine_name));
     }
     candidates.into_iter().find(|p| p.is_file())
 }

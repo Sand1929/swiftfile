@@ -123,7 +123,11 @@ def save_encrypted_return(
 ) -> ReturnFileMeta:
     """Encrypt and atomically write a `.swiftfile` return container."""
     target = path.resolve()
-    target.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        target.parent.mkdir(parents=True, exist_ok=True)
+    except PermissionError:
+        # Sandboxed apps (e.g. macOS App Sandbox) may have write access only to `target` itself.
+        pass
 
     salt = os.urandom(SALT_LEN)
     nonce = os.urandom(NONCE_LEN)
@@ -169,10 +173,23 @@ def save_encrypted_return(
 
     if create_backup and target.is_file():
         backup_path = target.with_suffix(target.suffix + ".bak")
-        shutil.copy2(target, backup_path)
+        try:
+            shutil.copy2(target, backup_path)
+        except PermissionError:
+            # Under macOS App Sandbox, NSSavePanel grants write access only to `target`.
+            pass
 
-    # Atomic write: temp file in same directory -> fsync -> os.replace
-    fd, tmp_name = tempfile.mkstemp(prefix=".swiftfile-tmp-", dir=str(target.parent))
+    # Prefer atomic temp file in same directory -> fsync -> os.replace.
+    # Fall back to direct fsynced write when parent directory is non-writable (macOS App Sandbox).
+    try:
+        fd, tmp_name = tempfile.mkstemp(prefix=".swiftfile-tmp-", dir=str(target.parent))
+    except PermissionError:
+        with target.open("wb") as handle:
+            handle.write(container)
+            handle.flush()
+            os.fsync(handle.fileno())
+        return meta
+
     tmp_path = Path(tmp_name)
     try:
         with os.fdopen(fd, "wb") as handle:

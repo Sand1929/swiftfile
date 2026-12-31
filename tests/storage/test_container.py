@@ -106,3 +106,30 @@ def test_backup_created_on_overwrite(tmp_path: Path) -> None:
         target, _sample_input(), "pass", kdf_time_cost=1, kdf_memory_cost_kib=8192
     )
     assert target.with_suffix(".swiftfile.bak").is_file()
+
+
+def test_sandbox_single_file_write_fallback_without_parent_dir_permission(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Under macOS App Sandbox, NSSavePanel grants write access to `target` only, not sibling files."""
+    target = tmp_path / "sandboxed.swiftfile"
+    model = _sample_input()
+    target.write_bytes(b"placeholder")
+
+    def deny_sibling(*args: object, **kwargs: object) -> object:
+        raise PermissionError("Operation not permitted")
+
+    monkeypatch.setattr("swiftfile.storage.container.shutil.copy2", deny_sibling)
+    monkeypatch.setattr("swiftfile.storage.container.tempfile.mkstemp", deny_sibling)
+
+    meta = save_encrypted_return(
+        target,
+        model,
+        "sandbox-pass",
+        kdf_time_cost=1,
+        kdf_memory_cost_kib=8192,
+    )
+    assert meta.tax_year == 2025
+    assert not target.with_suffix(".swiftfile.bak").exists()
+    env = open_encrypted_return(target, "sandbox-pass")
+    assert env.return_input == model

@@ -5,6 +5,7 @@ import filecmp
 import hashlib
 import json
 import os
+import plistlib
 import subprocess
 import sys
 import tempfile
@@ -172,6 +173,36 @@ def _check_msix_manifest(root: Path) -> None:
         assert (root / tile.attrib[attr].replace("\\", "/")).is_file()
 
 
+def _check_macos_appstore_bundle(app_root: Path) -> None:
+    subprocess.run(["codesign", "--verify", "--deep", "--strict", str(app_root)], check=True)
+    plist_path = app_root / "Contents" / "Info.plist"
+    assert plist_path.is_file(), f"Missing Info.plist in {app_root}"
+    plist = plistlib.loads(plist_path.read_bytes())
+    assert plist.get("LSApplicationCategoryType") == "public.app-category.finance", plist
+    assert "LSRequiresCarbon" not in plist, "Deprecated LSRequiresCarbon must be removed for MAS"
+    assert isinstance(plist.get("ITSAppUsesNonExemptEncryption"), bool), plist
+    assert plist.get("LSMinimumSystemVersion") == "13.0", plist
+    assert (app_root / "Contents" / "Resources" / "PrivacyInfo.xcprivacy").is_file()
+    engine = app_root / "Contents" / "Resources" / "engine" / "swiftfile-engine"
+    assert engine.is_file() and (engine.parent / "_internal").is_dir()
+
+    app_ent = subprocess.check_output(
+        ["codesign", "-d", "--entitlements", ":-", str(app_root)],
+        text=True,
+        stderr=subprocess.DEVNULL,
+    )
+    assert "com.apple.security.app-sandbox" in app_ent
+    assert "com.apple.security.files.user-selected.read-write" in app_ent
+
+    eng_ent = subprocess.check_output(
+        ["codesign", "-d", "--entitlements", ":-", str(engine)],
+        text=True,
+        stderr=subprocess.DEVNULL,
+    )
+    assert "com.apple.security.app-sandbox" in eng_ent
+    assert "com.apple.security.inherit" in eng_ent
+
+
 def main() -> None:
     package = Path(sys.argv[1]).resolve()
     with tempfile.TemporaryDirectory() as tmp:
@@ -193,6 +224,19 @@ def main() -> None:
                 check_install(root / "SwiftFile.app")
             finally:
                 subprocess.run(["hdiutil", "detach", str(root)], check=True)
+        elif package.suffix == ".pkg":
+            subprocess.run(["pkgutil", "--expand-full", str(package), str(root)], check=True)
+            (app_root,) = (p for p in root.rglob("SwiftFile.app") if p.is_dir())
+            _check_macos_appstore_bundle(app_root)
+            # Re-sign only this temporary extracted copy without `inherit` so unsandboxed Python
+            # can smoke-test the packaged engine after verifying the real signature/entitlements.
+            temp_engine = app_root / "Contents" / "Resources" / "engine" / "swiftfile-engine"
+            subprocess.run(
+                ["codesign", "--force", "--sign", "-", str(temp_engine)],
+                check=True,
+                stderr=subprocess.DEVNULL,
+            )
+            check_install(app_root)
         elif package.suffix == ".deb":
             subprocess.run(["dpkg-deb", "-x", package, root], check=True)
             check_install(root)
