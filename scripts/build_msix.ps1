@@ -9,7 +9,7 @@
 # MSIX_PUBLISHER_DISPLAY_NAME environment variables to match your Partner Center reservation.
 
 param(
-    [string]$IdentityName = $(if ($env:MSIX_IDENTITY_NAME) { $env:MSIX_IDENTITY_NAME } else { "org.swiftfile.desktop" }),
+    [string]$IdentityName = $(if ($env:MSIX_IDENTITY_NAME) { $env:MSIX_IDENTITY_NAME } else { "org.swiftfiletax.desktop" }),
     [string]$Publisher = $(if ($env:MSIX_PUBLISHER) { $env:MSIX_PUBLISHER } else { "CN=Sand1929" }),
     [string]$PublisherDisplayName = $(if ($env:MSIX_PUBLISHER_DISPLAY_NAME) { $env:MSIX_PUBLISHER_DISPLAY_NAME } else { "Sand1929" }),
     [ValidateSet("x64", "arm64")]

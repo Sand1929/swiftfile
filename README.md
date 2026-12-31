@@ -70,4 +70,6 @@ The build writes installers and third-party notices to `dist/`. Run `python scri
 
 Copyright © 2026 Sand1929. You may use, modify, and redistribute SwiftFile under the [GNU AGPL version 3 only](LICENSE). SwiftFile comes without warranty. If you modify SwiftFile and let users interact with that modified version over a network, offer those users the corresponding source as described in section 13.
 
+**App Store distribution:** As the copyright holder of SwiftFile, Sand1929 authorizes official distribution of SwiftFile binaries through the Apple App Store and Microsoft Store under their respective store terms (in addition to the GNU AGPL v3 terms applicable to the source repository). All bundled third-party runtime components use permissive open-source licenses.
+
 Each [release](https://github.com/Sand1929/swiftfile/releases) links to its tagged source, including build scripts and TaxPacks. Third-party components retain their respective licenses; each release includes `THIRD-PARTY-NOTICES.txt`.

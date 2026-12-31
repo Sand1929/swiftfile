@@ -30,6 +30,7 @@ def main() -> None:
     manifest = [
         f"SwiftFile {version} — Copyright (c) 2026 Sand1929",
         "GNU AGPL v3 only. See LICENSE. Distributed without warranty.",
+        "Official Apple App Store and Microsoft Store builds are authorized by the copyright holder.",
         "Source and build instructions: see the platform links on the release page.",
         "",
         "Third-party components and build tools retain their respective licenses.",
