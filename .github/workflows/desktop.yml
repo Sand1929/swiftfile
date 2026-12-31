@@ -8,7 +8,7 @@ on:
         description: Native build targets
         type: choice
         default: all
-        options: [all, additions, macos-intel, macos-arm64, windows, linux]
+        options: [all, additions, macos-arm64, windows, linux]
 
 permissions:
   contents: read
@@ -19,8 +19,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: ${{ fromJSON(inputs.platform == 'all' && '["macos-intel","macos-arm64","windows","linux"]' || inputs.platform == 'additions' && '["macos-intel","windows","linux"]' || format('["{0}"]', inputs.platform)) }}
-    runs-on: ${{ fromJSON('{"macos-intel":"macos-15-intel","macos-arm64":"macos-15","windows":"windows-2025","linux":"ubuntu-24.04"}')[matrix.platform] }}
+        platform: ${{ fromJSON(inputs.platform == 'all' && '["macos-arm64","windows","linux"]' || inputs.platform == 'additions' && '["windows","linux"]' || format('["{0}"]', inputs.platform)) }}
+    runs-on: ${{ fromJSON('{"macos-arm64":"macos-15","windows":"windows-2025","linux":"ubuntu-24.04"}')[matrix.platform] }}
     timeout-minutes: 45
     defaults:
       run:
@@ -45,13 +45,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev \
             librsvg2-dev libssl-dev libxdo-dev patchelf rpm libarchive-tools
-      - name: Intel macOS build tools
-        if: matrix.platform == 'macos-intel'
-        run: |
-          test "$(uname -m)" = x86_64
-          brew list openssl@3 >/dev/null || brew install openssl@3
-          echo "OPENSSL_DIR=$(brew --prefix openssl@3)" >> "$GITHUB_ENV"
-          echo "OPENSSL_STATIC=1" >> "$GITHUB_ENV"
       - name: Install pinned engine dependencies
         run: |
           rustup default stable

@@ -6,11 +6,8 @@ cd "$(dirname "$0")/.."
 arch=$(uname -m)
 if [[ "$arch" == arm64 ]]; then
   arch=aarch64
-elif [[ "$arch" == x86_64 ]]; then
-  export OPENSSL_DIR="$(brew --prefix openssl@3)"
-  export OPENSSL_STATIC=1
 else
-  echo "Unsupported architecture: $arch" >&2
+  echo "Unsupported architecture: $arch (macOS releases require Apple Silicon)" >&2
   exit 1
 fi
 version=$(node -p "require('./src-tauri/tauri.conf.json').version")
