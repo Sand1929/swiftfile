@@ -33,9 +33,7 @@ def main() -> None:
         "Source and build instructions: see the platform links on the release page.",
         "",
         "Third-party components and build tools retain their respective licenses.",
-        "PyMuPDF and MuPDF (Artifex Software, Inc.) are used under GNU AGPL v3.",
-        "Their source archives are available alongside the installer:",
-        f"https://github.com/Sand1929/swiftfile/releases/tag/v{version}",
+        f"Release page: https://github.com/Sand1929/swiftfile/releases/tag/v{version}",
         "",
     ]
     notices: dict[str, list[str]] = {}
@@ -45,7 +43,11 @@ def main() -> None:
         if not files:
             raise ValueError(f"Missing license for {label}")
         for path in files:
-            text = path.read_text(encoding="utf-8").strip()
+            raw = path.read_bytes()
+            try:
+                text = raw.decode("utf-8").strip()
+            except UnicodeDecodeError:
+                text = raw.decode("latin-1").strip()
             notices.setdefault(text, []).append(label)
 
     python = platform.python_version()
@@ -75,7 +77,15 @@ def main() -> None:
         files = [
             Path(f.locate())
             for f in package.files or []
-            if f.name.lower().startswith(("license", "copying", "notice"))
+            if (
+                f.name.lower().startswith(("license", "copying", "notice"))
+                or (
+                    len(f.parts) >= 2
+                    and f.parts[0].endswith(".dist-info")
+                    and f.parts[1] == "licenses"
+                )
+            )
+            and Path(f.locate()).is_file()
         ]
         add(line, f"https://pypi.org/project/{name}/{pinned}/#files", files)
 

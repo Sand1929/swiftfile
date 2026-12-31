@@ -21,8 +21,6 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any, Literal
 
-import pymupdf
-
 from swiftfile.ingest.form1099b_classifier import (
     TRANSACTION_LABELS,
     Form1099BRowClassifier,
@@ -264,23 +262,16 @@ def _parse_date(raw: str | None) -> date | None:
 
 
 def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[str, Any]]:
-    pdict = page.get_text("dict")
-    dir_counts: dict[tuple[int, int], int] = {}
-    for block in pdict.get("blocks", []):
-        for line in block.get("lines", []):
-            ldir = (round(float(line["dir"][0])), round(float(line["dir"][1])))
-            dir_counts[ldir] = dir_counts.get(ldir, 0) + len(line.get("spans", []))
-
-    dom_dir = max(dir_counts, key=lambda k: dir_counts[k]) if dir_counts else (1, 0)
-    w_pg = float(page.rect.width)
-    h_pg = float(page.rect.height)
-    raw_words = page.get_text("words")
+    dom_dir = page.get_dominant_text_dir()
+    w_pg = float(page.width)
+    h_pg = float(page.height)
+    raw_words = page.get_words()
     if not raw_words:
         return []
 
     transformed: list[tuple[float, float, float, float, str, tuple[float, float, float, float]]] = []
     rw, rh = w_pg, h_pg
-    for x0, y0, x1, y1, text, *_ in raw_words:
+    for x0, y0, x1, y1, text in raw_words:
         orig_box = (float(x0), float(y0), float(x1), float(y1))
         if dom_dir == (1, 0):
             rx0, ry0, rx1, ry1 = orig_box
@@ -321,9 +312,6 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
         else:
             grouped[-1][1].append(w)
 
-    rot_matrix = getattr(page, "rotation_matrix", None)
-    page_rect = getattr(page, "rect", None)
-
     rows: list[dict[str, Any]] = []
     for _, ws_full in grouped:
         ws_full.sort(key=lambda z: z[0])
@@ -339,17 +327,22 @@ def _extract_page_visual_rows(page: Any, y_tolerance: float = 3.5) -> list[dict[
             max(0.0, min(1.0, y1 / eff_h)),
         )
         display_bbox_norm = bbox_norm
-        if rot_matrix is not None and page_rect is not None and w_pg > 0 and h_pg > 0:
-            disp_rect = pymupdf.Rect()  # type: ignore[no-untyped-call]
+        if w_pg > 0 and h_pg > 0:
+            dx0 = dy0 = float("inf")
+            dx1 = dy1 = float("-inf")
             for *_, ob in ws_full:
-                disp_rect |= pymupdf.Rect(ob) * rot_matrix  # type: ignore[no-untyped-call]
-            disp_rect &= page_rect
-            if not disp_rect.is_empty:
+                drect = page.to_display_rect(ob)
+                if drect is not None:
+                    dx0 = min(dx0, drect[0])
+                    dy0 = min(dy0, drect[1])
+                    dx1 = max(dx1, drect[2])
+                    dy1 = max(dy1, drect[3])
+            if dx1 > dx0 and dy1 > dy0:
                 display_bbox_norm = (
-                    max(0.0, min(1.0, float(disp_rect.x0) / w_pg)),
-                    max(0.0, min(1.0, float(disp_rect.y0) / h_pg)),
-                    max(0.0, min(1.0, float(disp_rect.x1) / w_pg)),
-                    max(0.0, min(1.0, float(disp_rect.y1) / h_pg)),
+                    max(0.0, min(1.0, dx0 / w_pg)),
+                    max(0.0, min(1.0, dy0 / h_pg)),
+                    max(0.0, min(1.0, dx1 / w_pg)),
+                    max(0.0, min(1.0, dy1 / h_pg)),
                 )
         rows.append(
             {
@@ -717,7 +710,7 @@ def _parse_summary_cents(raw_text: str) -> tuple[int | None, int | None]:
 
 
 def _detect_broker_and_year(doc: Any) -> tuple[str, int | None]:
-    head = "\n".join(doc[i].get_text("text") for i in range(min(3, len(doc))))
+    head = "\n".join(doc[i].get_text() for i in range(min(3, len(doc))))
     broker = "Imported Broker"
     for label, pat in (
         ("Robinhood Securities LLC", r"Robinhood"),
@@ -747,9 +740,9 @@ def _detect_broker_and_year(doc: Any) -> tuple[str, int | None]:
 
 
 def has_1099b_or_da_tables(doc: Any) -> bool:
-    """Quick check for whether a PyMuPDF document contains 1099-B or 1099-DA detail pages."""
+    """Quick check for whether a PDF document contains 1099-B or 1099-DA detail pages."""
     for idx in range(len(doc)):
-        txt = str(doc[idx].get_text("text"))
+        txt = str(doc[idx].get_text())
         if _RE_FORM_1099B.search(txt) or _RE_FORM_1099DA.search(txt):
             vis = _extract_page_visual_rows(doc[idx])
             is_det, _ = _is_detail_page(vis)
@@ -764,7 +757,7 @@ def parse_1099b_pdf_detailed(
     classifier: Form1099BRowClassifier | None = None,
     artifact_dir: Path | None = None,
 ) -> Form1099BPdfParseResult:
-    """Parse 1099-B / 1099-DA tables from an open PyMuPDF document with full validation."""
+    """Parse 1099-B / 1099-DA tables from an open PDF document with full validation."""
     clf = classifier if classifier is not None else (
         Form1099BRowClassifier(artifact_dir) if artifact_dir is not None else _get_default_classifier()
     )

@@ -14,6 +14,7 @@ from swiftfile.ingest import parse_1099b_pdf_detailed, parse_digital_pdf
 from swiftfile.ingest.form1099b_parser import _extract_page_visual_rows
 from swiftfile.ingest.pdf_layout import checkbox, preview_page, source
 from swiftfile.model import W2, Form1099DIV, Form1099INT
+from swiftfile.pdf_backend import open_pdf
 from swiftfile.pipeline import evaluate_return
 from swiftfile.taxpack import TaxPackRepository
 from swiftfile.taxpack.models import WidgetBinding
@@ -96,7 +97,7 @@ def test_checkbox_and_source_across_all_page_rotations(tmp_path: Path, rotation:
         doc.save(str(pdf))
 
     png_bytes = base64.b64decode(preview_page(pdf, 1))
-    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as doc:
         pg = doc[0]
         assert checkbox(pg, checked_rect) is True
         assert checkbox(pg, unchecked_rect) is False
@@ -293,7 +294,7 @@ def test_visual_rows_handles_rotated_text_directions(tmp_path: Path, text_rot: i
         pg.insert_text((300, 400), "Proceeds 1,234.56", fontsize=10, rotate=text_rot)
         doc.save(str(pdf))
 
-    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as doc:
         vis = _extract_page_visual_rows(doc[0])
     assert len(vis) == 1
     assert vis[0]["raw_text"] == "Proceeds 1,234.56"
@@ -309,7 +310,7 @@ def test_1099b_rotated_180_and_270_display_bboxes(tmp_path: Path, rotation: int)
             pg.set_rotation(rotation)
         doc.save(str(rot_pdf))
 
-    with pymupdf.open(rot_pdf) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(rot_pdf) as doc:
         res = parse_1099b_pdf_detailed(doc)
         assert len(res.editable_lots) == 1
         assert len(res.review_only_lots) == 5
@@ -318,14 +319,17 @@ def test_1099b_rotated_180_and_270_display_bboxes(tmp_path: Path, rotation: int)
         assert lot.source.bbox is not None
         pg = doc[lot.source.page - 1]
         x0, y0, x1, y1 = lot.source.bbox
-        clip = pymupdf.Rect(  # type: ignore[no-untyped-call]
-            x0 * pg.rect.width, y0 * pg.rect.height, x1 * pg.rect.width, y1 * pg.rect.height
-        )
-        words = [
-            w[4]
-            for w in pg.get_text("words")
-            if (pymupdf.Rect(w[:4]) * pg.rotation_matrix).intersects(clip)  # type: ignore[no-untyped-call]
-        ]
+        clip = (x0 * pg.width, y0 * pg.height, x1 * pg.width, y1 * pg.height)
+        words = []
+        for w in pg.get_words():
+            drect = pg.to_display_rect(w[:4])
+            if drect is not None and (
+                drect[0] < clip[2]
+                and drect[2] > clip[0]
+                and drect[1] < clip[3]
+                and drect[3] > clip[1]
+            ):
+                words.append(w[4])
         assert "06/15/25" in words and "2,100.00" in words
 
 

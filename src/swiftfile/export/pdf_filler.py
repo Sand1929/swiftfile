@@ -9,10 +9,19 @@ from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 from typing import Any
 
-import pymupdf
-
 from swiftfile.engine.money import Money
 from swiftfile.engine.runner import FormEvaluationResult, JurisdictionEvaluationResult
+from swiftfile.pdf_backend import (
+    EditableWidget,
+    collect_page_widgets,
+    create_writer_from_template,
+    ensure_widget_printable,
+    merge_pdfs,
+    save_writer,
+    set_button_widget_state,
+    set_text_widget_value,
+    strip_dynamic_acroform_actions,
+)
 from swiftfile.taxpack.loader import TaxPackVerificationError, sha256_file
 from swiftfile.taxpack.models import (
     FieldBinding,
@@ -355,96 +364,24 @@ def _rects_close(
     return all(abs(x - y) <= tol for x, y in zip(a, b, strict=True))
 
 
-def _match_widget(page_widgets: tuple[Any, ...], binding: WidgetBinding) -> Any | None:
+def _match_widget(
+    page_widgets: tuple[EditableWidget, ...], binding: WidgetBinding
+) -> EditableWidget | None:
     """Match a PDF widget deterministically by (pdf_field_name, rect), falling back to index+rect."""
     if binding.pdf_field_name:
         name_matches = [w for w in page_widgets if w.field_name == binding.pdf_field_name]
         if len(name_matches) == 1:
             return name_matches[0]
         for widget in name_matches:
-            rect = tuple(float(v) for v in widget.rect)
-            if _rects_close((rect[0], rect[1], rect[2], rect[3]), binding.rect):
+            if _rects_close(widget.rect, binding.rect):
                 return widget
 
     idx = binding.widget_index - 1
     if 0 <= idx < len(page_widgets):
         candidate = page_widgets[idx]
-        rect = tuple(float(v) for v in candidate.rect)
-        if _rects_close((rect[0], rect[1], rect[2], rect[3]), binding.rect):
+        if _rects_close(candidate.rect, binding.rect):
             return candidate
     return None
-
-
-def _ensure_widget_printable(doc: Any, xref: int) -> None:
-    f_val = doc.xref_get_key(xref, "F")
-    f_int = int(f_val[1]) if f_val[0] == "int" else 0
-    if not (f_int & 4):
-        doc.xref_set_key(xref, "F", str(f_int | 4))
-
-
-def _set_button_widget_state(
-    doc: Any, xref: int, state_name: str, off_state: str = "Off"
-) -> None:
-    """Set CheckBox/RadioButton `/AS` and `/V` directly using exact PDF Name escapes."""
-    is_off = state_name in {"Off", off_state}
-    pdf_name = "/Off" if is_off else f"/{state_name}"
-    doc.xref_set_key(xref, "AS", pdf_name)
-    has_own_t = doc.xref_get_key(xref, "T")[0] != "null"
-    parent_ref = doc.xref_get_key(xref, "Parent")
-    if not has_own_t and parent_ref[0] == "xref":
-        px = int(parent_ref[1].split()[0])
-        if not is_off:
-            doc.xref_set_key(px, "V", pdf_name)
-            if doc.xref_get_key(xref, "V")[0] != "null":
-                doc.xref_set_key(xref, "V", pdf_name)
-            kids = doc.xref_get_key(px, "Kids")
-            if kids[0] == "array":
-                for ref in re.findall(r"\d+\s+\d+\s+R", kids[1]):
-                    kx = int(ref.split()[0])
-                    if kx != xref and doc.xref_get_key(kx, "T")[0] == "null":
-                        doc.xref_set_key(kx, "AS", "/Off")
-                        if doc.xref_get_key(kx, "V")[0] != "null":
-                            doc.xref_set_key(kx, "V", "/Off")
-        else:
-            if doc.xref_get_key(xref, "V")[0] != "null":
-                doc.xref_set_key(xref, "V", "/Off")
-            kids = doc.xref_get_key(px, "Kids")
-            any_sibling_on = False
-            if kids[0] == "array":
-                for ref in re.findall(r"\d+\s+\d+\s+R", kids[1]):
-                    kx = int(ref.split()[0])
-                    if doc.xref_get_key(kx, "T")[0] != "null":
-                        continue
-                    as_k = doc.xref_get_key(kx, "AS")
-                    if as_k[0] == "name" and as_k[1] != "/Off":
-                        any_sibling_on = True
-                        break
-            if not any_sibling_on:
-                doc.xref_set_key(px, "V", "/Off")
-    else:
-        doc.xref_set_key(xref, "V", pdf_name)
-
-
-def _strip_dynamic_acroform_actions(doc: Any) -> None:
-    cat = doc.pdf_catalog()
-    acro = doc.xref_get_key(cat, "AcroForm")
-    if acro[0] == "xref":
-        acro_xref = int(acro[1].split()[0])
-        for key in ("XFA", "CO"):
-            if doc.xref_get_key(acro_xref, key)[0] != "null":
-                doc.xref_set_key(acro_xref, key, "null")
-    elif acro[0] == "dict":
-        for key in ("XFA", "CO"):
-            if f"/{key}" in acro[1]:
-                doc.xref_set_key(cat, f"AcroForm/{key}", "null")
-
-    names = doc.xref_get_key(cat, "Names")
-    if names[0] == "xref":
-        names_xref = int(names[1].split()[0])
-        if doc.xref_get_key(names_xref, "JavaScript")[0] != "null":
-            doc.xref_set_key(names_xref, "JavaScript", "null")
-    elif names[0] == "dict" and "/JavaScript" in names[1]:
-        doc.xref_set_key(cat, "Names/JavaScript", "null")
 
 
 def fill_form_pdf(
@@ -476,77 +413,72 @@ def fill_form_pdf(
     populated_count = 0
     skipped: list[str] = []
 
-    with pymupdf.open(loaded_form.template_pdf_path) as doc:  # type: ignore[no-untyped-call]
-        for page_num, bindings in sorted(widgets_by_page.items()):
-            page_idx = page_num - 1
-            if not (0 <= page_idx < len(doc)):
-                skipped.extend(fid for fid, _ in bindings)
+    writer = create_writer_from_template(loaded_form.template_pdf_path)
+    for page_num, bindings in sorted(widgets_by_page.items()):
+        page_idx = page_num - 1
+        if not (0 <= page_idx < len(writer.pages)):
+            skipped.extend(fid for fid, _ in bindings)
+            continue
+        page = writer.pages[page_idx]
+        page_widgets = collect_page_widgets(page)
+        for field_id, binding in bindings:
+            if binding.read_only:
                 continue
-            page = doc[page_idx]
-            page_widgets = tuple(page.widgets() or ())
-            for field_id, binding in bindings:
-                if binding.read_only:
-                    continue
-                if (
-                    binding.source_field_id is not None
-                    and binding.source_field_id in form_result.field_values
-                ):
-                    raw_val = form_result.field_values[binding.source_field_id]
-                else:
-                    raw_val = form_result.field_values.get(field_id)
-                if raw_val is None:
-                    continue
+            if (
+                binding.source_field_id is not None
+                and binding.source_field_id in form_result.field_values
+            ):
+                raw_val = form_result.field_values[binding.source_field_id]
+            else:
+                raw_val = form_result.field_values.get(field_id)
+            if raw_val is None:
+                continue
 
-                widget = _match_widget(page_widgets, binding)
-                if widget is None:
-                    skipped.append(field_id)
-                    continue
+            widget = _match_widget(page_widgets, binding)
+            if widget is None:
+                skipped.append(field_id)
+                continue
 
-                meta = fields_by_id.get(field_id)
-                rendered = format_widget_value(
-                    raw_val,
-                    binding,
-                    meta=meta,
-                    whole_dollars=whole_dollars,
-                )
-                if rendered is None:
-                    continue
+            meta = fields_by_id.get(field_id)
+            rendered = format_widget_value(
+                raw_val,
+                binding,
+                meta=meta,
+                whole_dollars=whole_dollars,
+            )
+            if rendered is None:
+                continue
 
-                if binding.pdf_field_type in {"CheckBox", "RadioButton"}:
-                    off_state = binding.off_state or "Off"
-                    _set_button_widget_state(doc, widget.xref, rendered, off_state)
-                    _ensure_widget_printable(doc, widget.xref)
-                    if rendered not in {"Off", off_state}:
-                        populated_count += 1
-                else:
-                    written = rendered
-                    if binding.max_len and len(written) > binding.max_len:
-                        if binding.format == "default" and isinstance(raw_val, str):
-                            written = written[: binding.max_len]
-                        else:
-                            compact = written.replace("-", "").replace(",", "")
-                            written = compact[: binding.max_len]
-                    if (
-                        binding.pdf_field_type == "Text"
-                        and (widget.field_flags & (1 << 24))
-                        and binding.max_len is not None
-                        and len(written) < binding.max_len
-                    ):
-                        q_val = doc.xref_get_key(widget.xref, "Q")
-                        align = int(q_val[1]) if q_val[0] == "int" else 0
-                        if align == 2:
-                            written = written.rjust(binding.max_len)
-                        elif align == 1:
-                            written = written.center(binding.max_len)
-                    widget.field_value = written
-                    widget.update()
-                    _ensure_widget_printable(doc, widget.xref)
+            if binding.pdf_field_type in {"CheckBox", "RadioButton"}:
+                off_state = binding.off_state or "Off"
+                set_button_widget_state(widget.annot, rendered, off_state)
+                ensure_widget_printable(widget.annot)
+                if rendered not in {"Off", off_state}:
                     populated_count += 1
+            else:
+                written = rendered
+                if binding.max_len and len(written) > binding.max_len:
+                    if binding.format == "default" and isinstance(raw_val, str):
+                        written = written[: binding.max_len]
+                    else:
+                        compact = written.replace("-", "").replace(",", "")
+                        written = compact[: binding.max_len]
+                if (
+                    binding.pdf_field_type == "Text"
+                    and (widget.field_flags & (1 << 24))
+                    and binding.max_len is not None
+                    and len(written) < binding.max_len
+                ):
+                    if widget.align_q == 2:
+                        written = written.rjust(binding.max_len)
+                    elif widget.align_q == 1:
+                        written = written.center(binding.max_len)
+                set_text_widget_value(writer, widget, written)
+                ensure_widget_printable(widget.annot)
+                populated_count += 1
 
-        _strip_dynamic_acroform_actions(doc)
-        if flatten:
-            doc.bake(annots=False, widgets=True)
-        doc.save(str(output_path), deflate=True)
+    strip_dynamic_acroform_actions(writer)
+    save_writer(writer, output_path, flatten=flatten)
 
     return FilledFormArtifact(
         form_id=loaded_form.form_id,
@@ -582,38 +514,24 @@ def export_filing_packet(
     active_loaded.sort(key=_assembly_sort_key)
 
     individual: list[FilledFormArtifact] = []
-    combined_doc = pymupdf.open()  # type: ignore[no-untyped-call]
-    try:
-        for loaded_form in active_loaded:
-            form_res = eval_result.forms[loaded_form.form_id]
-            slug = loaded_form.form_id.replace(".", "_")
-            pdf_path = forms_out_dir / f"{slug}.pdf"
-            filled = fill_form_pdf(
-                loaded_form,
-                form_res,
-                pdf_path,
-                flatten=False,
-                whole_dollars=whole_dollars,
-            )
-            individual.append(filled)
+    merge_sources: list[tuple[Path, tuple[int, ...] | None]] = []
+    for loaded_form in active_loaded:
+        form_res = eval_result.forms[loaded_form.form_id]
+        slug = loaded_form.form_id.replace(".", "_")
+        pdf_path = forms_out_dir / f"{slug}.pdf"
+        filled = fill_form_pdf(
+            loaded_form,
+            form_res,
+            pdf_path,
+            flatten=False,
+            whole_dollars=whole_dollars,
+        )
+        individual.append(filled)
+        merge_sources.append((pdf_path, loaded_form.manifest.form_pages or None))
 
-            with pymupdf.open(pdf_path) as src:  # type: ignore[no-untyped-call]
-                if flatten:
-                    src.bake(annots=False, widgets=True)
-                form_pages = loaded_form.manifest.form_pages
-                if form_pages:
-                    for page_num in form_pages:
-                        idx = page_num - 1
-                        if 0 <= idx < len(src):
-                            combined_doc.insert_pdf(src, from_page=idx, to_page=idx)  # type: ignore[no-untyped-call]
-                else:
-                    combined_doc.insert_pdf(src)  # type: ignore[no-untyped-call]
-
-        combined_name = f"{eval_result.jurisdiction.upper()}-{eval_result.tax_year}-Return.pdf"
-        combined_path = out / combined_name
-        combined_doc.save(str(combined_path), deflate=True)  # type: ignore[no-untyped-call]
-    finally:
-        combined_doc.close()  # type: ignore[no-untyped-call]
+    combined_name = f"{eval_result.jurisdiction.upper()}-{eval_result.tax_year}-Return.pdf"
+    combined_path = out / combined_name
+    merge_pdfs(merge_sources, combined_path, flatten=flatten)
 
     return FilingPacketExport(
         jurisdiction=eval_result.jurisdiction,

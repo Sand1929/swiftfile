@@ -10,9 +10,48 @@ import sys
 import tempfile
 from pathlib import Path
 
-import pymupdf
-
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def _write_text_pdf(path: Path, lines: list[str], *, pages: int = 2) -> None:
+    """Write a minimal multi-page PDF 1.4 with Helvetica text and zero third-party deps."""
+    escaped = [s.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)") for s in lines]
+    stream_lines = ["BT", "/F1 11 Tf", "30 742 Td", "15 TL"]
+    for i, text in enumerate(escaped):
+        stream_lines.append(f"({text}) Tj" if i == 0 else f"T* ({text}) Tj")
+    stream_lines.append("ET")
+    stream = "\n".join(stream_lines).encode("latin-1")
+
+    objects: list[bytes] = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        f"<< /Type /Pages /Kids [{' '.join(f'{4 + i * 2} 0 R' for i in range(pages))}] /Count {pages} >>".encode("ascii"),
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    for i in range(pages):
+        content_id = 5 + i * 2
+        objects.append(
+            f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] "
+            f"/Resources << /Font << /F1 3 0 R >> >> /Contents {content_id} 0 R >>".encode("ascii")
+        )
+        objects.append(
+            f"<< /Length {len(stream)} >>\nstream\n".encode("ascii") + stream + b"\nendstream"
+        )
+
+    out = bytearray(b"%PDF-1.4\n")
+    offsets: list[int] = [0]
+    for num, body in enumerate(objects, start=1):
+        offsets.append(len(out))
+        out.extend(f"{num} 0 obj\n".encode("ascii") + body + b"\nendobj\n")
+    xref_pos = len(out)
+    out.extend(f"xref\n0 {len(offsets)}\n0000000000 65535 f \n".encode("ascii"))
+    for off in offsets[1:]:
+        out.extend(f"{off:010d} 00000 n \n".encode("ascii"))
+    out.extend(
+        f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{xref_pos}\n%%EOF\n".encode(
+            "ascii"
+        )
+    )
+    path.write_bytes(bytes(out))
 
 
 def check_install(root: Path) -> None:
@@ -29,15 +68,21 @@ def check_install(root: Path) -> None:
 
     with tempfile.TemporaryDirectory() as tmp:
         pdf = Path(tmp) / "W-2 résumé.pdf"
-        with pymupdf.open() as doc:  # type: ignore[no-untyped-call]
-            for _ in range(2):
-                doc.new_page().insert_text(
-                    (30, 50),
-                    "Form W-2 2025\nEIN: 12-3456789\nBox c: Example Labs\n"
-                    "Box 1: 85000.00\nBox 2: 12000.00\nBox 3: 85000.00\n"
-                    "Box 4: 5270.00\nBox 5: 85000.00\nBox 6: 1232.50",
-                )
-            doc.save(str(pdf))
+        _write_text_pdf(
+            pdf,
+            [
+                "Form W-2 2025",
+                "EIN: 12-3456789",
+                "Box c: Example Labs",
+                "Box 1: 85000.00",
+                "Box 2: 12000.00",
+                "Box 3: 85000.00",
+                "Box 4: 5270.00",
+                "Box 5: 85000.00",
+                "Box 6: 1232.50",
+            ],
+            pages=2,
+        )
         example = {
             "tax_year": 2025,
             "filing_status": "single",

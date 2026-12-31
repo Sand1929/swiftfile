@@ -12,7 +12,8 @@ dependencies = [
   "numpy>=1.26",
   "onnxruntime>=1.18",
   "pydantic>=2.7,<3",
-  "pymupdf>=1.24,<2",
+  "pypdf>=7.0,<8",
+  "pypdfium2>=5.0,<6",
 ]
 
 [tool.setuptools.package-data]
@@ -21,6 +22,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "mypy>=1.10",
+  "pymupdf>=1.24,<2",
   "pytest>=8.2",
   "ruff>=0.5",
 ]

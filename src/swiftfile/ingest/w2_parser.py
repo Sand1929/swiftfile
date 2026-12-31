@@ -99,7 +99,7 @@ def _widgets(page: Any, copy: Copy) -> None:
     }
     names.update({f"box{n}": key for n, key in AMOUNTS.items()})
     names.update({"ein": "employer_ein", "boxb": "employer_ein", "boxc": "employer_name"})
-    for widget in page.widgets():
+    for widget in page.get_widgets():
         name = re.sub("[^a-z0-9]", "", widget.field_name.lower()).removeprefix("w2")
         key = names.get(name)
         if not key:
@@ -113,14 +113,14 @@ def _widgets(page: Any, copy: Copy) -> None:
         if value is not None:
             if key in copy.values and value != copy.values[key]:
                 copy.conflicts.add(key)
-            copy.record(key, value, source(page, tuple(widget.rect)))
+            copy.record(key, value, source(page, widget.rect))
 
 
 def parse_w2(doc: Any, texts: list[str], filer_id: str) -> tuple[ParsedDocumentCandidate, ...]:
     copies = []
     for i, text in enumerate(texts):
         page = doc[i]
-        words = [Word(*word[:5]) for word in page.get_text("words")]
+        words = [Word(*word) for word in page.get_words()]
         forms = grids(page, words)
         if not forms:
             draft = _inline(page, text)

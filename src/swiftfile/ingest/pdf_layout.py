@@ -5,11 +5,11 @@ from __future__ import annotations
 import base64
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
 
-import pymupdf
+import numpy as np
 
 from swiftfile.ingest.models import FieldSource
+from swiftfile.pdf_backend import PdfPage, open_pdf
 
 Rect = tuple[float, float, float, float]
 
@@ -46,29 +46,26 @@ def rows(words: list[Word]) -> list[list[Word]]:
     return [sorted(line, key=lambda w: w.x) for line in lines]
 
 
-def source(page: Any, rect: Rect | None = None) -> FieldSource:
+def source(page: PdfPage, rect: Rect | None = None) -> FieldSource:
     if rect is None:
         return FieldSource(page.number + 1, None)
-    box = pymupdf.Rect(rect) * page.rotation_matrix & page.rect  # type: ignore[no-untyped-call]
-    width, height = page.rect.width, page.rect.height
+    box = page.to_display_rect(rect)
+    if box is None:
+        return FieldSource(page.number + 1, None)
+    width, height = page.width, page.height
     return FieldSource(
-        page.number + 1, (box.x0 / width, box.y0 / height, box.x1 / width, box.y1 / height)
+        page.number + 1, (box[0] / width, box[1] / height, box[2] / width, box[3] / height)
     )
 
 
-def checkbox(page: Any, rect: Rect) -> bool | None:
+def checkbox(page: PdfPage, rect: Rect) -> bool | None:
     """Inspect inside a drawn square, excluding its outline. Ambiguous ink needs review."""
     x, y, right, bottom = rect
     inset = (right - x) * 0.18
-    clip = pymupdf.Rect(x + inset, y + inset, right - inset, bottom - inset)  # type: ignore[no-untyped-call]
-    matrix = pymupdf.Matrix(4, 4)  # type: ignore[no-untyped-call]
-    pix = page.get_pixmap(
-        clip=clip * page.rotation_matrix, colorspace=pymupdf.csGRAY, matrix=matrix
-    )
-    samples = pix.samples
-    if not samples:
+    arr = page.render_gray_crop((x + inset, y + inset, right - inset, bottom - inset), scale=4.0)
+    if arr.size == 0:
         return None
-    dark = sum(c < 160 for c in samples) / len(samples)
+    dark = float(np.mean(arr < 160))
     if dark < 0.01:
         return False
     return True if 0.06 < dark < 0.9 else None
@@ -76,10 +73,9 @@ def checkbox(page: Any, rect: Rect) -> bool | None:
 
 def preview_page(path: Path, number: int) -> str:
     """Render only the requested page; never write a plaintext preview to disk."""
-    with pymupdf.open(path) as doc:  # type: ignore[no-untyped-call]
-        if not doc.is_pdf or not 1 <= number <= len(doc):
+    with open_pdf(path) as doc:
+        if not doc.is_pdf or doc.needs_pass or not 1 <= number <= len(doc):
             raise ValueError("Invalid PDF page")
         page = doc[number - 1]
-        zoom = min(3, 2600 / max(page.rect.width, page.rect.height))
-        pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom))  # type: ignore[no-untyped-call]
-        return base64.b64encode(pix.tobytes("png")).decode("ascii")
+        zoom = min(3.0, 2600.0 / max(page.width, page.height))
+        return base64.b64encode(page.render_png(zoom)).decode("ascii")

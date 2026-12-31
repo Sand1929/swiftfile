@@ -8,8 +8,6 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
 
-import pymupdf
-
 from swiftfile.ingest.form1099_summary_parser import (
     detect_unsupported_nonzero_forms,
     extract_1099_summary_candidates,
@@ -17,28 +15,26 @@ from swiftfile.ingest.form1099_summary_parser import (
 from swiftfile.ingest.form1099b_parser import has_1099b_or_da_tables, parse_1099b_pdf_detailed
 from swiftfile.ingest.models import IngestionResult, ParsedDocumentCandidate, SupportedDocType
 from swiftfile.ingest.w2_parser import parse_w2
+from swiftfile.pdf_backend import PdfDocument, open_pdf
 
 _MIN_TEXT_CHARS_FOR_DIGITAL_PDF = 25
 _IMAGE_PAGE_COVERAGE_THRESHOLD = 0.5
 _MONEY_RE = re.compile(r"\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{2})?|[0-9]+(?:\.[0-9]{2})?)")
 
 
-def _find_image_only_pages(doc: Any, pages_text: list[str]) -> list[int]:
+def _find_image_only_pages(doc: PdfDocument, pages_text: list[str]) -> list[int]:
     """Return 1-based page numbers that contain raster images without a usable text layer."""
     scanned_pages: list[int] = []
     for idx, text in enumerate(pages_text):
         if len("".join(text.split())) >= _MIN_TEXT_CHARS_FOR_DIGITAL_PDF:
             continue
         page = doc[idx]
-        page_area = float(page.rect.get_area())
+        page_area = float(page.area)
         if page_area <= 0:
             continue
-        img_area = 0.0
-        for info in page.get_image_info():
-            bbox = info.get("bbox")
-            if bbox is not None:
-                rect = pymupdf.Rect(bbox)  # type: ignore[no-untyped-call]
-                img_area += float(rect.get_area())
+        img_area = sum(
+            max(0.0, r[2] - r[0]) * max(0.0, r[3] - r[1]) for r in page.get_image_rects()
+        )
         if img_area / page_area >= _IMAGE_PAGE_COVERAGE_THRESHOLD:
             scanned_pages.append(idx + 1)
     return scanned_pages
@@ -258,10 +254,12 @@ def parse_digital_pdf(
     candidates: list[ParsedDocumentCandidate] = []
     warnings: list[str] = []
 
-    with pymupdf.open(pdf_path) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf_path) as doc:
+        if not doc.is_pdf or doc.needs_pass:
+            raise ValueError("Choose an unlocked PDF or enter the document manually.")
         for idx in range(len(doc)):
             page = doc[idx]
-            pages_text.append(page.get_text("text"))
+            pages_text.append(page.get_text())
         full_text = "\n".join(pages_text)
         image_only_pages = _find_image_only_pages(doc, pages_text)
         non_ws_len = len("".join(full_text.split()))

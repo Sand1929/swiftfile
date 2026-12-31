@@ -17,6 +17,7 @@ from swiftfile.ingest.form1099b_classifier import TableRowInput, default_artifac
 from swiftfile.ingest.form1099b_parser import _column_wash_cents
 from swiftfile.ingest.form1099b_sections import HEADS, SectionState
 from swiftfile.model import Form1099B
+from swiftfile.pdf_backend import open_pdf
 
 
 def _build_grouped_option_and_stock_pdf(path: Path, *, corrupt_batch_total: bool = False) -> Path:
@@ -75,7 +76,7 @@ def test_bundled_onnx_artifact_loads_and_verifies_checksum() -> None:
 
 def test_parse_1099b_pdf_cross_page_options_and_stock(tmp_path: Path) -> None:
     pdf = _build_grouped_option_and_stock_pdf(tmp_path / "grouped.pdf")
-    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as doc:
         detailed = parse_1099b_pdf_detailed(doc)
 
     assert not detailed.used_fallback
@@ -107,7 +108,7 @@ def test_parse_1099b_pdf_cross_page_options_and_stock(tmp_path: Path) -> None:
 
 def test_corrupted_batch_total_rejected(tmp_path: Path) -> None:
     pdf = _build_grouped_option_and_stock_pdf(tmp_path / "corrupt.pdf", corrupt_batch_total=True)
-    with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as doc:
         detailed = parse_1099b_pdf_detailed(doc)
 
     assert len(detailed.rejected_groups) == 1
@@ -136,7 +137,7 @@ def test_mixed_1099int_and_1099b_page_ignores_int_rows(tmp_path: Path) -> None:
     doc.save(str(pdf))  # type: ignore[no-untyped-call]
     doc.close()  # type: ignore[no-untyped-call]
 
-    with pymupdf.open(pdf) as opened:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as opened:
         res = parse_1099b_pdf_detailed(opened)
     assert len(res.editable_lots) == 1
     assert len(res.review_only_lots) == 0
@@ -161,7 +162,7 @@ def test_1099da_unknown_basis_preserved_as_none(tmp_path: Path) -> None:
     doc.save(str(pdf))  # type: ignore[no-untyped-call]
     doc.close()  # type: ignore[no-untyped-call]
 
-    with pymupdf.open(pdf) as opened:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as opened:
         res = parse_1099b_pdf_detailed(opened)
     assert len(res.editable_lots) == 0
     assert len(res.review_only_lots) == 1
@@ -192,7 +193,7 @@ def test_deterministic_fallback_when_artifact_absent_or_tampered(tmp_path: Path)
     assert fb_tamper.used_fallback
 
     # Fallback still parses the cross-page grouped option + stock PDF offline!
-    with pymupdf.open(pdf) as opened:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as opened:
         res = parse_1099b_pdf_detailed(opened, classifier=fb_missing)
     assert res.used_fallback
     assert len(res.editable_lots) == 1
@@ -226,12 +227,15 @@ def test_section_model_bypasses_legacy_reader_and_checks_totals(
 
     monkeypatch.setattr("swiftfile.ingest.form1099b_parser._update_section", forbid_legacy)
     pdf = _build_grouped_option_and_stock_pdf(tmp_path / "totals.pdf")
+    edited = tmp_path / "totals_edited.pdf"
     with pymupdf.open(pdf) as doc:  # type: ignore[no-untyped-call]
         page = doc[1]
         (amount,) = page.search_for("6,239.85")
         page.add_redact_annot(amount)
         page.apply_redactions()
         page.insert_text((amount.x0, 206), "7,239.85", fontsize=8)
+        doc.save(str(edited))
+    with open_pdf(edited) as doc:
         result = parse_1099b_pdf_detailed(doc)
     assert not result.editable_lots
     assert any("total_mismatch" in r.review_reasons for r in result.review_only_lots)
@@ -264,7 +268,7 @@ def test_rotated_page_source_bbox_matches_displayed_page(tmp_path: Path) -> None
             page.set_rotation(90)
         doc.save(str(rotated))
 
-    with pymupdf.open(rotated) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(rotated) as doc:
         detailed = parse_1099b_pdf_detailed(doc)
         assert len(detailed.editable_lots) == 1
         assert len(detailed.review_only_lots) == 5
@@ -275,17 +279,17 @@ def test_rotated_page_source_bbox_matches_displayed_page(tmp_path: Path) -> None
         assert lot.source.bbox is not None
         page = doc[lot.source.page - 1]
         x0, y0, x1, y1 = lot.source.bbox
-        clip = pymupdf.Rect(  # type: ignore[no-untyped-call]
-            x0 * page.rect.width,
-            y0 * page.rect.height,
-            x1 * page.rect.width,
-            y1 * page.rect.height,
-        )
-        words_in_clip = [
-            w[4]
-            for w in page.get_text("words")
-            if (pymupdf.Rect(w[:4]) * page.rotation_matrix).intersects(clip)  # type: ignore[no-untyped-call]
-        ]
+        clip = (x0 * page.width, y0 * page.height, x1 * page.width, y1 * page.height)
+        words_in_clip = []
+        for w in page.get_words():
+            drect = page.to_display_rect(w[:4])
+            if drect is not None and (
+                drect[0] < clip[2]
+                and drect[2] > clip[0]
+                and drect[1] < clip[3]
+                and drect[3] > clip[1]
+            ):
+                words_in_clip.append(w[4])
         assert "06/15/25" in words_in_clip
         assert "2,100.00" in words_in_clip
 
@@ -316,7 +320,7 @@ def test_blank_basis_with_distant_withholding_not_coerced_to_zero(tmp_path: Path
     doc.save(str(pdf))  # type: ignore[no-untyped-call]
     doc.close()  # type: ignore[no-untyped-call]
 
-    with pymupdf.open(pdf) as opened:  # type: ignore[no-untyped-call]
+    with open_pdf(pdf) as opened:
         res = parse_1099b_pdf_detailed(opened)
     assert not res.editable_lots
     assert len(res.review_only_lots) == 1

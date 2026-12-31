@@ -77,19 +77,16 @@ def _states(page: Any, copy: Copy, words: list[Word], rect: Rect, h: float) -> N
 def _checks(page: Any, copy: Copy, rect: Rect, h: float) -> None:
     left, top, right, bottom = rect
     squares = set()
-    for drawing in page.get_drawings():
-        for item in drawing["items"]:
-            # A diagonal check mark also has a square bounding box.
-            if item[0] != "re":
-                continue
-            r = item[1]
-            if (
-                left <= r.x0 < right
-                and top <= r.y0 < bottom
-                and 0.25 * h < r.width < 0.65 * h
-                and abs(r.width - r.height) < 0.1 * h
-            ):
-                squares.add((r.x0, r.y0, r.x1, r.y1))
+    for rx0, ry0, rx1, ry1 in page.get_rect_drawings():
+        rw = rx1 - rx0
+        rh = ry1 - ry0
+        if (
+            left <= rx0 < right
+            and top <= ry0 < bottom
+            and 0.25 * h < rw < 0.65 * h
+            and abs(rw - rh) < 0.1 * h
+        ):
+            squares.add((rx0, ry0, rx1, ry1))
     if len(squares) == 3:
         for key, square in zip(CHECKS, sorted(squares), strict=True):
             copy.record(key, checkbox(page, square), source(page, square))

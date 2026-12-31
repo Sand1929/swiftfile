@@ -915,8 +915,8 @@ def _split_rows_by_x(
     vis_rows: list[dict[str, Any]], split_x: float, page: Any
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Partition visual rows vertically at `split_x` into independent left and right column streams."""
-    w_pg = float(page.rect.width) or 1.0
-    h_pg = float(page.rect.height) or 1.0
+    w_pg = float(page.width) or 1.0
+    h_pg = float(page.height) or 1.0
     left_rows: list[dict[str, Any]] = []
     right_rows: list[dict[str, Any]] = []
 
@@ -1223,20 +1223,19 @@ def detect_unsupported_nonzero_forms(doc: Any) -> tuple[str, ...]:
 
 def _augment_rows_with_widgets(page: Any, vis_rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Include non-empty AcroForm widget values (fillable IRS PDFs) in the visual row stream."""
-    widgets = list(page.widgets() or ())
+    widgets = list(page.get_widgets())
     if not widgets:
         return vis_rows
-    w_pg = float(page.rect.width) or 1.0
-    h_pg = float(page.rect.height) or 1.0
+    w_pg = float(page.width) or 1.0
+    h_pg = float(page.height) or 1.0
     extra: list[dict[str, Any]] = []
     for widget in widgets:
         val = str(widget.field_value or "").strip()
         if not val or val.lower() in ("off", "yes", "no"):
             continue
-        rect = widget.rect
-        if rect is None or rect.is_empty:
+        x0, y0, x1, y1 = widget.rect
+        if x1 <= x0 or y1 <= y0:
             continue
-        x0, y0, x1, y1 = float(rect.x0), float(rect.y0), float(rect.x1), float(rect.y1)
         bbox = (
             max(0.0, min(1.0, x0 / w_pg)),
             max(0.0, min(1.0, y0 / h_pg)),
@@ -1269,7 +1268,7 @@ def extract_1099_summary_candidates(
     consolidated: bool = False,
 ) -> tuple[ParsedDocumentCandidate, ...]:
     """Extract summary 1099-DIV / 1099-INT / 1099-G / 1099-NEC / 1099-R candidates with source boxes."""
-    full_text = "\n".join(doc[i].get_text("text") for i in range(len(doc)))
+    full_text = "\n".join(doc[i].get_text() for i in range(len(doc)))
     payer_name, payer_extracted = _extract_payer_name(doc, full_text)
     _, tax_year = _detect_broker_and_year(doc)
     doc_forms = {ft for ft, pat in _RE_FORM_TAG if pat.search(full_text)}

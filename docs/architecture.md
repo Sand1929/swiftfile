@@ -84,11 +84,11 @@ Each TaxPack ships a verified `interview.json` (schema v2) defining plain-Englis
 ## 6. Document Ingestion (`src/swiftfile/ingest/`)
 
 - **Manual Entry:** Box-mirrored editors for W-2, 1099s, 1098s, SSA-1099, and 1095-A.
-- **Local Digital PDF Extraction:** PyMuPDF reads local PDFs (no OCR in v1; scanned PDFs without usable text or form fields prompt for manual entry).
+- **Local Digital PDF Extraction:** PDFium (`pypdfium2`) and `pypdf` read local PDFs (no OCR in v1; scanned PDFs without usable text or form fields prompt for manual entry).
   - **W-2 PDFs:** Extracted via named form fields, the standard W-2 grid anchored on Boxes 1–3, or labeled text lines. Copies are compared by employer, employee, control number, year, and federal amounts; state copies can contribute additional rows. Field status and normalized page coordinates travel with the draft only ("Verified" means matching copies, not independent tax verification).
   - **Brokerage PDFs:** A checksum-verified BiGRU runs offline with ONNX Runtime to classify masked table rows and detect section boundaries, form, term, basis reporting, Form 8949 box, and proceeds treatment. The local reader resolves printed amounts in integer cents, checks totals, and retains source coordinates. Model-assisted stock drafts require a corroborated A or D category; options, digital assets, missing basis, and conflicts require review. A deterministic reader remains available if the model cannot load. Training and datasets live in `swiftfile-parser`.
 - **CSV / TXF Brokerage Imports (`csv_txf.py`):** Imports 1099-B / Form 8949 lots and supports Category A/D summary entry.
-- **Mandatory Review:** W-2 review pairs an in-memory PyMuPDF page image beside editable fields (copy switching, zoom, box highlight) and blocks on missing required fields, conflicts, or year mismatches.
+- **Mandatory Review:** W-2 review pairs an in-memory PDFium page image beside editable fields (copy switching, zoom, box highlight) and blocks on missing required fields, conflicts, or year mismatches.
 
 ---
 

@@ -8,10 +8,9 @@ from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
-import pymupdf
-
 from swiftfile.engine.runner import FormEvaluationResult
 from swiftfile.export.pdf_filler import format_widget_value
+from swiftfile.pdf_backend import open_pdf
 from swiftfile.taxpack import FieldMapEntry, LoadedForm, ValueType, WidgetBinding
 
 
@@ -125,15 +124,15 @@ def read_filed_amounts(form: LoadedForm, path: Path, year: int) -> dict[str, str
     fields = list(_amount_fields(form))
     widgets = form.widget_map.widgets
     pages = {widgets[f.field_id].page for f, _ in fields}
-    with pymupdf.open(form.template_pdf_path) as template:  # type: ignore[no-untyped-call]
-        layouts = {n: {_key(w) for w in template[n - 1].get_text("words")} for n in pages}
+    with open_pdf(form.template_pdf_path) as template:
+        layouts = {n: {_key(w) for w in template[n - 1].get_words()} for n in pages}
     years = {n: {w for w in layout if str(year) in w[2]} for n, layout in layouts.items()}
     found: dict[int, list[tuple[Any, ...]]] = {}
-    with pymupdf.open(path) as doc:  # type: ignore[no-untyped-call]
+    with open_pdf(path, flatten_in_memory=True) as doc:
         if not doc.is_pdf or doc.needs_pass:
             raise ValueError("Choose an unlocked PDF or enter the amounts manually.")
         for page in doc:
-            words = page.get_text("words")
+            words = page.get_words()
             keys = {_key(w) for w in words}
             for n, layout in layouts.items():
                 if len(layout) < 30 or not years[n].issubset(keys):
