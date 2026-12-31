@@ -50,15 +50,57 @@ version=$(node -p "require('./src-tauri/tauri.conf.json').version")
 build_number="${APPLE_BUILD_NUMBER:-$version}"
 non_exempt_enc="${APPLE_NON_EXEMPT_ENCRYPTION:-false}"
 
+mas_venv=""
+stage=""
+cleanup() {
+  if [[ -n "$stage" ]]; then rm -rf "$stage"; fi
+  if [[ -n "$mas_venv" ]]; then rm -rf "$mas_venv"; fi
+}
+trap cleanup EXIT
+
 if [[ "$skip_build" -eq 0 ]]; then
-  bash scripts/build_desktop.sh app
+  # Ensure we build the sidecar with a Python 3.12 runtime linked against macOS SDK >= 15.0
+  # (python.org's universal2 installer uses SDK 12.1, which triggers App Store ITMS-90725).
+  py_sdk_major=$(python3 - <<'PY' 2>/dev/null || echo 0
+import re, subprocess, sys, sysconfig
+from pathlib import Path
+candidates = [
+    Path(sysconfig.get_config_var("LIBDIR") or "") / (sysconfig.get_config_var("LDLIBRARY") or ""),
+    Path(sys.base_prefix) / "Python",
+    Path(sys.executable),
+]
+for cand in candidates:
+    if cand.is_file():
+        out = subprocess.check_output(["otool", "-l", str(cand)], text=True, stderr=subprocess.DEVNULL)
+        m = re.search(r"LC_BUILD_VERSION[\s\S]*?sdk\s+(\d+)\.(\d+)", out)
+        if m:
+            print(m.group(1))
+            break
+PY
+  )
+  if [[ "${py_sdk_major:-0}" -lt 15 ]]; then
+    if command -v uv >/dev/null 2>&1; then
+      mas_venv=$(mktemp -d)
+      echo "Active Python uses macOS SDK ${py_sdk_major:-unknown} (< 15); creating isolated uv Python 3.12.13 build env..." >&2
+      uv python install 3.12.13
+      uv venv --python 3.12.13 "$mas_venv"
+      uv pip install --python "$mas_venv/bin/python" -r scripts/requirements-release.txt
+      PATH="$mas_venv/bin:$PATH" bash scripts/build_desktop.sh app
+      rm -rf "$mas_venv"
+      mas_venv=""
+    else
+      echo "WARNING: Active Python uses macOS SDK ${py_sdk_major:-unknown} (< 15) and 'uv' is not installed." >&2
+      bash scripts/build_desktop.sh app
+    fi
+  else
+    bash scripts/build_desktop.sh app
+  fi
 fi
 
 src_app=src-tauri/target/release/bundle/macos/SwiftFile.app
 [[ -d "$src_app" ]] || { echo "Built app not found: $src_app" >&2; exit 1; }
 
 stage=$(mktemp -d)
-trap 'rm -rf "$stage"' EXIT
 app="$stage/SwiftFile.app"
 ditto "$src_app" "$app"
 
@@ -108,9 +150,12 @@ if len(old) > 10:
 PY
 )
 if [[ -n "$sdk_warnings" ]]; then
-  echo "WARNING: Bundled Mach-O binaries linked against macOS SDK < 15.0 (may trigger ITMS-90725):" >&2
+  echo "ERROR: Bundled Mach-O binaries linked against macOS SDK < 15.0 (triggers App Store ITMS-90725):" >&2
   echo "$sdk_warnings" >&2
-  echo "Tip: Build using a Python 3.12 runtime compiled against macOS 15+ SDK (e.g. Homebrew python@3.12)." >&2
+  echo "Tip: Install 'uv' (for automatic Python 3.12.13 SDK 15.5) or build with Homebrew python@3.12." >&2
+  if [[ "$dry_run" -eq 0 ]]; then
+    exit 1
+  fi
 fi
 
 # Smoke-test the bundled sidecar before applying com.apple.security.inherit
